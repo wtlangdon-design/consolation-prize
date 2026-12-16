@@ -8848,3 +8848,27 @@ The line-up of everyone else drawn with a bigger head than Thad's was shown to T
 Seen in the build: the graveside (r31-a) and the gate (r14-stall-b).
 
 Lesson: none -- a copy of an approved drawing; `tests/hearse.test.ts` already holds the gate mirrored from the graveside and the prayer registered to the rest frame, and it caught the bowed sheet's width here.
+
+## 379 · The mourners bowed in prayer, redrawn, wired (Tyler, 2026-11-18: "I think just the Act III mourners to match the previous mourners")
+
+The prayer at the gate (`T_HILL_PRAYER`) now uses the drawing in `reference/act3-mourners-bowed/handback.md`: one operation, the second left unspent. The same seven people as the new rest frame, with heads bowed and eyes shut, and in the second frame the young man in spectacles lifts his head to peek. It is cut by `tools/art/act3-mourners-cut.py` into `art/actors/room-14-mourners-bowed.png` at the new cell size (473 x 403) and mirrored for the gate into `room-14-mourners-bowed-at-gate.png` by `tools/art/mirror-cells.py`, then the gate sheet re-snapped to one level (`tools/art/one-level.py --resnap --only`) and mirrored back so the two stay mirror images. Soles stay on the rest frame's row and the light matches it, so the group does not shift when they bow. With this, every Act III mourner sheet has the new heads.
+
+Seen in the build: the gate during the prayer.
+
+Lesson: none -- a drawing wired as its brief said; `tests/hearse.test.ts` holds the prayer registered to the rest frame and mirrored for the gate.
+
+## 380 · The undertaker, both drawings, to be redrawn to Thad's proportions (Tyler, 2026-11-19: "It looks like the guy on the far right still has a big head?"; asked "Both drawings, with the operation cap raised by 2" or "The hill only, within what's left": "1")
+
+The undertaker's hill sheet (`room-31-undertaker-master.png`: the graveside and the gate) and his shop sheet (`room-13-undertaker-master.png`) are to be redrawn in place with a head in Thad's proportions, as the Reverend's were. The operation cap is raised by 2 so that each drawing has one correction. The brief, its references and the paste-in prompt are in `reference/undertaker-heads/brief.md`. Nothing is drawn or wired yet.
+
+Lesson: none -- a brief; no defect is fixed here.
+
+## 381 · The undertaker, redrawn to Thad's proportions, wired (Tyler, 2026-11-19: "1", then of the hill's first drawing: "The top rendering in this pic is soooo much better ... Can we use the top rendering everywhere? Or as the model for what he looks like everywhere else?")
+
+Both of the undertaker's sheets are redrawn in place with a head in Thad's proportions (`reference/undertaker-heads/handback.md`). The hill sheet, `room-31-undertaker-master.png`, used at the graveside and the gate, is the first drawing, which Tyler chose over two corrections. The shop sheet, `room-13-undertaker-master.png`, is redrawn on that drawing's model, keeping his four poses and the plane. Cells, frames and records are unchanged. Spent: six operations, about 58,700 tokens, with each cap raise on Tyler's word as recorded in `art/staging/caps.json`.
+
+The shop drawing is crisper and higher in contrast than Thad, the usual "too sharp" miss. It is left for Tyler to judge in play; softening it needs another operation.
+
+The Reverend's Nugget sheet, cut the same twice-snapped way, was looked at frame by frame at 2x: his face is whole in all five.
+
+Lesson: doc 55 §8, "A sheet is snapped to the level once".
