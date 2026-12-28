@@ -34,7 +34,7 @@
 
 ## ROOM 9 · THE CLARION OFFICE
 
-> **MAIN STREET** — LOOK 1 "The door out, with a bell on a bracket over it. Frame hears every visitor arriving and has the story half set before they shut it." · 2 "Glass in the top half, so he can see who is on the boardwalk without getting up. He has never once got up." · 3 "The street through the glass, and beside it the paper's name on the window, backwards from in here." | LISTEN 1 "The bell, still, waiting for somebody with news." · 2 "The street through the glass: boots, a wagon, nothing worth an edition." · 3 "The press behind me, settling, and the door keeping the street politely out."
+> **MAIN STREET** — LOOK 1 "The door out, with a bell above it. He's got half the story set before you've shut it behind you." · 2 "It's glass in the top half, so he can see who's coming without getting up. I've never seen him get up." · 3 "That's the street through there. It looks a lot calmer than it does in the paper." | LISTEN 1 "The bell, holding its breath till somebody comes in with something." · 2 "Boots, and a wagon. You couldn't get an edition out of it. Well, he could." · 3 "The press, settling behind me, and the door, keeping the street out very politely."
 
 ## ROOM 10 · IMPROVEMENT COMPANY LOBBY
 
@@ -98,7 +98,7 @@
 
 ## ROOM 30 · MOTT'S SUPPOSED SITE
 
-> **THE ROAD** — LOOK 1 "The way back to the road. Behind me, the most dug-over ground in the territory. Ahead, a road nobody has ever bothered to dig." · 2 "Pans left at the edge, where men set them down for the walk back and never picked them up again." · 3 "Every man who has walked out this way was sure of something on the way in." | LISTEN 1 "Wind across all those holes behind me. It sounds like a church organ that has given up." · 2 "The road, out of sight, and empty." · 3 "A pan shifting on the stones as the night cools it."
+> **THE ROAD** — LOOK 1 "The way back. It's the most dug-over ground in the territory, and then there's a road, and not one of them ever thought to try the road." · 2 "They put their pans down here, at the edge, for the walk back. Then they leave them. I'd have thought you'd want your pan." · 3 "Everybody who ever came in this way was certain of something." | LISTEN 1 "The wind, over all those holes. It's a church organ that's lost its place." · 2 "The road, just over the rise, with nobody on it." · 3 "A pan, shifting on the stones as the night cools it."
 
 ## ROOM 36 · MAIN STREET, DAWN
 

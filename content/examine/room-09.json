@@ -12,30 +12,30 @@
     {
       "name": "THE TYPE CASE",
       "LOOK_AT": [
-        "Lead type in wooden trays. The B is worn nearly flat.",
-        "The exclamation marks have a compartment of their own, and it is the largest. I like this paper more every minute.",
-        "Every letter is cast backward so that it prints forward. It is the most honest thing in the building and it does it in reverse."
+        "All the letters, in trays, in lead. The B's nearly worn flat. I'd like to think that's me!",
+        "The exclamation marks have got the biggest tray of all! I like this paper more every minute.",
+        "Every one's made backward, so that it'll come out forward. It's the only thing in here that's trying to end up right."
       ],
       "LISTEN_TO": [
-        "Nothing. It's lead, and it has nothing to add.",
-        "A faint rattle of lead when the press starts. The type knows what is coming.",
-        "Nothing. Several thousand words in that case, and not one of them in order."
+        "Lead. It'll say anything you like, but you've got to ask it.",
+        "The type starts to rattle just before the press does. It knows.",
+        "There must be ten thousand words in there, and they're all in the wrong order. Mine generally are, too."
       ],
       "overrides": {
-        "PICK_UP": "The letter B, I notice, is nearly worn out. My name has been spending it."
+        "PICK_UP": "The B's just about worn out. It's my name that's been spending it."
       }
     },
     {
       "name": "THE PRESS",
       "LOOK_AT": [
-        "A flatbed press of considerable age, operated by a man of considerable enthusiasm.",
-        "A sheet is half-printed in the bed: CONSOLATION REJOICES. The headline has not yet decided at what.",
-        "It is older than the town. It came over the mountains in pieces, which is more effort than anyone has put into the news since."
+        "What a machine! It's a good deal older than Mr. Frame, and it's got nearly as much energy.",
+        "There's a sheet in it, half printed: CONSOLATION REJOICES. He hasn't settled what at. He's keeping it handy.",
+        "It came over the mountains in pieces, before there was a town. I don't think anybody's gone to that much trouble over the news since."
       ],
       "LISTEN_TO": [
-        "It knocks on the return stroke. It has been knocking for years and it will not be attended to.",
-        "The knock again, on the return. I could find it in a minute, and he'd print that I'd broken it.",
-        "A long iron sigh as the bed comes home, and then the knock, with the timing of a man repeating a joke."
+        "There's a knock in it, on the way back. It's been there for years, and he won't have it seen to.",
+        "There's that knock again! I could find it in a minute. Then he'd print that I broke it.",
+        "A long iron sigh, and then the knock. It's got the timing of a man who tells the same joke every night."
       ],
       "acts": [
         {
@@ -47,82 +47,82 @@
         }
       ],
       "overrides": {
-        "USE": "Frame offered to let me. Then he described the last man's sleeve. I withdrew the request and he printed that I had.",
-        "TALK_TO": "It has told more of this town's story than anyone alive, most of it invented. I keep my remarks neutral."
+        "USE": "He did offer. Then he told me what it did to somebody's sleeve, and I said another day, and he wrote that down.",
+        "TALK_TO": "It's told more of this town's story than anyone alive, and made up most of it. I said it was looking well, and left it there."
       }
     },
     {
       "name": "BACK EDITIONS",
       "LOOK_AT": [
-        "Twelve years of the *Clarion*. The Mott story runs on the front page of one issue in three, and has for twelve years, with nothing new in it.",
-        "Each Mott story gives a different date for the strike. The latest has moved it to a Sunday, for color.",
-        "The oldest are yellow and the newest are white, and the story inside them has not aged at all."
+        "Twelve years of the Clarion! Mott's on the front of every third one, and there's nothing new in any of them.",
+        "Each one gives a different day for the big strike. In the latest it's a Sunday. That's a nice touch.",
+        "The old ones have gone yellow and the new ones are white, and it's the same story in all of them. I read three before I noticed."
       ],
       "LISTEN_TO": [
-        "Paper. Rather a lot of it.",
-        "The stack creaks. Twelve years of news, settling under its own weight.",
-        "Nothing. Yesterday's paper has nothing to add to yesterday."
+        "That's a lot of paper to be keeping so quiet.",
+        "A creak, from low down in the pile. That'll be the early years.",
+        "Yesterday's news. It's said all it's going to."
       ],
       "overrides": {
-        "PULL": "The stack is structural. Frame's filing system is masonry."
+        "PULL": "I think that pile's holding the wall up. He doesn't file them so much as build with them."
       }
     },
     {
       "name": "THE MOTT PHOTOGRAPH",
       "LOOK_AT": [
-        "The only known likeness of Obadiah Mott. It has the look of a photograph that has done other work.",
-        "He has the look of a man who was asked to think of something noble and is thinking of lunch.",
-        "The photographer's stamp has been trimmed off the bottom, neatly. Somebody wanted this to be a picture of someone."
+        "That's Obadiah Mott! It's the only picture of him there is. It's got the look of a photograph that's had other jobs.",
+        "Somebody's told him to think of something noble, and he's thinking about lunch.",
+        "The photographer's stamp's been trimmed off the bottom, very neatly. Now, why would you trim that?"
       ],
       "LISTEN_TO": [
-        "Nothing. A photograph keeps its own counsel.",
-        "Nothing. Whoever he is, he hasn't said a word in twelve years.",
-        "The frame ticks on its nail. It is the most this likeness has ever said."
+        "He's keeping it to himself, whatever it is.",
+        "Not a murmur. They've had him talking on the front page for twelve years, and he's never opened his mouth.",
+        "The frame ticked on its nail. I nearly said 'I beg your pardon?'"
       ]
     },
     {
       "name": "FRAME'S DESK",
       "LOOK_AT": [
-        "A desk under a drift of proofs, notes and half-sentences. Somewhere beneath them, I am assured, is a desk.",
-        "A card pinned to the top reads VERIFY. It has been there so long the ink has faded to a suggestion.",
-        "Every drawer is open. Nothing in this office has ever been kept back from print, including several things that should have been."
+        "Proofs, and notes, and halves of sentences, in a drift. He's promised me there's a desk under there.",
+        "There's a card pinned up over it that says VERIFY. It's been there so long that it's nearly faded out. I know which went first.",
+        "He's got four stories started on four sheets, and they've all got the same ending. I think he does the endings first."
       ],
       "LISTEN_TO": [
-        "Paper, shifting whenever the press runs. The desk is in a permanent state of mild landslide.",
-        "A pencil rolling slowly toward the edge. It has done this before, and nobody has stopped it.",
-        "Nothing, for once. The quietest place in the building is where he does his thinking, which may explain the paper."
+        "Paper on the move, whenever the press runs. It's a very slow landslide.",
+        "There's a pencil rolling toward the edge. I've caught it twice. It isn't grateful.",
+        "The quietest spot in the building, and it's where he does his thinking. That would explain page one."
       ],
       "overrides": {
-        "OPEN": "There's no drawer. There's only more desk, further down."
+        "OPEN": "I went in up to the elbow, and there isn't a drawer. There's only more desk."
       }
     },
     {
       "name": "THE INK",
       "LOOK_AT": [
-        "A keg of printer's ink, black as a creditor's mood and nearly as hard to get off the hands.",
-        "There are black thumbprints on everything in this office, including, somehow, the ceiling.",
-        "The keg is stenciled ST. LOUIS. The news here is local; the black is imported."
+        "A keg of printer's ink, as black as a creditor's mood, and about as easy to get rid of.",
+        "There are black thumbprints on everything in here. There's one on the ceiling! I've stopped trying to picture it.",
+        "ST. LOUIS, it says on the keg. The news is made here. They have to send away for the ink."
       ],
       "LISTEN_TO": [
-        "A thick, slow settle when the floor moves. It does not slosh. It considers.",
-        "Nothing. It's waiting to be turned into opinions.",
-        "The lid comes up with a reluctant kiss. I put it back down."
+        "It doesn't slosh when the floor moves. It thinks it over.",
+        "It's waiting to be turned into opinions.",
+        "I lifted the lid, and it let go with a kiss. I put it back down again."
       ],
       "overrides": {
-        "USE": "It'd be on my hands for a week. Frame's had it on his for twelve years and calls it a tan."
+        "USE": "It'd be on my hands for a week. It's been on Mr. Frame's for twelve years. He says it's a tan."
       }
     },
     {
       "name": "THE SPIKE",
       "LOOK_AT": [
-        "A paper spike, loaded to the hilt with stories that did not run. It is the most accurate archive in the building.",
-        "The top sheet reads CORRECTION in capitals, and nothing else. It was spiked before he could think of one.",
-        "He spikes his own stories when better ones occur to him. The better ones are on the front page. The true ones are here."
+        "This is where Mr. Frame puts the stories that didn't run. It's packed to the hilt! I've a feeling these are the true ones.",
+        "The top sheet says CORRECTION, in capitals, and then it stops. He must have lost his nerve.",
+        "He spikes his own stories, too, whenever he thinks of a better one. The better one goes on page one. The other one happened."
       ],
       "LISTEN_TO": [
-        "Nothing. A spike is where a story's life ends, and it is very quiet there.",
-        "Paper stirring when the door opens. The rejected, briefly hopeful.",
-        "Nothing. I won't be adding to it. I hope."
+        "A very quiet place for a story to end up.",
+        "Paper, stirring when the door opens. They all still think it's for them.",
+        "Not a rustle. I hope I'm never on it. Then again, I hope I'm never on page one."
       ],
       "acts": [
         {
@@ -134,20 +134,20 @@
         }
       ],
       "overrides": {
-        "PICK_UP": "Stories that didn't run. I'm leaving them. At least two of them are probably about me."
+        "PICK_UP": "They didn't run, and I'm going to let them rest. At least two of them are probably about me."
       }
     },
     {
       "name": "THE WINDOW",
       "LOOK_AT": [
-        "The front window, lettered THE CLARION in gold, backward from in here, which is how Frame sees most things.",
-        "People stop outside to read the headline board, then glance in to see whether Frame has noticed them reading. He always has.",
-        "The glass is the cleanest thing in the office. He likes to see who is coming before they can deny it."
+        "THE CLARION, in gold, and from in here it's all backward. I think Mr. Frame's stopped noticing.",
+        "They stop outside to read the headlines, and then they look in to see if he's seen them reading. He has. He waves.",
+        "It's the cleanest thing in the office. He likes to see people coming, before they can deny it."
       ],
       "LISTEN_TO": [
-        "Main Street, and over it someone reading a headline aloud to someone who cannot read. Both of them are pleased.",
-        "The bell over the door, waiting. It rings for news and for creditors and cannot tell them apart.",
-        "Boots on the boardwalk, slowing at the glass. Everybody slows here. It is the only place in town the news is free."
+        "Somebody out there's reading a headline aloud to a man who can't read. I don't know which of them's enjoying it more.",
+        "The bell, over the door. It rings the same for news as it does for creditors. He's never sure which face to put on.",
+        "Boots on the boardwalk, slowing down at the glass. This is the only spot in town where the news is free."
       ],
       "acts": [
         {
@@ -162,17 +162,17 @@
     {
       "name": "THE SCHEDULE BOARD",
       "LOOK_AT": [
-        "The stage schedules, chalked: arrivals, departures, and a column headed DELAYED that has never once been empty.",
-        "One departure has been rubbed out with a thumb. Whoever left on it, Frame is keeping for himself.",
-        "The coach east runs Tuesdays. The coach west runs when it feels it has something to say."
+        "The stagecoach times, in chalk: arrivals, departures, and a column for DELAYED. They've never once had to wipe the DELAYED.",
+        "Somebody's rubbed out one of the departures with a thumb. Whoever was on that coach, Mr. Frame's saving them.",
+        "The coach goes east on Tuesdays. It goes west when it's in the mood."
       ],
       "LISTEN_TO": [
-        "Chalk dust drifting off the ledge. Every departure leaves a little behind.",
-        "Nothing. A timetable is a silent form of optimism.",
-        "The board knocks against the wall when the press runs, in time with it. The whole building keeps the same bad rhythm."
+        "Chalk dust, sifting down off the ledge.",
+        "A timetable doesn't say much. It only hopes.",
+        "It knocks on the wall whenever the press runs. The whole building's got the same limp."
       ],
       "overrides": {
-        "CLOSE": "Tomorrow's headline is chalked and facing the street. There is no closing the news. I have asked."
+        "CLOSE": "That's tomorrow's headline, chalked up and facing the street. You can't close the news. I asked."
       }
     }
   ],

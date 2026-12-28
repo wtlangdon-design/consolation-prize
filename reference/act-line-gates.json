@@ -511,6 +511,21 @@
     ],
     "doc": "docs/134-lines-approved-in-december.md"
    }
+  ],
+  "motts_site": [
+   {
+    "target": "view_of_prosperity",
+    "verb": "LOOK_AT",
+    "when": {
+     "T_SWINDLED": true
+    },
+    "lines": [
+     "If I stand on my toes I can just see my claim! One ridge over, not much to look at, and mine. Nobody's bothered to dig there twice.",
+     "You couldn't pick it out from here if you didn't know. I know, though.",
+     "That's my marker, if I squint. It's leaning. I'd know that lean anywhere."
+    ],
+    "doc": "docs/134-lines-approved-in-december.md"
+   }
   ]
  }
 }

@@ -11,7 +11,7 @@ import test from 'node:test';
  * The rooms in tests/data/first-night-rooms.json are open before the swindle. No line in them that is not gated
  * may speak of the swindle or of what it gives him: a deed, a claim of his own, the raccoon in it.
  */
-const SPENT = /\b((?:been|was|got|I.m) robbed|swindl\w*|my claim|my deed|the deed says|the raccoon|raccoon.s|my raccoon)\b/i;
+const SPENT = /\b((?:been|was|got|I.m) robbed|swindl\w*|my claim|my deed|my marker|the deed says|the raccoon|raccoon.s|my raccoon)\b/i;
 
 type Rule = { when?: unknown; say?: string | string[]; then?: string[]; repeat?: (string | { say?: string })[] };
 const rooms = (JSON.parse(readFileSync(new URL('./data/first-night-rooms.json', import.meta.url), 'utf8')) as { rooms: string[] }).rooms;

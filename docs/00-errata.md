@@ -8984,3 +8984,16 @@ The next three of the room descriptions (errata 386, 388), approved as drafted (
 - **Dawn** is happy and says so plainly. The church bell's lines are untouched. The two that depend on Bill having been found keep both halves.
 
 Lesson: `tests/one-nothing.test.mjs` holds all three to it.
+
+## 390 · The Clarion, Mott's site and the livery in Thad's voice (Tyler, 2026-12-28: "Approve")
+
+The next three of the room descriptions (errata 386, 388, 389), approved as drafted (project, `claude/room-lines-clarion-motts-livery-draft.md`) and in the game word for word.
+
+**Five old lines were wrong and are corrected in the approved words:**
+- **The view of Prosperity** called the claim his before he had bought it; Mott's site is open before the swindle. It has a look for each state now (doc 134; `reference/act-line-gates.json`).
+- The windlass has its rope and bucket and its shaft is open, as the plate draws it. There is no pilgrims' bench on the plate, and no flowers at the marker stone.
+- Frame's desk had every drawer open in one line and no drawer in another. It has none.
+
+The headlines, the lines gated on the obituary and on Act IV, and the livery man's own are untouched. Grievance's four days on the board of names are still there to be read.
+
+Lesson: `tests/one-nothing.test.mjs` holds the three rooms; `tests/first-night.test.ts` holds Prosperity's view to what is true before the swindle.

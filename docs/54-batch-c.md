@@ -160,33 +160,33 @@
 **BACK EDITIONS** ≡ **BACK ISSUES**
 **THE SCHEDULE BOARD** ≡ **THE HEADLINE BOARD**
 
-**THE TYPE CASE** — LOOK 2 "The exclamation marks have a compartment of their own, and it is the largest. I like this paper more every minute." · 3 "Every letter is cast backward so that it prints forward. It is the most honest thing in the building and it does it in reverse." | LISTEN 2 "A faint rattle of lead when the press starts. The type knows what is coming." · 3 "Nothing. Several thousand words in that case, and not one of them in order."
+**THE TYPE CASE** — LOOK 2 "The exclamation marks have got the biggest tray of all! I like this paper more every minute." · 3 "Every one's made backward, so that it'll come out forward. It's the only thing in here that's trying to end up right." | LISTEN 2 "The type starts to rattle just before the press does. It knows." · 3 "There must be ten thousand words in there, and they're all in the wrong order. Mine generally are, too."
 
-**THE PRESS** — LOOK 2 "A sheet is half-printed in the bed: CONSOLATION REJOICES. The headline has not yet decided at what." · 3 "It is older than the town. It came over the mountains in pieces, which is more effort than anyone has put into the news since." | LISTEN 2 "The knock again, on the return. I could find it in a minute, and he'd print that I'd broken it." · 3 "A long iron sigh as the bed comes home, and then the knock, with the timing of a man repeating a joke."
+**THE PRESS** — LOOK 2 "There's a sheet in it, half printed: CONSOLATION REJOICES. He hasn't settled what at. He's keeping it handy." · 3 "It came over the mountains in pieces, before there was a town. I don't think anybody's gone to that much trouble over the news since." | LISTEN 2 "There's that knock again! I could find it in a minute. Then he'd print that I broke it." · 3 "A long iron sigh, and then the knock. It's got the timing of a man who tells the same joke every night."
 
-**BACK EDITIONS** — LOOK 2 "Each Mott story gives a different date for the strike. The latest has moved it to a Sunday, for color." · 3 "The oldest are yellow and the newest are white, and the story inside them has not aged at all." | LISTEN 2 "The stack creaks. Twelve years of news, settling under its own weight." · 3 "Nothing. Yesterday's paper has nothing to add to yesterday."
+**BACK EDITIONS** — LOOK 2 "Each one gives a different day for the big strike. In the latest it's a Sunday. That's a nice touch." · 3 "The old ones have gone yellow and the new ones are white, and it's the same story in all of them. I read three before I noticed." | LISTEN 2 "A creak, from low down in the pile. That'll be the early years." · 3 "Yesterday's news. It's said all it's going to."
 
-**THE MOTT PHOTOGRAPH** — LOOK 2 "He has the look of a man who was asked to think of something noble and is thinking of lunch." · 3 "The photographer's stamp has been trimmed off the bottom, neatly. Somebody wanted this to be a picture of someone." | LISTEN 2 "Nothing. Whoever he is, he hasn't said a word in twelve years." · 3 "The frame ticks on its nail. It is the most this likeness has ever said."
+**THE MOTT PHOTOGRAPH** — LOOK 2 "Somebody's told him to think of something noble, and he's thinking about lunch." · 3 "The photographer's stamp's been trimmed off the bottom, very neatly. Now, why would you trim that?" | LISTEN 2 "Not a murmur. They've had him talking on the front page for twelve years, and he's never opened his mouth." · 3 "The frame ticked on its nail. I nearly said 'I beg your pardon?'"
 
 ### FRAME'S DESK
-**LOOK** 1 "A desk under a drift of proofs, notes and half-sentences. Somewhere beneath them, I am assured, is a desk." · 2 "A card pinned to the top reads VERIFY. It has been there so long the ink has faded to a suggestion." · 3 "Every drawer is open. Nothing in this office has ever been kept back from print, including several things that should have been."
-**LISTEN** 1 "Paper, shifting whenever the press runs. The desk is in a permanent state of mild landslide." · 2 "A pencil rolling slowly toward the edge. It has done this before, and nobody has stopped it." · 3 "Nothing, for once. The quietest place in the building is where he does his thinking, which may explain the paper."
+**LOOK** 1 "Proofs, and notes, and halves of sentences, in a drift. He's promised me there's a desk under there." · 2 "There's a card pinned up over it that says VERIFY. It's been there so long that it's nearly faded out. I know which went first." · 3 "He's got four stories started on four sheets, and they've all got the same ending. I think he does the endings first."
+**LISTEN** 1 "Paper on the move, whenever the press runs. It's a very slow landslide." · 2 "There's a pencil rolling toward the edge. I've caught it twice. It isn't grateful." · 3 "The quietest spot in the building, and it's where he does his thinking. That would explain page one."
 
 ### THE INK
-**LOOK** 1 "A keg of printer's ink, black as a creditor's mood and nearly as hard to get off the hands." · 2 "There are black thumbprints on everything in this office, including, somehow, the ceiling." · 3 "The keg is stenciled ST. LOUIS. The news here is local; the black is imported."
-**LISTEN** 1 "A thick, slow settle when the floor moves. It does not slosh. It considers." · 2 "Nothing. It's waiting to be turned into opinions." · 3 "The lid comes up with a reluctant kiss. I put it back down."
+**LOOK** 1 "A keg of printer's ink, as black as a creditor's mood, and about as easy to get rid of." · 2 "There are black thumbprints on everything in here. There's one on the ceiling! I've stopped trying to picture it." · 3 "ST. LOUIS, it says on the keg. The news is made here. They have to send away for the ink."
+**LISTEN** 1 "It doesn't slosh when the floor moves. It thinks it over." · 2 "It's waiting to be turned into opinions." · 3 "I lifted the lid, and it let go with a kiss. I put it back down again."
 
 ### THE SPIKE
-**LOOK** 1 "A paper spike, loaded to the hilt with stories that did not run. It is the most accurate archive in the building." · 2 "The top sheet reads CORRECTION in capitals, and nothing else. It was spiked before he could think of one." · 3 "He spikes his own stories when better ones occur to him. The better ones are on the front page. The true ones are here."
-**LISTEN** 1 "Nothing. A spike is where a story's life ends, and it is very quiet there." · 2 "Paper stirring when the door opens. The rejected, briefly hopeful." · 3 "Nothing. I won't be adding to it. I hope."
+**LOOK** 1 "This is where Mr. Frame puts the stories that didn't run. It's packed to the hilt! I've a feeling these are the true ones." · 2 "The top sheet says CORRECTION, in capitals, and then it stops. He must have lost his nerve." · 3 "He spikes his own stories, too, whenever he thinks of a better one. The better one goes on page one. The other one happened."
+**LISTEN** 1 "A very quiet place for a story to end up." · 2 "Paper, stirring when the door opens. They all still think it's for them." · 3 "Not a rustle. I hope I'm never on it. Then again, I hope I'm never on page one."
 
 ### THE WINDOW
-**LOOK** 1 "The front window, lettered THE CLARION in gold, backward from in here, which is how Frame sees most things." · 2 "People stop outside to read the headline board, then glance in to see whether Frame has noticed them reading. He always has." · 3 "The glass is the cleanest thing in the office. He likes to see who is coming before they can deny it."
-**LISTEN** 1 "Main Street, and over it someone reading a headline aloud to someone who cannot read. Both of them are pleased." · 2 "The bell over the door, waiting. It rings for news and for creditors and cannot tell them apart." · 3 "Boots on the boardwalk, slowing at the glass. Everybody slows here. It is the only place in town the news is free."
+**LOOK** 1 "THE CLARION, in gold, and from in here it's all backward. I think Mr. Frame's stopped noticing." · 2 "They stop outside to read the headlines, and then they look in to see if he's seen them reading. He has. He waves." · 3 "It's the cleanest thing in the office. He likes to see people coming, before they can deny it."
+**LISTEN** 1 "Somebody out there's reading a headline aloud to a man who can't read. I don't know which of them's enjoying it more." · 2 "The bell, over the door. It rings the same for news as it does for creditors. He's never sure which face to put on." · 3 "Boots on the boardwalk, slowing down at the glass. This is the only spot in town where the news is free."
 
 ### THE SCHEDULE BOARD
-**LOOK** 1 "The stage schedules, chalked: arrivals, departures, and a column headed DELAYED that has never once been empty." · 2 "One departure has been rubbed out with a thumb. Whoever left on it, Frame is keeping for himself." · 3 "The coach east runs Tuesdays. The coach west runs when it feels it has something to say."
-**LISTEN** 1 "Chalk dust drifting off the ledge. Every departure leaves a little behind." · 2 "Nothing. A timetable is a silent form of optimism." · 3 "The board knocks against the wall when the press runs, in time with it. The whole building keeps the same bad rhythm."
+**LOOK** 1 "The stagecoach times, in chalk: arrivals, departures, and a column for DELAYED. They've never once had to wipe the DELAYED." · 2 "Somebody's rubbed out one of the departures with a thumb. Whoever was on that coach, Mr. Frame's saving them." · 3 "The coach goes east on Tuesdays. It goes west when it's in the mood."
+**LISTEN** 1 "Chalk dust, sifting down off the ledge." · 2 "A timetable doesn't say much. It only hopes." · 3 "It knocks on the wall whenever the press runs. The whole building's got the same limp."
 
 ## Overrides
 
@@ -435,31 +435,31 @@
 
 ## Repeats
 
-**GRIEVANCE** — LOOK 3 "Her ears follow me round the stable. The rest of her does not consider me worth turning for." | LISTEN 3 "A long breath out through the nose. It is the most eloquent opinion anyone in this town has given me."
+**GRIEVANCE** — LOOK 3 "Her ears follow me all round the stable. The rest of her's waiting for a better reason." | LISTEN 3 "A long breath, out through the nose. I've been insulted by experts, and that was the best yet."
 
-**GRIEVANCE'S BLANKET** — LOOK 3 "It smells of mule, and of something older, like a coat kept in a cedar chest." | LISTEN 3 "Nothing. It is the quietest thing in the stable, and it knows its worth."
+**GRIEVANCE'S BLANKET** — LOOK 3 "It smells of mule, and something older. Cedar, I think. Somebody kept it nicely once." | LISTEN 3 "It's the quietest thing in the stable, and I think that's what it cost."
 
-**GRIEVANCE'S FEED BIN** — LOOK 2 "The lid has a latch she has learned to work and a second latch she has decided not to, as a courtesy." · 3 "The level hasn't gone down while I've been here. She's watching me watch it." | LISTEN 2 "Grain settling, then a snort from the stall to let me know it was noted." · 3 "Nothing. She has stopped listening for me, which I take as a promotion."
+**GRIEVANCE'S FEED BIN** — LOOK 2 "There are two latches on the lid. She's worked out the first one. She's worked out the second one as well, he says, but she leaves it alone, out of manners." · 3 "It hasn't gone down at all while I've been standing here. She's watching me watch it." | LISTEN 2 "A rustle in the bin, and a snort from the stall. She'd like me to know that was noticed." · 3 "She's stopped listening for me! I think I've been promoted."
 
-**THE STALLS** — LOOK 2 "The broken sulky has a seat for one and a wheel for nobody." · 3 "One stall is stacked with folding chairs, which the town keeps here against the next funeral." | LISTEN 2 "A mouse in the empty stalls, taking inventory." · 3 "The boards again, warm and slow. The stable sounds like a big animal at rest."
+**THE STALLS** — LOOK 2 "That sulky's got one seat, and one wheel. You'd go round in a very comfortable circle." · 3 "This one's stacked with folding chairs. They keep them here for funerals. There's one with a cushion. I've got my eye on it." | LISTEN 2 "There's a mouse going through the empty ones, taking stock." · 3 "The boards again. It's like standing inside a big sleepy animal."
 
-**THE TACK WALL** — LOOK 3 "One collar is enormous. It belonged to a horse the livery man still talks about, and nobody has oiled it since." | LISTEN 3 "A buckle tapping in the draft, keeping a slow time of its own."
+**THE TACK WALL** — LOOK 3 "That collar's enormous! It belonged to a horse he still talks about. It's the only one up there that he hasn't oiled. I don't think he can." | LISTEN 3 "There's a buckle tapping, nice and slow. I set my foot going with it before I noticed."
 
-**THE ANVIL** — LOOK 2 "The face is worn into a shallow dish by forty years of hammering. It has outlasted every horse it shod." · 3 "A horseshoe hangs on the horn, half made. The smith left in the middle of a sentence." | LISTEN 2 "Nothing, though I can hear it anyway: a high clean A, if it's any good. I'm not going to strike it to find out. I want to." · 3 "Nothing. An anvil at rest is the quietest iron there is."
+**THE ANVIL** — LOOK 2 "The top's been hammered into a dish. It's outlasted every horse it ever shod. It doesn't look smug about it, either." · 3 "There's half a horseshoe hanging on the end. The smith must've stopped for lunch, some years ago." | LISTEN 2 "I'll bet that's an A. A high clean one! I'm not going to hit it and find out. I'd like it known that I want to." · 3 "Cold iron. Oh, I do want to hit it."
 
-**THE HAY LOFT** — LOOK 2 "Men sleep up there, by the look of the ladder, and the livery man does not ask." · 3 "Hay, and dust in the light, and the smell of a summer that happened somewhere else." | LISTEN 2 "A rustle, a squeak, and a silence that is pretending to be hay." · 3 "Nothing up there now. Whoever sleeps in it is out working, or trying to."
+**THE HAY LOFT** — LOOK 2 "Men sleep up there, from the look of the ladder. The livery man doesn't ask. I thought that was good of him." · 3 "It smells like a summer that happened to somebody else. I could stay under here all day." | LISTEN 2 "A rustle. A squeak. And then somebody pretending to be hay." · 3 "Nobody home. Whoever sleeps up there's out looking for a fortune. I hope he leaves me some."
 
-**THE STABLE DOORS** — LOOK 2 "The hinges are new and the doors are not. Somebody repairs what moves and leaves what doesn't." · 3 "Grievance can see out through the gap from her stall. I suspect that is why it is that wide and no wider." | LISTEN 2 "Main Street, narrowed to the width of the gap." · 3 "The wind, still asking. The doors, still saying no."
+**THE STABLE DOORS** — LOOK 2 "New hinges, on very old doors. He mends what moves, and he lets the rest alone. I ought to live like that." · 3 "She can see the street through that gap, from her stall. I think that's why it's just that wide." | LISTEN 2 "Main Street, about two feet of it." · 3 "It's still asking. The doors are still thinking it over."
 
-**GRIEVANCE'S STALL** — LOOK 2 "Her stall is swept and the others are not. The livery man has priorities, and they are a mule." · 3 "There are tooth marks along the top board. She has been working on it for years, without hurry." | LISTEN 2 "Her tail swishing, at a tempo she sets." · 3 "Nothing. She is standing very still, which is how she listens."
+**GRIEVANCE'S STALL** — LOOK 2 "He's swept this one, and he hasn't swept the rest. A man's got to have priorities, and his is a mule." · 3 "There are teeth marks all along the top board. She's been at it for years. She isn't in a rush. She's going to win." | LISTEN 2 "Her tail, swishing. She sets the time in here, and we all keep to it." · 3 "She's gone perfectly still. That's how she listens. I tried to stand up straighter."
 
-**THE OTHER MULES** — LOOK 2 "Number Two is asleep standing up. Number One is pretending to be." · 3 "They are good mules. Nobody will ever name them." | LISTEN 2 "Chewing, in two slightly different rhythms." · 3 "One of them sighs. It is a working sigh, and it means nothing by it."
+**THE OTHER MULES** — LOOK 2 "Number Two's asleep on his feet. Number One's only pretending, so as not to be sent anywhere." · 3 "They're good mules, and they've only got numbers. I call them Franz and Ludwig. I haven't told anyone." | LISTEN 2 "They're chewing in two different times. If one of them would only slow down a hair, it'd be a waltz." · 3 "One of them sighed. It wasn't about anything. It was only the end of a day."
 
-**THE BOARD OF NAMES** — LOOK 2 "Names, dates and animals, in a hand that gets more patient every year." · 3 "Some names have a line through them and the word PAID. Some have a line and the word GONE." | LISTEN 2 "Nothing. Paper pinned to wood, keeping accounts." · 3 "The pin rattles in the draft. Twelve years of comings and goings, held up by one nail."
+**THE BOARD OF NAMES** — LOOK 2 "Names, and dates, and animals. The handwriting gets more patient as it goes along." · 3 "Some of these are crossed off, and it says PAID. Some are crossed off, and it says GONE. I didn't like to ask." | LISTEN 2 "Card and pins. It's all written down. They don't need to talk about it." · 3 "The pin's rattling in the draft. That's a lot of coming and going to hang on one nail."
 
 ### THE LIVERY MAN'S CHAIR
-**LOOK** 1 "A kitchen chair tipped back against the wall at the exact angle of a man who has seen everything once." · 2 "The back legs are worn short. He has tipped it for so many years the chair has adapted." · 3 "It faces Grievance's stall. He sits where he can see her. I've yet to see her return the courtesy."
-**LISTEN** 1 "A creak as it settles back onto four legs." · 2 "Nothing. It's waiting for him, and it can wait." · 3 "The chair ticks against the wall in the draft, as if he were still in it, rocking."
+**LOOK** 1 "A kitchen chair, tipped against the wall. That's the angle of a man who's seen everything once, and wasn't in a hurry the first time." · 2 "He's tipped it for so many years that the back legs have worn short. It doesn't sit straight any more. It's found its calling." · 3 "It's facing Grievance's stall, so he can keep an eye on her. I've never seen her keep one on him."
+**LISTEN** 1 "A creak, and then it's back down on all four feet." · 2 "It's waiting for him. It's a very patient chair." · 3 "It's rocking, very slightly, in the draft. I think he left it to mind the place."
 
 ## B3 — the Grievance puzzle *(errata 68 F)*
 
@@ -478,7 +478,7 @@
 - **Grievance's pronoun.** **Decided and made:** doc 09 now says she.
 - **GRIEVANCE, LOOK.** One joke twice (she looked once). **Decided:** doc 09's line is dropped; doc 05's line, this batch's line 3, and one more written below.
 
-**GRIEVANCE** — LOOK 2 "She is the color of a wet saddle, and she is wearing her own opinion of me."
+**GRIEVANCE** — LOOK 2 "She's the color of a wet saddle, and she's got lovely eyelashes. I told her so. I'd do it differently now."
 
 ---
 
@@ -496,35 +496,35 @@
 
 ## Repeats
 
-**THE SITE** — LOOK 3 "There is a bench at the edge for pilgrims. It faces the diggings the way pews face an altar." | LISTEN 3 "The wind, and under it, faint and far off, somebody's pick. Even here, somebody is still checking."
+**THE SITE** — LOOK 3 "I came out here to laugh at it. I got as far as the edge. They were all so sure." | LISTEN 3 "The wind, and under that, a long way off, somebody's pick. Even now!"
 
-**THE BEDROCK** — LOOK 2 "There are scratches in it from every tool the Mercantile has ever sold, in roughly the order it sold them." · 3 "It is the cleanest rock in the district and the least interesting. I've looked at it longer than it deserves, in honor of everyone else who did." | LISTEN 2 "Nothing. It has had nothing to hide for twelve years, and has said so, under brushes." · 3 "Nothing. Brushed by ten thousand men, it has nothing left to confide."
+**THE BEDROCK** — LOOK 2 "It's got a scratch from every tool the Mercantile's ever sold. You could read them off in order, like a receipt." · 3 "It's the cleanest rock I've ever seen, and there's not one interesting thing about it. I gave it a good long look anyway. Everybody else has." | LISTEN 2 "I tapped it. It gave me the same answer it gave the others." · 3 "Stone. It's told the truth for twelve years, and they keep coming back with brushes."
 
-**THE OLD WINDLASS** — LOOK 2 "The crank is worn to the shape of a hand. Several hands. The same shape." · 3 "The shaft below it is boarded over. Somebody fell in once, I am told, and found nothing there either." | LISTEN 2 "A slow creak as the wind turns the drum half an inch and lets it go." · 3 "The moan again, longer. The frame and the wind have been at this for years."
+**THE OLD WINDLASS** — LOOK 2 "The crank's worn to the shape of a hand. It must've been a hundred different hands. It's only the one shape." · 3 "The bucket's still on the rope. Somebody hung it up ready for the next man. That was thoughtful, or else it was mean." | LISTEN 2 "A creak. The wind's turned the drum half an inch, and thought better of it." · 3 "The rope, turning on itself. It's been up and down that hole for ten years, and it's come up empty, too."
 
-**THE SIEVE PILE** — LOOK 2 "A pan with its bottom worn clean through. Somebody swirled until there was nothing left to swirl with." · 3 "The meshes get finer toward the top of the pile. The hopes got smaller and so did the holes." | LISTEN 2 "A rattle as a gust goes through: tin, wire and patience, all past use." · 3 "Nothing between gusts. The pile waits for the wind like everything else here."
+**THE SIEVE PILE** — LOOK 2 "This pan's got no bottom left! He went on swirling until there was nothing to swirl with." · 3 "The sieves get finer toward the top of the pile. The hopes were getting smaller, so they made the holes smaller, too." | LISTEN 2 "A gust, and the whole pile rattles. It's got a bit of life in it yet." · 3 "They've stopped. They're waiting for the wind, like the rest of us out here."
 
-**THE INITIALS** — LOOK 2 "Dates too. The oldest are eleven years old and the newest is this week. Proof, it turns out, needs constant renewal." · 3 "There is no room left to carve, and somebody has started on the back of the post." | LISTEN 2 "Nothing. Dozens of men, all done talking." · 3 "Wood ticking in the sun. The post is drying out, one name at a time."
+**THE INITIALS** — LOOK 2 "There are dates. The first is eleven years back, and the last one's this week! You'd think word would get round." · 3 "The front's full, so they've started on the back. I looked for a gap. I'm not proud of it." | LISTEN 2 "A good strong post, with a little less post in it all the time." · 3 "The wood's drying out, with a tick, a name at a time."
 
-**THE SURVEY STAKE, ORIGINAL** — LOOK 2 "It is painted, which no survey stake is. Admirers paint it every spring." · 3 "A small brass plaque at its foot reads ORIGINAL. The plaque has been replaced twice." | LISTEN 2 "The hum again, over the shaft: one note, a little sharp, held for as long as there is wind." · 3 "Nothing, in the lull. A lie at rest sounds exactly like the truth at rest."
+**THE SURVEY STAKE, ORIGINAL** — LOOK 2 "It's been painted. You don't paint a survey stake. They do it fresh every spring, like a fence." · 3 "There's a tiny brass plaque that says ORIGINAL. They've had to replace the plaque twice." | LISTEN 2 "The same note again, just a little sharp. It'll hold it as long as the wind does." · 3 "A lull. I stood there with my ear against a copy of a stake, waiting. I expect it gets that a lot."
 
-**THE VIEW OF PROSPERITY** — LOOK 2 "From here it looks exactly like every piece of ground in between, which is its own kind of camouflage." · 3 "I can see my marker from here if I squint, leaning the way it leans." | LISTEN 2 "Still quiet from over there. It is very good at it." · 3 "Nothing from that direction. It is the most restful thing I own."
+**THE VIEW OF PROSPERITY** — LOOK 2 "It looks like every other bit of ground between here and there. I don't know what made me pick it out." · 3 "That post's leaning. I'd straighten it, if it were mine." | LISTEN 2 "Still quiet. It's very good at it." · 3 "I waved. It's possible I'm getting too fond of it."
 
-**THE PITS** — LOOK 2 "They overlap so completely that nobody can say where one man's hope ended and the next began." · 3 "One pit still has a ladder in it. The man who climbed out did not come back for it." | LISTEN 2 "Loose dirt sliding back into a pit, slowly refilling what was emptied." · 3 "Nothing. Four hundred holes, every one keeping the same secret, which is that there isn't one."
+**THE PITS** — LOOK 2 "They run into each other. You couldn't say where one man's hole stops and the next man's starts. They probably couldn't, either." · 3 "One's a bit deeper than all the rest, and then it stops, halfway through a shovelful. I hope that was good news from home." | LISTEN 2 "Loose dirt, sliding back in. It isn't in any hurry. It's got all of them to do." · 3 "Four hundred holes, all keeping the same secret. There isn't one."
 
-**THE OFFERINGS** — LOOK 2 "Pennies, mostly. A dime. A brass button. A gold tooth, which I regard as a serious commitment." · 3 "Nobody takes them. In a town that would pick a nail out of the road, nobody takes them." | LISTEN 2 "A coin settling as the dirt dries around it." · 3 "Nothing. Whatever they paid for has not been delivered."
+**THE OFFERINGS** — LOOK 2 "It's mostly pennies. A dime. A brass button. And a gold tooth! Whoever that was, he meant it." · 3 "Not a coin's been taken. In this town they'd have a nail out of the road before it stopped rolling, and they've left this alone. I find I like them for it." | LISTEN 2 "One of them's settling as the dirt dries. It's making itself at home." · 3 "No answer yet. They paid in advance, too."
 
-**A NEW DIGGING** — LOOK 2 "Neat work, square corners. He took care, digging in ground he must have known was empty." · 3 "The spoil is heaped on the side facing town, so nobody would see him from there." | LISTEN 2 "Nothing. He has gone home." · 3 "Dirt crumbling at the edge. The ground is filling it back in, patiently, as it does."
+**A NEW DIGGING** — LOOK 2 "It's lovely work. Square corners. He took his time over it, and he must've known." · 3 "He's heaped the dirt on the side facing town, so they couldn't see him at it. I won't say anything." | LISTEN 2 "Whoever he is, he's gone home. I hope there's supper." · 3 "The edge is crumbling. It'll have filled itself in by the time the next one comes."
 
-**THE MARKER STONE** — LOOK 2 "The letters are cut deep and straight. Whoever did it had time, a good chisel and no particular reason." · 3 "There are dried flowers at its foot. Somebody comes here to remember a man nobody can describe." | LISTEN 2 "Nothing. Stone, with a name in it, keeping it." · 3 "Wind across the letters, a faint whistle in the M."
+**THE MARKER STONE** — LOOK 2 "Those letters are cut good and deep, and dead straight. He had a fine chisel, and all afternoon." · 3 "I took my hat off to it. I don't know why. There's nobody under it. Everyone else seems to, so I didn't like to be the one who didn't." | LISTEN 2 "Stone, holding on to a name for somebody." · 3 "The wind, whistling a little in the M. That's a very low M."
 
 ### THE VIEW BACK TO TOWN
-**LOOK** 1 "From here the town is a smudge of chimney smoke and one bright steeple, keeping an eye on the place." · 2 "The road between is worn by pilgrims, going out hopeful and coming back the same, which is a kind of faith." · 3 "From the famous nothing, Consolation looks like something. It is the best view of it in the district."
-**LISTEN** 1 "The bell, very thin, carried on the wind." · 2 "Hammering, small and far. Somebody is building something on top of all this." · 3 "Nothing for a moment, then the bell again, as though the town had remembered itself."
+**LOOK** 1 "A row of little lights, and one tall steeple, keeping an eye on me. I've only just got here, and I'm already pleased to see it." · 2 "The path between's been worn flat. They come out hopeful, and they go back, and then they come out again. I suppose that's faith." · 3 "If you stand in the middle of nothing, Consolation looks like something! I've never seen it look better."
+**LISTEN** 1 "The bell, very thin, when the wind's right. I can't help marking it." · 2 "Hammering, a long way off. They're still building it." · 3 "A bit of a hush, and then the bell again, as if the town had just remembered itself."
 
 ### THE SPOIL HEAPS
-**LOOK** 1 "Spoil heaps, grown into small hills of their own. The site has produced a new landscape and no gold." · 2 "Grass has started on the oldest heap. Even nature has stopped waiting for a result." · 3 "Somebody has sifted the heaps too, and heaped the siftings. It is heaps all the way down."
-**LISTEN** 1 "Gravel trickling down a slope: a small, dry, continual surrender." · 2 "A scrabble on the warm side. A lizard, probably, minding the property." · 3 "Nothing. Dirt that has been looked through has nothing left to say."
+**LOOK** 1 "They've dug out so much dirt that it's turned into hills! They've made a whole new landscape here, and not a cent." · 2 "There's grass coming up on the oldest one. It got tired of waiting to see how things turned out." · 3 "Somebody's been through the heaps with a sieve, and put what came out of it in a heap."
+**LISTEN** 1 "Gravel, trickling down the side. It's a very small giving up, over and over." · 2 "A scrabble, down low. Something lives here! I'm glad somebody's got some use out of it." · 3 "Dirt that's been looked through twice. It's got no secrets left."
 
 ## Merge decisions *(errata 68 H)*
 
