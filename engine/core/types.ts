@@ -939,6 +939,13 @@ export interface AmbientFile {
      */
     keepsTime?: 'music';
     /**
+     * A MAN WHO NEVER STOPS (errata 384): the frames he goes through, in order, round and round, instead of an idle
+     * with breaks -- the Nugget's pianist, as Monkey Island's bar has its man on the chandelier. One frame every half
+     * cycle of `rate`, or, when he keeps time with the music, `perBeat` of them a beat.
+     */
+    plays?: number[];
+    perBeat?: number;
+    /**
      * ONCE, ON HIS ARRIVAL (errata 121 B): `frames` played `at` seconds after
      * Thad comes into the room, `frameSeconds` each. Doc 48 S7 beat 3's man on
      * the ladder "who nods" -- at Thad, so the nod is timed from Thad.
@@ -964,7 +971,7 @@ export interface AmbientFile {
 /** One thing in a room that moves by itself. See RoomFile.motion and engine/render/MotionLayer.ts. */
 export interface RoomMotion {
   id: string;
-  kind: 'smoke' | 'shimmer' | 'twinkle' | 'sway' | 'motes' | 'scroll' | 'glow';
+  kind: 'smoke' | 'shimmer' | 'twinkle' | 'sway' | 'motes' | 'scroll' | 'glow' | 'fire';
   /** Room pixels: smoke rises from the top of it; the others move inside it. */
   rect: [number, number, number, number];
   /** Cycles per second (smoke: puffs' lives per second). */
@@ -986,6 +993,10 @@ export interface RoomMotion {
    * swells. `halo` is the radius, in room pixels, of a soft light laid round it at the swell's height. */
   flame?: boolean;
   halo?: number;
+  /** Fire (errata 384): the radius, in room pixels, of the light it throws on the plate round it, jumping as it jumps,
+   * and how strong that light is at its height, 0-1. */
+  cast?: number;
+  castAmount?: number;
   /** Only while the room shows one of these pictures (the plate's own path). Absent: always. */
   plates?: string[];
   note?: string;

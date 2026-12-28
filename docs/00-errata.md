@@ -8903,3 +8903,18 @@ Doc 04 has Thad say of the watchman "He kept walking."; doc 10, "The night watch
 Seen in the build: a whole round, and Hob spoken to at the far end of one (`tools/gauntlet/hob-rounds.mjs`).
 
 Lesson: none -- a movement the documents describe, built; `tests/rounds.test.ts` holds it, and the walk and one-level tests now read `rounds` as they read the other walks.
+
+## 384 · The Nugget comes alive: one thing never stops, and the fires burn (Tyler, 2026-12-28)
+
+Tyler, after watching Monkey Island again: "Monkey Island somehow felt more 'alive' than my game. Maybe the characters made bigger, faster moves more often? Maybe it was the fire flickering brightly in the tavern?" Both were measured the same way (project, `claude/monkey-island-motion-2026-12-28.md`). In each Monkey Island room looked at, one thing was moving nearly all the time -- the man on the chandelier, the campfire -- and the rest hardly moved. Ours had many small movements with pauses between, each too small to catch the eye. Told that, and offered the Nugget first: "go".
+
+- **The fiddler never stops.** He stands in front, in the light, so he is the one. He swings from his boots, left and right, and drops at the knees on the beat, twice a beat of the room's own music, with two bars once a round to turn a peg. Six new frames, all his own drawn ones swung (`tools/art/fiddler-plays.py`, no image operation); a green square of key screen on his bow is gone.
+- **The pianist never stops,** except for the length of a drink: four of his frames leaned into the keys and thrown back (`tools/art/nugget-pianist-plays.py`).
+- **`plays` and `perBeat`** (`AmbientFile.sprite`): frames gone through in order, round and round, in place of an idle with breaks.
+- **`fire`, an eighth kind of room motion** (`engine/render/MotionLayer.ts`): tongues of flame in the room's squares, a new picture ten times a second, and the light it throws on the plate round it, jumping. The stove's window and the chandelier's five flames burn. It is the plate's own boards that brighten, never a light laid over them (errata 54).
+- **An engine fault it uncovered:** the room's light on a figure was drawn through a filter and its outline cut without one, which some browsers place a pixel apart; a thin white line stood beside him. Both now go through the filter.
+- Nothing waits on a flag, and no fire is over a thing that completes a puzzle (invariant 9).
+
+The rest of the game's rooms wait for Tyler to play this one.
+
+Lesson: `tests/room-alive.test.mjs`; `tests/keeps-time.test.mjs` now holds a figure that `plays` to the beat.

@@ -105,6 +105,52 @@ export function glowOf(motion: RoomMotion, seconds: number): number {
   return Math.max(-1, Math.min(1, v));
 }
 
+/** One square of a fire: where, how big, and how hot, 0 at the tips to 1 at the heart. */
+export interface Flame { x: number; y: number; size: number; heat: number }
+
+/** Which picture of a fire is up: it changes `rate` times a second (ten, the room's own tick, unless it says). */
+const fireStep = (motion: RoomMotion, seconds: number) => Math.floor(seconds * (motion.rate ?? 10));
+
+/**
+ * A FIRE THAT NEVER STOPS (errata 384; Tyler, 2026-12-28: "Maybe it was the fire flickering brightly in the tavern?").
+ * Tongues standing on the rect's bottom row, tallest in the middle, each a new height every step and the whole leaning a
+ * little one way and then the other. Every step is a different picture, which is what a glow, swelling, never is.
+ */
+export function fireAt(motion: RoomMotion, seconds: number, block: number): Flame[] {
+  const [x, y, w, h] = motion.rect;
+  const cols = Math.max(1, Math.floor(w / block)); const rows = Math.max(1, Math.floor(h / block));
+  const step = fireStep(motion, seconds); const seed = motion.seed ?? 0;
+  const lean = (hash(step * 7 + seed * 3) - 0.5) * 2;
+  const out: Flame[] = [];
+  for (let c = 0; c < cols; c += 1) {
+    const u = cols === 1 ? 0 : (c / (cols - 1)) * 2 - 1;
+    const tall = (1 - 0.55 * u * u) * (0.45 + 0.55 * hash(step * 31 + c * 17 + seed));
+    const high = Math.max(1, Math.round(tall * rows));
+    for (let r = 0; r < high; r += 1) {
+      const up = r / rows;
+      const shift = Math.round(lean * up * 1.4) * block;
+      const px = x + c * block + shift;
+      if (px < x || px + block > x + w) continue;
+      out.push({ x: px, y: y + h - (r + 1) * block, size: block, heat: Math.max(0, (1 - r / high) * (1 - 0.35 * Math.abs(u))) });
+    }
+  }
+  return out;
+}
+
+/** How brightly a fire lights the room round it at `seconds`, 0-1: jumping from step to step, never settling. */
+export function castOf(motion: RoomMotion, seconds: number): number {
+  const step = fireStep(motion, seconds); const seed = (motion.seed ?? 0) * 5;
+  return 0.15 + 0.85 * (0.75 * hash(step * 11 + seed) + 0.25 * hash(Math.floor(step / 7) * 23 + seed));
+}
+
+/** A fire's colour at a heat: red at the tips, orange, yellow, near white at the heart. */
+export function heatColour(heat: number): [number, number, number] {
+  if (heat > 0.8) return [255, 238, 176];
+  if (heat > 0.55) return [255, 196, 84];
+  if (heat > 0.28) return [246, 128, 36];
+  return [196, 62, 20];
+}
+
 /** How far a `scroll` has run, in whole rows, within its repeat: `rate` rows a second. */
 export function scrollOffset(motion: RoomMotion, seconds: number, period: number): number {
   return Math.floor(seconds * (motion.rate ?? 8)) % period;
@@ -124,6 +170,7 @@ export function motionTicks(motions: readonly RoomMotion[] | undefined): boolean
 export class MotionLayer {
   private readonly stars = new Map<string, [number, number][]>();
   private readonly lit = new Map<string, HTMLCanvasElement | null>();
+  private readonly pools = new Map<string, HTMLCanvasElement | null>();
 
   draw(ctx: CanvasRenderingContext2D, motions: readonly RoomMotion[], plate: CanvasImageSource | null,
     plateKey: string, seconds: number, block: number, shown: (motion: RoomMotion) => boolean): void {
@@ -147,6 +194,31 @@ export class MotionLayer {
       }
       if (!plate) continue;
       const [x, y, w, h] = motion.rect;
+      if (motion.kind === 'fire') {
+        // THE LIGHT IT THROWS: the plate's own pixels round it, added to themselves and warmed, so the boards and the
+        // floor catch the fire. Never a fog laid over them (errata 54).
+        if (motion.cast) {
+          const key = `${plateKey}|${motion.id}`;
+          let pool = this.pools.get(key);
+          if (pool === undefined) {
+            pool = firelit(plate, x + w / 2, y + h / 2, motion.cast);
+            this.pools.set(key, pool);
+          }
+          if (pool) {
+            ctx.save();
+            ctx.globalCompositeOperation = 'lighter';
+            ctx.globalAlpha = Math.min(1, (motion.castAmount ?? 0.6) * castOf(motion, seconds));
+            ctx.drawImage(pool, Math.round(x + w / 2 - motion.cast), Math.round(y + h / 2 - motion.cast));
+            ctx.restore();
+          }
+        }
+        for (const flame of fireAt(motion, seconds, motion.block ?? 3)) {
+          const [r, g, b] = heatColour(flame.heat);
+          ctx.fillStyle = ['rgb(', r, ',', g, ',', b, ')'].join('');
+          ctx.fillRect(flame.x, flame.y, flame.size, flame.size);
+        }
+        continue;
+      }
       if (motion.kind === 'shimmer' || motion.kind === 'sway') {
         // Water moves in bands of the room's pixel; a hanging thing turns row by row about its hook.
         const step = motion.kind === 'shimmer' ? size : 1;
@@ -262,6 +334,31 @@ export function litPixels(plate: CanvasImageSource, rect: [number, number, numbe
   }
   if (kept === 0) return null;
   ctx.putImageData(image, 0, 0);
+  return canvas;
+}
+
+/** The plate round a fire, warmed, fading to nothing at `radius`: what its light falls on. Made once per plate and kept. */
+export function firelit(plate: CanvasImageSource, cx: number, cy: number, radius: number): HTMLCanvasElement | null {
+  if (typeof document === 'undefined') return null;
+  const canvas = document.createElement('canvas');
+  canvas.width = radius * 2; canvas.height = radius * 2;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return null;
+  ctx.drawImage(plate, Math.round(radius - cx), Math.round(radius - cy));
+  // A little of the fire's own colour on the dark boards too, so what is nearly black still catches it.
+  ctx.globalCompositeOperation = 'lighter';
+  ctx.fillStyle = 'rgb(46,20,4)';
+  ctx.fillRect(0, 0, radius * 2, radius * 2);
+  ctx.globalCompositeOperation = 'multiply';
+  ctx.fillStyle = 'rgb(255,190,110)';
+  ctx.fillRect(0, 0, radius * 2, radius * 2);
+  ctx.globalCompositeOperation = 'destination-in';
+  const fall = ctx.createRadialGradient(radius, radius, 0, radius, radius, radius);
+  fall.addColorStop(0, 'rgba(0,0,0,1)');
+  fall.addColorStop(0.45, 'rgba(0,0,0,0.5)');
+  fall.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.fillStyle = fall;
+  ctx.fillRect(0, 0, radius * 2, radius * 2);
   return canvas;
 }
 

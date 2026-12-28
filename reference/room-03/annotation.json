@@ -565,6 +565,82 @@
    "amount": 0.5,
    "flame": true,
    "halo": 61
+  },
+  {
+   "kind": "fire",
+   "id": "stove_fire",
+   "rect": [
+    1043,
+    357,
+    27,
+    21
+   ],
+   "seed": 384,
+   "cast": 300,
+   "castAmount": 0.9,
+   "note": "Errata 384 (Tyler, 2026-12-28, of Monkey Island: 'Maybe it was the fire flickering brightly in the tavern?'): the stove's window burns and lights the boards round it. Waits on nothing."
+  },
+  {
+   "kind": "fire",
+   "id": "candle_1",
+   "rect": [
+    822,
+    111,
+    12,
+    21
+   ],
+   "seed": 40,
+   "note": "Errata 384 (Tyler, 2026-12-28, of Monkey Island: 'Maybe it was the fire flickering brightly in the tavern?'): the chandelier's five flames burn."
+  },
+  {
+   "kind": "fire",
+   "id": "candle_2",
+   "rect": [
+    850,
+    88,
+    12,
+    21
+   ],
+   "seed": 49,
+   "note": "One of the chandelier's five flames."
+  },
+  {
+   "kind": "fire",
+   "id": "candle_3",
+   "rect": [
+    914,
+    86,
+    12,
+    21
+   ],
+   "seed": 58,
+   "note": "One of the chandelier's five flames.",
+   "cast": 230,
+   "castAmount": 0.4
+  },
+  {
+   "kind": "fire",
+   "id": "candle_4",
+   "rect": [
+    975,
+    89,
+    12,
+    21
+   ],
+   "seed": 67,
+   "note": "One of the chandelier's five flames."
+  },
+  {
+   "kind": "fire",
+   "id": "candle_5",
+   "rect": [
+    1003,
+    111,
+    12,
+    21
+   ],
+   "seed": 76,
+   "note": "One of the chandelier's five flames."
   }
  ],
  "exitTransitScenes": {

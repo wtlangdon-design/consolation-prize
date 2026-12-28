@@ -692,7 +692,7 @@ export function conversationFrameAt(
   if (speaking) return declared.talkFrame ?? 0;
   if (declared.beatEvery || !declared.rate) return 0;
   const idleFrames = Math.min(2, declared.frames.length);
-  return Math.floor((clock * declared.rate + phase) * 2) % idleFrames;
+  return Math.floor(((clock * declared.rate) / (declared.perBeat ?? 1) + phase) * 2) % idleFrames;
 }
 
 export function ambientFrameAt(
@@ -723,6 +723,11 @@ export function ambientFrameAt(
     // is one of them, and which one changes each time.
     const beat = Math.floor(t / declared.beatEvery);
     return 1 + (((beat % rest) + rest) % rest);
+  }
+
+  if (declared.plays?.length) {
+    const step = Math.floor((clock * declared.rate + phase) * 2);
+    return declared.plays[((step % declared.plays.length) + declared.plays.length) % declared.plays.length] ?? 0;
   }
 
   const idleFrames = declared.breaks?.length
@@ -883,7 +888,7 @@ export class Renderer {
   /** The sprite and clock a figure is drawn by: the bed's, at its tempo, when he keeps time with it. */
   timed(declared: NonNullable<AmbientFile['sprite']>): { sprite: NonNullable<AmbientFile['sprite']>; clock: number } {
     if (declared.keepsTime !== 'music' || !this.musicTempo) return { sprite: declared, clock: this.clock };
-    return { sprite: { ...declared, rate: this.musicTempo / 120, phase: 0 }, clock: this.musicClock };
+    return { sprite: { ...declared, rate: (this.musicTempo / 120) * (declared.perBeat ?? 1), phase: 0 }, clock: this.musicClock };
   }
 
   /**
@@ -2223,6 +2228,9 @@ export class Renderer {
         scratch.fillStyle = `rgb(${r},${g},${b})`;
         scratch.fillRect(bounds[0], bounds[1], bounds[2], bounds[3]);
         scratch.globalCompositeOperation = 'destination-in';
+        // Through the same filter as the first draw, which changes no alpha: a browser may place a filtered picture a
+        // pixel from an unfiltered one, and the light then stood beside him as a thin white line (errata 384).
+        scratch.filter = gradeFilter(grade);
         draw();
         scratch.restore();
       }

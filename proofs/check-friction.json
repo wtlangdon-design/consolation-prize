@@ -1375,6 +1375,12 @@
    "date": "2026-11-18",
    "kind": "reviewed",
    "why": "MERGED, as the 2026-11-09 review recommended (The twice-monthly check review (2026-11-16), ruled by Tyler 2026-11-18: \"do all four\".): its copy of the icon rule is gone, held once in tests/items.test.ts ('every item has an icon cell inside the sheet, with something drawn in it'), which checks more. Proved: removing tuning_fork's icon fails items.test. Lessons keeps 'every item content hands over is loaded'; CLAUDE.md's validation list names both files."
+  },
+  {
+   "check": "tests/keeps-time.test.mjs",
+   "date": "2026-12-28",
+   "kind": "loosened",
+   "why": "Not a misfire: errata 384 (Tyler, 2026-12-28: \"go\") gives a figure a round of frames, `plays`, `perBeat` of them a beat, in place of the one-stroke-a-beat idle with breaks this test described. Its rate is held to the tempo times that number, every step of his round to its share of the beat, and the round to whole bars."
   }
  ]
 }

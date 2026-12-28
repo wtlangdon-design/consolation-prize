@@ -37,8 +37,20 @@ for (const npc of keepers) {
     const bed = manifest.music?.rooms?.[npc.room];
     assert.ok(bed?.tempo > 0, `${npc.room}'s music declares no tempo, so there is no beat for ${npc.id} to keep`);
     const sprite = npc.sprite;
-    assert.ok(Math.abs(sprite.rate - bed.tempo / 120) < 0.001,
-      `${npc.id}: rate ${sprite.rate} is not the bed's tempo / 120 (${(bed.tempo / 120).toFixed(4)})`);
+    const perBeat = sprite.perBeat ?? 1;
+    assert.ok(Math.abs(sprite.rate - (bed.tempo / 120) * perBeat) < 0.001,
+      `${npc.id}: rate ${sprite.rate} is not the bed's tempo / 120 (${(bed.tempo / 120).toFixed(4)}), ${perBeat} a beat`);
+    // ONE WHO NEVER STOPS (`plays`, errata 384): a new frame on every beat, and his round a whole number of bars.
+    if (sprite.plays) {
+      const beats = sprite.plays.length / perBeat;
+      assert.ok(Number.isInteger(beats / BEATS_PER_BAR), `${npc.id}: his round is ${beats} beats, not whole bars`);
+      for (let n = 0; n < sprite.plays.length; n += 1) {
+        const t = ((n + 0.1) / perBeat) * (60 / bed.tempo);
+        assert.equal(ambientFrameAt({ ...sprite, rate: (bed.tempo / 120) * perBeat, phase: 0 }, 0, t), sprite.plays[n],
+          `${npc.id}: step ${n} does not fall on its share of the beat`);
+      }
+      return;
+    }
     const bar = (BEATS_PER_BAR * 60) / bed.tempo;
     const bars = sprite.breakEvery / bar;
     assert.ok(Math.abs(bars - Math.round(bars)) < 0.01,
@@ -80,7 +92,7 @@ for (const npc of keepers) {
     // came four bars after the last. The clock the scene reads counts the loops.
     const bed = manifest.music.rooms[npc.room];
     const length = wavSeconds(bed.src);
-    const timed = { ...npc.sprite, rate: bed.tempo / 120, phase: 0 };
+    const timed = { ...npc.sprite, rate: (bed.tempo / 120) * (npc.sprite.perBeat ?? 1), phase: 0 };
     const clock = new LoopClock();
     const element = {};
     let differ = 0;
