@@ -78,7 +78,7 @@
 
 ## ROOM 25 · PRATT'S CLAIM
 
-> **PROSPERITY** — LOOK 1 "Past his border stones, the next claim along. He whitewashed the stones on his side. The other side is mud." · 2 "The line between his claim and the next is the straightest thing on the hill." · 3 "The claim next door is called Prosperity, which is a good deal more than it looks like." | LISTEN 1 "Nothing from the claim next door. It has never once made a sound anyone could sell." · 2 "Wind across the next claim, doing an impression of somebody digging." · 3 "His coffee pot behind me, ticking on the coals, and nothing in front."
+> **PROSPERITY** — LOOK 1 "Past his white stones, that's mine! You can tell where his claim stops. It's where the mud starts." · 2 "The line between us is the straightest thing on this hill. He did his side of it. I suppose that was both sides." · 3 "Prosperity. It looks better from here, with somebody else's tidying in front of it." | LISTEN 1 "Mud, mostly." · 2 "Wind across my claim. For a second it sounds like somebody digging." · 3 "His coffee pot behind me, ticking. In front of me, prospects."
 
 ## ROOM 26 · THE CREEK & SLUICE
 

@@ -24,22 +24,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "On its own flat stone by a fire ring swept between uses.",
+            "say": "A coffee pot on its own flat stone, by a fire ring he sweeps between fires.",
             "repeat": [
-              "Blackened outside and spotless in. Pratt has his own idea of which side shows.",
-              "There is one cup. He has never been asked to share and has never had to refuse."
+              "Black as a boot outside, and spotless in. He's got his own idea of which side shows, and I think he's right.",
+              "One cup. He's never been asked to share, so he's never had to say no."
             ],
             "then": [
-              "Pratt's coffee is famously terrible and famously punctual."
+              "I've had rooms kept worse than that fire ring."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Tin, ticking in the sun. Coffee is coming.",
+            "say": "Tin, ticking in the sun.",
             "repeat": [
-              "A faint ping as the tin warms. Coffee is nearer.",
-              "Not yet. When it boils, the diggings will set their watches by the smell."
+              "A faint ping. Coffee's getting nearer.",
+              "Not yet. When it boils, the whole diggings will know the time."
             ]
           }
         ],
@@ -82,19 +82,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Days worked, cut into the post in fives. I've counted them twice. Two thousand and six.",
+            "say": "Days worked, cut in fives. I counted them twice. Two thousand and six!",
             "repeat": [
-              "Every fifth stroke is cut a little deeper, as though he leaned on that day.",
-              "The post is nearly full. A second post stands beside it, already planed, waiting for the next two thousand."
+              "Every fifth stroke's a little deeper. I think he leans on that one.",
+              "It's nearly full, and there's another post beside it, already planed. That's either hope or carpentry."
+            ],
+            "then": [
+              "I've never done anything two thousand and six times but breathe."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind across the notches, a dry little rattle of days.",
+            "say": "Wind across the notches. A dry little rattle of days.",
             "repeat": [
-              "Nothing. A count kept in wood makes no sound adding up.",
-              "Nothing. Tomorrow there will be one more mark, made quietly."
+              "A splinter, ticking.",
+              "Wood, holding still for the next one."
             ]
           }
         ]
@@ -118,25 +121,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A folding chair, canvas, facing the trench at the angle of a man reviewing troops.",
+            "say": "A folding chair, set square to the trench. He sits here of an evening and inspects it.",
             "repeat": [
-              "The canvas is patched in two places, both neatly, both square.",
-              "A second chair stands folded against the lean-to. It has never been unfolded."
+              "It's been patched in two places, both square, both neat. My good trousers haven't been treated that well.",
+              "There's a second chair, folded, against the lean-to. I'd sit in it if he asked. I don't think it's come up."
+            ],
+            "then": [
+              "It always passes."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Canvas easing on the frame. At attention, at rest.",
+            "say": "Canvas, easing on the frame.",
             "repeat": [
-              "Nothing. It does not creak. He would not permit it.",
-              "Canvas ticking in the wind, like a flag that has been told to be quiet."
+              "Not a creak. I don't think it dares.",
+              "Canvas, ticking in the wind like a flag."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I sat in it. The trench looked back, square-cornered, patient. For a moment I understood him completely, and it was restful."
+        "USE": "I sat in it. The trench looked back at me, all square corners. For a moment I understood him completely, and it was very restful."
       },
       "walkTo": {
         "x": 717,
@@ -157,25 +163,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A small board, neatly lettered: NO COLOR YET. The YET has been repainted more times than the rest. It is the most honest sign in the district and the most stubborn word in it.",
+            "say": "'NO COLOR YET.' He's repainted the YET more than all the rest.",
             "repeat": [
-              "N. PRATT. No claim name. Every other man out here named his. He has just put his name on it, which on reflection is the only accurate sign in the district.",
-              "The board is planed and the letters are ruled. He has taken more care over NO than most men take over YES."
+              "'N. PRATT.' Every other man out here gave his claim a name. He just signed his. I called mine Prosperity, and I'm starting to feel overdressed.",
+              "The letters are ruled in pencil first. He's taken more trouble over a NO than most men take over a YES."
+            ],
+            "then": [
+              "That's the word I'd have saved the paint for, too!"
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. The sign says everything it hears.",
+            "say": "The board, ticking against its post. Not yet, not yet.",
             "repeat": [
-              "The board ticks against its post in the wind. Not yet, not yet.",
-              "Nothing. The sign is waiting, along with the rest of him."
+              "Paint, a little loose at one corner.",
+              "A creak, and then patience."
             ]
           }
         ]
       },
       "overrides": {
-        "TALK_TO": "'Any day now,' I told it. The YET gleamed. Somebody repaints that word the way other men pray."
+        "TALK_TO": "'Any day now,' I told it. The YET gleamed. I believe it was glad of the company."
       },
       "walkTo": {
         "x": 818,
@@ -196,22 +205,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A short sluice, built to plan and level to the bubble.",
+            "say": "What a sluice! Dead level, not a drip.",
             "repeat": [
-              "The riffles are cleaned after every run. There is never anything to clean out of them. He cleans them anyway.",
-              "It is the only sluice in the district that does not leak. It also finds nothing, which puts it in good company."
+              "He cleans the riffles after every run. There's never anything in them. He cleans them anyway.",
+              "It's the only sluice in the district that doesn't leak. It doesn't find gold either, but it doesn't find it beautifully."
             ],
             "then": [
-              "Water goes through it exactly as intended and leaves exactly as it came."
+              "The water goes through it perfectly, and comes out exactly as it went in."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Water through it, even and polite. No knocking, no splash.",
+            "say": "Water, even and polite.",
             "repeat": [
-              "A trickle at the bottom, and then nothing. He shuts it off at noon.",
-              "Nothing. Dry boards, waiting for tomorrow's water."
+              "A trickle at the bottom, and then he's shut it off.",
+              "Dry boards, waiting for tomorrow."
             ]
           }
         ]
@@ -235,28 +244,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Pick, shovel, pan, and bar, hung in size order, oiled. They look forward to Monday.",
+            "say": "Pick, shovel, pan and bar, oiled and hung by size.",
             "repeat": [
-              "Tools, hung, oiled, in order of length. A man who keeps tools like this means to stay, and means you to know it.",
-              "Each tool's outline is painted on the board behind it, so an empty hook would be noticed. None is empty."
+              "I once knew a man who hung his tuning levers like this. He was a dreadful tuner, but you never saw such levers.",
+              "He's painted each tool's outline behind it, so he'd know if one went missing. I'm standing well back, with my hands in plain sight."
             ],
             "then": [
-              "I've never seen tools look forward to anything."
+              "I've never seen tools look forward to a Monday before."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The pan swings a little. A single soft gong, on the hour, when the wind is right.",
+            "say": "The pan swings, and there's one soft gong. A shade under G.",
             "repeat": [
-              "The pick, ticking against its peg. Even his tools wait their turn in order.",
-              "The pan again, one soft note. Pratt's clock, and it keeps better time than the Company's."
+              "The pick, ticking on its peg, waiting its turn.",
+              "The pan again. Pratt's clock, and it keeps better time than the Company's."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "Borrowing from Pratt is simple: you ask, he says yes, and then you are a man who borrowed from Pratt, and the tools come back cleaner than they left. I'm not ready for the standard."
+        "PICK_UP": "Pratt would lend me anything on here. Then I'd have to bring it back cleaner than I got it, and I've seen how clean he keeps it."
       },
       "walkTo": {
         "x": 650,
@@ -277,28 +286,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "His boundary, marked in whitewashed stones set a hand-width apart.",
+            "say": "His boundary, in whitewashed stones, a hand's width apart. I've got a stake. One.",
             "repeat": [
-              "Each stone is the size of a loaf and the size of all the others. He went looking for them.",
-              "The whitewash is fresh on the side facing out. He knows where his claim ends. He wants everyone else reminded."
-            ],
-            "then": [
-              "The claim next door is a wilderness by comparison, and by comparison is the point."
+              "They're all the size of a loaf! He must have walked miles to find that many stones that agree.",
+              "The whitewash is freshest on the outside. He knows where his claim ends. It's the rest of us he worries about."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Stones with a job.",
+            "say": "Stones, with a job to do.",
             "repeat": [
-              "Nothing. Stones agreeing with each other.",
-              "A lizard ticking across one and off again. It has respected the boundary."
+              "A lizard, ticking across one and off again. It went round the claim.",
+              "Grit against whitewash."
             ]
           }
         ]
       },
       "overrides": {
-        "PUSH": "I nudged one a hand-width. When I passed at dusk it was back, and the whitewash was fresh. We have not discussed it. We will never discuss it."
+        "PUSH": "I nudged one a hand's width. When I next looked it was back, and freshly painted. Neither of us has said a word about it."
       }
     },
     {
@@ -314,19 +320,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Even his refuse is graded — coarse to the left, fines to the right. It is the tidiest failure in the territory and he knows it, and that is the whole of what he has, and he keeps it swept.",
+            "say": "Even his rubbish is graded! Coarse on the left, fine on the right.",
             "repeat": [
-              "The heaps have small wooden labels: COARSE, FINE, FINER. A fourth label stands beside an empty patch of ground. It says GOLD.",
-              "The coarse pile has a shovel stuck upright in it, and the fine pile a brush. He keeps a separate tool for each kind of nothing."
+              "The heaps have labels. COARSE, FINE, FINER. There's a fourth label beside a bare patch of ground, and it says GOLD.",
+              "There's a shovel for the coarse pile and a brush for the fine. He's got a separate tool for each kind of nothing."
+            ],
+            "then": [
+              "It's the tidiest failure in the territory, and he sweeps round it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Gravel, settling by size. Even the discard sorts itself here.",
+            "say": "Gravel, settling by size.",
             "repeat": [
-              "A pebble rolling from the coarse side over to the fines and stopping there, out of place.",
-              "Nothing. It has been sorted, and it has nothing more to say."
+              "A pebble, rolling from the coarse side over to the fine. He'll have something to say about that.",
+              "Dust, sifting down."
             ]
           }
         ]
@@ -350,22 +359,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "His workings: a neat trench, square-cornered, deepening a careful inch a week.",
+            "say": "A trench with corners you could set a clock by, an inch deeper every week.",
             "repeat": [
-              "He has put a little roof over the deepest part, against rain. The nothing at the bottom is kept dry.",
-              "The walls are cut so straight you could hang a picture on them. Nobody is going to."
+              "He's built a little roof over the deep end, for the rain. There's nothing down there, and it's kept beautifully dry.",
+              "The walls are so straight you could hang a picture on them. I'd bring one, if I thought he'd stand for it."
             ],
             "then": [
-              "He is not digging for gold. He is digging correctly."
+              "He's not digging for gold. He's digging correctly."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Loose earth trickling back in, politely refilling.",
+            "say": "Loose earth, trickling back in.",
             "repeat": [
-              "Nothing. It is very well made and there is nothing in it.",
-              "A pebble falls from the side and lands exactly where you would expect. Even the gravity here is tidy."
+              "Nothing. It's very well made, and there's nothing in it.",
+              "A pebble falls, and lands where you'd expect."
             ]
           }
         ]
@@ -389,19 +398,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "He sleeps out here. There is a bed, a stove, a cup, and a shelf, and the shelf is level.",
+            "say": "A bed, a stove, a cup and a shelf, and the shelf is level!",
             "repeat": [
-              "The blanket on the bed is folded stripe-out. I have never before met a man with a position on the stripe.",
-              "A shaving mirror hangs on the post at exactly his height. He is not a man for stooping, or for compromise."
+              "The blanket's folded stripe-out. I never knew there was a right way round for a stripe, and now I'll lie awake over it.",
+              "His shaving mirror's hung at exactly his height. I've looked in it. It's a very good view of my collar."
+            ],
+            "then": [
+              "I've been asked five dollars for less."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing.",
+            "say": "The stove pipe, pinging as it cools.",
             "repeat": [
-              "The stove pipe pinging as it cools.",
-              "Nothing. A man who lives this tidily makes no noise at home."
+              "A corner of canvas, lifting and lying flat.",
+              "Somebody's careful life, not making a sound about it."
             ]
           }
         ]
@@ -433,22 +445,22 @@
             "sceneLine": true
           },
           {
-            "say": "Nickel Pratt's forty feet, raked, edged, and swept.",
+            "say": "Nickel Pratt's forty feet, raked, edged and swept!",
             "repeat": [
-              "There is not a weed on it. The weeds have heard about him.",
-              "If effort were gold this would be the richest forty feet in the territory, and he would sweep it anyway."
+              "Not one weed! I think they've heard about him.",
+              "If trouble taken were gold, he'd be the richest man in the territory. I'd be next door, asking to borrow some."
             ],
             "then": [
-              "It has produced nothing in nine years and has never once looked like it."
+              "It's never produced a thing in nine years, and it's never once looked like it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Order. It has a sound. It is this.",
+            "say": "Order. It has a sound, and this is it.",
             "repeat": [
-              "A rake somewhere near, at a steady pace. He is never far from his ground.",
-              "Nothing out of place. Even the silence is in rows."
+              "A rake, somewhere close, at a steady pace.",
+              "Forty feet of quiet, in rows."
             ]
           }
         ]
@@ -470,19 +482,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Past his border stones, the next claim along. He whitewashed the stones on his side. The other side is mud.",
+            "say": "Past his white stones, that's mine! You can tell where his claim stops. It's where the mud starts.",
             "repeat": [
-              "The line between his claim and the next is the straightest thing on the hill.",
-              "The claim next door is called Prosperity, which is a good deal more than it looks like."
+              "The line between us is the straightest thing on this hill. He did his side of it. I suppose that was both sides.",
+              "Prosperity. It looks better from here, with somebody else's tidying in front of it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing from the claim next door. It has never once made a sound anyone could sell.",
+            "say": "Mud, mostly.",
             "repeat": [
-              "Wind across the next claim, doing an impression of somebody digging.",
-              "His coffee pot behind me, ticking on the coals, and nothing in front."
+              "Wind across my claim. For a second it sounds like somebody digging.",
+              "His coffee pot behind me, ticking. In front of me, prospects."
             ]
           }
         ]

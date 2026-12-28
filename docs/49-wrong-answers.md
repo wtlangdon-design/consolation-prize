@@ -274,10 +274,10 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 25 — PRATT'S CLAIM
 
-**THE BORDER STONES** · PUSH — "I nudged one a hand-width. When I passed at dusk it was back, and the whitewash was fresh. We have not discussed it. We will never discuss it."
-**THE TOOL RACK** · PICK_UP — "Borrowing from Pratt is simple: you ask, he says yes, and then you are a man who borrowed from Pratt, and the tools come back cleaner than they left. I'm not ready for the standard."
-**THE SIGN: NO COLOR YET** · TALK_TO — "'Any day now,' I told it. The YET gleamed. Somebody repaints that word the way other men pray."
-**THE CAMP CHAIR** · USE — "I sat in it. The trench looked back, square-cornered, patient. For a moment I understood him completely, and it was restful."
+**THE BORDER STONES** · PUSH — "I nudged one a hand's width. When I next looked it was back, and freshly painted. Neither of us has said a word about it."
+**THE TOOL RACK** · PICK_UP — "Pratt would lend me anything on here. Then I'd have to bring it back cleaner than I got it, and I've seen how clean he keeps it."
+**THE SIGN: NO COLOR YET** · TALK_TO — "'Any day now,' I told it. The YET gleamed. I believe it was glad of the company."
+**THE CAMP CHAIR** · USE — "I sat in it. The trench looked back at me, all square corners. For a moment I understood him completely, and it was very restful."
 
 ## ROOM 26 — THE CREEK & SLUICE
 

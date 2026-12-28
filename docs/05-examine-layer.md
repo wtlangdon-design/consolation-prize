@@ -925,36 +925,36 @@ The only prose line in the entire room, on the correct spot:
 *Eight hotspots. Immaculate. Worthless. Well-kept.*
 
 **THE CLAIM ENTIRE**
-> **LOOK:** "Nickel Pratt's forty feet, raked, edged, and swept. It has produced nothing in nine years and has never once looked like it."
-> **LISTEN:** "Order. It has a sound. It is this."
+> **LOOK:** "Nickel Pratt's forty feet, raked, edged and swept! It's never produced a thing in nine years, and it's never once looked like it."
+> **LISTEN:** "Order. It has a sound, and this is it."
 
 **THE BORDER STONES**
-> **LOOK:** "His boundary, marked in whitewashed stones set a hand-width apart. The claim next door is a wilderness by comparison, and by comparison is the point."
-> **LISTEN:** "Nothing. Stones with a job."
+> **LOOK:** "His boundary, in whitewashed stones, a hand's width apart. I've got a stake. One."
+> **LISTEN:** "Stones, with a job to do."
 
 **THE TOOL RACK**
-> **LOOK:** "Pick, shovel, pan, and bar, hung in size order, oiled. They look forward to Monday. I've never seen tools look forward to anything."
-> **LISTEN:** "The pan swings a little. A single soft gong, on the hour, when the wind is right."
+> **LOOK:** "Pick, shovel, pan and bar, oiled and hung by size. I've never seen tools look forward to a Monday before."
+> **LISTEN:** "The pan swings, and there's one soft gong. A shade under G."
 
 **THE DIGGINGS, SUCH AS THEY ARE**
-> **LOOK:** "His workings: a neat trench, square-cornered, deepening a careful inch a week. He is not digging for gold. He is digging correctly."
-> **LISTEN:** "Loose earth trickling back in, politely refilling."
+> **LOOK:** "A trench with corners you could set a clock by, an inch deeper every week. He's not digging for gold. He's digging correctly."
+> **LISTEN:** "Loose earth, trickling back in."
 
 **THE TAILINGS PILE**
-> **LOOK:** "Even his refuse is graded — coarse to the left, fines to the right. It is the tidiest failure in the territory and he knows it, and that is the whole of what he has, and he keeps it swept."
-> **LISTEN:** "Gravel, settling by size. Even the discard sorts itself here."
+> **LOOK:** "Even his rubbish is graded! Coarse on the left, fine on the right. It's the tidiest failure in the territory, and he sweeps round it."
+> **LISTEN:** "Gravel, settling by size."
 
 **THE CAMP CHAIR**
-> **LOOK:** "A folding chair, canvas, facing the trench at the angle of a man reviewing troops."
-> **LISTEN:** "Canvas easing on the frame. At attention, at rest."
+> **LOOK:** "A folding chair, set square to the trench. He sits here of an evening and inspects it. It always passes."
+> **LISTEN:** "Canvas, easing on the frame."
 
 **THE COFFEE POT**
-> **LOOK:** "On its own flat stone by a fire ring swept between uses. Pratt's coffee is famously terrible and famously punctual."
-> **LISTEN:** "Tin, ticking in the sun. Coffee is coming."
+> **LOOK:** "A coffee pot on its own flat stone, by a fire ring he sweeps between fires. I've had rooms kept worse than that fire ring."
+> **LISTEN:** "Tin, ticking in the sun."
 
 **THE SIGN: NO COLOR YET**
-> **LOOK:** "A small board, neatly lettered: NO COLOR YET. The YET has been repainted more times than the rest. It is the most honest sign in the district and the most stubborn word in it."
-> **LISTEN:** "Nothing. The sign says everything it hears."
+> **LOOK:** "'NO COLOR YET.' He's repainted the YET more than all the rest. That's the word I'd have saved the paint for, too!"
+> **LISTEN:** "The board, ticking against its post. Not yet, not yet."
 
 ---
 

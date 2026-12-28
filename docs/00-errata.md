@@ -8939,3 +8939,12 @@ The December audit's list of what needed writing (`claude/new-lines-2026-12-28.m
 **The engine gains `openingWhen`** (`DialogueNode`): what a node's opening becomes in a state, once if it says. `reference/act-line-gates.json`'s `states` may name a person, and may take lines from a document.
 
 Lesson: `tests/the-town-noticed.test.mjs`: every test fails on main before this.
+
+## 386 · Pratt's claim in Thad's voice (Tyler, 2026-12-28: "Approve")
+
+November's dialogue pass finished the conversations. The room descriptions had the approved sample (the hotel lobby, errata 343), and Main Street, the Nugget and the Gulch in the newer voice; the rest were as they were written. Told so, and offered the rest stiffest first, each shown to him: "yes". Pratt's claim is the first, seventy-six lines, approved as drafted (project, `claude/room-lines-pratts-claim-draft.md`), changed where they stood in docs 05, 10, 49, 54 and 133.
+
+- The objects and what is true of them are unchanged: two thousand and six days, the fourth label that says GOLD, the second chair. The line about his two dollars a week is a clue and was not touched.
+- Thad is in his own looks: his trousers, a man who hung his tuning levers the same way, the claim next door that he is proud of. The sounds are short, and the room keeps one "Nothing."
+
+Lesson: `tests/one-nothing.test.mjs` holds the room to it.
