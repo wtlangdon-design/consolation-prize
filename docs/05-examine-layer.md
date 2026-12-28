@@ -772,52 +772,52 @@ The only prose line in the entire room, on the correct spot:
 *Twelve hotspots. The rod, the tassels, the price list.*
 
 **MADAME OZYMANDIA'S TABLE**
-> **LOOK:** "A round table under a fringed cloth. Round, I am told, so that no one sits at the head. She sits at the head anyway."
-> **LISTEN:** "The cloth's tassels, moving without wind. There is a wind. It is just not one you can feel."
+> **LOOK:** "It's round, so that nobody has to sit at the head. She sits at the head."
+> **LISTEN:** "The tassels are moving all by themselves! There's no wind. Well, there's a bit of wind."
 
 **THE CRYSTAL BALL**
-> **LOOK:** "A glass ball on a brass stand. In it: the tent, upside down, and me, small. It is right about both, for now. Give it a year and I'll fill it."
-> **LISTEN:** "Nothing. Glass keeps what it sees."
+> **LOOK:** "A crystal ball, and there's a tent in it, upside down, with a very small me! I look hopeful. Give it a year, and I'll fill that thing."
+> **LISTEN:** "Glass, keeping what it's seen to itself."
 
 **THE BRASS ROD**
-> **LOOK:** "A dowsing rod of solid brass, polished at the grip. It finds water, gold, and — per the sign — 'that which the seeker conceals from himself.' Priced accordingly."
-> **LISTEN:** "A hum, if I hold my breath. Possibly my own blood. Possibly not."
+> **LOOK:** "A dowsing rod, solid brass! It finds water, and gold, and 'that which the seeker conceals from himself.' I'll take the gold, please."
+> **LISTEN:** "There's a hum, if I hold my breath. It may only be me."
 
 **THE PRICE LIST**
 > **LOOK:** "PALM, 10¢. TEA LEAVES, 15¢. THE CARDS, 25¢. THE FULL AND UNVARNISHED TRUTH, $4. The truth is exactly what I have."
-> **LISTEN:** "Paper. The prices hold steady, which is more than the bank manages."
+> **LISTEN:** "Card, holding perfectly steady. So are the prices."
 
 **THE CARDS**
-> **LOOK:** "A deck worn soft, wrapped in silk. The top card, when she is elsewhere, is always the same one. I've stopped checking which."
-> **LISTEN:** "Card against card, in the wrap. They shuffle themselves slightly. I have decided this is settling."
+> **LOOK:** "Her cards, worn soft and wrapped in silk. Whenever she's out, the top one's always the same. I've stopped checking which. It wasn't cheering me up."
+> **LISTEN:** "Card against card, in the wrap. They're shuffling themselves a little. I've decided that's settling."
 
 **THE TEA SERVICE**
-> **LOOK:** "The leaves are read in a cup with no handle, from a pot that is never empty. The tea itself is genuinely good, which she considers beside the point."
-> **LISTEN:** "The pot, at a murmur. It is always just off the boil."
+> **LOOK:** "She reads the leaves in a cup with no handle, from a pot that's never empty. The tea's wonderful! She says that's beside the point."
+> **LISTEN:** "The pot, murmuring. It's always just about to boil. I think of it as an optimist."
 
 **THE INCENSE BURNER**
-> **LOOK:** "Smoke rises from it in a line and then decides things. The smell is cedar, church, and somewhere behind both, supper."
-> **LISTEN:** "The faintest crackle. A very small fire with a very large job."
+> **LOOK:** "The smoke goes straight up, and then it changes its mind. Cedar, and church, and behind them both, somebody's supper."
+> **LISTEN:** "The faintest crackle. It's a very small fire, and it's got the whole mood to carry."
 
 **THE TENT WALLS**
-> **LOOK:** "Canvas, painted with stars on the inside, patched with flour sacks on the out. From in here, the sky is always clear."
-> **LISTEN:** "Canvas breathing. The whole room inhales."
+> **LOOK:** "Painted stars on the inside, flour sacks on the outside. It's always a clear night in here! I think that's worth two dollars by itself."
+> **LISTEN:** "The canvas, breathing in and out. The room does it, so I do it."
 
 **THE TESTIMONIAL BOARD**
-> **LOOK:** "Letters pinned up: SHE FOUND MY RING. SHE KNEW ABOUT WILLIAM. One reads only I WAS WRONG TO DOUBT, unsigned, in a fine hand."
-> **LISTEN:** "Paper, pinned and fluttering. A choir of the convinced."
+> **LOOK:** "SHE FOUND MY RING. SHE KNEW ABOUT WILLIAM. And one that only says I WAS WRONG TO DOUBT. I'd like to know what William did."
+> **LISTEN:** "Letters, fluttering on their pins. They all want to go first."
 
 **THE LANTERN, RED**
-> **LOOK:** "A lantern with red glass, hung center. It makes everyone's face look like a secret being kept."
-> **LISTEN:** "The flame, steady. Red does not flicker, apparently. Ask her why."
+> **LOOK:** "A red lantern, hung dead center. It makes everybody look as if they know something. I tried looking as if I did, too."
+> **LISTEN:** "The flame, perfectly steady. I'd ask her how she does it, but I know what she charges."
 
 **THE MONEY BOX**
-> **LOOK:** "A cash box with a painted eye on the lid. Nobody steals from it. The eye may be why. The eye may not be why."
-> **LISTEN:** "Coins, when the table moves. She is doing better than the Mercantile."
+> **LOOK:** "A cash box with an eye painted on the lid. Not a cent's gone missing from it. That may be the eye. It may be her."
+> **LISTEN:** "Coins, whenever the table moves. She's doing better than the Mercantile."
 
 **THE FLAP TO OUTSIDE**
-> **LOOK:** "The tent flap, weighted so it closes itself with a certain finality. Entrances here are hers; exits are yours."
-> **LISTEN:** "The street, arriving in pieces. She hears all of this, all day. Perhaps that is the whole trick."
+> **LOOK:** "The way out. It's weighted, so it falls shut behind you like the last line of a play. Hers, I mean. Mine never end that well."
+> **LISTEN:** "The street comes through in pieces. She sits here all day, and hears every bit of it. Perhaps that's all the spirits there are."
 
 ---
 
@@ -962,32 +962,32 @@ The only prose line in the entire room, on the correct spot:
 *Seven hotspots.*
 
 **THE CREEK**
-> **LOOK:** "The creek that talked a thousand men into staying. It carries just enough color to be cruel."
-> **LISTEN:** "Water over stone, saying the same encouraging thing it has said for twelve years."
+> **LOOK:** "So that's the creek! It talked a thousand men into staying. There's just enough color in it to be cruel."
+> **LISTEN:** "The water, saying something encouraging. It's been saying it for twelve years."
 
 **THE SLUICE**
-> **LOOK:** "A community sluice, forty feet of graded boxes, patched by every man who ever cursed it. It belongs to everyone, which means the repairs belong to no one."
-> **LISTEN:** "Water working through the riffles. A wooden argument, well rehearsed."
+> **LOOK:** "Forty feet of boxes, and every man who ever swore at it has patched it. It belongs to everybody. That's why it's always somebody else's turn to mend it."
+> **LISTEN:** "Water, working down through the bars. It's an old argument, and everybody in it knows his part."
 
 **THE RIFFLES**
-> **LOOK:** "The cross-bars that are supposed to catch the gold. They catch sand, mercury beads, buttons, and once — the story goes — a wedding ring nobody would afterward claim."
-> **LISTEN:** "Grit, ticking along the bars. The sound of almost."
+> **LOOK:** "These little bars are meant to catch the gold. So far they've caught sand, and buttons, and once, so the story goes, a wedding ring that nobody'd own up to."
+> **LISTEN:** "Grit, ticking along the bars. It's the sound of almost."
 
 **THE HEADGATE**
-> **LOOK:** "The gate that feeds the sluice. Opening it is a privilege rotated weekly by a schedule everyone disputes and everyone obeys."
-> **LISTEN:** "The creek, leaning on the boards. It would like to come through now, please."
+> **LOOK:** "This gate lets the creek into the sluice. They take turns to open it, a week each. Everybody argues about whose week it is, and not one of them cheats. I think that's rather fine."
+> **LISTEN:** "The creek, leaning on the boards. It'd like to come through now, please."
 
 **THE MERCURY FLASK**
-> **LOOK:** "Quicksilver in an iron flask, chained to the sluice like the judges' pencil, and for the same reason."
-> **LISTEN:** "A heavy, offended slosh."
+> **LOOK:** "Quicksilver, in an iron flask, and the flask's on a chain. The last thing I saw chained up like that was the judges' pencil. It was the same reason, too."
+> **LISTEN:** "A heavy sort of slosh. I think I've offended it."
 
 **THE BOOT PRINTS**
-> **LOOK:** "The bank is a plaster cast of every boot in the district, refreshed daily. The territory's most complete census."
-> **LISTEN:** "Mud, drying. The morning shift, set in relief."
+> **LOOK:** "There's a print here for every boot in the district! If anybody ever wants to count this town, they could start with the bank."
+> **LISTEN:** "Mud, drying round everybody's heels."
 
 **THE WILLOW**
-> **LOOK:** "One willow, spared by every axe because it holds the bank together. The only resident of the diggings with guaranteed tenure."
-> **LISTEN:** "Leaves. The single softest sound for a mile."
+> **LOOK:** "One willow! They've had every other tree for timber, but this one's holding the bank up, so they've let it be. I ought to find something to hold up."
+> **LISTEN:** "Leaves. It's the softest thing I've heard for a mile in any direction."
 
 ---
 
@@ -1279,40 +1279,40 @@ The only prose line in the entire room, on the correct spot:
 *The closing screen. Room 2's nine hotspots, rewritten. The score is in tune.*
 
 **THE FALSE FRONTS**
-> **LOOK:** "The same two-story faces on the same one-story buildings — but at dawn, with the light behind them, they look like what they always were: a promise somebody kept badly and everybody kept anyway."
-> **LISTEN:** "Wind behind them, same as ever. It sounds less empty than it did. That may be me."
+> **LOOK:** "The same grand faces on the same small buildings. With the light behind them you can see right through the trick, and I still fall for it."
+> **LISTEN:** "The wind round the back of them. It doesn't sound so empty. That could be me."
 
 **THE IMPROVEMENT COMPANY SIGN**
-> **LOOK:** "The gilt is peeling off the lettering in the morning sun. Nobody will repaint it now, and the sign has the good grace to know it."
-> **LISTEN:** "It creaks. It would like to be taken down. I know another sign that felt that way."
+> **LOOK:** "The gold's coming off the letters. You can see it best with the sun on it. Nobody's going to paint it again, and I think it knows."
+> **LISTEN:** "It's creaking. It'd like to come down now. I met another sign with the same trouble."
 
 **THE WATER TROUGH**
-> **LOOK:** "Three inches of water, and this morning, the whole sky in it."
-> **LISTEN:** "The thing that lives in it, surfacing. We have both made it through."
+> **LOOK:** "Three inches of water, and it's got the whole sky in it! I always said it had ambition."
+> **LISTEN:** "That's the thing that lives in it, coming up for a look. We both made it!"
 
 **THE BOARDWALK**
-> **LOOK:** "Six inches above the mud, same as ever. The distinction matters less this morning. Everyone is walking in the middle of the street anyway."
-> **LISTEN:** "The loose board, third from the end. Still loose. Somebody should see to that. It will outlast us all."
+> **LOOK:** "Six inches above the mud, same as ever. Nobody's using it. They're all out walking down the middle of the street."
+> **LISTEN:** "The loose board, third from the end. Somebody ought to fix that. I hope nobody does."
 
 **POSTED NOTICES**
-> **LOOK:** "Under all the claims and disputes, one new notice, official, sealed, correctly spelled. It has the whole board's attention."
-> **LISTEN:** "Paper in wind. This morning it sounds like applause. I'm aware that's me."
+> **LOOK:** "There's one new notice on top of all the claims and disputes. Official, sealed, and everything in it's spelled right! They'll all take it for a forgery."
+> **LISTEN:** "Paper, in the wind. It sounds like applause this morning. I know that's only me."
 
 **THE CHURCH STEEPLE**
-> **LOOK:** "The tallest thing in Consolation, catching the first light, as is its habit and its right."
+> **LOOK:** "The tallest thing in Consolation, and it gets the sun first. I don't mind. I'll get mine in a minute."
 > **LISTEN:** "The bell. In tune. Sowerby has not changed how he strikes it. Nothing changed but everything under it."
 
 **A DOG**
-> **LOOK:** "The dog, in the early sun, in the middle of the street, on his back. He has always known something the rest of us are only learning this morning."
-> **LISTEN:** "Breathing. Contented. The town's oldest solvency, undiluted."
+> **LOOK:** "The dog, flat on his back in the sun, in the middle of the street. He worked it all out years ago, and he was only waiting for the rest of us."
+> **LISTEN:** "Breathing, slow and easy. He hasn't got a debt in the world."
 
 **THE MUD**
-> **LOOK:** "The same mud. It held my boot the first night and the truth the whole time. The only honest thing in the territory, as I believe I remarked."
-> **LISTEN:** "Nothing. It never once lied to me. Even now it declines to start."
+> **LOOK:** "The same mud! It had my boot off me the first night. I called it the only honest thing in the territory, and it's never made a liar of me."
+> **LISTEN:** "Nothing. It's never told me a lie, and it's not going to start this morning."
 
 **THE HILLS**
-> **LOOK:** "The hills, gone gold at the top — the ordinary kind, the kind the sun hands out free every morning and nobody ever had to dig for."
-> **LISTEN:** "Very faint, and for the first time since I stepped off the coach: no picks. The hills, being left alone."
+> **LOOK:** "The tops have gone gold! It's only the ordinary kind, that the sun gives away."
+> **LISTEN:** "No picks! Not one, for the first time since I got down off that coach. Somebody's let the hills sleep in."
 
 ---
 

@@ -127,31 +127,31 @@
 *Twelve hotspots.*
 
 **THE ROD**
-> **LOOK:** "A brass rod. Gold is not magnetic and neither is brass, and I have decided that raising this would be unkind and also expensive."
-> **LISTEN:** "It rings when she sets it down. She sets it down a great deal, always in the same place, and it always rings the same."
+> **LOOK:** "Gold isn't magnetic. Neither is brass. I've decided that saying so would be unkind, and probably extra."
+> **LISTEN:** "It rings when she puts it down. It's the same spot every time, and the same note. That's good technique!"
 
 **THE PRICE LIST**
-> **LOOK:** "Divination, two dollars. Boundary divination, two dollars. Consultation regarding prices, one dollar."
+> **LOOK:** "Divination, two dollars. Boundary divination, two dollars. Asking about the prices, one dollar. I'm glad I can read."
 > **LISTEN:** "Nothing."
 
 **THE SECOND ROD**
-> **LOOK:** "An identical rod, in a box, under the table. She has a spare. I find this oddly reassuring about her sincerity."
-> **LISTEN:** "Nothing, boxed."
+> **LOOK:** "There's another rod, exactly the same, in a box under the table. She keeps a spare! Nobody keeps a spare of something they don't believe in."
+> **LISTEN:** "Brass, lying on velvet. It makes no fuss."
 
 **THE CHART**
-> **LOOK:** "A chart of the humors of the earth, hand-painted, extremely detailed, and entirely invented. It took somebody weeks."
-> **LISTEN:** "Nothing."
+> **LOOK:** "A chart of the humors of the earth. She's made up every inch of it, and it must've taken weeks! I've known men get rich on a worse map."
+> **LISTEN:** "Nothing. The earth's got humors, but it hasn't got jokes."
 
 **THE TESTIMONIAL LETTERS**
-> **LOOK:** "Letters of thanks. They are in four different hands and one of them is hers."
+> **LOOK:** "All these grateful letters, in four different hands! One of the hands is hers. I expect she was grateful, too."
 > **LISTEN:** "Nothing."
 
 **THE GROUND**
-> **LOOK:** "Bare earth, under a tent, in the middle of town. She could have had a floor. She has chosen not to have a floor."
-> **LISTEN:** "Nothing unusual."
+> **LOOK:** "Plain dirt, in the middle of town. She could've had a floor. I expect the earth can't talk to you through a floor. I hadn't thought of that."
+> **LISTEN:** "Dirt. I gave it every chance."
 
 **THE TASSELS** · **THE CRYSTAL** · **THE CUSHIONS** · **THE STOVE** · **THE CURTAIN** · **THE LAMP**
-> *(The crystal — **LOOK:** "Glass. Good glass, though. She hasn't economized on the glass.")*
+> *(The crystal — **LOOK:** "It's very good glass. If I'm going to be told I'm doomed, I'd like it to be in something of this quality.")*
 
 ---
 

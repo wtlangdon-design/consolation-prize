@@ -200,11 +200,11 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 16 — OZYMANDIA'S TENT
 
-**THE CRYSTAL BALL** · USE — "I looked. Upside-down tent, small Thad. Two dollars. On reflection — which is all the ball does — fair."
-**THE CARDS** · PICK_UP — "The silk wrap tightened. I didn't see her move. The deck stayed where destiny — her word — had left it."
-**THE MONEY BOX** · OPEN — "The painted eye and I held a discussion. The eye won on experience."
-**THE BRASS ROD** · USE — "It swung toward the money box. 'It seeks the hidden metal,' she said, without a trace of embarrassment. Professional courtesy forbade comment."
-**THE TASSELS** · PULL — "One came off in my hand. It was back on the cloth when I looked again. I've elected not to think about this."
+**THE CRYSTAL BALL** · USE — "I looked. One tent, upside down, and one Thad, small. For two dollars I'd hoped to be taller."
+**THE CARDS** · PICK_UP — "The silk pulled tight. I never saw her move! The deck stayed where destiny had left it. Destiny's her word. I'd have said her elbow."
+**THE MONEY BOX** · OPEN — "The painted eye and I discussed it. The eye's been doing this longer than I have."
+**THE BRASS ROD** · USE — "It swung straight round to the money box. 'It seeks the hidden metal,' she said, without a blush. I've never admired anybody more."
+**THE TASSELS** · PULL — "One came off in my hand. When I looked again, it was back on the cloth. I'll think about that when I'm safely outside."
 
 ## ROOM 17 — CHURCH & MEETING HALL
 
@@ -281,11 +281,11 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 26 — THE CREEK & SLUICE
 
-**THE CREEK** · USE — "I panned twice. Color both times — four flakes, a day's wage in encouragement, a cent in gold. The creek's whole business model, in one pan."
-**THE MERCURY FLASK** · OPEN — "Chained, stoppered, and right. Quicksilver in this town would end up in the whiskey inside a week, as medicine."
-**THE HEADGATE** · PULL — "It is not my week. The schedule is disputed hourly and enforced absolutely."
-**THE WILLOW** · TALK_TO — "The one resident with tenure. I paid my respects. It rustled: noted."
-**THE SLUICE** · PUSH — "Forty feet of communal grievance, and every patch in it is somebody's signature. It does not move for one man. That is nearly the town motto."
+**THE CREEK** · USE — "I panned twice, and there was color both times! Four flakes. It comes to about a cent. I can see exactly how it's done, and I still want to go again."
+**THE MERCURY FLASK** · OPEN — "It's chained, and it's stoppered, and quite right, too. In a week it'd be in the whiskey, and somebody'd be calling it medicine."
+**THE HEADGATE** · PULL — "It isn't my week. They'll argue about that schedule all day long, but they keep to it, and so will I."
+**THE WILLOW** · TALK_TO — "I told it I admired its position. It rustled. I think that's as much as it says to anybody."
+**THE SLUICE** · PUSH — "It's forty feet long, and there's a bit of everybody in it. It isn't going to move for one piano tuner."
 
 ## ROOM 27 — ABANDONED CLAIM ROW
 
@@ -355,9 +355,9 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 36 — MAIN STREET, DAWN
 
-**A DOG** · TALK_TO — "I thanked him. For nothing in particular. For being the town's one solvent institution. He accepted on the street's behalf."
-**THE MUD** · PICK_UP — "I took a little, in a twist of paper. The one honest thing in the territory. A man should keep a sample of what saved him."
-**THE HILLS** · TALK_TO — "I told them they could rest now. Presumptuous, possibly. But somebody ought to say it, and the piano man had the morning free."
+**A DOG** · TALK_TO — "I told him thank you. I couldn't have said what for. He thumped his tail as if he could."
+**THE MUD** · PICK_UP — "I took a little, in a twist of paper. Other men are going home with gold. I've got a sample of the thing that saved me."
+**THE HILLS** · TALK_TO — "I told them they could have a rest now. It wasn't really my place. But somebody ought to say it, and I had the morning free."
 
 ## ROOM 45 — THE WASHOUT
 

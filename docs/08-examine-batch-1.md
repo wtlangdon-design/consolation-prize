@@ -226,15 +226,15 @@
 *The closing screen. Room 2's nine hotspots, rewritten. The player has read the originals two hundred times.*
 
 **THE FALSE FRONTS**
-> **LOOK:** "Two stories tall in front and one story deep. It is still a stage set. It is just that people live here."
-> **LISTEN:** "Wind. There is still a great deal of nothing behind these. It has stopped being funny and started being a fact about somebody's home."
+> **LOOK:** "Two stories tall in front, and one story deep. I used to think that was a joke about them. People live back there. It's a good size for a house."
+> **LISTEN:** "A door, and one neighbor wishing another the best of the day. I had to listen twice."
 
 **THE IMPROVEMENT COMPANY SIGN**
 > **LOOK:** "Somebody has taken the gilt lettering down. They did it in the night. It is the most honest thing that company has ever done."
 > **LISTEN:** "Nothing."
 
 **THE WATER TROUGH**
-> **LOOK:** "Somebody has cleaned it. It is still three inches of water, and it is clean water."
+> **LOOK:** "Somebody's cleaned it. It's still only three inches, but I can see the bottom, and the bottom looks well."
 > **LISTEN:** "Nothing living in it. I am unexpectedly sorry about this."
 
 **THE BOARDWALK**
@@ -242,24 +242,24 @@
 > **LISTEN:** "Nothing. It doesn't move."
 
 **THE POSTED NOTICES**
-> **LOOK:** "Claims for sale, claims disputed, and a new one: CLAIM ONE, FILED, O. MOTT, WORKINGS TO COMMENCE. The lost dog notice has been taken down." *(Conditional on the player having resolved it. If they did not: "Claims for sale, claims disputed, and a new one: CLAIM ONE, FILED, O. MOTT, WORKINGS TO COMMENCE. The lost dog notice is still up.")*
-> **LISTEN:** "Paper, in wind. Less of it."
+> **LOOK:** "CLAIM ONE, FILED, O. MOTT, WORKINGS TO COMMENCE. I've read it four times. And somebody's taken the lost dog notice down." *(Conditional on the player having resolved it. If they did not: "CLAIM ONE, FILED, O. MOTT, WORKINGS TO COMMENCE. I've read it four times. The lost dog notice is still up, next to it.")*
+> **LISTEN:** "It's quieter than it used to be. There's not so much to argue about."
 
 **THE CHURCH STEEPLE**
-> **LOOK:** "The tallest thing in Consolation, and the only building as deep as it is tall."
+> **LOOK:** "It's as deep as it is tall, that church. You'd never guess it from here."
 > **LISTEN:** "The bell is still a half-step flat. Some things are not mine to fix."
 
 **THE DOG**
-> **LOOK:** *(if resolved)* "Bill. He is sitting with somebody now. He does not appear to have noticed a difference." *(if not)* "The dog. Still nobody's."
-> **LISTEN:** "Breathing. Contented. He remains the only solvent resident of Consolation."
+> **LOOK:** *(if resolved)* "Bill! He's sitting with somebody now. I don't think he's noticed any difference, but I have." *(if not)* "The dog. He's still nobody's, and he's still everybody's favorite."
+> **LISTEN:** "His tail, once, in the dust. That was for me!"
 
 **THE MUD**
-> **LOOK:** "The same mud. I know it now."
-> **LISTEN:** "Nothing. It never had anything to say and it never pretended otherwise, and in this town that made it remarkable."
+> **LOOK:** "The same mud. We know each other now."
+> **LISTEN:** "A slow, wet sigh, under somebody's boot. It's got a new customer."
 
 **THE HILLS**
-> **LOOK:** "Gold country. For the first time since I arrived, that is simply a true statement."
-> **LISTEN:** "Nothing. They are extremely large, and they are not doing anything, and there is gold in them."
+> **LOOK:** "Gold country! I came three thousand miles for that, and it turns out they do it every morning, for nothing."
+> **LISTEN:** "Birds. They must've been there the whole time, poor things, waiting for a gap."
 
 ---
 

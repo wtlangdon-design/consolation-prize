@@ -8974,3 +8974,13 @@ The next three of the room descriptions, stiffest first (errata 386), approved a
 - Objects, facts and clues are unchanged.
 
 Lesson: `tests/one-nothing.test.mjs` holds the funeral and the laundry to it.
+
+## 389 · Ozymandia's tent, Main Street at dawn and the creek in Thad's voice (Tyler, 2026-12-28: "Approve. So so much better.")
+
+The next three of the room descriptions (errata 386, 388), approved as drafted (project, `claude/room-lines-tent-dawn-creek-draft.md`) and in the game word for word: the draft was run through every check before he read it.
+
+- **The tent:** Thad half believes her and enjoys it; the séance and the claim map are included. Madame Ozymandia's own lines, the ball after the obituary and the chart in Act IV are untouched, and the map's clues say what they said.
+- **The creek** is where he is still hoping.
+- **Dawn** is happy and says so plainly. The church bell's lines are untouched. The two that depend on Bill having been found keep both halves.
+
+Lesson: `tests/one-nothing.test.mjs` holds all three to it.

@@ -140,8 +140,8 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 - USE THE COMPANY MAP, *the survey drawn* — **OZYMANDIA:** "The earth has spoken once, darling. It does not repeat itself for the same two dollars."
 
 **THE STAKE**
-**LOOK** 1 "A post with a dot on it, at the corner of my claim. On paper it is the most definite thing I own." · 2 "Somebody drew it with one stroke and did not go back. I know the feeling." · 3 "The stake. Everything I have starts there, thereabouts."
-**LISTEN** 1 "Paper, under the tip of the rod. A dry little scratch." · 2 "Madame Ozymandia, humming on one note. It is nearly an A, and nearly is the trouble." · 3 "Nothing from the stake. It has made its point."
+**LOOK** 1 "A post with a dot on top, at the corner of my claim. My claim! On paper, it's the most definite thing I've ever owned." · 2 "Somebody drew it in one stroke and left it at that. I've had haircuts like that." · 3 "The stake. Everything I've got starts there, give or take a foot."
+**LISTEN** 1 "The tip of the rod on the paper. A dry little scratch." · 2 "She's humming, all on one note, and it's nearly an A. I'm being very brave about the nearly." · 3 "The stake's got no more to say. It's made its point."
 
 **THE STAKE, WITH THE ROD**
 - USE, *commencing* — "The tip of the rod, on the stake." **OZYMANDIA:** "Commencing at the stake. Thereabouts. The earth is not a pedant, darling. Now: which way does it go?"
@@ -149,8 +149,8 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 - USE, *too soon* — **OZYMANDIA:** "Not home yet, darling. Nobody goes home from the doorstep."
 
 **THE SLOPE**
-**LOOK** 1 "Hatching, to show the ground going up. The draughtsman tired about halfway, and so, I expect, does the hill." · 2 "Uphill of my claim, in pencil. It looks steeper drawn than I hope it is walked." · 3 "A good deal of slope with nothing on it. That is what the Company calls prospect."
-**LISTEN** 1 "The rod's tip, crossing the hatching. It ticks on every stroke, like a stick along a fence." · 2 "Her bracelets, when she leans in. The earth's voice has a quantity of brass in it." · 3 "Nothing. Drawn hills are quiet. I have no evidence about the real one."
+**LOOK** 1 "Little strokes, to show it going up. Whoever drew it got tired about halfway. I expect the hill does, too." · 2 "That's uphill of my claim, in pencil. It looks steep enough just drawn." · 3 "A lot of slope, with not a thing on it. The Company calls that prospect. So do I, on a good day."
+**LISTEN** 1 "The tip of the rod, going over the strokes. It ticks on each one, like a stick along a fence!" · 2 "Her bracelets, when she leans in. The earth's voice turns out to be mostly brass." · 3 "A drawn hill's a very quiet hill. I can't vouch for the real one."
 
 **THE SLOPE, WITH THE ROD**
 - USE, *uphill* — **OZYMANDIA:** "Thence uphill! With feeling, darling. More feeling than that." *"I am pushing a stick up a map."* **OZYMANDIA:** "And it shows."
@@ -158,37 +158,37 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 - USE, *out of turn* — **OZYMANDIA:** "Not the hill just now, darling. The earth keeps to an order. It is nearly the only thing here that does."
 
 **THE LARGER ROCK**
-**LOOK** 1 "The larger of two rocks. It has been drawn with shading, which the other has not. Rank tells, even in geology." · 2 "A rock, on a map, where a careful man would put a monument. This district puts rocks." · 3 "It is the only thing above my claim with a shadow. I take it for a landmark, having no choice."
-**LISTEN** 1 "Nothing. It is a drawing of a rock, and has the reticence of both." · 2 "The lamp, ticking overhead. The rock makes no comment." · 3 "Her humming goes up a little when the rod comes near it. I think she likes this one."
+**LOOK** 1 "The larger of the two rocks, and somebody's shaded it in! The other one didn't get any shading. That's favoritism." · 2 "Anywhere else there'd be a proper monument there. Here they've used a rock. It's got a nice shape, though." · 3 "It's the only thing above my claim that's got a shadow. I'm going to call it a landmark. I've never had a landmark."
+**LISTEN** 1 "It's a drawing, and it's a rock. I wasn't expecting conversation." · 2 "The lantern, ticking overhead. The rock's letting it talk." · 3 "She hums a bit higher when the rod gets near it. I think she likes this one."
 
 **THE LARGER ROCK, WITH THE ROD**
 - USE, *to the rock* — **OZYMANDIA:** "To the larger of the two rocks. The earth has always had taste. And thence, hum with me, darling, along whatever line the rod prefers."
 - USE, *out of turn* — **OZYMANDIA:** "In its turn, darling. A rock will wait. It is their whole gift."
 
 **THE SMALLER ROCK**
-**LOOK** 1 "The smaller rock. It sits a little apart, like a man who was not asked." · 2 "No shading. Whoever drew this map had a favorite, and this was not it." · 3 "It is hardly a rock. In fairness, I am hardly a prospector."
-**LISTEN** 1 "Nothing, and from the smaller rock I had expected less." · 2 "The humming drops when the rod passes over it. Even the earth cannot spare it the time." · 3 "Nothing. It is being brave about it."
+**LOOK** 1 "The smaller rock. It's sitting a bit apart, as if it hadn't been asked to dance." · 2 "It hasn't been given any shading. Whoever drew this had a favorite, and I feel for the other one." · 3 "It's hardly a rock. Well, I'm hardly a prospector. We could start a club."
+**LISTEN** 1 "Not a peep. I tried to look encouraging." · 2 "Her humming drops right off when the rod goes over it. Even the earth can't spare it a minute." · 3 "Still quiet. It's taking it very well."
 
 **THE SMALLER ROCK, WITH THE ROD**
 - USE — **OZYMANDIA:** "Not that one. Nobody surveys to the smaller rock. It would only get ideas."
 
 **CLAIM ONE**
-**LOOK** 1 "Claim One. Beside mine, and the same size, and nobody has circled it." · 2 "A square with a 1 in it. It got here first, which in this territory is most of the law." · 3 "It shares a line with mine. I have looked for a difference between the two, and the map does not record one."
-**LISTEN** 1 "Nothing. A numeral in a box." · 2 "The rod goes quiet over it, or she does. With her I cannot always tell which." · 3 "Nothing. Whatever is said about Claim One is not said on this map."
+**LOOK** 1 "Claim One. It's next door to mine, and exactly the same size, and nobody's put a circle round it." · 2 "A square with a 1 in it. It got here first. That's most of the law, out here." · 3 "It shares a line with mine. I've looked and looked for the difference, and there isn't one on the map."
+**LISTEN** 1 "A number, in a box. Not talkative." · 2 "The rod goes quiet over it. Or she does. I can't always tell which." · 3 "Whatever people say about Claim One, they haven't said it on this map."
 
 **CLAIM ONE, WITH THE ROD**
 - USE — **OZYMANDIA:** "The rod declines to trespass, darling. It is the only thing in the district with the scruple."
 
 **CLAIM TWO**
-**LOOK** 1 "Claim Two, in a red circle. Somebody marked it before I ever came, and I should like to know whether that is a welcome or a target." · 2 "A square with a 2 in it. I paid four dollars and a watch for that numeral." · 3 "Prosperity, from above. It looks drier."
-**LISTEN** 1 "The red ink has a ridge to it. The rod catches on my own claim." · 2 "Her humming, steady, directly over my property. I am being billed for that." · 3 "Nothing. At this scale my mud is silent, which is an improvement."
+**LOOK** 1 "Claim Two, with a red circle round it. Somebody did that before I ever got here. I'd love to know if it's a welcome or a target." · 2 "A square with a 2 in it. That numeral cost me four dollars and a watch, so I'm going to enjoy it." · 3 "Prosperity, from above! It looks a good deal drier."
+**LISTEN** 1 "The red ink's got a ridge to it. The rod catches, right on my claim." · 2 "She's humming, straight over my property. I'm paying for that hum." · 3 "At this size I can't hear the mud at all. It's a big improvement."
 
 **CLAIM TWO, WITH THE ROD**
 - USE — **OZYMANDIA:** "One does not survey the middle, darling. One surveys the edge, and trusts the middle to follow."
 
 **THE CREEK**
-**LOOK** 1 "The creek, in three wavering lines. It is the best-drawn thing on the sheet, and it is leaving." · 2 "It runs past the foot of both claims and stops for neither." · 3 "A creek and, beyond it, a road. Two ways out of the district, drawn with great care."
-**LISTEN** 1 "Nothing. She does not hum over water. I gather it interferes." · 2 "The rod, crossing the lines. Three ticks, like a man counting his change." · 3 "Nothing. It is a drawing of a noise."
+**LOOK** 1 "The creek, in three wobbly lines. It's the best drawing on the sheet, and it's leaving." · 2 "It runs right along the bottom of both claims, and it doesn't stop for either of us." · 3 "A creek, and past it, a road. Somebody's drawn both ways out of the district very, very carefully."
+**LISTEN** 1 "She doesn't hum over water. She says it interferes." · 2 "The rod, going across the lines. Three ticks, like a customer checking the change." · 3 "It's only a drawing of a creek. I still had to listen."
 
 **THE CREEK, WITH THE ROD**
 - USE — **OZYMANDIA:** "Not downhill. Water goes downhill. The earth has more self-respect."
