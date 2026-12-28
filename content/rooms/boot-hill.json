@@ -477,6 +477,16 @@
       "responses": {
         "LOOK_AT": [
           {
+            "when": {
+              "T_LETTER_DELIVERED": true
+            },
+            "sceneLine": true,
+            "say": "Ezra Pike. The man who was going to give me my start.",
+            "repeat": [
+              "A plain board, kept upright. The undertaker's work, and paid for, I would guess, by the undertaker."
+            ]
+          },
+          {
             "say": "Ezra Pike. The man who was going to give me my start.",
             "repeat": [
               "A plain board, kept upright. The undertaker's work, and paid for, I would guess, by the undertaker.",

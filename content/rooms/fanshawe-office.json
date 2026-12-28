@@ -170,6 +170,13 @@
       "responses": {
         "LOOK_AT": [
           {
+            "when": {
+              "T_FUNERAL_DAY": true
+            },
+            "sceneLine": true,
+            "say": "The spine is cracked in one place only, where it is opened most. Whatever is in it is consulted daily."
+          },
+          {
             "say": "The Company's submission log, bound in green leather, closed, and lying where he can reach it and I cannot.",
             "repeat": [
               "He has moved it an inch since I last looked. He is a courteous man and a careful one, and in him those are not in tension.",
@@ -178,6 +185,13 @@
           }
         ],
         "LISTEN_TO": [
+          {
+            "when": {
+              "T_FUNERAL_DAY": true
+            },
+            "sceneLine": true,
+            "say": "I have the distinct sense of the book listening back."
+          },
           {
             "say": "Nothing. It's closed, and it'll stay closed while he's in the room.",
             "repeat": [

@@ -359,6 +359,8 @@ export class GameScene extends Phaser.Scene {
     duel?: string;
     /** The ambient character the conversation is with, when it is one. */
     npc?: string;
+    /** Who an evidence action is carried to: called back from his rounds and waited for (AmbientFile.rounds). */
+    awaits?: string;
     /**
      * AN EVIDENCE ACTION ON THE WAY TO A PERSON (errata 66 A-C): the pair it
      * carries, the beat it holds at contact before the puzzle lands, and
@@ -855,6 +857,11 @@ export class GameScene extends Phaser.Scene {
         ? (actOf([...this.ambient.present, ...this.ambient.leaving], line.line) ?? []).flatMap((step) => step.poses) : []))]
       .map((pose) => pose.id));
     this.ambient.holdFades = this.pendingSay.length > 0 || this.sayingActor !== null;
+    this.ambient.holdRounds = this.ambient.holdFades || this.state.dialogue.isActive || this.pendingTree !== null
+      || this.linesOnArrival !== null || this.performance !== null || this.sequence.isRunning || this.cut !== null;
+    this.ambient.playerAt = this.state.playerHidden ? null : { x: this.actor.x, y: this.actor.y };
+    const wanted = this.pendingTree?.npc ?? this.pendingTree?.awaits;
+    if (wanted) this.ambient.callBack(wanted);
     if (this.ambient.noteDepartures(now)) this.markDirty();
     // A FIGURE WHO HAS FADED OUT may owe a sound (AmbientFile.leaves): Fanshawe's door.
     for (const cue of this.ambient.takeCues()) this.fireCue(cue);
@@ -913,7 +920,8 @@ export class GameScene extends Phaser.Scene {
       this.advanceSay();
       this.markDirty();
     }
-    if (this.pendingTree && !this.actor.isWalking) {
+    // A man called back from his rounds is waited for: he is spoken to at his place (AmbientFile.rounds).
+    if (this.pendingTree && !this.actor.isWalking && !this.ambient.onRounds(this.pendingTree.npc ?? this.pendingTree.awaits)) {
       const { tree, at, evidence } = this.pendingTree;
       if (!this.pendingTree.greeted) {
         this.pendingTree.greeted = true;
@@ -1682,7 +1690,7 @@ export class GameScene extends Phaser.Scene {
         const stand = this.standOf(npc) ?? { x: npc.x, y: npc.y };
         this.pendingTree = {
           tree: pair.opens, at: { x: npc.x, y: npc.y }, greeted: false,
-          evidence: { pair, beatUntil: null, committed: false },
+          evidence: { pair, beatUntil: null, committed: false }, awaits: npc.id,
         };
         // The verb and the held selection are spent; the item stays held in
         // the inventory (errata 66 A: showing is not surrendering).
@@ -3723,6 +3731,7 @@ export class GameScene extends Phaser.Scene {
       add(npc.sprite?.sheet ?? '', npc.sprite?.sheet);
       // A walker on a loop (AmbientFile.loop) is drawn from its walk sheet.
       if (npc.loop) add(npc.loop.sheet, npc.loop.sheet);
+      if (npc.rounds) add(npc.rounds.sheet, npc.rounds.sheet);
       // And her props' sheets: the ink stand is drawn from its own file.
       for (const prop of npc.sprite?.props ?? []) add(prop.sheet, prop.sheet);
     }

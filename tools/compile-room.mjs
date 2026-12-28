@@ -2850,6 +2850,19 @@ if (staleGeometry.length) {
     if (found !== 1) fail(`act-line-gates halves: "${entry.says}" matches ${found} lines in ${built.id}, not one`);
   }
 }
+// ONLY WHAT IS STILL TRUE (errata 382; the same table). `states` picks, from a thing's own lines, the ones true in a
+// state, and says them ahead of its chain.
+{
+  const table = JSON.parse(read('reference/act-line-gates.json'));
+  for (const entry of table.states?.[built.id] ?? []) {
+    const rules = built.hotspots.find((one) => one.id === entry.target)?.responses?.[entry.verb];
+    if (!rules) fail(`act-line-gates states: ${built.id} ${entry.target} does not answer ${entry.verb}`);
+    const own = rules.flatMap((rule) => [rule.say, ...(rule.repeat ?? [])]);
+    for (const line of entry.lines) if (!own.includes(line)) fail(`act-line-gates states: "${line}" is not a line of ${built.id} ${entry.target}`);
+    const [say, ...repeat] = entry.lines;
+    rules.unshift({ when: entry.when, sceneLine: true, say, ...(repeat.length ? { repeat } : {}) });
+  }
+}
 // A PERSON'S LINES, MOST PARTICULAR FIRST (errata 357). The engine says the first rule whose condition holds, so an
 // unconditioned look written earlier hid every act's look written after it (Winnie at her window said her first
 // meeting's line in Act IV). Unconditioned rules go last; the order among the rest is kept.

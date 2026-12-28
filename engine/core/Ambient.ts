@@ -141,6 +141,13 @@ export class AmbientLayer {
   holdLeavers: ReadonlySet<string> = new Set();
   /** Lines are still being said: nobody begins to fade out of the scene that sends him away (errata 246). */
   holdFades = false;
+  /** Set by the scene: nobody sets off on his rounds (AmbientFile.rounds) while anything is being said or done. */
+  holdRounds = false;
+  /** Set by the scene: where the player stands, so nobody walks off as he is walked up to. */
+  playerAt: { x: number; y: number } | null = null;
+  /** The rounds being walked, and when each man next sets off. */
+  private walking = new Map<string, { npc: AmbientFile; exit: AmbientExit; startedAt: number; calledBack: boolean }>();
+  private nextRound = new Map<string, number>();
 
   /** Whoever's condition has just ended and who has a walk out he has not started: the figures `holdLeavers` can keep. */
   get leaving(): AmbientFile[] {
@@ -348,6 +355,8 @@ export class AmbientLayer {
       this.seenRoom = room;
       this.departures = [];
       this.arrivals = [];
+      this.walking.clear();
+      this.nextRound.clear();
       this.fadings.clear();
       this.cued.clear();
     } else {
@@ -385,14 +394,59 @@ export class AmbientLayer {
         }
       }
     }
+    this.noteRounds(now, present);
     this.seen = present;
     // A walker who went out by a door stays on the list, not drawn, until it has shut behind him.
     this.departures = this.departures.filter((one) => !departureAt(one.exit, now - one.startedAt).done
       || (one.exit.door !== undefined && now - one.startedAt < walkDuration(one.exit) + one.exit.door.linger));
     const fading = [...this.fadings].some(([id, began]) => now - began < (this.latched?.get(id)?.leaves?.fade ?? 0) + 0.1);
     const stirring = [...this.stirredAt.values()].some((at) => now - at < STIR_SECONDS + 0.1);
-    return this.departures.length > 0 || this.arrivals.length > 0 || fading || stirring
+    return this.departures.length > 0 || this.arrivals.length > 0 || this.walking.size > 0 || fading || stirring
       || this.present.some((npc) => npc.loop);
+  }
+
+  /** Who sets off on his rounds this frame, and who is back from them (AmbientFile.rounds; errata 383). */
+  private noteRounds(now: number, present: Map<string, AmbientFile>): void {
+    for (const [id, one] of this.walking) {
+      if (!present.has(id)) this.walking.delete(id);
+      else if (departureAt(one.exit, now - one.startedAt, this.manAt(one.npc)).done) {
+        this.walking.delete(id);
+        this.nextRound.set(id, now + (one.npc.rounds?.every ?? 0));
+      }
+    }
+    for (const npc of present.values()) {
+      const rounds = npc.rounds;
+      if (!rounds || this.walking.has(npc.id)) continue;
+      // The first is sooner: a man on his rounds is seen on them by whoever has just come in.
+      const due = this.nextRound.get(npc.id) ?? now + rounds.every * 0.25;
+      this.nextRound.set(npc.id, due);
+      const near = this.playerAt !== null && Math.abs(this.playerAt.x - npc.x) < rounds.clearOf;
+      if (now < due || this.holdRounds || near) continue;
+      const back = rounds.path.slice(0, -1).reverse();
+      const path: [number, number][] = [[npc.x, npc.y], ...rounds.path, ...back, [npc.x, npc.y]];
+      this.walking.set(npc.id, { npc, exit: { ...rounds, path }, startedAt: now, calledBack: false });
+    }
+  }
+
+  /** Whether he is away from his place, on his rounds. */
+  onRounds(id: string | undefined): boolean {
+    return id !== undefined && this.walking.has(id);
+  }
+
+  /** Spoken to on his rounds: he turns where he is and comes straight back to his place. */
+  callBack(id: string): void {
+    const one = this.walking.get(id);
+    if (!one || one.calledBack) return;
+    const pose = departureAt(one.exit, this.clock - one.startedAt, this.manAt(one.npc));
+    one.exit = { ...one.exit, path: [[pose.x, pose.y], [one.npc.x, one.npc.y]] };
+    one.startedAt = this.clock;
+    one.calledBack = true;
+  }
+
+  /** Where his feet are this frame: his place, or where his rounds have taken him. */
+  private feetOf(npc: AmbientFile): { x: number; y: number } {
+    const one = this.walking.get(npc.id);
+    return one ? departureAt(one.exit, this.clock - one.startedAt, this.manAt(npc)) : npc;
   }
 
   /** The doors standing open this frame: one a walker is going out by, or has just gone through. */
@@ -416,7 +470,7 @@ export class AmbientLayer {
 
   /** Everyone walking out this frame, and everyone walking a loop, and where. */
   get departing(): Departing[] {
-    const out: Departing[] = [...this.departures, ...this.arrivals].map(({ npc, exit, startedAt }) => ({
+    const out: Departing[] = [...this.departures, ...this.arrivals, ...this.walking.values()].map(({ npc, exit, startedAt }) => ({
       npc, exit, pose: departureAt(exit, this.clock - startedAt, this.manAt(npc)),
     })).filter((one) => !one.pose.done);
     for (const npc of this.present) {
@@ -436,6 +490,7 @@ export class AmbientLayer {
     const state = this.reputationState;
     for (const npc of this.present) {
       if (only !== undefined && npc.id !== only) continue;
+      if (this.walking.has(npc.id)) continue;
       if (Math.hypot(npc.x - x, npc.y - y) > npc.approachRadius) continue;
       const key = `${npc.id}:${state}`;
       if (!this.fired.has(key)) {
@@ -592,7 +647,8 @@ export class AmbientLayer {
   hitBox(npc: AmbientFile): [number, number, number, number] {
     const height = npc.sprite?.frames?.[0]?.[3] ?? this.state.heightForZone(npc.zone);
     const half = height * NPC_HALF_WIDTH;
-    return [npc.x - half, npc.y - height, half * 2, height];
+    const feet = this.feetOf(npc);
+    return [feet.x - half, feet.y - height, half * 2, height];
   }
 
   npcAt(x: number, y: number): AmbientFile | undefined {
@@ -609,8 +665,9 @@ export class AmbientLayer {
       // above the top of a 240 box, and a click on her face missed her.
       const height = npc.sprite?.frames?.[0]?.[3] ?? this.state.heightForZone(npc.zone);
       const half = height * NPC_HALF_WIDTH;
-      return x >= npc.x - half && x <= npc.x + half
-        && y >= npc.y - height && y <= npc.y;
+      const feet = this.feetOf(npc);
+      return x >= feet.x - half && x <= feet.x + half
+        && y >= feet.y - height && y <= feet.y;
     });
     return hits.find((npc) => npc.tree !== undefined) ?? hits[0];
   }

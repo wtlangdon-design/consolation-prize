@@ -178,6 +178,8 @@ Its opening is said straight after WIN_B2 option 1 *(errata 232, Tyler, 2026-11-
 | 3 | "Thank you." | `[TOPIC · retain]` | "Don't thank me for a form. Thank me for something I chose." *(second)* "Still a form." | — |
 | 4 | "Was it the raccoon?" | `[COMIC · retain]` | "The raccoon is not an assayable substance. I have told you this." *(second)* "I have told you this twice now. I'm keeping count." | — |
 | 5 | "I need a death certified. Mine." | `[TOPIC · retain]` | "Then you'll want the funeral booked first, Mr. Grubb. I certify what has been arranged. I don't certify intentions." *(second)* "The undertaker, then me. That is the order people die in." | req `T_NEED_TO_DIE`, unless `T_FUNERAL_BOOKED` *(errata 352: she said nothing of it, and he was refused without a word)* |
+| 6 | "Now can I ask about Mott gold?" | `[PROGRESS · remove]` | "No Mott gold has ever crossed this window. Not one flake. Not in nine years. Not one." | sets `T_NO_MOTT_GOLD`; unless `T_NO_MOTT_GOLD` *(errata 382: WIN_B2's rows 2 and 3, for a man who took his paper and left before asking)* |
+| 7 | "Has nobody ever noticed?" | `[PROGRESS · remove]` | "I noticed. I wrote it down. I've been writing it down since eighteen and forty-nine, in a book that is not this book." | req `T_NO_MOTT_GOLD`; unless `T_SECOND_LEDGER`; sets `T_SECOND_LEDGER`; opens `WIN_B3` *(errata 382)* |
 
 ## ACT III — `WIN_C1`: the death certificate (E4)
 
@@ -186,12 +188,12 @@ The relationship scene. Six exchanges, and the correct path is not persuasion.
 > **THAD:** "I need you to certify that I'm dead."
 > **WINNIE:** "No."
 
-| # | Option | Tag | Response |
-|---|---|---|---|
-| 1 | "It's the only way into the archive." | `[PROGRESS · retain]` | "I'm aware of the statute. The answer is no." *(second)* "Still aware. Still no." |
-| 2 | "It's just a form." | `[PROGRESS · retain]` | *(Wrong. Hard wrong.)* "It is never just a form. That is what this town is made of." *(second)* "Twice, now. It was wrong the first time." |
-| 3 | "Nineteen names, Miss Ledger." | `[PROGRESS · retain]` | *(Long silence.)* *(second)* "I know how many there are, Mr. Grubb. I wrote them down." |
-| 4 | "You're right. Forget it." | `[PROGRESS · remove] ✓` | "…Sit down, Mr. Grubb." |
+| # | Option | Tag | Response | State |
+|---|---|---|---|---|
+| 1 | "It's the only way into the archive." | `[PROGRESS · retain]` | "I'm aware of the statute. The answer is no." *(second)* "Still aware. Still no." | — |
+| 2 | "It's just a form." | `[PROGRESS · retain]` | *(Wrong. Hard wrong.)* "It is never just a form. That is what this town is made of." *(second)* "Twice, now. It was wrong the first time." | — |
+| 3 | "Nineteen names, Miss Ledger." | `[PROGRESS · retain]` | *(Long silence.)* *(second)* "I know how many there are, Mr. Grubb. I wrote them down." | req `T_SECOND_LEDGER` *(errata 382: he knows of them only if she told him)* |
+| 4 | "You're right. Forget it." | `[PROGRESS · remove] ✓` | "…Sit down, Mr. Grubb." | — |
 
 **The correct answer is option 4.** Winnie cannot be argued into it. She can only be *stopped being argued at.* The one thing Thad has never done to anyone is drop it, and doing it here is the character beat. Options 1–3 are not failures — they can be exhausted freely — but only 4 advances.
 
@@ -530,7 +532,7 @@ Vessel's destination for a story. Frame does not want money; money is not printa
 | # | Option | Tag | Response | State |
 |---|---|---|---|---|
 | 1 | "A piano tuner bought the worst claim in the district on purpose." | `[PROGRESS · remove]` | "ON PURPOSE! Is it true?" *(beat)* "Don't tell me. It's better not knowing." *(He prints it. The headline misspells Grubb. The story is oddly kind.)* | then: "Vessel was on the first coach to Fiddler's Gulch after you paid him. A long ride out, if the road holds, and the road never holds." → `T_VESSEL_LOCATION`; B1 *(errata 75)* |
-| 2 | "There's a raccoon in my hole with a name." | `[PROGRESS · remove]` | "A NAMED raccoon. Sir, you are a *wellspring*." *(Also accepted. Also printed. Page one.)* | same grant and the same destination line — either story pays |
+| 2 | "There's a raccoon in my hole with a name." | `[PROGRESS · remove]` | "A NAMED raccoon. Sir, you are a *wellspring*." *(Also accepted. Also printed. Page one.)* | same grant and the same destination line — either story pays; req `T_RACCOON_NAMED` *(errata 382)* |
 | 3 | "What did you print about Vessel leaving?" | `[TOPIC · retain]` | "'BELOVED CITIZEN ANSWERS CALL OF COMMERCE.' He owed me for six advertisements. The headline was cheaper than forgiving the debt." *(second)* "'BELOVED CITIZEN.' Six advertisements unpaid, and still the kindest thing I've printed all year." | — |
 | 4 | "Print a correction: my name." | `[COMIC · counted-repeat]` | "A correction! We run those in the spring." *(second)* "It is not spring." *(third)* "Persistent AND punctual-minded. I may do a profile. How do you spell it?" *(He knows. He has never once used it.)* | — |
 | 5 | "I've never done anything humiliating in my life." | `[COMIC · retain]` | "'NEWCOMER CLAIMS SPOTLESS RECORD.' Nobody'll believe it. It'll sell out by noon." *(second)* "'…AND STILL CLAIMS IT.' A continuing story! You're spoiling me." | — |

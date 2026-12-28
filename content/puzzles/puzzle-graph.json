@@ -289,7 +289,8 @@
     {
      "site": "dialogue:FRAME:FRA_B1:frame2",
      "requires": [
-      "n:FRAME/FRA_B1"
+      "n:FRAME/FRA_B1",
+      "T_RACCOON_NAMED=true"
      ],
      "yields": [
       "o:FRAME/FRA_B1/frame2",

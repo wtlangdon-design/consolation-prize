@@ -20,7 +20,7 @@ const method = (() => {
 })();
 
 test('the conversation turns him through turnToTalk, as it opens and as its menu does', () => {
-  const opens = scene.slice(scene.indexOf('if (this.pendingTree && !this.actor.isWalking)'), scene.indexOf('this.state.dialogue.start(tree);'));
+  const opens = scene.slice(scene.indexOf('if (this.pendingTree && !this.actor.isWalking'), scene.indexOf('this.state.dialogue.start(tree);'));
   assert.ok(opens.length > 0, 'the conversation-opening block is where it was');
   assert.equal((opens.match(/turnToTalk\(/g) ?? []).length, 2, 'once for the greeting, once for the menu');
   assert.ok(!/faceToward\(/.test(opens), 'no turn by the larger axis between the greeting and the menu');

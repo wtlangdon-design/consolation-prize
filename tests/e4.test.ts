@@ -43,6 +43,8 @@ test('the tree opens on the death certificate once the funeral is booked, and no
 test('arguing changes nothing; dropping it is the signing, the certificate and E4', async () => {
   const { content, state, tree } = await setup();
   state.flags.set('T_FUNERAL_BOOKED', true);
+  // Her third argument quotes the nineteen names, so he has heard them (errata 382).
+  state.flags.set('T_SECOND_LEDGER', true);
   state.dialogue.start(tree);
   const paper = certificate(content, tree);
   for (const row of ['winnie1', 'winnie2', 'winnie3']) {

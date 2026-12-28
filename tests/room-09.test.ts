@@ -36,6 +36,8 @@ const opt = (state: GameState, n: string) => `${editorOf(state).id}${n}`;
 test('B1: the trade -- either story pays with where Vessel went', async () => {
   for (const story of ['1', '2']) {
     const state = await inState('r9-a');
+    // The second story is the raccoon with a name, so she has one (errata 382).
+    state.flags.set('T_RACCOON_NAMED', true);
     state.dialogue.start(editorOf(state).tree as string);
     const opening = state.dialogue.positionSnapshot().node;
     state.dialogue.select(opt(state, '1'));

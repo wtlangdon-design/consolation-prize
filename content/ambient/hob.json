@@ -256,5 +256,65 @@
    ]
   ]
  },
- "barkRunNote": "EXTRACTED from docs/04-dialogue-trees.md (HOB_A1, **Running:**) by tools/extract-content.mjs. Do not edit: change doc 04 and re-run. Errata 184: one a visit to his rounds, in order, each once, while ACT is at most 2; \"Wouldn't stand there.\" is the opening's (doc 17 beat 9) and is not said again. Doc 04 says \"every fourth night\"; the game counts no nights, and a visit stands for one."
+ "barkRunNote": "EXTRACTED from docs/04-dialogue-trees.md (HOB_A1, **Running:**) by tools/extract-content.mjs. Do not edit: change doc 04 and re-run. Errata 184: one a visit to his rounds, in order, each once, while ACT is at most 2; \"Wouldn't stand there.\" is the opening's (doc 17 beat 9) and is not said again. Doc 04 says \"every fourth night\"; the game counts no nights, and a visit stands for one.",
+ "rounds": {
+  "path": [
+   [
+    1330,
+    812
+   ],
+   [
+    1780,
+    830
+   ]
+  ],
+  "every": 18,
+  "clearOf": 260,
+  "speed": 180,
+  "pace": 0.558,
+  "sheet": "art/actors/room-20-hob-walk.png",
+  "frames": [
+   [
+    2,
+    2,
+    356,
+    668
+   ],
+   [
+    360,
+    2,
+    356,
+    668
+   ],
+   [
+    718,
+    2,
+    356,
+    668
+   ],
+   [
+    1076,
+    2,
+    356,
+    668
+   ],
+   [
+    1434,
+    2,
+    356,
+    668
+   ],
+   [
+    1792,
+    2,
+    356,
+    668
+   ]
+  ],
+  "fps": 6,
+  "strideRatio": 0.681,
+  "drawnFacing": "right",
+  "figureHeight": 668,
+  "note": "HIS ROUNDS (errata 383; Tyler, 2026-12-28: \"you decide on movement\"). Doc 04 HOB_A1 has Thad say of him \"He kept walking.\" and doc 10 \"I have never once seen him stand still.\", and he stood still. From the Company's side door along the barrels to the way to his shack, and back. His pace is his own (134 / 240 of his height a second in Room 1). tools/art/room20-hob-rounds.py."
+ }
 }
