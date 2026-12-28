@@ -343,6 +343,8 @@ Per the Fanshawe Rule: Thad receives the Registrar introduction; gives up that h
 
 > **FANSHAWE:** "Mr. Grubb! A man of property. Sit, sit. What can the Company do for you?"
 
+*Opening, when `ACT` is 3:* "Mr. Grubb! The contract is where you left it, and so is my affection. Sit."
+
 | # | Option | Tag | Response | Rule ledger |
 |---|---|---|---|---|
 | 1 | "I'm told a neighbor may see Claim One's filing." | `[PROGRESS · remove]` | "Are you! A *neighbor*. How very neighborly." *(beat)* "Sump is a dear friend. I shall send a note ahead; Sump respects notes the way other men respect weather." *(Errata 354: the boundary was settled in Act I; what Thad wants in Act II is the filing. The note is warm, correct, and mentions the neighbor. By Thursday the Company has filed three priority submissions on the parcels beside Claim One.)* | receives: the note. gives up: contiguity |
@@ -351,6 +353,8 @@ Per the Fanshawe Rule: Thad receives the Registrar introduction; gives up that h
 | 4 | "How does a man come to be a colonel?" | `[TOPIC · remove]` | "Young, Mr. Grubb. I took the rank at twenty-three. I'm thirty this spring, and I intend to stay there." | `WAR_CONTRADICTIONS` +1 |
 | 5 | "Which regiment, Colonel?" | `[TOPIC · remove]` | "The Eleventh Ohio Mounted. Splendid men. I remember every one of their horses." | sets `T_ELEVENTH_OHIO` |
 | 6 | "You were never a colonel." | `[TOPIC · remove]` | *(long pause)* "No. I wasn't." *"…"* "Was there something else, Mr. Grubb?" | the war's payoff: from Act III, with all five contradictions |
+| 7 | "Is it still eleven thousand?" | `[TOPIC · retain]` | "It is still eleven thousand dollars. I find a figure like that grows on a man, if he sits near it." | in Act III *(errata 385: row 1 asks to see a filing he has read by then, and is gone once he has)* |
+| 8 | "Buena Vista must have been something." | `[TOPIC · remove]` | "Buena Vista! Spring of '48. I shall never forget it." — *"I'd have said February of '47."* — "Then I remember it twice, Mr. Grubb." → `WAR_CONTRADICTIONS` +1 | FAN_B2's row 3, here once row 1 is gone, and only if it has not been said *(errata 385)* |
 
 ## ACT II — `FAN_B2`: the index card *(W1 growth)*
 
@@ -396,7 +400,7 @@ The scripted exchange above ("You were never a colonel."). One node, no other op
 
 The first time Thad calls on the Colonel after the Clarion has printed him dead. The Act III review: the claimholder died and the Colonel never said a word. Said once; after it, his office is as it was.
 
-> **FANSHAWE:** "Mr. Grubb! I read your obituary at breakfast. They spelled you correctly, which I took as a mark of respect."
+> **FANSHAWE:** "Mr. Grubb! I read your obituary at breakfast. They spelled you in an entirely new way, which I took as a mark of respect."
 > **THAD:** "I've had better notices."
 > **FANSHAWE:** "But none so final. Sit. The dead are always welcome here; they so rarely object to anything."
 
@@ -482,7 +486,7 @@ He digs Thad out and speaks in complete sentences for the first time, and the ef
 | 4 | "Did you ever think about telling them?" | `[PROGRESS · retain]` | "Every night. Then it gets light and there's a town there." |
 | 5 | "You could have picked a better thumb." | `[COMIC · retain]` | "Ha." |
 | 6 | "Grievance walked out after you, twelve years ago." | `[TOPIC · retain]` | "She wanted to see where I was going. I wasn't going anywhere. She's still waiting for me to start." *(req `T_GRIEVANCE_MOTT`; errata 75)* |
-| 7 | "This photograph isn't you." | `[TOPIC · retain]` | "It's a collar. Frame bought the plate off a drummer in '47. Mine was never taken." *(req THE PHOTOGRAPH; errata 75)* |
+| 7 | "This photograph isn't you." | `[TOPIC · retain]` | "It's a collar. Frame bought the plate off a drummer in '51. Mine was never taken." *(req THE PHOTOGRAPH; errata 75)* |
 
 ---
 
@@ -641,6 +645,7 @@ The quitclaim signed, the arithmetic done, the offers continuing regardless.
 | 3 | "Twenty dollars and the hen." | `[COMIC · retain]` | *(long pause)* "…You're learning the market." *(second)* *(He considers it.)* "Hen's not for sale." |
 | 4 | "Will you help me practice for the Assay?" | `[ASSAY · remove]` | → **the Sparring** (doc 03): "Try me." *Played (errata 243): the player picks each boast.* He answers every boast Thad has, without effort, and is astonished each time. *(pairs 10–15; errata 75)* |
 | 5 | "Will you swear to the ninety days now?" | `[PROGRESS · remove]` | "Yep." *(He puts his hat on.)* "Sump closes at four." *(→ D6, in Room 7; errata 75)* |
+| 6 | "I was buried, Mr. Pratt!" | `[COMIC · remove]` | "Yep. Went." — *"You came to my funeral?"* — "Ground was level." *(req `T_FUNERAL_DONE`; errata 385)* |
 
 ## `PRA_D5` — the turn
 
@@ -703,6 +708,7 @@ The bible: "Thad names it (full Christian name, chosen by the player from three 
 | 3 | "Does it ever not work?" | `[COMIC · retain]` | "It has never not worked." *(beat)* "It has occasionally been *early*." *(second)* "Never. I am adding the question to your account." |
 | 4 | "Do you ever hear anything?" | `[TOPIC · remove]` | "…Hear?" *(She has been reading ground resonance for eleven years and has never once considered that she is listening.)* → **the Act IV corroboration, planted here and never mentioned again** |
 | 5 | "Have you ever been in the Liar's Assay, Madame?" | `[ASSAY · remove]` | "Once. A prospector told me he had panned a pound before breakfast, and the rod moved me to say—" *(she closes her eyes)* "'You have never seen breakfast.'" *(She opens them.)* "Two dollars." — *"For the story?"* — "For the counter. The story was free." *(pair 19; errata 75)* |
+| 10 | "Madame, I've come back from the dead!" | `[COMIC · remove]` | "Not without an appointment, darling. Two dollars." — *"I walked in through the front."* — "They all say that." *(req `T_FUNERAL_DONE`; errata 385)* |
 
 *Errata 172, doc 99's rewrite: second answers, and she charges for one. Option 6 is the greedy question doc 99 rule 3 asks for. Options 7 and 8 are the town's Pike thread (doc 98), in which the undertaker undercuts her. Nothing touches A7: the fee, the map and the divining are option 1's, as before.*
 
@@ -728,6 +734,7 @@ The bible: "Thad names it (full Christian name, chosen by the player from three 
 | 4 | "Was the Colonel in the Eleventh Ohio Mounted?" | `[TOPIC · remove]` | "There is no Eleventh Ohio Mounted. There is a Ninth. My brother was in it." *(req `T_ELEVENTH_OHIO`; errata 184)* → `WAR_CONTRADICTIONS` +1 |
 | 5 | "I'm good with money." | `[COMIC · counted-repeat]` | "You are not, Mr. Grubb. I have watched you. You are not a careful man, but you are an entertaining one." *(second)* "You do not. I would have heard." *(third)* "Mr. Grubb, I keep your accounts better than you do, and I do not keep your accounts." |
 | 6 | "Have you ever been in the Liar's Assay?" | `[ASSAY · remove]` | "Once. A Company man told me, 'The Improvement Company came to me on their knees.' I said, 'The Company comes to everyone on their knees. It is how they get under the door.'" *(beat)* "He paid his account the next morning. In full." *(pair 18; errata 75)* |
+| 9 | "You'll have heard I'm dead." | `[COMIC · remove]` | "I have closed your account and opened one for your estate, Mr. Grubb. Your estate is already behind." *(req `T_FUNERAL_DONE`; errata 385)* |
 
 
 *Errata 172, doc 99's rewrite: options 2 and 3 now wait until he has said he holds paper (option 1 sets `T_SHENG_HOLDS_PAPER`). Before, Thad could ask about Sheng's paper on the Company on his first visit, before anyone had told him Sheng held any (doc 59 §11). Second answers throughout, and the town's Pike thread (doc 98) in Sheng's terms, which are accounts.*
@@ -786,7 +793,7 @@ Available from Act I. He assumes every visitor is bereaved until corrected, and 
 > **SOWERBY:** "And how shall we remember the departed?"
 > **THAD:** "Cheaply."
 
-*Errata 75: grown to a full node. The counter shows the running total — ADJECTIVES and the price — from the opening until the negotiation ends; it starts at 0 and $0. Two dollars an adjective; the minimum rate is fifty cents, four words (Room 31: "four words for fifty cents"). The node is open once E2 is done.*
+*Errata 75: grown to a full node. The counter shows the running total — ADJECTIVES and the price — from the opening until the negotiation ends; it starts at 0 and $0. Two dollars an adjective; the minimum rate is fifty cents (errata 385: Thad takes it, "He was present." and an amen, and Room 31 says so). The node is open once E2 is done.*
 
 | # | Option | Tag | Response |
 |---|---|---|---|
@@ -925,6 +932,8 @@ Open from Act III (errata 75: ACT becomes 3 at E0b's turn).
 
 **`LIV_A1`:**
 
+*Opening, when `T_FANSHAWE_BEATEN`, once `T_LIVERY_DUEL_SAID`:* "Grievance heard. She looked round. I'd frame that, if I were you."
+
 | # | Option | Tag | Response |
 |---|---|---|---|
 | 1 | "I'll need a mule for the diggings road." | `[PROGRESS · remove]` | "You don't hire Grievance. You *apply*. She'll look at you. Then we'll know." — *"She has looked at me. She has gone back to her hay."* — "…Well. Now we know." *(Errata 75: she will not move — B2's refusal. "D-travel" is withdrawn; travel is the map.)* |
@@ -937,6 +946,7 @@ Open from Act III (errata 75: ACT becomes 3 at E0b's turn).
 | 6 | "Your board says she went out once. Twelve years ago, four days, and nobody wrote down where." | `[PROGRESS · remove]` | "Once. Twelve years back. Fella came in at night, whistled at her, and she walked out after him like she'd been waiting." *(beat)* "Never saw him again. Never saw her move again, either." *(beat)* "Hm, hm-hm. Hmm, hm-hmm…" → `T_GRIEVANCE_MOTT` — **B2** *(errata 75)*; req `T_BOARD_GRIEVANCE` *(errata 278, doc 125: asked from what the board of names says; was "Has she ever moved for anybody?")* |
 | 10 | "Will anything in here take me as far as Fiddler's Gulch?" | `[TOPIC · retain]` | "That's a road for a mule, and there's one mule in here." *(beat)* "Whether she goes is between you and her." *(second)* "One mule. I don't speak for her." → req `T_VESSEL_LOCATION`, unless `T_GULCH_TRIP` *(errata 354: nothing in Act II said Grievance was the way to the Gulch)* |
 | 7 | "Have you ever been in the Liar's Assay?" | `[ASSAY · remove]` | "Once. Fella told me, 'I once bought a saloon with a single nugget.' I said, 'I have been in it. You overpaid.'" *(beat)* "He's never forgiven me. Still owns the saloon." → pair 20 *(errata 75)* |
+| 11 | "Did anyone here miss me when I died?" | `[COMIC · remove]` | "Grievance took it hard. She stopped at the gate and wouldn't go in." — *"She does that everywhere."* — "She meant it this time." → req `T_FUNERAL_DONE` *(errata 385)* |
 
 *Errata 172, doc 99's rewrite: a second answer for option 2, and the town's Pike thread (doc 98) in the livery man's way, which is through the mule.*
 
@@ -959,6 +969,15 @@ Open from Act III (errata 75: ACT becomes 3 at E0b's turn).
 | 1 | "I'll need your best pine, handles, plate." | `[PROGRESS · remove]` | *(The measuring wall. The pencil. No questions at all.)* "Sizing's free. It's the only thing that is. Stand straight." |
 | 2 | "You haven't asked who it's for." | `[TOPIC · retain]` | "It's for whoever fits." *(second)* "Still haven't." |
 | 3 | "Could you make it roomy?" | `[COMIC · retain]` | "Everybody asks for roomy. Nobody's ever come back to complain." *(second)* "Roomy's extra. Nobody's ever come back for that either." |
+
+**`UND_C2` (after the funeral):** *(Errata 385, approved by Tyler 2026-12-28. The fitting is over: the man he measured is standing in front of him, and he is no more surprised than he was.)*
+
+| # | Option | Tag | Response |
+|---|---|---|---|
+| 1 | "Good afternoon. I'm Mr. Grubb." | `[TOPIC · remove]` | "I know. I measured you." |
+| 2 | "You said the lid would stay loose." | `[TOPIC · remove]` | "Sowerby kept talking. My hands get restless." |
+| 3 | "Could I have my money back? I'm not using it." | `[COMIC · remove]` | "It's been used. Once is used." |
+| 4 | "Aren't you surprised to see me?" | `[TOPIC · remove]` | "I'm patient." |
 
 
 ---

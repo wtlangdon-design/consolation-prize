@@ -141,6 +141,29 @@
           "afterUse": "retain"
         },
         {
+          "id": "hotel_clerk8",
+          "text": "I believe I'm deceased.",
+          "tag": "COMIC",
+          "when": {
+            "T_FUNERAL_DONE": true
+          },
+          "exchange": [
+            {
+              "speaker": "hotel_clerk",
+              "line": "It's in the register. Grubbe, departed."
+            },
+            {
+              "speaker": "thad",
+              "line": "And if I'd like a room?"
+            },
+            {
+              "speaker": "hotel_clerk",
+              "line": "Five dollars. The dead don't get a rate."
+            }
+          ],
+          "afterUse": "remove"
+        },
+        {
           "id": "hotel_clerk6",
           "text": "I'll think about it.",
           "tag": "EXIT",

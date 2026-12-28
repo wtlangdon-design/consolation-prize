@@ -166,6 +166,16 @@
           ]
         },
         {
+          "id": "sheng9",
+          "tag": "COMIC",
+          "afterUse": "remove",
+          "text": "You'll have heard I'm dead.",
+          "say": "I have closed your account and opened one for your estate, Mr. Grubb. Your estate is already behind.",
+          "when": {
+            "T_FUNERAL_DONE": true
+          }
+        },
+        {
           "id": "shengx",
           "tag": "EXIT",
           "text": "I am going to leave now, in a dignified manner.",

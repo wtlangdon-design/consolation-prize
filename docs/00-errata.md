@@ -8918,3 +8918,24 @@ Tyler, after watching Monkey Island again: "Monkey Island somehow felt more 'ali
 The rest of the game's rooms wait for Tyler to play this one.
 
 Lesson: `tests/room-alive.test.mjs`; `tests/keeps-time.test.mjs` now holds a figure that `plays` to the beat.
+
+## 385 · The town noticed: the December lines (Tyler, 2026-12-28: "approve")
+
+The December audit's list of what needed writing (`claude/new-lines-2026-12-28.md`, thirty-two items) approved whole, with the four questions answered yes.
+
+- **The town notices he died.** After the funeral the undertaker has a conversation of his own (doc 04, UND_C2) in place of the fitting; the livery man, Sheng, Ozymandia, Pratt, the barman, the storekeeper and the hotel clerk each have one new thing to be asked. After the duel the barman and the livery man each say one thing, once.
+- **Fanshawe in Act III** opens on the contract. Row 1 of FAN_B1 asks for a filing Thad has read by then and is gone once he has; FAN_B2, which only that row reached, held one of the five war contradictions, so it is offered in FAN_B1 afterwards.
+- **Sowerby at the grave** reads the service Thad paid for: looks, listens, TALK TO and his murmur (docs 05, 10, 48, 54).
+- **Three people who answered with the stock line** have looks: Sowerby in the church and at Pike's memorial, and the man on the ladder.
+- **Lines untrue where heard** (doc 134, and docs 23, 25, 27, 108).
+- **The four questions:** the portrait's plate was bought in '51 in both tellings; the drawer is THE SIDEBOARD DRAWER until he has seen inside; the laundry's advertisement no longer names the man; the headboard is misspelled from near as from far.
+
+**Changed from the approved words, each because the game contradicted or repeated it:**
+- The livery man's Grievance "stopped at the gate and wouldn't go in" (was "didn't move all day"): she drew the hearse, and stalled at the gate.
+- "Three weeks! It was eight months before that log was read" (was "this morning"): it can be read an act later.
+- "Is it still eleven thousand?", "a lot less patience", "He never knew Ezra Pike": each dodges a phrase Thad already says three times.
+- The headboard and the Colonel's "They spelled you in an entirely new way" are new wording for question four; the obituary on the same page has always been misspelled.
+
+**The engine gains `openingWhen`** (`DialogueNode`): what a node's opening becomes in a state, once if it says. `reference/act-line-gates.json`'s `states` may name a person, and may take lines from a document.
+
+Lesson: `tests/the-town-noticed.test.mjs`: every test fails on main before this.

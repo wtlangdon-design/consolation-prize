@@ -178,6 +178,29 @@
           ]
         },
         {
+          "id": "ozymandia10",
+          "tag": "COMIC",
+          "afterUse": "remove",
+          "text": "Madame, I've come back from the dead!",
+          "exchange": [
+            {
+              "speaker": "ozymandia",
+              "line": "Not without an appointment, darling. Two dollars."
+            },
+            {
+              "speaker": "thad",
+              "line": "I walked in through the front."
+            },
+            {
+              "speaker": "ozymandia",
+              "line": "They all say that."
+            }
+          ],
+          "when": {
+            "T_FUNERAL_DONE": true
+          }
+        },
+        {
           "id": "ozymandia9",
           "tag": "PROGRESS",
           "afterUse": "remove",

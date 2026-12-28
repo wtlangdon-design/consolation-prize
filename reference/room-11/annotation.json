@@ -905,5 +905,16 @@
    "id": "lamp_motes",
    "note": "Errata 273: the room's own small motion (engine/render/MotionLayer.ts). Placed by eye on the plate; nothing here waits on a puzzle's flag."
   }
- ]
+ ],
+ "hotspotNames": {
+  "stock_portrait_drawer": [
+   {
+    "when": {
+     "T_MOTT_FACE_UNKNOWN": false
+    },
+    "name": "THE SIDEBOARD DRAWER",
+    "ref": "docs/134-lines-approved-in-december.md::## 134 · Lines approved in December: true when they are heard"
+   }
+  ]
+ }
 }

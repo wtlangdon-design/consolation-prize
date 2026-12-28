@@ -34,6 +34,20 @@
           "line": "What'll it be?"
         }
       ],
+      "openingWhen": [
+        {
+          "when": {
+            "T_FANSHAWE_BEATEN": true
+          },
+          "once": "T_BARMAN_DUEL_SAID",
+          "opening": [
+            {
+              "speaker": "nugget_barman",
+              "line": "Heard you out-talked the Colonel. First one's on the house. It's water."
+            }
+          ]
+        }
+      ],
       "options": [
         {
           "id": "nugget_barman1",
@@ -105,6 +119,16 @@
           "text": "Is the whiskey any good?",
           "tag": "COMIC",
           "say": "It's wet, and it's here.",
+          "afterUse": "remove"
+        },
+        {
+          "id": "nugget_barman6",
+          "text": "What does a dead man drink here?",
+          "tag": "COMIC",
+          "when": {
+            "T_FUNERAL_DONE": true
+          },
+          "say": "Same as the rest. He pays first.",
           "afterUse": "remove"
         },
         {

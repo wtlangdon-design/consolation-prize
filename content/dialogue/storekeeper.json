@@ -136,6 +136,16 @@
           "afterUse": "remove"
         },
         {
+          "id": "storekeeper8",
+          "text": "You'll have ruled off my account.",
+          "tag": "COMIC",
+          "when": {
+            "T_FUNERAL_DONE": true
+          },
+          "say": "I did. Then you walked in, so I ruled it back on. There's a fee for the ruling.",
+          "afterUse": "remove"
+        },
+        {
           "id": "storekeeper7",
           "text": "Just looking.",
           "tag": "EXIT",

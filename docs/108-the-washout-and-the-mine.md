@@ -35,7 +35,7 @@
 **LISTEN** 1 "A loose board knocking in the wind." · 2 "The sign creaking a quarter-turn and back. It isn't sure either." · 3 "Wind, and a crow further up, laughing at something."
 
 ### THE ROAD BACK
-**LOOK** 1 "The road back to Consolation. Days of it, and most of it held." · 2 "Somewhere down there is my claim, with a raccoon in it, keeping my place." · 3 "I'm not going back for good without Vessel. I've told the road, and it took it well."
+**LOOK** 1 "The road back to Consolation. Days of it, and most of it held." · 2 "Somewhere down there is my claim. I hope it's asking after me." · 3 "I'm not going back for good without Vessel. I've told the road, and it took it well."
 **LISTEN** 1 "Wind coming up it from the valley." · 2 "Far off, a wagon. Going the other way, sensibly." · 3 "Empty road. It's waiting for somebody with better luck."
 
 ### GRIEVANCE

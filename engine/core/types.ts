@@ -2385,6 +2385,12 @@ export interface DialogueNode {
    */
   returnOpening?: { speaker: string; line: string }[];
   /**
+   * WHAT THE OPENING BECOMES IN A STATE (errata 385): the first whose condition holds, in place of the node's own; one
+   * with `once` until that flag, which the runner sets, says it has been heard. The Colonel in Act III, with the
+   * contract between them; the barman, once, after the duel.
+   */
+  openingWhen?: { when: Condition; once?: string; opening: { speaker: string; line: string }[] }[];
+  /**
    * WHAT THE OPENING DOES, once, with `openingOnce`. Doc 04 WIN_B4: "The
    * opening completes C6 and issues Document B." Performed when the tree
    * first opens on this node; `openingOnce` records it, so it never repeats.

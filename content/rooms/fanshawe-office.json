@@ -756,6 +756,14 @@
           }
         ]
       },
+      "names": [
+        {
+          "when": {
+            "T_MOTT_FACE_UNKNOWN": false
+          },
+          "name": "THE SIDEBOARD DRAWER"
+        }
+      ],
       "walkTo": {
         "x": 1520,
         "y": 855,

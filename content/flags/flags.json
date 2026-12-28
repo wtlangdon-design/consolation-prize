@@ -2622,6 +2622,33 @@
    "note": "Errata 354: Winnie's after-the-signing opening has been heard; said once."
   },
   {
+   "id": "T_BARMAN_DUEL_SAID",
+   "type": "boolean",
+   "initial": false,
+   "writtenBy": [
+    "dialogue:BARMAN:root openingWhen"
+   ],
+   "note": "Errata 385: the barman has spoken of the duel with the Colonel; said once."
+  },
+  {
+   "id": "T_LIVERY_DUEL_SAID",
+   "type": "boolean",
+   "initial": false,
+   "writtenBy": [
+    "dialogue:LIVERY_MAN:LIV_A1 openingWhen"
+   ],
+   "note": "Errata 385: the livery man has spoken of the duel with the Colonel; said once."
+  },
+  {
+   "id": "T_BUENA_VISTA",
+   "type": "boolean",
+   "initial": false,
+   "writtenBy": [
+    "dialogue:FANSHAWE:FAN_B2:fanshawe3, FAN_B1:fanshawe8"
+   ],
+   "note": "Errata 385: the Colonel has remembered Buena Vista, so it is counted against him once."
+  },
+  {
    "id": "T_FAN_E1_HEARD",
    "type": "boolean",
    "initial": false,

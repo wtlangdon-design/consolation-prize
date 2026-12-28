@@ -351,7 +351,7 @@
           {
             "say": "A board, painted while the paint lasted: my name, one date, and HE TUNED.",
             "repeat": [
-              "THADDEUS GRUBB. Frame supplied the spelling and got it right, once, for a grave I am not going to be in.",
+              "THADEUS GRUBBE. Frame supplied the spelling. It's a comfort to know that somebody else is buried here.",
               "The paint has run on the D's. My name is weeping slightly, which is more than I expected of it."
             ],
             "then": [
@@ -590,22 +590,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Sowerby at grade-two sincerity, which I paid for, delivering me to my reward.",
+            "say": "Three words and a free amen! I bought the smallest funeral in the district, and I'm proud of every inch of it. He keeps almost catching my eye and electing not to.",
             "repeat": [
-              "He is preparing to deliver four words for fifty cents and he is preparing thoroughly.",
-              "He has a card in his palm with the adjectives on it and is ticking them off as he goes. I'm getting exactly what I paid for."
-            ],
-            "then": [
-              "He keeps almost catching my eye and electing not to."
+              "He's got the whole service written on one thumbnail. He keeps checking it.",
+              "He has the face of a man with a great deal more to say and nobody paying for it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "'…a man of music, taken flat…' — he wrote that this morning and is proud of it.",
+            "say": "'He was present.' He's trying it under his breath, three different ways.",
             "repeat": [
               "Nothing yet.",
-              "'…a man who came among us, and stayed…' — that one was free, I think. He has thrown it in."
+              "A deep breath. Far too deep for three words."
             ]
           }
         ],
@@ -614,7 +611,7 @@
             "when": {
               "T_LAID_IN": false
             },
-            "say": "He is mid-adjective. Interrupting would cost us both.",
+            "say": "He has three words to get through. If I interrupt, I'll be a third of my own eulogy.",
             "sceneLine": "docs/54-batch-c.md::# ROOM 31 · THE FUNERAL >> ## Overrides · during the service"
           }
         ]

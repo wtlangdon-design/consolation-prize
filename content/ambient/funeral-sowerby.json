@@ -14,15 +14,15 @@
  "approachRadius": 0,
  "tree": "",
  "barks": {
-  "R_NOBODY": "…a man of music, taken flat…",
-  "R_SWINDLED": "…a man of music, taken flat…",
-  "R_RACCOON": "…a man of music, taken flat…",
-  "R_SURVEYED": "…a man of music, taken flat…",
-  "R_BORDERS_MOTT": "…a man of music, taken flat…",
-  "R_LOST_DUEL": "…a man of music, taken flat…",
-  "R_WON_DUEL": "…a man of music, taken flat…",
-  "R_DEAD": "…a man of music, taken flat…",
-  "R_TRUTH": "…a man of music, taken flat…"
+  "R_NOBODY": "…he was present…",
+  "R_SWINDLED": "…he was present…",
+  "R_RACCOON": "…he was present…",
+  "R_SURVEYED": "…he was present…",
+  "R_BORDERS_MOTT": "…he was present…",
+  "R_LOST_DUEL": "…he was present…",
+  "R_WON_DUEL": "…he was present…",
+  "R_DEAD": "…he was present…",
+  "R_TRUTH": "…he was present…"
  },
  "barksNote": "Read by tools/compile-room.mjs from docs/48-act-turn-beats.md::## S2 · THE FUNERAL (Act III opening), beat 2: the same words in every state.",
  "sprite": {

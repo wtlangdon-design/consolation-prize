@@ -521,6 +521,29 @@
           }
         },
         {
+          "id": "pratt6",
+          "tag": "COMIC",
+          "afterUse": "remove",
+          "text": "I was buried, Mr. Pratt!",
+          "exchange": [
+            {
+              "speaker": "pratt",
+              "line": "Yep. Went."
+            },
+            {
+              "speaker": "thad",
+              "line": "You came to my funeral?"
+            },
+            {
+              "speaker": "pratt",
+              "line": "Ground was level."
+            }
+          ],
+          "when": {
+            "T_FUNERAL_DONE": true
+          }
+        },
+        {
           "id": "prattx",
           "tag": "EXIT",
           "text": "I should go.",

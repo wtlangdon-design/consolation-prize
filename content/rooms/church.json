@@ -661,6 +661,16 @@
         {
           "say": "He is available, by the word."
         }
+      ],
+      "LOOK_AT": [
+        {
+          "sceneLine": true,
+          "say": "The Reverend! That is a voice built for a cathedral, and it's living in a shed.",
+          "repeat": [
+            "He looks at everyone as if they might need burying. He's very hopeful about it.",
+            "He's smiling at me. I think I've been priced."
+          ]
+        }
       ]
     }
   },
