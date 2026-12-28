@@ -10,7 +10,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 
-const PASSED = { 'hotel-lobby': 'errata 343' };
+const PASSED = { 'hotel-lobby': 'errata 343', 'pratts-claim': 'errata 386' };
 const BARE = /^(Still nothing|Nothing at all|Nothing)[.,]? ?(?=$|[A-Z])/;
 
 test('a room that has had the voice pass answers LISTEN with one "Nothing." at most', () => {

@@ -30,10 +30,10 @@
 
 **THE WORKINGS**
 > **LOOK:** "Square. Timbered properly. Swept — somebody has swept a mine. This is the finest piece of work in the territory and there has never been a thing in it."
-> **LISTEN:** "Nothing. It is very well made and there is nothing in it."
+> **LISTEN:** "Nothing. It's very well made, and there's nothing in it."
 
 **THE TALLY POST**
-> **LOOK:** "Days worked, cut into the post in fives. I've counted them twice. Two thousand and six."
+> **LOOK:** "Days worked, cut in fives. I counted them twice. Two thousand and six! I've never done anything two thousand and six times but breathe."
 > **LISTEN:** "Nothing."
 
 **THE SPOIL HEAP**
@@ -41,15 +41,15 @@
 > **LISTEN:** "Nothing."
 
 **THE TOOL RACK**
-> **LOOK:** "Tools, hung, oiled, in order of length. A man who keeps tools like this means to stay, and means you to know it."
+> **LOOK:** "I once knew a man who hung his tuning levers like this. He was a dreadful tuner, but you never saw such levers."
 > **LISTEN:** "Nothing."
 
 **THE LEAN-TO**
-> **LOOK:** "He sleeps out here. There is a bed, a stove, a cup, and a shelf, and the shelf is level."
-> **LISTEN:** "Nothing."
+> **LOOK:** "A bed, a stove, a cup and a shelf, and the shelf is level! I've been asked five dollars for less."
+> **LISTEN:** "The stove pipe, pinging as it cools."
 
 **THE SIGN** · **THE SLUICE** · **THE BOUNDARY**
-> *(The sign — **LOOK:** "N. PRATT. No claim name. Every other man out here named his. He has just put his name on it, which on reflection is the only accurate sign in the district.")*
+> *(The sign — **LOOK:** "'N. PRATT.' Every other man out here gave his claim a name. He just signed his. I called mine Prosperity, and I'm starting to feel overdressed.")*
 
 ---
 

@@ -548,29 +548,29 @@
 
 ## Repeats
 
-**THE CLAIM ENTIRE** — LOOK 2 "There is not a weed on it. The weeds have heard about him." · 3 "If effort were gold this would be the richest forty feet in the territory, and he would sweep it anyway." | LISTEN 2 "A rake somewhere near, at a steady pace. He is never far from his ground." · 3 "Nothing out of place. Even the silence is in rows."
+**THE CLAIM ENTIRE** — LOOK 2 "Not one weed! I think they've heard about him." · 3 "If trouble taken were gold, he'd be the richest man in the territory. I'd be next door, asking to borrow some." | LISTEN 2 "A rake, somewhere close, at a steady pace." · 3 "Forty feet of quiet, in rows."
 
-**THE BORDER STONES** — LOOK 2 "Each stone is the size of a loaf and the size of all the others. He went looking for them." · 3 "The whitewash is fresh on the side facing out. He knows where his claim ends. He wants everyone else reminded." | LISTEN 2 "Nothing. Stones agreeing with each other." · 3 "A lizard ticking across one and off again. It has respected the boundary."
+**THE BORDER STONES** — LOOK 2 "They're all the size of a loaf! He must have walked miles to find that many stones that agree." · 3 "The whitewash is freshest on the outside. He knows where his claim ends. It's the rest of us he worries about." | LISTEN 2 "A lizard, ticking across one and off again. It went round the claim." · 3 "Grit against whitewash."
 
-**THE TOOL RACK** — LOOK 3 "Each tool's outline is painted on the board behind it, so an empty hook would be noticed. None is empty." | LISTEN 3 "The pan again, one soft note. Pratt's clock, and it keeps better time than the Company's."
+**THE TOOL RACK** — LOOK 3 "He's painted each tool's outline behind it, so he'd know if one went missing. I'm standing well back, with my hands in plain sight." | LISTEN 3 "The pan again. Pratt's clock, and it keeps better time than the Company's."
 
-**THE DIGGINGS, SUCH AS THEY ARE** — LOOK 3 "He has put a little roof over the deepest part, against rain. The nothing at the bottom is kept dry." | LISTEN 3 "A pebble falls from the side and lands exactly where you would expect. Even the gravity here is tidy."
+**THE DIGGINGS, SUCH AS THEY ARE** — LOOK 3 "He's built a little roof over the deep end, for the rain. There's nothing down there, and it's kept beautifully dry." | LISTEN 3 "A pebble falls, and lands where you'd expect."
 
-**THE TAILINGS PILE** — LOOK 3 "The heaps have small wooden labels: COARSE, FINE, FINER. A fourth label stands beside an empty patch of ground. It says GOLD." | LISTEN 3 "Nothing. It has been sorted, and it has nothing more to say."
+**THE TAILINGS PILE** — LOOK 3 "The heaps have labels. COARSE, FINE, FINER. There's a fourth label beside a bare patch of ground, and it says GOLD." | LISTEN 3 "Dust, sifting down."
 
-**THE CAMP CHAIR** — LOOK 2 "The canvas is patched in two places, both neatly, both square." · 3 "A second chair stands folded against the lean-to. It has never been unfolded." | LISTEN 2 "Nothing. It does not creak. He would not permit it." · 3 "Canvas ticking in the wind, like a flag that has been told to be quiet."
+**THE CAMP CHAIR** — LOOK 2 "It's been patched in two places, both square, both neat. My good trousers haven't been treated that well." · 3 "There's a second chair, folded, against the lean-to. I'd sit in it if he asked. I don't think it's come up." | LISTEN 2 "Not a creak. I don't think it dares." · 3 "Canvas, ticking in the wind like a flag."
 
-**THE COFFEE POT** — LOOK 2 "Blackened outside and spotless in. Pratt has his own idea of which side shows." · 3 "There is one cup. He has never been asked to share and has never had to refuse." | LISTEN 2 "A faint ping as the tin warms. Coffee is nearer." · 3 "Not yet. When it boils, the diggings will set their watches by the smell."
+**THE COFFEE POT** — LOOK 2 "Black as a boot outside, and spotless in. He's got his own idea of which side shows, and I think he's right." · 3 "One cup. He's never been asked to share, so he's never had to say no." | LISTEN 2 "A faint ping. Coffee's getting nearer." · 3 "Not yet. When it boils, the whole diggings will know the time."
 
-**THE SIGN: NO COLOR YET** — LOOK 3 "The board is planed and the letters are ruled. He has taken more care over NO than most men take over YES." | LISTEN 2 "The board ticks against its post in the wind. Not yet, not yet." · 3 "Nothing. The sign is waiting, along with the rest of him."
+**THE SIGN: NO COLOR YET** — LOOK 3 "The letters are ruled in pencil first. He's taken more trouble over a NO than most men take over a YES." | LISTEN 2 "Paint, a little loose at one corner." · 3 "A creak, and then patience."
 
-**THE TALLY POST** — LOOK 2 "Every fifth stroke is cut a little deeper, as though he leaned on that day." · 3 "The post is nearly full. A second post stands beside it, already planed, waiting for the next two thousand." | LISTEN 2 "Nothing. A count kept in wood makes no sound adding up." · 3 "Nothing. Tomorrow there will be one more mark, made quietly."
+**THE TALLY POST** — LOOK 2 "Every fifth stroke's a little deeper. I think he leans on that one." · 3 "It's nearly full, and there's another post beside it, already planed. That's either hope or carpentry." | LISTEN 2 "A splinter, ticking." · 3 "Wood, holding still for the next one."
 
-**THE LEAN-TO** — LOOK 2 "The blanket on the bed is folded stripe-out. I have never before met a man with a position on the stripe." · 3 "A shaving mirror hangs on the post at exactly his height. He is not a man for stooping, or for compromise." | LISTEN 2 "The stove pipe pinging as it cools." · 3 "Nothing. A man who lives this tidily makes no noise at home."
+**THE LEAN-TO** — LOOK 2 "The blanket's folded stripe-out. I never knew there was a right way round for a stripe, and now I'll lie awake over it." · 3 "His shaving mirror's hung at exactly his height. I've looked in it. It's a very good view of my collar." | LISTEN 2 "A corner of canvas, lifting and lying flat." · 3 "Somebody's careful life, not making a sound about it."
 
 ### THE SLUICE
-**LOOK** 1 "A short sluice, built to plan and level to the bubble. Water goes through it exactly as intended and leaves exactly as it came." · 2 "The riffles are cleaned after every run. There is never anything to clean out of them. He cleans them anyway." · 3 "It is the only sluice in the district that does not leak. It also finds nothing, which puts it in good company."
-**LISTEN** 1 "Water through it, even and polite. No knocking, no splash." · 2 "A trickle at the bottom, and then nothing. He shuts it off at noon." · 3 "Nothing. Dry boards, waiting for tomorrow's water."
+**LOOK** 1 "What a sluice! Dead level, not a drip. The water goes through it perfectly, and comes out exactly as it went in." · 2 "He cleans the riffles after every run. There's never anything in them. He cleans them anyway." · 3 "It's the only sluice in the district that doesn't leak. It doesn't find gold either, but it doesn't find it beautifully."
+**LISTEN** 1 "Water, even and polite." · 2 "A trickle at the bottom, and then he's shut it off." · 3 "Dry boards, waiting for tomorrow."
 
 ## Overrides
 
@@ -585,9 +585,9 @@
 - **His name.** **Decided and made:** doc 10's sign reads N. PRATT.
 - **The sign's name.** **Decided and made:** THE SIGN: NO COLOR YET, in doc 05, doc 49 and here.
 
-**THE TAILINGS PILE** — LOOK 2 "The coarse pile has a shovel stuck upright in it, and the fine pile a brush. He keeps a separate tool for each kind of nothing." 
+**THE TAILINGS PILE** — LOOK 2 "There's a shovel for the coarse pile and a brush for the fine. He's got a separate tool for each kind of nothing." 
 
-**THE DIGGINGS, SUCH AS THEY ARE** — LOOK 2 "The walls are cut so straight you could hang a picture on them. Nobody is going to."
+**THE DIGGINGS, SUCH AS THEY ARE** — LOOK 2 "The walls are so straight you could hang a picture on them. I'd bring one, if I thought he'd stand for it."
 
 ---
 

@@ -1381,6 +1381,12 @@
    "date": "2026-12-28",
    "kind": "loosened",
    "why": "Not a misfire: errata 384 (Tyler, 2026-12-28: \"go\") gives a figure a round of frames, `plays`, `perBeat` of them a beat, in place of the one-stroke-a-beat idle with breaks this test described. Its rate is held to the tempo times that number, every step of his round to its share of the beat, and the round to whole bars."
+  },
+  {
+   "check": "tests/first-night.test.ts",
+   "date": "2026-12-28",
+   "kind": "loosened",
+   "why": "Its list of rooms was out of date: Pratt's claim has needed the Company's map since errata 97 C, and the map is given in FAN_A1, which opens on T_SWINDLED. Every way in was read (the claims road and the town map hold the map; the other two start past them). The room comes off the list, so a line there may say the claim next door is his (errata 386)."
   }
  ]
 }
