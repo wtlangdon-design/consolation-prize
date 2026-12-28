@@ -138,24 +138,24 @@ To be written:
 > "Five of the town around a table, holding hands, and Madame Ozymandia at the head of it. Nobody has noticed me, which is the one thing in Consolation that has ever been free."
 
 **THE SÉANCE TABLE**
-**LOOK** 1 "A round table under a cloth that reaches the floor on every side. Whatever goes on under there is between it and the spirits." · 2 "Five chairs, five townspeople, five two-dollar faces. There is no sixth chair, and plenty of room underneath." · 3 "In the middle, one candle and a little bell, for spirits who would rather ring."
-**LISTEN** 1 "Ten feet shifting under the cloth. There would be room for two more." · 2 "Somebody's knee has found the table leg, and apologizes to it." · 3 "Nothing, which at a séance is the main attraction."
+**LOOK** 1 "It's got a cloth right down to the floor, all the way round. Whatever goes on under there is between it and the spirits." · 2 "Five chairs, five townspeople, five faces worth two dollars each. There isn't a sixth chair, but there's plenty of room underneath." · 3 "One candle, and a little bell, for any spirit who'd rather ring."
+**LISTEN** 1 "Ten feet, shifting under the cloth. There'd be room down there for two more." · 2 "Somebody's knee's found the table leg, and somebody's told the table leg they're sorry." · 3 "Not a knock, not a rattle. At a séance, that's what builds the suspense."
 
 **THE LAMP**
-**LOOK** 1 "A hanging lamp, turned up. Madame Ozymandia keeps the dead in good light until the money is in." · 2 "It throws the whole table's shadow on the canvas. Mine would be the shadow of a man who has not paid." · 3 "The wick is trimmed for a long evening. The spirits, I expect, are billed by the hour."
-**LISTEN** 1 "A soft hiss, like somebody keeping a secret badly." · 2 "Moths at the glass, wanting in, in the way of moths." · 3 "The flame steadies. Nobody has breathed for a while."
+**LOOK** 1 "It's turned right up. She likes the dead well lit, at least until everybody's paid." · 2 "It throws the whole table onto the canvas, enormous. Mine's the shadow with its hands in its pockets." · 3 "She's trimmed the wick for a long evening. I think the spirits get paid by the hour."
+**LISTEN** 1 "A soft hiss, like somebody keeping a secret badly." · 2 "Moths at the glass. They've come a long way, and they'd like to be let in." · 3 "The flame's gone steady. I don't think anybody's breathed for a while. I haven't."
 
 **THE SITTERS**
-**LOOK** 1 "Four of the town in their good coats, holding hands. They have paid two dollars each to meet a man they have only read about." · 2 "One of them has brought her question on a slip of paper, in case the dead are hard of hearing." · 3 "They are watching the candle. I could be anybody, and tonight I would rather be."
-**LISTEN** 1 "Somebody whispers that Mott will know where the gold is. Somebody else whispers that he never did." · 2 "A stomach, and then an apology to the spirits for it." · 3 "Four people trying to breathe quietly, which is louder than breathing."
+**LOOK** 1 "Four of the town, in their good coats, holding hands. They've each paid two dollars to meet a man they've only read about. I hope he's nice to them." · 2 "One's brought her question written down on a slip of paper, in case the dead are hard of hearing. That's very thoughtful." · 3 "They can't take their eyes off that candle. I could be anybody. It's a good night for that."
+**LISTEN** 1 "Somebody whispers that Mott'll know where the gold is. Somebody whispers back that he never did." · 2 "A stomach. Then an apology, to the spirits." · 3 "Four people trying to breathe quietly. It's much louder than breathing."
 
 **MR. FRAME, AT THE TABLE**
-**LOOK** 1 "Mr. Frame, front row, pencil ready. He has written the headline already and left a space for whatever the dead say." · 2 "His notebook is open at a fresh page headed MOTT SPEAKS. It is a very confident page." · 3 "He is the only one at the table not holding hands. He needs both of them to write."
-**LISTEN** 1 "His pencil, tapping the page, impatient for the hereafter." · 2 "He whispers a headline to himself, tries a second, and prefers the first." · 3 "Nothing. Mr. Frame, silent, is the strangest thing in the tent."
+**LOOK** 1 "Mr. Frame, in the front, with his pencil ready. He's already written the headline, and he's left a gap for whatever the dead say." · 2 "He's got a clean page, and he's headed it MOTT SPEAKS. I admire a man who prepares." · 3 "He's the only one not holding hands. He needs both of his to be a newspaper."
+**LISTEN** 1 "His pencil, tapping. He's told the hereafter he's got a deadline." · 2 "He's trying headlines on himself, in a whisper. He liked the first one best." · 3 "Frame's gone quiet! I'd say that's the first real miracle of the evening."
 
 **MADAME OZYMANDIA, PRESIDING**
-**LOOK** 1 "Madame Ozymandia at the head of the table, in more scarves than usual, the brass rod across her palms." · 2 "Her eyes are closed. One of them is not entirely closed, and it is on the money box." · 3 "She has the air of a woman to whom the dead owe money."
-**LISTEN** 1 "She hums, low, a note that is neither music nor not." · 2 "Coins settling in the box at her feet, a sound she seems to find restful." · 3 "Nothing. She is listening, which she tells me is new."
+**LOOK** 1 "More scarves than usual, and the rod laid across her palms. She's dressed for company, and I don't mean ours." · 2 "She's got her eyes closed. One's not closed all the way, and it's on the money box." · 3 "She looks like a woman the dead owe money to."
+**LISTEN** 1 "She's humming, low down, and it isn't quite a note. I keep trying to help it." · 2 "Coins, settling in the box. I think that's what's soothing her." · 3 "She's listening. She told me that's extra."
 
 **`OZY_E1`** · *TALK TO Madame Ozymandia, at the séance, the lamp lit*
 > **OZYMANDIA:** "The table is full, darling, and the spirits are particular."
@@ -204,16 +204,16 @@ To be written:
 #### B · The wrong tries, at the séance
 
 **THE WRONG TRIES** · *at the séance*
-- **THE LAMP** · USE — "It is hers. She would charge me for the dark."
-- **THE LAMP** · PULL — "Pulling it down would end the séance, and then I would have to explain the séance."
-- **THE SÉANCE TABLE** · PULL — "If I pull the cloth, the spirits get a candle in their lap, and so does Mr. Frame."
-- **THE SÉANCE TABLE** · PICK UP — "It has five people holding on to it. Six, if you count the dead."
+- **THE LAMP** · USE — "It's her lamp. She'd charge me for the dark."
+- **THE LAMP** · PULL — "That'd be the end of the séance. Then I'd have to explain it to five people, in the dark, holding a lamp."
+- **THE SÉANCE TABLE** · PULL — "If I pull that cloth, the spirits get a candle in the lap, and so does Mr. Frame."
+- **THE SÉANCE TABLE** · PICK UP — "There are five people holding on to it. Six, if you count the dead."
 - **MR. FRAME, AT THE TABLE** · TALK TO — **FRAME:** "Grubb! Something from the living, while we wait. The dead are running late." — *"I'd rather not be in the paper tonight."* — **FRAME:** "Nobody would rather. That's what makes it news." *(second)* **FRAME:** "AFTER. The dead are on page one."
-- **THE SITTERS** · TALK TO — "One of them puts a finger to her lips. The spirits are shy, she implies, and so should I be."
-- **THE SITTERS** · USE — "There is no sixth chair. I could stand at the back, and be charged for standing."
-- **MADAME OZYMANDIA, PRESIDING** · PULL *(the rod)* — "If I take the rod, she will have to listen with her hands, and she charges extra for that."
-- **THE SITTERS** · PICK UP — "They are holding hands. They would come as a set."
-- **MADAME OZYMANDIA, PRESIDING** · PICK UP — "She would charge me for the lift."
+- **THE SITTERS** · TALK TO — "She put a finger to her lips. The spirits are shy, I think she meant, and I ought to try it."
+- **THE SITTERS** · USE — "There isn't a sixth chair. I could stand at the back, and I expect there's a price for standing."
+- **MADAME OZYMANDIA, PRESIDING** · PULL *(the rod)* — "If I take the rod off her, she'll have to do it by hand, and she charges more for that."
+- **THE SITTERS** · PICK UP — "They're all holding hands. I'd have to take the set."
+- **MADAME OZYMANDIA, PRESIDING** · PICK UP — "She'd charge me for the lift."
 
 ### C · The estate sale
 

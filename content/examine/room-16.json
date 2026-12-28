@@ -19,17 +19,17 @@
         "THE TASSELS"
       ],
       "LOOK_AT": [
-        "A round table under a fringed cloth. Round, I am told, so that no one sits at the head. She sits at the head anyway.",
-        "The fringe is long enough to hide a foot. I'm choosing not to wonder whose.",
-        "A ring of wear on the cloth where a hundred clients have rested their hands, palms up, and paid."
+        "It's round, so that nobody has to sit at the head. She sits at the head.",
+        "The fringe comes down low enough to hide a foot. I'm not going to wonder whose.",
+        "There's a worn ring all round the cloth, where people have put their hands down, palms up, and hoped. Mine fit it very well."
       ],
       "LISTEN_TO": [
-        "The cloth's tassels, moving without wind. There is a wind. It is just not one you can feel.",
-        "The tassels again, swaying. I checked for a draft. There is a draft.",
-        "Nothing, for once. The table is between appointments."
+        "The tassels are moving all by themselves! There's no wind. Well, there's a bit of wind.",
+        "The tassels again. I went looking for a draft, and I'm sorry to say I found it.",
+        "It's gone still. Even a table has to have its tea."
       ],
       "overrides": {
-        "PULL": "One came off in my hand. It was back on the cloth when I looked again. I've elected not to think about this."
+        "PULL": "One came off in my hand. When I looked again, it was back on the cloth. I'll think about that when I'm safely outside."
       }
     },
     {
@@ -38,14 +38,14 @@
         "THE CRYSTAL"
       ],
       "LOOK_AT": [
-        "A glass ball on a brass stand. In it: the tent, upside down, and me, small. It is right about both, for now. Give it a year and I'll fill it.",
-        "Glass. Good glass, though. She hasn't economized on the glass.",
-        "A small chip on the underside, turned to the wall. Even the future has a bad side."
+        "A crystal ball, and there's a tent in it, upside down, with a very small me! I look hopeful. Give it a year, and I'll fill that thing.",
+        "It's very good glass. If I'm going to be told I'm doomed, I'd like it to be in something of this quality.",
+        "There's a chip in it, underneath, turned to the wall. I won't say anything. We've all got one."
       ],
       "LISTEN_TO": [
-        "Nothing. Glass keeps what it sees.",
-        "Nothing. It is reflecting, which is quiet work.",
-        "A faint ring when the table is bumped. The future, briefly, in a key."
+        "Glass, keeping what it's seen to itself.",
+        "Not a word. It's reflecting.",
+        "It rang, just faintly, when I bumped the table. The future's in E."
       ],
       "acts": [
         {
@@ -57,7 +57,7 @@
         }
       ],
       "overrides": {
-        "USE": "I looked. Upside-down tent, small Thad. Two dollars. On reflection — which is all the ball does — fair."
+        "USE": "I looked. One tent, upside down, and one Thad, small. For two dollars I'd hoped to be taller."
       }
     },
     {
@@ -66,85 +66,85 @@
         "THE ROD"
       ],
       "LOOK_AT": [
-        "A dowsing rod of solid brass, polished at the grip. It finds water, gold, and — per the sign — 'that which the seeker conceals from himself.' Priced accordingly.",
-        "A brass rod. Gold is not magnetic and neither is brass, and I have decided that raising this would be unkind and also expensive.",
-        "The grip is wrapped in red thread, worn through to the brass where her thumb goes. Eleven years of the same thumb."
+        "A dowsing rod, solid brass! It finds water, and gold, and 'that which the seeker conceals from himself.' I'll take the gold, please.",
+        "Gold isn't magnetic. Neither is brass. I've decided that saying so would be unkind, and probably extra.",
+        "There's red thread round the grip, worn through to the brass just where her thumb goes. Eleven years of the same thumb. I can't laugh at that."
       ],
       "LISTEN_TO": [
-        "A hum, if I hold my breath. Possibly my own blood. Possibly not.",
-        "It rings when she sets it down. She sets it down a great deal, always in the same place, and it always rings the same.",
-        "Nothing, when I breathe normally. So I'm breathing normally."
+        "There's a hum, if I hold my breath. It may only be me.",
+        "It rings when she puts it down. It's the same spot every time, and the same note. That's good technique!",
+        "It's stopped, now that I'm breathing. So I'm going to go on breathing."
       ],
       "overrides": {
-        "USE": "It swung toward the money box. 'It seeks the hidden metal,' she said, without a trace of embarrassment. Professional courtesy forbade comment."
+        "USE": "It swung straight round to the money box. 'It seeks the hidden metal,' she said, without a blush. I've never admired anybody more."
       }
     },
     {
       "name": "THE PRICE LIST",
       "LOOK_AT": [
-        "Divination, two dollars. Boundary divination, two dollars. Consultation regarding prices, one dollar.",
-        "Below the prices, smaller: SATISFACTION AS THE SPIRITS ALLOW.",
-        "Boundary divination costs the same as the ordinary kind. The earth does not charge extra for lines, apparently."
+        "Divination, two dollars. Boundary divination, two dollars. Asking about the prices, one dollar. I'm glad I can read.",
+        "Below that, smaller: SATISFACTION AS THE SPIRITS ALLOW. I've had worse terms from people who were alive.",
+        "A boundary costs the same as a fortune. I'd have thought there was more work in a boundary."
       ],
       "LISTEN_TO": [
-        "Paper. The prices hold steady, which is more than the bank manages.",
+        "Card, holding perfectly steady. So are the prices.",
         "Nothing.",
-        "The card tapping against the tent pole in the draft. Two dollars, two dollars."
+        "The card's tapping on the wall in the draft. Two dollars. Two dollars."
       ]
     },
     {
       "name": "THE CARDS",
       "LOOK_AT": [
-        "A deck worn soft, wrapped in silk. The top card, when she is elsewhere, is always the same one. I've stopped checking which.",
-        "The silk has a monogram, faded past reading. They were somebody else's before they were hers.",
-        "The deck is thinner than a full deck. Some futures, she says, are not for sale."
+        "Her cards, worn soft and wrapped in silk. Whenever she's out, the top one's always the same. I've stopped checking which. It wasn't cheering me up.",
+        "There's a monogram on the silk, faded past reading. Somebody else told fortunes with these first. I hope they saw it coming.",
+        "It's thinner than a full deck. Some futures, she says, aren't for sale. I'd only like to know if mine's one of the missing ones."
       ],
       "LISTEN_TO": [
-        "Card against card, in the wrap. They shuffle themselves slightly. I have decided this is settling.",
-        "A whisper of silk when the tent breathes.",
-        "Nothing. They are waiting to be told what they mean."
+        "Card against card, in the wrap. They're shuffling themselves a little. I've decided that's settling.",
+        "A whisper of silk, whenever the tent breathes.",
+        "They're waiting to be told what they mean. I know how that feels."
       ],
       "overrides": {
-        "PICK_UP": "The silk wrap tightened. I didn't see her move. The deck stayed where destiny — her word — had left it."
+        "PICK_UP": "The silk pulled tight. I never saw her move! The deck stayed where destiny had left it. Destiny's her word. I'd have said her elbow."
       }
     },
     {
       "name": "THE TEA SERVICE",
       "LOOK_AT": [
-        "The leaves are read in a cup with no handle, from a pot that is never empty. The tea itself is genuinely good, which she considers beside the point.",
-        "The cups are four different patterns, each from a different town she has left.",
-        "The leaves at the bottom of my cup made a shape. I asked what it was. She said it was a fee."
+        "She reads the leaves in a cup with no handle, from a pot that's never empty. The tea's wonderful! She says that's beside the point.",
+        "Four cups, four patterns, and every one from a town she's left. It's the nicest map I've ever drunk out of.",
+        "The leaves in my cup had made a shape. I asked her what it was. She said it was a fee."
       ],
       "LISTEN_TO": [
-        "The pot, at a murmur. It is always just off the boil.",
-        "A soft rattle of china when the table moves.",
-        "The pot, still murmuring. It is the only thing in the tent that never pretends."
+        "The pot, murmuring. It's always just about to boil. I think of it as an optimist.",
+        "China, rattling when somebody leans on the table.",
+        "Still murmuring. It's the one thing in this tent that never pretends."
       ]
     },
     {
       "name": "THE INCENSE BURNER",
       "LOOK_AT": [
-        "Smoke rises from it in a line and then decides things. The smell is cedar, church, and somewhere behind both, supper.",
-        "It is shaped like a small brass temple from a country she has certainly never seen.",
-        "The ash beneath it is a week deep. The smell of the tent is mostly the tent's own history."
+        "The smoke goes straight up, and then it changes its mind. Cedar, and church, and behind them both, somebody's supper.",
+        "It's a little brass temple, from a country I don't believe she's ever been to. I haven't, either. We're both very fond of it.",
+        "There's a week of ash under it. That smell isn't incense any more. That's just what the tent smells like."
       ],
       "LISTEN_TO": [
-        "The faintest crackle. A very small fire with a very large job.",
-        "A thread of smoke whispering as it breaks against the canvas.",
-        "Nothing between draws, then the faint crackle again, working."
+        "The faintest crackle. It's a very small fire, and it's got the whole mood to carry.",
+        "Smoke, brushing on canvas. I didn't know I could hear that.",
+        "It went out for a second, and caught again. What a professional."
       ]
     },
     {
       "name": "THE TENT WALLS",
       "LOOK_AT": [
-        "Canvas, painted with stars on the inside, patched with flour sacks on the out. From in here, the sky is always clear.",
-        "Some of the painted stars are in constellations. Some are wherever she wanted a star.",
-        "From outside: FLOUR, FLOUR, FLOUR, in faded stencil. From inside: the heavens."
+        "Painted stars on the inside, flour sacks on the outside. It's always a clear night in here! I think that's worth two dollars by itself.",
+        "Some of the stars are in constellations, and some are just where she wanted a star. I like hers better.",
+        "From the street it says FLOUR, FLOUR, FLOUR. From in here it's the heavens. That's the whole West, that is."
       ],
       "LISTEN_TO": [
-        "Canvas breathing. The whole room inhales.",
-        "A gust leaning on the canvas, and the stars bellying in.",
-        "The street through canvas, soft and far, like a rumor about a street."
+        "The canvas, breathing in and out. The room does it, so I do it.",
+        "A gust, leaning on us. All the stars come in a little closer.",
+        "The street, through canvas. It sounds like somewhere I heard about once."
       ]
     },
     {
@@ -153,14 +153,14 @@
         "THE TESTIMONIAL LETTERS"
       ],
       "LOOK_AT": [
-        "Letters pinned up: SHE FOUND MY RING. SHE KNEW ABOUT WILLIAM. One reads only I WAS WRONG TO DOUBT, unsigned, in a fine hand.",
-        "Letters of thanks. They are in four different hands and one of them is hers.",
-        "I WAS WRONG TO DOUBT is pinned higher than the others, at eye level. She knows which letter does the work."
+        "SHE FOUND MY RING. SHE KNEW ABOUT WILLIAM. And one that only says I WAS WRONG TO DOUBT. I'd like to know what William did.",
+        "All these grateful letters, in four different hands! One of the hands is hers. I expect she was grateful, too.",
+        "I WAS WRONG TO DOUBT is pinned higher than the rest, right at eye level. She knows which one does the work."
       ],
       "LISTEN_TO": [
-        "Paper, pinned and fluttering. A choir of the convinced.",
+        "Letters, fluttering on their pins. They all want to go first.",
         "Nothing.",
-        "A pin working loose, and a letter sliding an inch before it holds. Even the convinced waver."
+        "A pin gave a little, and a letter slid an inch, and then it held. Even the believers slip sometimes."
       ]
     },
     {
@@ -169,56 +169,56 @@
         "THE LAMP"
       ],
       "LOOK_AT": [
-        "A lantern with red glass, hung center. It makes everyone's face look like a secret being kept.",
-        "The red glass is cracked and mended with a strip of red ribbon. Nothing in here is allowed to be ordinary, not even a repair.",
-        "Under it my hands look like a stranger's, and a lucky one."
+        "A red lantern, hung dead center. It makes everybody look as if they know something. I tried looking as if I did, too.",
+        "The glass is cracked, and she's mended it with a red ribbon. Even the repairs have a sense of occasion in here.",
+        "My hands don't look like mine in this light. They look like the hands of somebody very lucky. I might ask what she wants for the lantern."
       ],
       "LISTEN_TO": [
-        "The flame, steady. Red does not flicker, apparently. Ask her why.",
-        "A faint hiss from the wick. Steady, as advertised.",
-        "Nothing. The red keeps the flame quiet, or she does."
+        "The flame, perfectly steady. I'd ask her how she does it, but I know what she charges.",
+        "The wick, hissing under its breath.",
+        "Not a flicker. Everything behaves itself around her."
       ]
     },
     {
       "name": "THE MONEY BOX",
       "LOOK_AT": [
-        "A cash box with a painted eye on the lid. Nobody steals from it. The eye may be why. The eye may not be why.",
-        "The eye on the lid has been repainted. It used to look left. It now looks at you.",
-        "A slot in the top and no lock. It does not need one."
+        "A cash box with an eye painted on the lid. Not a cent's gone missing from it. That may be the eye. It may be her.",
+        "She's repainted the eye. It used to look to the left. Now it looks at me, and I haven't done anything!",
+        "There's a slot in the top and no lock at all. I've never seen a box so sure of itself."
       ],
       "LISTEN_TO": [
-        "Coins, when the table moves. She is doing better than the Mercantile.",
-        "Nothing. It's listening to me, possibly.",
-        "A single coin shifting as she passes the table. It knows its owner."
+        "Coins, whenever the table moves. She's doing better than the Mercantile.",
+        "Quiet. I think it's listening to me.",
+        "One coin, shifting as she goes by. It knows its owner."
       ],
       "overrides": {
-        "OPEN": "The painted eye and I held a discussion. The eye won on experience."
+        "OPEN": "The painted eye and I discussed it. The eye's been doing this longer than I have."
       }
     },
     {
       "name": "THE FLAP TO OUTSIDE",
       "LOOK_AT": [
-        "The tent flap, weighted so it closes itself with a certain finality. Entrances here are hers; exits are yours.",
-        "Small bells are sewn along the hem. They ring when you leave, never when you come in.",
-        "The weights in the hem are horseshoes, four of them. Luck, put to practical use."
+        "The way out. It's weighted, so it falls shut behind you like the last line of a play. Hers, I mean. Mine never end that well.",
+        "She's sewn little bells along the hem. They ring when you go, and never when you come. I haven't worked out how, and I've tried it both ways.",
+        "The weights in the hem are horseshoes! Four of them. Somewhere there's a horse with no luck at all."
       ],
       "LISTEN_TO": [
-        "The street, arriving in pieces. She hears all of this, all day. Perhaps that is the whole trick.",
-        "The bells on the hem, faintly, in the wind.",
-        "The street, and then the flap closing it off with a soft and final thump."
+        "The street comes through in pieces. She sits here all day, and hears every bit of it. Perhaps that's all the spirits there are.",
+        "The little bells, just thinking about it.",
+        "The street, and then the flap falling to, very softly, as if she'd told it to."
       ]
     },
     {
       "name": "THE CHART",
       "LOOK_AT": [
-        "A chart of the humors of the earth, hand-painted, extremely detailed, and entirely invented. It took somebody weeks.",
-        "The earth's humors are color-coded. Gold is a warm humor. Debt, I notice, is not on it.",
-        "In one corner, very small, the painter's name. It is hers, in a different style."
+        "A chart of the humors of the earth. She's made up every inch of it, and it must've taken weeks! I've known men get rich on a worse map.",
+        "The humors are all in different colors. Gold's a warm one. I looked for debt, and she's been kind enough to leave it off.",
+        "The painter's signed it, down in the corner, very small. It's her, in somebody else's handwriting."
       ],
       "LISTEN_TO": [
-        "Nothing.",
-        "Nothing. Invented things make no noise.",
-        "The paper lifting at one corner in the draft from the flap."
+        "Nothing. The earth's got humors, but it hasn't got jokes.",
+        "Paint, cracking a little in the heat. That'll be a continent.",
+        "One corner's lifting in the draft. It'd like to be a flag."
       ],
       "acts": [
         {
@@ -233,239 +233,239 @@
     {
       "name": "THE SECOND ROD",
       "LOOK_AT": [
-        "An identical rod, in a box, under the table. She has a spare. I find this oddly reassuring about her sincerity.",
-        "The box is lined in velvet and the spare is polished. It has never been used, and it is better looked after than the first.",
-        "Two rods. If one finds nothing, there is always the other, to find nothing in agreement."
+        "There's another rod, exactly the same, in a box under the table. She keeps a spare! Nobody keeps a spare of something they don't believe in.",
+        "The box is lined with velvet, and the rod's polished. It's never been used, and it's been looked after better than I have.",
+        "Two rods. If the first one can't find anything, the second one can come and agree with it."
       ],
       "LISTEN_TO": [
-        "Nothing, boxed.",
-        "Nothing, under the table, in the dark.",
-        "A faint ring when the table is bumped. It would like to work."
+        "Brass, lying on velvet. It makes no fuss.",
+        "Not a hum. It hasn't been asked.",
+        "It rang a little when the table moved. I think it'd love a turn."
       ]
     },
     {
       "name": "THE GROUND",
       "LOOK_AT": [
-        "Bare earth, under a tent, in the middle of town. She could have had a floor. She has chosen not to have a floor.",
-        "Swept bare and level, with the marks of a broom going round in circles, like the rest of the business.",
-        "Her chair legs have sunk an inch into it. She has sat in exactly the same place for a very long time."
+        "Plain dirt, in the middle of town. She could've had a floor. I expect the earth can't talk to you through a floor. I hadn't thought of that.",
+        "It's swept bare, and the broom's gone round and round in circles. So has every conversation I've had in here.",
+        "The table legs have sunk an inch into it. She's been in this one spot a long while. In this town, that's practically a cathedral."
       ],
       "LISTEN_TO": [
-        "Nothing unusual.",
-        "Nothing unusual. Earth, under a tent.",
-        "Nothing. Packed dirt, minding its own business."
+        "Dirt. I gave it every chance.",
+        "I had my ear right down on it. She told me not to interrupt.",
+        "Packed earth, keeping its own counsel at two dollars a time."
       ]
     },
     {
       "name": "THE CUSHIONS",
       "LOOK_AT": [
-        "Cushions on the client's side, faded velvet, each softer than the last. You sink into a consultation.",
-        "There's a coin down between two of them. I've left it. It's probably part of the act.",
-        "Her side has no cushion, only a hard stool. She does not need to be comfortable to be certain."
+        "Cushions, for the customers, each one softer than the last. You don't sit down for a consultation here. You sink into it.",
+        "There's a coin down between those two. I've left it. I'm nearly sure it's a test.",
+        "She sits on a hard stool, and we get the velvet. I thought that was kind, until I tried to get up in a hurry."
       ],
       "LISTEN_TO": [
-        "A soft sigh of velvet as I lean on one.",
-        "Nothing. They absorb everything, including doubt.",
-        "A faint crunch of something sewn inside. Lavender, or nerves."
+        "A long velvet sigh. I only leaned on it!",
+        "Feathers, settling. A good many people have been told good news on that one.",
+        "Something crunches inside. Lavender, I hope."
       ]
     },
     {
       "name": "THE STOVE",
       "LOOK_AT": [
-        "A small iron stove, very hot, in a tent whose door is a sheet of canvas.",
-        "It is fed with pages from an almanac. The future, she tells me, is excellent fuel.",
-        "The heat makes the painted stars shimmer. I'm almost certain that's deliberate."
+        "An iron stove, red hot, in a room made of cloth. She's not worried. I suppose she'd know.",
+        "She feeds it pages out of an almanac. The future burns beautifully, she says, once it's out of date.",
+        "The heat makes the painted stars shimmer. I'm almost certain she does that on purpose. Don't tell me. I like it."
       ],
       "LISTEN_TO": [
-        "A low roar, small and steady, like an audience waiting.",
-        "A page curling as it catches.",
-        "Iron ticking. It keeps better time than her predictions."
+        "A low, steady roar, like a full house before the curtain.",
+        "A page, curling as it catches. There goes March.",
+        "Iron, ticking. It's very nearly in time with me."
       ]
     },
     {
       "name": "THE CURTAIN",
       "LOOK_AT": [
-        "A curtain at the back, dark velvet with a fringe of gold thread, most of it still gold.",
-        "Behind it, she says, the spirits wait. Behind it, I am fairly sure, is her bed.",
-        "It is drawn exactly as far as she wants it drawn. I have never seen it move, and I have never seen it in the same place twice."
+        "A velvet curtain with a gold fringe, and most of the gold's still on. I've tuned for theaters that couldn't say that.",
+        "The spirits wait behind it, she says. I'm fairly sure it's her bed. I suppose they've got to sit somewhere.",
+        "I've never seen it move, and it's never once been in the same place twice. I take my hat off to it."
       ],
       "LISTEN_TO": [
-        "Breathing behind it, or the tent breathing. I prefer the tent.",
-        "Nothing behind the curtain. The spirits are between appointments.",
-        "The rings on the rail, faintly, when the wind leans on the tent."
+        "Something's breathing back there, or else it's the tent. I'd like it to be the tent.",
+        "Not a sound. The spirits must be between appointments.",
+        "The rings on the rail, shivering a little when the wind leans on us."
       ]
     },
     {
       "name": "THE SÉANCE TABLE",
       "LOOK_AT": [
-        "A round table under a cloth that reaches the floor on every side. Whatever goes on under there is between it and the spirits.",
-        "Five chairs, five townspeople, five two-dollar faces. There is no sixth chair, and plenty of room underneath.",
-        "In the middle, one candle and a little bell, for spirits who would rather ring."
+        "It's got a cloth right down to the floor, all the way round. Whatever goes on under there is between it and the spirits.",
+        "Five chairs, five townspeople, five faces worth two dollars each. There isn't a sixth chair, but there's plenty of room underneath.",
+        "One candle, and a little bell, for any spirit who'd rather ring."
       ],
       "LISTEN_TO": [
-        "Ten feet shifting under the cloth. There would be room for two more.",
-        "Somebody's knee has found the table leg, and apologizes to it.",
-        "Nothing, which at a séance is the main attraction."
+        "Ten feet, shifting under the cloth. There'd be room down there for two more.",
+        "Somebody's knee's found the table leg, and somebody's told the table leg they're sorry.",
+        "Not a knock, not a rattle. At a séance, that's what builds the suspense."
       ],
       "overrides": {
-        "PULL": "If I pull the cloth, the spirits get a candle in their lap, and so does Mr. Frame.",
-        "PICK_UP": "It has five people holding on to it. Six, if you count the dead."
+        "PULL": "If I pull that cloth, the spirits get a candle in the lap, and so does Mr. Frame.",
+        "PICK_UP": "There are five people holding on to it. Six, if you count the dead."
       }
     },
     {
       "name": "THE LAMP",
       "LOOK_AT": [
-        "A hanging lamp, turned up. Madame Ozymandia keeps the dead in good light until the money is in.",
-        "It throws the whole table's shadow on the canvas. Mine would be the shadow of a man who has not paid.",
-        "The wick is trimmed for a long evening. The spirits, I expect, are billed by the hour."
+        "It's turned right up. She likes the dead well lit, at least until everybody's paid.",
+        "It throws the whole table onto the canvas, enormous. Mine's the shadow with its hands in its pockets.",
+        "She's trimmed the wick for a long evening. I think the spirits get paid by the hour."
       ],
       "LISTEN_TO": [
         "A soft hiss, like somebody keeping a secret badly.",
-        "Moths at the glass, wanting in, in the way of moths.",
-        "The flame steadies. Nobody has breathed for a while."
+        "Moths at the glass. They've come a long way, and they'd like to be let in.",
+        "The flame's gone steady. I don't think anybody's breathed for a while. I haven't."
       ],
       "overrides": {
-        "USE": "It is hers. She would charge me for the dark.",
-        "PULL": "Pulling it down would end the séance, and then I would have to explain the séance."
+        "USE": "It's her lamp. She'd charge me for the dark.",
+        "PULL": "That'd be the end of the séance. Then I'd have to explain it to five people, in the dark, holding a lamp."
       }
     },
     {
       "name": "THE SITTERS",
       "LOOK_AT": [
-        "Four of the town in their good coats, holding hands. They have paid two dollars each to meet a man they have only read about.",
-        "One of them has brought her question on a slip of paper, in case the dead are hard of hearing.",
-        "They are watching the candle. I could be anybody, and tonight I would rather be."
+        "Four of the town, in their good coats, holding hands. They've each paid two dollars to meet a man they've only read about. I hope he's nice to them.",
+        "One's brought her question written down on a slip of paper, in case the dead are hard of hearing. That's very thoughtful.",
+        "They can't take their eyes off that candle. I could be anybody. It's a good night for that."
       ],
       "LISTEN_TO": [
-        "Somebody whispers that Mott will know where the gold is. Somebody else whispers that he never did.",
-        "A stomach, and then an apology to the spirits for it.",
-        "Four people trying to breathe quietly, which is louder than breathing."
+        "Somebody whispers that Mott'll know where the gold is. Somebody whispers back that he never did.",
+        "A stomach. Then an apology, to the spirits.",
+        "Four people trying to breathe quietly. It's much louder than breathing."
       ],
       "overrides": {
-        "TALK_TO": "One of them puts a finger to her lips. The spirits are shy, she implies, and so should I be.",
-        "USE": "There is no sixth chair. I could stand at the back, and be charged for standing.",
-        "PICK_UP": "They are holding hands. They would come as a set."
+        "TALK_TO": "She put a finger to her lips. The spirits are shy, I think she meant, and I ought to try it.",
+        "USE": "There isn't a sixth chair. I could stand at the back, and I expect there's a price for standing.",
+        "PICK_UP": "They're all holding hands. I'd have to take the set."
       }
     },
     {
       "name": "MR. FRAME, AT THE TABLE",
       "LOOK_AT": [
-        "Mr. Frame, front row, pencil ready. He has written the headline already and left a space for whatever the dead say.",
-        "His notebook is open at a fresh page headed MOTT SPEAKS. It is a very confident page.",
-        "He is the only one at the table not holding hands. He needs both of them to write."
+        "Mr. Frame, in the front, with his pencil ready. He's already written the headline, and he's left a gap for whatever the dead say.",
+        "He's got a clean page, and he's headed it MOTT SPEAKS. I admire a man who prepares.",
+        "He's the only one not holding hands. He needs both of his to be a newspaper."
       ],
       "LISTEN_TO": [
-        "His pencil, tapping the page, impatient for the hereafter.",
-        "He whispers a headline to himself, tries a second, and prefers the first.",
-        "Nothing. Mr. Frame, silent, is the strangest thing in the tent."
+        "His pencil, tapping. He's told the hereafter he's got a deadline.",
+        "He's trying headlines on himself, in a whisper. He liked the first one best.",
+        "Frame's gone quiet! I'd say that's the first real miracle of the evening."
       ]
     },
     {
       "name": "MADAME OZYMANDIA, PRESIDING",
       "LOOK_AT": [
-        "Madame Ozymandia at the head of the table, in more scarves than usual, the brass rod across her palms.",
-        "Her eyes are closed. One of them is not entirely closed, and it is on the money box.",
-        "She has the air of a woman to whom the dead owe money."
+        "More scarves than usual, and the rod laid across her palms. She's dressed for company, and I don't mean ours.",
+        "She's got her eyes closed. One's not closed all the way, and it's on the money box.",
+        "She looks like a woman the dead owe money to."
       ],
       "LISTEN_TO": [
-        "She hums, low, a note that is neither music nor not.",
-        "Coins settling in the box at her feet, a sound she seems to find restful.",
-        "Nothing. She is listening, which she tells me is new."
+        "She's humming, low down, and it isn't quite a note. I keep trying to help it.",
+        "Coins, settling in the box. I think that's what's soothing her.",
+        "She's listening. She told me that's extra."
       ],
       "overrides": {
-        "PULL": "If I take the rod, she will have to listen with her hands, and she charges extra for that.",
-        "PICK_UP": "She would charge me for the lift."
+        "PULL": "If I take the rod off her, she'll have to do it by hand, and she charges more for that.",
+        "PICK_UP": "She'd charge me for the lift."
       }
     },
     {
       "name": "THE STAKE",
       "LOOK_AT": [
-        "A post with a dot on it, at the corner of my claim. On paper it is the most definite thing I own.",
-        "Somebody drew it with one stroke and did not go back. I know the feeling.",
-        "The stake. Everything I have starts there, thereabouts."
+        "A post with a dot on top, at the corner of my claim. My claim! On paper, it's the most definite thing I've ever owned.",
+        "Somebody drew it in one stroke and left it at that. I've had haircuts like that.",
+        "The stake. Everything I've got starts there, give or take a foot."
       ],
       "LISTEN_TO": [
-        "Paper, under the tip of the rod. A dry little scratch.",
-        "Madame Ozymandia, humming on one note. It is nearly an A, and nearly is the trouble.",
-        "Nothing from the stake. It has made its point."
+        "The tip of the rod on the paper. A dry little scratch.",
+        "She's humming, all on one note, and it's nearly an A. I'm being very brave about the nearly.",
+        "The stake's got no more to say. It's made its point."
       ]
     },
     {
       "name": "THE SLOPE",
       "LOOK_AT": [
-        "Hatching, to show the ground going up. The draughtsman tired about halfway, and so, I expect, does the hill.",
-        "Uphill of my claim, in pencil. It looks steeper drawn than I hope it is walked.",
-        "A good deal of slope with nothing on it. That is what the Company calls prospect."
+        "Little strokes, to show it going up. Whoever drew it got tired about halfway. I expect the hill does, too.",
+        "That's uphill of my claim, in pencil. It looks steep enough just drawn.",
+        "A lot of slope, with not a thing on it. The Company calls that prospect. So do I, on a good day."
       ],
       "LISTEN_TO": [
-        "The rod's tip, crossing the hatching. It ticks on every stroke, like a stick along a fence.",
-        "Her bracelets, when she leans in. The earth's voice has a quantity of brass in it.",
-        "Nothing. Drawn hills are quiet. I have no evidence about the real one."
+        "The tip of the rod, going over the strokes. It ticks on each one, like a stick along a fence!",
+        "Her bracelets, when she leans in. The earth's voice turns out to be mostly brass.",
+        "A drawn hill's a very quiet hill. I can't vouch for the real one."
       ]
     },
     {
       "name": "THE LARGER ROCK",
       "LOOK_AT": [
-        "The larger of two rocks. It has been drawn with shading, which the other has not. Rank tells, even in geology.",
-        "A rock, on a map, where a careful man would put a monument. This district puts rocks.",
-        "It is the only thing above my claim with a shadow. I take it for a landmark, having no choice."
+        "The larger of the two rocks, and somebody's shaded it in! The other one didn't get any shading. That's favoritism.",
+        "Anywhere else there'd be a proper monument there. Here they've used a rock. It's got a nice shape, though.",
+        "It's the only thing above my claim that's got a shadow. I'm going to call it a landmark. I've never had a landmark."
       ],
       "LISTEN_TO": [
-        "Nothing. It is a drawing of a rock, and has the reticence of both.",
-        "The lamp, ticking overhead. The rock makes no comment.",
-        "Her humming goes up a little when the rod comes near it. I think she likes this one."
+        "It's a drawing, and it's a rock. I wasn't expecting conversation.",
+        "The lantern, ticking overhead. The rock's letting it talk.",
+        "She hums a bit higher when the rod gets near it. I think she likes this one."
       ]
     },
     {
       "name": "THE SMALLER ROCK",
       "LOOK_AT": [
-        "The smaller rock. It sits a little apart, like a man who was not asked.",
-        "No shading. Whoever drew this map had a favorite, and this was not it.",
-        "It is hardly a rock. In fairness, I am hardly a prospector."
+        "The smaller rock. It's sitting a bit apart, as if it hadn't been asked to dance.",
+        "It hasn't been given any shading. Whoever drew this had a favorite, and I feel for the other one.",
+        "It's hardly a rock. Well, I'm hardly a prospector. We could start a club."
       ],
       "LISTEN_TO": [
-        "Nothing, and from the smaller rock I had expected less.",
-        "The humming drops when the rod passes over it. Even the earth cannot spare it the time.",
-        "Nothing. It is being brave about it."
+        "Not a peep. I tried to look encouraging.",
+        "Her humming drops right off when the rod goes over it. Even the earth can't spare it a minute.",
+        "Still quiet. It's taking it very well."
       ]
     },
     {
       "name": "CLAIM ONE",
       "LOOK_AT": [
-        "Claim One. Beside mine, and the same size, and nobody has circled it.",
-        "A square with a 1 in it. It got here first, which in this territory is most of the law.",
-        "It shares a line with mine. I have looked for a difference between the two, and the map does not record one."
+        "Claim One. It's next door to mine, and exactly the same size, and nobody's put a circle round it.",
+        "A square with a 1 in it. It got here first. That's most of the law, out here.",
+        "It shares a line with mine. I've looked and looked for the difference, and there isn't one on the map."
       ],
       "LISTEN_TO": [
-        "Nothing. A numeral in a box.",
-        "The rod goes quiet over it, or she does. With her I cannot always tell which.",
-        "Nothing. Whatever is said about Claim One is not said on this map."
+        "A number, in a box. Not talkative.",
+        "The rod goes quiet over it. Or she does. I can't always tell which.",
+        "Whatever people say about Claim One, they haven't said it on this map."
       ]
     },
     {
       "name": "CLAIM TWO",
       "LOOK_AT": [
-        "Claim Two, in a red circle. Somebody marked it before I ever came, and I should like to know whether that is a welcome or a target.",
-        "A square with a 2 in it. I paid four dollars and a watch for that numeral.",
-        "Prosperity, from above. It looks drier."
+        "Claim Two, with a red circle round it. Somebody did that before I ever got here. I'd love to know if it's a welcome or a target.",
+        "A square with a 2 in it. That numeral cost me four dollars and a watch, so I'm going to enjoy it.",
+        "Prosperity, from above! It looks a good deal drier."
       ],
       "LISTEN_TO": [
-        "The red ink has a ridge to it. The rod catches on my own claim.",
-        "Her humming, steady, directly over my property. I am being billed for that.",
-        "Nothing. At this scale my mud is silent, which is an improvement."
+        "The red ink's got a ridge to it. The rod catches, right on my claim.",
+        "She's humming, straight over my property. I'm paying for that hum.",
+        "At this size I can't hear the mud at all. It's a big improvement."
       ]
     },
     {
       "name": "THE CREEK",
       "LOOK_AT": [
-        "The creek, in three wavering lines. It is the best-drawn thing on the sheet, and it is leaving.",
-        "It runs past the foot of both claims and stops for neither.",
-        "A creek and, beyond it, a road. Two ways out of the district, drawn with great care."
+        "The creek, in three wobbly lines. It's the best drawing on the sheet, and it's leaving.",
+        "It runs right along the bottom of both claims, and it doesn't stop for either of us.",
+        "A creek, and past it, a road. Somebody's drawn both ways out of the district very, very carefully."
       ],
       "LISTEN_TO": [
-        "Nothing. She does not hum over water. I gather it interferes.",
-        "The rod, crossing the lines. Three ticks, like a man counting his change.",
-        "Nothing. It is a drawing of a noise."
+        "She doesn't hum over water. She says it interferes.",
+        "The rod, going across the lines. Three ticks, like a customer checking the change.",
+        "It's only a drawing of a creek. I still had to listen."
       ]
     }
   ],

@@ -12,17 +12,17 @@
     {
       "name": "THE CREEK",
       "LOOK_AT": [
-        "The creek that talked a thousand men into staying. It carries just enough color to be cruel.",
-        "Six feet across and eight inches deep, and the reason two thousand people live here.",
-        "I followed it a little way upstream. It goes on being the same creek, which is more than most things here manage."
+        "So that's the creek! It talked a thousand men into staying. There's just enough color in it to be cruel.",
+        "It's six feet across, and it'd hardly wet my knees. There's a whole town up the road because of this.",
+        "I followed it upstream a little way. It went on being a creek. I don't know what I was hoping for. Yes, I do."
       ],
       "LISTEN_TO": [
-        "Water over stone, saying the same encouraging thing it has said for twelve years.",
-        "Water. It is the only thing in this territory that is doing exactly what it appears to be doing.",
-        "Water, and under it the clink of a pan on stone a long way down."
+        "The water, saying something encouraging. It's been saying it for twelve years.",
+        "I listened very hard for the word 'gold.' I could make it say 'cold.'",
+        "Water, and a long way down, a pan on a stone. Somebody else is hoping, too."
       ],
       "overrides": {
-        "USE": "I panned twice. Color both times — four flakes, a day's wage in encouragement, a cent in gold. The creek's whole business model, in one pan."
+        "USE": "I panned twice, and there was color both times! Four flakes. It comes to about a cent. I can see exactly how it's done, and I still want to go again."
       }
     },
     {
@@ -31,62 +31,62 @@
         "THE SLUICE BOXES"
       ],
       "LOOK_AT": [
-        "A community sluice, forty feet of graded boxes, patched by every man who ever cursed it. It belongs to everyone, which means the repairs belong to no one.",
-        "Every patch is a different wood, and one patch is a door, with its number still on it.",
-        "The boxes are graded, the top ones wide and the bottom ones fine, so that what one man misses the next man misses more carefully."
+        "Forty feet of boxes, and every man who ever swore at it has patched it. It belongs to everybody. That's why it's always somebody else's turn to mend it.",
+        "All the patches are different wood, and one of them's a door! It's still got the number on. I did knock.",
+        "Wide boxes at the top, and fine ones at the bottom. So whatever the first man misses, the last man can miss more carefully."
       ],
       "LISTEN_TO": [
-        "Water working through the riffles. A wooden argument, well rehearsed.",
-        "Water, through wood, forty times over. It's almost a chord. It is not quite a chord.",
-        "One box knocks out of time with the others. I could find which in a minute. Nobody has asked me."
+        "Water, working down through the bars. It's an old argument, and everybody in it knows his part.",
+        "Water through wood, all the way down. It's almost a chord! It wants one more box.",
+        "There's one box knocking out of time with the rest. I could find it in a minute. I'm trying to wait until I'm asked."
       ],
       "overrides": {
-        "PUSH": "Forty feet of communal grievance, and every patch in it is somebody's signature. It does not move for one man. That is nearly the town motto."
+        "PUSH": "It's forty feet long, and there's a bit of everybody in it. It isn't going to move for one piano tuner."
       }
     },
     {
       "name": "THE RIFFLES",
       "LOOK_AT": [
-        "The cross-bars that are supposed to catch the gold. They catch sand, mercury beads, buttons, and once — the story goes — a wedding ring nobody would afterward claim.",
-        "Cleats to catch the heavy material. There is a great deal of heavy material and none of it is gold.",
-        "A brass button is caught on the third bar, with an anchor on it. A sailor came a very long way to lose it here."
+        "These little bars are meant to catch the gold. So far they've caught sand, and buttons, and once, so the story goes, a wedding ring that nobody'd own up to.",
+        "The heavy stuff's supposed to stop here. There's plenty of heavy stuff! I went through it twice. It's just heavy.",
+        "There's a brass button on the third bar, with an anchor on it. Some sailor came an awfully long way to lose that."
       ],
       "LISTEN_TO": [
-        "Grit, ticking along the bars. The sound of almost.",
+        "Grit, ticking along the bars. It's the sound of almost.",
         "Nothing.",
-        "Grit, then nothing, then grit. It is catching its breath."
+        "Grit. A rest. Grit. It's got a better sense of time than the Nugget's piano player."
       ]
     },
     {
       "name": "THE HEADGATE",
       "LOOK_AT": [
-        "The gate that feeds the sluice. Opening it is a privilege rotated weekly by a schedule everyone disputes and everyone obeys.",
-        "The schedule is nailed to the post beside it and amended in five hands. Two of the amendments are threats.",
-        "It leaks at the bottom. The creek gets through a little every day, on nobody's schedule."
+        "This gate lets the creek into the sluice. They take turns to open it, a week each. Everybody argues about whose week it is, and not one of them cheats. I think that's rather fine.",
+        "The schedule's nailed to the post, and it's been corrected in five different hands. Two of the corrections are threats.",
+        "It leaks, down at the bottom. The creek's been coming through every day of the year, and it's never asked whose week it is."
       ],
       "LISTEN_TO": [
-        "The creek, leaning on the boards. It would like to come through now, please.",
-        "Water pressing, polite and enormous.",
-        "A trickle at the bottom boards. The creek is not waiting for its week."
+        "The creek, leaning on the boards. It'd like to come through now, please.",
+        "All that water, being patient. You can hear how much of it there is.",
+        "A trickle, down at the bottom. Somebody isn't waiting his turn."
       ],
       "overrides": {
-        "PULL": "It is not my week. The schedule is disputed hourly and enforced absolutely."
+        "PULL": "It isn't my week. They'll argue about that schedule all day long, but they keep to it, and so will I."
       }
     },
     {
       "name": "THE MERCURY FLASK",
       "LOOK_AT": [
-        "Quicksilver in an iron flask, chained to the sluice like the judges' pencil, and for the same reason.",
-        "The chain is newer than the flask. Somebody learned something.",
-        "It is heavier than it looks. It is the only thing out here that is."
+        "Quicksilver, in an iron flask, and the flask's on a chain. The last thing I saw chained up like that was the judges' pencil. It was the same reason, too.",
+        "The chain's newer than the flask. Somebody learned something, and I bet it cost him.",
+        "It's much heavier than it looks. I don't often get to say that out here."
       ],
       "LISTEN_TO": [
-        "A heavy, offended slosh.",
-        "A shift inside, slow and heavy, like something turning over in bed.",
-        "Nothing, until the chain moves, and then the slosh again, offended on principle."
+        "A heavy sort of slosh. I think I've offended it.",
+        "Something slow, turning over in there like a man in bed.",
+        "The chain clinked, and it sloshed again. It doesn't care to be talked about."
       ],
       "overrides": {
-        "OPEN": "Chained, stoppered, and right. Quicksilver in this town would end up in the whiskey inside a week, as medicine."
+        "OPEN": "It's chained, and it's stoppered, and quite right, too. In a week it'd be in the whiskey, and somebody'd be calling it medicine."
       }
     },
     {
@@ -95,69 +95,69 @@
         "THE BANK"
       ],
       "LOOK_AT": [
-        "The bank is a plaster cast of every boot in the district, refreshed daily. The territory's most complete census.",
-        "Hobnailed, patched, and one barefoot. That man has my sympathy and my attention.",
-        "Mine are among them now! I've been counted."
+        "There's a print here for every boot in the district! If anybody ever wants to count this town, they could start with the bank.",
+        "Hobnails, and patches, and one man with no boots at all. I hope he finds something. I hope it's boots.",
+        "Some of those are mine now! I've made an impression."
       ],
       "LISTEN_TO": [
-        "Mud, drying. The morning shift, set in relief.",
-        "Water seeping into the newest prints, filling them one at a time.",
-        "Nothing. Tomorrow's shift will print over today's, and nobody will be counted twice."
+        "Mud, drying round everybody's heels.",
+        "Water, coming up into the new ones, one at a time.",
+        "It's quiet. They've all gone where they were going."
       ]
     },
     {
       "name": "THE WILLOW",
       "LOOK_AT": [
-        "One willow, spared by every axe because it holds the bank together. The only resident of the diggings with guaranteed tenure.",
-        "Twenty or thirty sets of initials are cut into the trunk, and not one of them inside a heart. Out here people commit to nothing but their names.",
-        "It leans over the water as though it were panning too, and having about the same luck."
+        "One willow! They've had every other tree for timber, but this one's holding the bank up, so they've let it be. I ought to find something to hold up.",
+        "There must be thirty sets of initials cut in the trunk, and not a heart round any of them. Somebody ought to write to these men.",
+        "It leans right out over the water, as if it's panning. It's having about the same luck as everybody else."
       ],
       "LISTEN_TO": [
-        "Leaves. The single softest sound for a mile.",
-        "Leaves again. Softer than the water, softer than the men. The willow wins.",
-        "A bird somewhere inside it, saying one note and stopping, like a man who has thought better of it."
+        "Leaves. It's the softest thing I've heard for a mile in any direction.",
+        "Leaves again. I could stand here quite a while, for a man with a fortune to make.",
+        "There's a bird in there somewhere. It said one note, and thought better of it. It was the right note, too!"
       ],
       "overrides": {
-        "TALK_TO": "The one resident with tenure. I paid my respects. It rustled: noted."
+        "TALK_TO": "I told it I admired its position. It rustled. I think that's as much as it says to anybody."
       }
     },
     {
       "name": "THE MAN PANNING",
       "LOOK_AT": [
-        "A man, crouched, doing the same motion he was doing when I passed this morning.",
-        "Swirl, tip, look, sigh, scoop. He has done it so long his shoulders have learned it without him.",
-        "He looked up at me once. He did not seem to see a person, only something that was not gold."
+        "He's doing just what he was doing the last time I came by. I don't think he's stopped in between.",
+        "Swirl, tip, look, sigh, scoop. His shoulders do it all by themselves. I said hello, and they didn't miss a beat.",
+        "He looked up at me once. I wasn't gold, and he carried on. I didn't take it personally."
       ],
       "LISTEN_TO": [
-        "Water, and breathing, and nothing else at all. He has not spoken in hours.",
-        "The pan's rim on stone, over and over, in perfect time. He would make a decent metronome.",
-        "Something very small under his breath: a tune with no middle to it, the same eight notes again."
+        "Water, and breathing. I don't think he's spoken since breakfast.",
+        "His pan, on the stone, over and over, in perfect time! I'd hire that man.",
+        "He's humming, very small. It's the same eight notes, and then he starts again. I know how it ought to end, and I'm not sure I should tell him."
       ]
     },
     {
       "name": "THE DISCARDED PAN",
       "LOOK_AT": [
-        "A gold pan, in the willows, thrown. Not dropped. Thrown.",
-        "The bottom is worn bright from swirling. Whoever threw it had used it a long time first.",
-        "Nobody has picked it up. Out here a thrown pan is a kind of grave."
+        "A gold pan, up in the willow. Nobody dropped that. That was thrown!",
+        "The bottom's worn bright. He used it a long, long time before he threw it.",
+        "Nobody's picked it up. I nearly did, and then I thought he might come back for it. I hope he does."
       ],
       "LISTEN_TO": [
-        "Nothing.",
-        "Water ticking against its rim in the shallows.",
-        "Nothing. It has been let go."
+        "Leaves, brushing on tin.",
+        "It rings a little when the branch moves. It's a good note. It was a good pan.",
+        "It's gone quiet up there. I won't bother it."
       ]
     },
     {
       "name": "THE FAR SIDE",
       "LOOK_AT": [
-        "The far bank, close enough to hit with a stone and claimed by a different set of men, who look exactly like this set.",
-        "They are working the same water a few feet over. A different claim and the same creek; that is the whole law of the district.",
-        "A man on the far side raised his hat to me. I raised mine. We have now met, and neither of us will mention it again."
+        "The other bank. I could hit it with a stone. There's a whole other set of men on it, and they look exactly like this set.",
+        "They're working the same water, six feet from us, and it's a different claim. I asked a man here what the difference was. He said, 'Them.'",
+        "A man over there raised his hat to me, and I raised mine. That's the longest friendship I've had out here without lending anybody anything."
       ],
       "LISTEN_TO": [
-        "The same water, telling them the same thing.",
-        "Picks on the far side, a beat behind ours, like an echo with ambitions.",
-        "Someone over there laughing. It carries well across water, and it sounds expensive."
+        "It's the same creek over there. I expect it's telling them the same thing.",
+        "Picks, just a beat behind ours. I keep wanting to count them in.",
+        "Somebody's laughing over there! It carries beautifully across water. I wonder what they've found."
       ]
     }
   ]

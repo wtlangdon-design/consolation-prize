@@ -82,7 +82,7 @@
 
 ## ROOM 26 · THE CREEK & SLUICE
 
-> **THE ROAD** — LOOK 1 "The way back up to the road, over the stones. The creek doesn't follow anyone. It has its own plans." · 2 "The bank is trodden flat where men come down with pans and go back up without anything in them." · 3 "The road is out of sight from here. The creek is the kind of place a man comes to on purpose." | LISTEN 1 "The creek behind me, louder than it is wide." · 2 "Stones shifting under my boots, and the water ignoring them." · 3 "The water, telling the story it told the last man. It never gets to the end."
+> **THE ROAD** — LOOK 1 "The way back up to the road. The creek isn't coming. It's got plans of its own." · 2 "It's trodden flat. Men come down here with a pan and an idea, and they go back up with a pan." · 3 "I can't see the road from here. You don't come down to this creek by accident. You've got to want something." | LISTEN 1 "The creek, behind me. It's very loud, for its width." · 2 "Stones, shifting under my boots. The water doesn't even look round." · 3 "The creek's telling somebody the story again. I've never heard it get to the end."
 
 ## ROOM 27 · ABANDONED CLAIM ROW
 
@@ -102,7 +102,7 @@
 
 ## ROOM 36 · MAIN STREET, DAWN
 
-> **THE COACH STOP** — LOOK 1 "The road out to the coach stop, the same way I came in, the other way round." · 2 "First light on the ruts. At this hour they look almost deliberate." · 3 "Somewhere down there is the sign at the edge of town, and whatever number it says this morning." | LISTEN 1 "The road, quiet, the way roads are before anybody has had an opinion about them." · 2 "Wind coming down the road from the hills, cold, and in no hurry." · 3 "Somewhere behind me a shutter going up. The town is starting again."
+> **THE COACH STOP** — LOOK 1 "The road to the coach stop. It's how I came in, only now it's pointing the other way." · 2 "First light, all along the ruts. They look as if somebody'd planned them." · 3 "The town sign's down there somewhere, with some number or other on it. I'd like to see what they've made it this morning." | LISTEN 1 "The road's quiet. Nobody's told it anything yet today." · 2 "Wind, coming down off the hills. It's cold, and I don't mind it a bit." · 3 "A shutter going up behind me. There goes the town, starting again."
 
 ## ROOM 43 · LOWER STREET
 

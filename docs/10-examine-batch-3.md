@@ -57,23 +57,23 @@
 *Seven hotspots.*
 
 **THE CREEK**
-> **LOOK:** "Six feet across and eight inches deep, and the reason two thousand people live here."
-> **LISTEN:** "Water. It is the only thing in this territory that is doing exactly what it appears to be doing."
+> **LOOK:** "It's six feet across, and it'd hardly wet my knees. There's a whole town up the road because of this."
+> **LISTEN:** "I listened very hard for the word 'gold.' I could make it say 'cold.'"
 
 **THE SLUICE BOXES**
 > **LOOK:** "Forty sluices along a hundred yards of creek, each one built to catch what the one above it missed. The men at the bottom are working the leavings of the men at the top, and the men at the top have found nothing."
-> **LISTEN:** "Water, through wood, forty times over. It's almost a chord. It is not quite a chord."
+> **LISTEN:** "Water through wood, all the way down. It's almost a chord! It wants one more box."
 
 **THE RIFFLES**
-> **LOOK:** "Cleats to catch the heavy material. There is a great deal of heavy material and none of it is gold."
+> **LOOK:** "The heavy stuff's supposed to stop here. There's plenty of heavy stuff! I went through it twice. It's just heavy."
 > **LISTEN:** "Nothing."
 
 **THE MAN PANNING**
-> **LOOK:** "A man, crouched, doing the same motion he was doing when I passed this morning."
-> **LISTEN:** "Water, and breathing, and nothing else at all. He has not spoken in hours."
+> **LOOK:** "He's doing just what he was doing the last time I came by. I don't think he's stopped in between."
+> **LISTEN:** "Water, and breathing. I don't think he's spoken since breakfast."
 
 **THE BANK** · **THE DISCARDED PAN** · **THE FAR SIDE**
-> *(The discarded pan — **LOOK:** "A gold pan, in the willows, thrown. Not dropped. Thrown." **LISTEN:** "Nothing.")*
+> *(The discarded pan — **LOOK:** "A gold pan, up in the willow. Nobody dropped that. That was thrown!" **LISTEN:** "Leaves, brushing on tin.")*
 
 ---
 

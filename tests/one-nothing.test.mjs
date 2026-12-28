@@ -10,10 +10,12 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 
-const PASSED = { 'hotel-lobby': 'errata 343', 'pratts-claim': 'errata 386', funeral: 'errata 388', laundry: 'errata 388' };
+// The list is data, so a room joining it does not edit the check (errata 389).
+const PASSED = JSON.parse(readFileSync(new URL('./data/voice-passed-rooms.json', import.meta.url), 'utf8'));
 const BARE = /^(Still nothing|Nothing at all|Nothing)[.,]? ?(?=$|[A-Z])/;
 
 test('a room that has had the voice pass answers LISTEN with one "Nothing." at most', () => {
+  assert.ok(Object.keys(PASSED).length >= 7, 'a room never comes off the list');
   for (const [file, ruling] of Object.entries(PASSED)) {
     const room = JSON.parse(readFileSync(new URL(`../content/rooms/${file}.json`, import.meta.url), 'utf8'));
     const seen = new Set();

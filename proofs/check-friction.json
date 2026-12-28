@@ -1405,6 +1405,18 @@
    "date": "2026-12-28",
    "kind": "loosened",
    "why": "Not loosened: the same allowance reworded. The cold tea by Sheng's chair now says \"his ten minutes\" where it said \"The ten minutes\" (errata 388)."
+  },
+  {
+   "check": "tests/one-nothing.test.mjs",
+   "date": "2026-12-28",
+   "kind": "loosened",
+   "why": "Not loosened: tightened. Ozymandia's tent, dawn Main Street and the creek join the rooms held to one \"Nothing.\" (errata 389), which rewrote the line that lists them."
+  },
+  {
+   "check": "tests/one-nothing.test.mjs",
+   "date": "2026-12-28",
+   "kind": "reviewed",
+   "why": "Tuned. The check never misfired; it was edited each time a room joined its list, which reads as a loosening. The list is now tests/data/voice-passed-rooms.json, and the check fails if a room comes off it."
   }
  ]
 }

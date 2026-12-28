@@ -391,34 +391,34 @@
 
 ## Repeats
 
-**THE CREEK** — LOOK 3 "I followed it a little way upstream. It goes on being the same creek, which is more than most things here manage." | LISTEN 3 "Water, and under it the clink of a pan on stone a long way down."
+**THE CREEK** — LOOK 3 "I followed it upstream a little way. It went on being a creek. I don't know what I was hoping for. Yes, I do." | LISTEN 3 "Water, and a long way down, a pan on a stone. Somebody else is hoping, too."
 
-**THE SLUICE** — LOOK 3 "Every patch is a different wood, and one patch is a door, with its number still on it." | LISTEN 3 "One box knocks out of time with the others. I could find which in a minute. Nobody has asked me."
+**THE SLUICE** — LOOK 3 "All the patches are different wood, and one of them's a door! It's still got the number on. I did knock." | LISTEN 3 "There's one box knocking out of time with the rest. I could find it in a minute. I'm trying to wait until I'm asked."
 
-**THE RIFFLES** — LOOK 3 "A brass button is caught on the third bar, with an anchor on it. A sailor came a very long way to lose it here." | LISTEN 3 "Grit, then nothing, then grit. It is catching its breath."
+**THE RIFFLES** — LOOK 3 "There's a brass button on the third bar, with an anchor on it. Some sailor came an awfully long way to lose that." | LISTEN 3 "Grit. A rest. Grit. It's got a better sense of time than the Nugget's piano player."
 
-**THE HEADGATE** — LOOK 2 "The schedule is nailed to the post beside it and amended in five hands. Two of the amendments are threats." · 3 "It leaks at the bottom. The creek gets through a little every day, on nobody's schedule." | LISTEN 2 "Water pressing, polite and enormous." · 3 "A trickle at the bottom boards. The creek is not waiting for its week."
+**THE HEADGATE** — LOOK 2 "The schedule's nailed to the post, and it's been corrected in five different hands. Two of the corrections are threats." · 3 "It leaks, down at the bottom. The creek's been coming through every day of the year, and it's never asked whose week it is." | LISTEN 2 "All that water, being patient. You can hear how much of it there is." · 3 "A trickle, down at the bottom. Somebody isn't waiting his turn."
 
-**THE MERCURY FLASK** — LOOK 2 "The chain is newer than the flask. Somebody learned something." · 3 "It is heavier than it looks. It is the only thing out here that is." | LISTEN 2 "A shift inside, slow and heavy, like something turning over in bed." · 3 "Nothing, until the chain moves, and then the slosh again, offended on principle."
+**THE MERCURY FLASK** — LOOK 2 "The chain's newer than the flask. Somebody learned something, and I bet it cost him." · 3 "It's much heavier than it looks. I don't often get to say that out here." | LISTEN 2 "Something slow, turning over in there like a man in bed." · 3 "The chain clinked, and it sloshed again. It doesn't care to be talked about."
 
-**THE BOOT PRINTS** — LOOK 2 "Hobnailed, patched, and one barefoot. That man has my sympathy and my attention." · 3 "Mine are among them now! I've been counted." | LISTEN 2 "Water seeping into the newest prints, filling them one at a time." · 3 "Nothing. Tomorrow's shift will print over today's, and nobody will be counted twice."
+**THE BOOT PRINTS** — LOOK 2 "Hobnails, and patches, and one man with no boots at all. I hope he finds something. I hope it's boots." · 3 "Some of those are mine now! I've made an impression." | LISTEN 2 "Water, coming up into the new ones, one at a time." · 3 "It's quiet. They've all gone where they were going."
 
-**THE WILLOW** — LOOK 2 "Twenty or thirty sets of initials are cut into the trunk, and not one of them inside a heart. Out here people commit to nothing but their names." · 3 "It leans over the water as though it were panning too, and having about the same luck." | LISTEN 2 "Leaves again. Softer than the water, softer than the men. The willow wins." · 3 "A bird somewhere inside it, saying one note and stopping, like a man who has thought better of it."
+**THE WILLOW** — LOOK 2 "There must be thirty sets of initials cut in the trunk, and not a heart round any of them. Somebody ought to write to these men." · 3 "It leans right out over the water, as if it's panning. It's having about the same luck as everybody else." | LISTEN 2 "Leaves again. I could stand here quite a while, for a man with a fortune to make." · 3 "There's a bird in there somewhere. It said one note, and thought better of it. It was the right note, too!"
 
-**THE MAN PANNING** — LOOK 2 "Swirl, tip, look, sigh, scoop. He has done it so long his shoulders have learned it without him." · 3 "He looked up at me once. He did not seem to see a person, only something that was not gold." | LISTEN 2 "The pan's rim on stone, over and over, in perfect time. He would make a decent metronome." · 3 "Something very small under his breath: a tune with no middle to it, the same eight notes again."
+**THE MAN PANNING** — LOOK 2 "Swirl, tip, look, sigh, scoop. His shoulders do it all by themselves. I said hello, and they didn't miss a beat." · 3 "He looked up at me once. I wasn't gold, and he carried on. I didn't take it personally." | LISTEN 2 "His pan, on the stone, over and over, in perfect time! I'd hire that man." · 3 "He's humming, very small. It's the same eight notes, and then he starts again. I know how it ought to end, and I'm not sure I should tell him."
 
-**THE DISCARDED PAN** — LOOK 2 "The bottom is worn bright from swirling. Whoever threw it had used it a long time first." · 3 "Nobody has picked it up. Out here a thrown pan is a kind of grave." | LISTEN 2 "Water ticking against its rim in the shallows." · 3 "Nothing. It has been let go."
+**THE DISCARDED PAN** — LOOK 2 "The bottom's worn bright. He used it a long, long time before he threw it." · 3 "Nobody's picked it up. I nearly did, and then I thought he might come back for it. I hope he does." | LISTEN 2 "It rings a little when the branch moves. It's a good note. It was a good pan." · 3 "It's gone quiet up there. I won't bother it."
 
 ### THE FAR SIDE
-**LOOK** 1 "The far bank, close enough to hit with a stone and claimed by a different set of men, who look exactly like this set." · 2 "They are working the same water a few feet over. A different claim and the same creek; that is the whole law of the district." · 3 "A man on the far side raised his hat to me. I raised mine. We have now met, and neither of us will mention it again."
-**LISTEN** 1 "The same water, telling them the same thing." · 2 "Picks on the far side, a beat behind ours, like an echo with ambitions." · 3 "Someone over there laughing. It carries well across water, and it sounds expensive."
+**LOOK** 1 "The other bank. I could hit it with a stone. There's a whole other set of men on it, and they look exactly like this set." · 2 "They're working the same water, six feet from us, and it's a different claim. I asked a man here what the difference was. He said, 'Them.'" · 3 "A man over there raised his hat to me, and I raised mine. That's the longest friendship I've had out here without lending anybody anything."
+**LISTEN** 1 "It's the same creek over there. I expect it's telling them the same thing." · 2 "Picks, just a beat behind ours. I keep wanting to count them in." · 3 "Somebody's laughing over there! It carries beautifully across water. I wonder what they've found."
 
 ## Merge decisions *(errata 68 H)*
 
 - **THE SLUICE.** **Decided:** doc 05's one community sluice; doc 10's line 1 is dropped, and one more LOOK is written below.
 - **THE CREEK, LOOK.** **Decided:** kept — doc 10's line goes somewhere else ("…and the reason two thousand people live here"); the populations are different counts of different things.
 
-**THE SLUICE** — LOOK 2 "The boxes are graded, the top ones wide and the bottom ones fine, so that what one man misses the next man misses more carefully."
+**THE SLUICE** — LOOK 2 "Wide boxes at the top, and fine ones at the bottom. So whatever the first man misses, the last man can miss more carefully."
 
 ---
 
@@ -713,23 +713,23 @@
 
 ## Repeats
 
-**THE FALSE FRONTS** — LOOK 3 "A man is painting one of them. Not the front: the back, where nobody will see it." | LISTEN 3 "Somebody behind one of them, frying something. The fronts finally have something behind them worth the name."
+**THE FALSE FRONTS** — LOOK 3 "There's a man up a ladder, painting one. Not the front! He's doing the back, where nobody'll ever see it." | LISTEN 3 "Somebody's frying something behind one of them. That's bacon! That's what they needed back there, all along."
 
-**THE IMPROVEMENT COMPANY SIGN** — LOOK 2 "The C in COMPANY has already gone. It reads IMPROVEMENT OMPANY, which is more accurate than it used to be." · 3 "Nobody is standing under it. For twelve years somebody was always standing under it, waiting to be let in." | LISTEN 2 "The creak again. It has said its piece and keeps on saying it." · 3 "The chain ticking against the bracket. It will come down in its own time."
+**THE IMPROVEMENT COMPANY SIGN** — LOOK 2 "The C's gone from COMPANY. It says IMPROVEMENT OMPANY. That's the most honest it's ever been." · 3 "There's nobody waiting under it. For twelve years there was always somebody, with his hat in his hands. I was one of them." | LISTEN 2 "The same creak, a bit more tired." · 3 "The chain, tapping on the bracket. No hurry. It'll come down when it's ready."
 
-**THE WATER TROUGH** — LOOK 3 "I can see my own face in it, and the sky behind, and neither of us looks worried." | LISTEN 2 "A small ripple. It has decided I am not a threat." · 3 "Nothing for a moment, then a bubble. We are both still here."
+**THE WATER TROUGH** — LOOK 3 "There's my face, and there's the sky behind it. We neither of us look worried." | LISTEN 2 "A ripple. I think it's decided I'm all right." · 3 "One bubble. And the same to you!"
 
-**THE BOARDWALK** — LOOK 2 "Somebody has swept it. Not the street: just the boardwalk, end to end, at dawn, for no reason anyone will admit to." · 3 "I stood on the loose board on purpose. It said what it always says. I find I had missed it." | LISTEN 2 "Boots further down, slow ones. Nobody is in a hurry this morning." · 3 "The loose board, under my own weight this time. A friendly note. A little flat."
+**THE BOARDWALK** — LOOK 2 "Somebody's swept it, end to end, before the sun was up. I asked around. Nobody'll own up to it." · 3 "I went and stood on the loose board on purpose. It said what it always says. I'd missed it!" | LISTEN 2 "Boots, a long way down, taking their time." · 3 "The loose board, with me on it. A quarter-tone flat, and very glad to see me."
 
-**POSTED NOTICES** — LOOK 3 "Somebody has drawn a small raccoon in the corner of the official notice. I'm choosing not to know who." | LISTEN 3 "One sheet has come loose and gone off down the street, taking its business elsewhere."
+**POSTED NOTICES** — LOOK 3 "Somebody's drawn a very small raccoon in the corner of the official notice. I don't want to know who. I think I do know who." | LISTEN 3 "One's come loose, and it's off down the street. I hope it finds work."
 
-**THE CHURCH STEEPLE** — LOOK 3 "A bird has landed on the cross at the top. It is the only thing in town higher than the bell, and it is not making anything of it." | LISTEN 2 "The bell again, the note settling into the hills. It took this town twelve years to sound like this." · 3 "The last of the bell, fading. Under it, nothing out of tune at all."
+**THE CHURCH STEEPLE** — LOOK 3 "There's a bird on the very top. It's got the best view in town, and it's looking at its foot." | LISTEN 2 "The bell again, the note settling into the hills. It took this town twelve years to sound like this." · 3 "The last of the bell, fading. Under it, nothing out of tune at all."
 
-**A DOG** — LOOK 3 "He has rolled over to warm the other side. He had the right idea all along." | LISTEN 3 "A small snore. The most honest sound on Main Street, and this morning it has competition."
+**A DOG** — LOOK 3 "He's rolled over to do the other side. I've never seen anybody have a better morning." | LISTEN 3 "A small snore. It used to be the most honest sound on Main Street. It's got company now."
 
-**THE MUD** — LOOK 3 "My boot print from the first night is long gone. The mud kept the truth and let the rest go." | LISTEN 3 "A drip off the boardwalk into it, slow, unbothered, in no hurry for anything."
+**THE MUD** — LOOK 3 "My first bootprint's long gone. It hung on to the truth for twelve years, though, so I can't call it forgetful." | LISTEN 3 "A drip off the boardwalk. Then another, when it's good and ready."
 
-**THE HILLS** — LOOK 3 "The diggings are quiet, and the hills look, for once, like hills." | LISTEN 3 "The wind coming down off them, cool, carrying nothing at all. It is a relief to hear nothing in a place that used to be so loud about it."
+**THE HILLS** — LOOK 3 "Nobody's digging. They look like hills. I don't think I've ever seen them just be hills." | LISTEN 3 "The wind, coming down off them cool and clean, with nobody shouting in it."
 
 ## Merge decisions *(errata 68 H)*
 
@@ -1088,47 +1088,47 @@
 
 ## Repeats
 
-**MADAME OZYMANDIA'S TABLE** — LOOK 2 "The fringe is long enough to hide a foot. I'm choosing not to wonder whose." · 3 "A ring of wear on the cloth where a hundred clients have rested their hands, palms up, and paid." | LISTEN 2 "The tassels again, swaying. I checked for a draft. There is a draft." · 3 "Nothing, for once. The table is between appointments."
+**MADAME OZYMANDIA'S TABLE** — LOOK 2 "The fringe comes down low enough to hide a foot. I'm not going to wonder whose." · 3 "There's a worn ring all round the cloth, where people have put their hands down, palms up, and hoped. Mine fit it very well." | LISTEN 2 "The tassels again. I went looking for a draft, and I'm sorry to say I found it." · 3 "It's gone still. Even a table has to have its tea."
 
-**THE CRYSTAL BALL** — LOOK 3 "A small chip on the underside, turned to the wall. Even the future has a bad side." | LISTEN 2 "Nothing. It is reflecting, which is quiet work." · 3 "A faint ring when the table is bumped. The future, briefly, in a key."
+**THE CRYSTAL BALL** — LOOK 3 "There's a chip in it, underneath, turned to the wall. I won't say anything. We've all got one." | LISTEN 2 "Not a word. It's reflecting." · 3 "It rang, just faintly, when I bumped the table. The future's in E."
 
-**THE BRASS ROD** — LOOK 3 "The grip is wrapped in red thread, worn through to the brass where her thumb goes. Eleven years of the same thumb." | LISTEN 3 "Nothing, when I breathe normally. So I'm breathing normally."
+**THE BRASS ROD** — LOOK 3 "There's red thread round the grip, worn through to the brass just where her thumb goes. Eleven years of the same thumb. I can't laugh at that." | LISTEN 3 "It's stopped, now that I'm breathing. So I'm going to go on breathing."
 
-**THE PRICE LIST** — LOOK 2 "Below the prices, smaller: SATISFACTION AS THE SPIRITS ALLOW." · 3 "Boundary divination costs the same as the ordinary kind. The earth does not charge extra for lines, apparently." | LISTEN 3 "The card tapping against the tent pole in the draft. Two dollars, two dollars."
+**THE PRICE LIST** — LOOK 2 "Below that, smaller: SATISFACTION AS THE SPIRITS ALLOW. I've had worse terms from people who were alive." · 3 "A boundary costs the same as a fortune. I'd have thought there was more work in a boundary." | LISTEN 3 "The card's tapping on the wall in the draft. Two dollars. Two dollars."
 
-**THE CARDS** — LOOK 2 "The silk has a monogram, faded past reading. They were somebody else's before they were hers." · 3 "The deck is thinner than a full deck. Some futures, she says, are not for sale." | LISTEN 2 "A whisper of silk when the tent breathes." · 3 "Nothing. They are waiting to be told what they mean."
+**THE CARDS** — LOOK 2 "There's a monogram on the silk, faded past reading. Somebody else told fortunes with these first. I hope they saw it coming." · 3 "It's thinner than a full deck. Some futures, she says, aren't for sale. I'd only like to know if mine's one of the missing ones." | LISTEN 2 "A whisper of silk, whenever the tent breathes." · 3 "They're waiting to be told what they mean. I know how that feels."
 
-**THE TEA SERVICE** — LOOK 2 "The cups are four different patterns, each from a different town she has left." · 3 "The leaves at the bottom of my cup made a shape. I asked what it was. She said it was a fee." | LISTEN 2 "A soft rattle of china when the table moves." · 3 "The pot, still murmuring. It is the only thing in the tent that never pretends."
+**THE TEA SERVICE** — LOOK 2 "Four cups, four patterns, and every one from a town she's left. It's the nicest map I've ever drunk out of." · 3 "The leaves in my cup had made a shape. I asked her what it was. She said it was a fee." | LISTEN 2 "China, rattling when somebody leans on the table." · 3 "Still murmuring. It's the one thing in this tent that never pretends."
 
-**THE INCENSE BURNER** — LOOK 2 "It is shaped like a small brass temple from a country she has certainly never seen." · 3 "The ash beneath it is a week deep. The smell of the tent is mostly the tent's own history." | LISTEN 2 "A thread of smoke whispering as it breaks against the canvas." · 3 "Nothing between draws, then the faint crackle again, working."
+**THE INCENSE BURNER** — LOOK 2 "It's a little brass temple, from a country I don't believe she's ever been to. I haven't, either. We're both very fond of it." · 3 "There's a week of ash under it. That smell isn't incense any more. That's just what the tent smells like." | LISTEN 2 "Smoke, brushing on canvas. I didn't know I could hear that." · 3 "It went out for a second, and caught again. What a professional."
 
-**THE TENT WALLS** — LOOK 2 "Some of the painted stars are in constellations. Some are wherever she wanted a star." · 3 "From outside: FLOUR, FLOUR, FLOUR, in faded stencil. From inside: the heavens." | LISTEN 2 "A gust leaning on the canvas, and the stars bellying in." · 3 "The street through canvas, soft and far, like a rumor about a street."
+**THE TENT WALLS** — LOOK 2 "Some of the stars are in constellations, and some are just where she wanted a star. I like hers better." · 3 "From the street it says FLOUR, FLOUR, FLOUR. From in here it's the heavens. That's the whole West, that is." | LISTEN 2 "A gust, leaning on us. All the stars come in a little closer." · 3 "The street, through canvas. It sounds like somewhere I heard about once."
 
-**THE TESTIMONIAL BOARD** — LOOK 3 "I WAS WRONG TO DOUBT is pinned higher than the others, at eye level. She knows which letter does the work." | LISTEN 3 "A pin working loose, and a letter sliding an inch before it holds. Even the convinced waver."
+**THE TESTIMONIAL BOARD** — LOOK 3 "I WAS WRONG TO DOUBT is pinned higher than the rest, right at eye level. She knows which one does the work." | LISTEN 3 "A pin gave a little, and a letter slid an inch, and then it held. Even the believers slip sometimes."
 
-**THE LANTERN, RED** — LOOK 2 "The red glass is cracked and mended with a strip of red ribbon. Nothing in here is allowed to be ordinary, not even a repair." · 3 "Under it my hands look like a stranger's, and a lucky one." | LISTEN 2 "A faint hiss from the wick. Steady, as advertised." · 3 "Nothing. The red keeps the flame quiet, or she does."
+**THE LANTERN, RED** — LOOK 2 "The glass is cracked, and she's mended it with a red ribbon. Even the repairs have a sense of occasion in here." · 3 "My hands don't look like mine in this light. They look like the hands of somebody very lucky. I might ask what she wants for the lantern." | LISTEN 2 "The wick, hissing under its breath." · 3 "Not a flicker. Everything behaves itself around her."
 
-**THE MONEY BOX** — LOOK 2 "The eye on the lid has been repainted. It used to look left. It now looks at you." · 3 "A slot in the top and no lock. It does not need one." | LISTEN 2 "Nothing. It's listening to me, possibly." · 3 "A single coin shifting as she passes the table. It knows its owner."
+**THE MONEY BOX** — LOOK 2 "She's repainted the eye. It used to look to the left. Now it looks at me, and I haven't done anything!" · 3 "There's a slot in the top and no lock at all. I've never seen a box so sure of itself." | LISTEN 2 "Quiet. I think it's listening to me." · 3 "One coin, shifting as she goes by. It knows its owner."
 
-**THE FLAP TO OUTSIDE** — LOOK 2 "Small bells are sewn along the hem. They ring when you leave, never when you come in." · 3 "The weights in the hem are horseshoes, four of them. Luck, put to practical use." | LISTEN 2 "The bells on the hem, faintly, in the wind." · 3 "The street, and then the flap closing it off with a soft and final thump."
+**THE FLAP TO OUTSIDE** — LOOK 2 "She's sewn little bells along the hem. They ring when you go, and never when you come. I haven't worked out how, and I've tried it both ways." · 3 "The weights in the hem are horseshoes! Four of them. Somewhere there's a horse with no luck at all." | LISTEN 2 "The little bells, just thinking about it." · 3 "The street, and then the flap falling to, very softly, as if she'd told it to."
 
-**THE SECOND ROD** — LOOK 2 "The box is lined in velvet and the spare is polished. It has never been used, and it is better looked after than the first." · 3 "Two rods. If one finds nothing, there is always the other, to find nothing in agreement." | LISTEN 2 "Nothing, under the table, in the dark." · 3 "A faint ring when the table is bumped. It would like to work."
+**THE SECOND ROD** — LOOK 2 "The box is lined with velvet, and the rod's polished. It's never been used, and it's been looked after better than I have." · 3 "Two rods. If the first one can't find anything, the second one can come and agree with it." | LISTEN 2 "Not a hum. It hasn't been asked." · 3 "It rang a little when the table moved. I think it'd love a turn."
 
-**THE CHART** — LOOK 2 "The earth's humors are color-coded. Gold is a warm humor. Debt, I notice, is not on it." · 3 "In one corner, very small, the painter's name. It is hers, in a different style." | LISTEN 2 "Nothing. Invented things make no noise." · 3 "The paper lifting at one corner in the draft from the flap."
+**THE CHART** — LOOK 2 "The humors are all in different colors. Gold's a warm one. I looked for debt, and she's been kind enough to leave it off." · 3 "The painter's signed it, down in the corner, very small. It's her, in somebody else's handwriting." | LISTEN 2 "Paint, cracking a little in the heat. That'll be a continent." · 3 "One corner's lifting in the draft. It'd like to be a flag."
 
-**THE GROUND** — LOOK 2 "Swept bare and level, with the marks of a broom going round in circles, like the rest of the business." · 3 "Her chair legs have sunk an inch into it. She has sat in exactly the same place for a very long time." | LISTEN 2 "Nothing unusual. Earth, under a tent." · 3 "Nothing. Packed dirt, minding its own business."
+**THE GROUND** — LOOK 2 "It's swept bare, and the broom's gone round and round in circles. So has every conversation I've had in here." · 3 "The table legs have sunk an inch into it. She's been in this one spot a long while. In this town, that's practically a cathedral." | LISTEN 2 "I had my ear right down on it. She told me not to interrupt." · 3 "Packed earth, keeping its own counsel at two dollars a time."
 
 ### THE CUSHIONS
-**LOOK** 1 "Cushions on the client's side, faded velvet, each softer than the last. You sink into a consultation." · 2 "There's a coin down between two of them. I've left it. It's probably part of the act." · 3 "Her side has no cushion, only a hard stool. She does not need to be comfortable to be certain."
-**LISTEN** 1 "A soft sigh of velvet as I lean on one." · 2 "Nothing. They absorb everything, including doubt." · 3 "A faint crunch of something sewn inside. Lavender, or nerves."
+**LOOK** 1 "Cushions, for the customers, each one softer than the last. You don't sit down for a consultation here. You sink into it." · 2 "There's a coin down between those two. I've left it. I'm nearly sure it's a test." · 3 "She sits on a hard stool, and we get the velvet. I thought that was kind, until I tried to get up in a hurry."
+**LISTEN** 1 "A long velvet sigh. I only leaned on it!" · 2 "Feathers, settling. A good many people have been told good news on that one." · 3 "Something crunches inside. Lavender, I hope."
 
 ### THE STOVE
-**LOOK** 1 "A small iron stove, very hot, in a tent whose door is a sheet of canvas." · 2 "It is fed with pages from an almanac. The future, she tells me, is excellent fuel." · 3 "The heat makes the painted stars shimmer. I'm almost certain that's deliberate."
-**LISTEN** 1 "A low roar, small and steady, like an audience waiting." · 2 "A page curling as it catches." · 3 "Iron ticking. It keeps better time than her predictions."
+**LOOK** 1 "An iron stove, red hot, in a room made of cloth. She's not worried. I suppose she'd know." · 2 "She feeds it pages out of an almanac. The future burns beautifully, she says, once it's out of date." · 3 "The heat makes the painted stars shimmer. I'm almost certain she does that on purpose. Don't tell me. I like it."
+**LISTEN** 1 "A low, steady roar, like a full house before the curtain." · 2 "A page, curling as it catches. There goes March." · 3 "Iron, ticking. It's very nearly in time with me."
 
 ### THE CURTAIN
-**LOOK** 1 "A curtain at the back, dark velvet with a fringe of gold thread, most of it still gold." · 2 "Behind it, she says, the spirits wait. Behind it, I am fairly sure, is her bed." · 3 "It is drawn exactly as far as she wants it drawn. I have never seen it move, and I have never seen it in the same place twice."
-**LISTEN** 1 "Breathing behind it, or the tent breathing. I prefer the tent." · 2 "Nothing behind the curtain. The spirits are between appointments." · 3 "The rings on the rail, faintly, when the wind leans on the tent."
+**LOOK** 1 "A velvet curtain with a gold fringe, and most of the gold's still on. I've tuned for theaters that couldn't say that." · 2 "The spirits wait behind it, she says. I'm fairly sure it's her bed. I suppose they've got to sit somewhere." · 3 "I've never seen it move, and it's never once been in the same place twice. I take my hat off to it."
+**LISTEN** 1 "Something's breathing back there, or else it's the tent. I'd like it to be the tent." · 2 "Not a sound. The spirits must be between appointments." · 3 "The rings on the rail, shivering a little when the wind leans on us."
 
 ## Overrides
 
