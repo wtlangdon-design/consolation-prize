@@ -82,7 +82,7 @@
 **HIS MOTHER'S LETTERS** — *Correction: I sent this to doc 23 in error. Doc 23 is inventory; the act-variant lines are doc 08's and they are ACT variants, not repeat variants. Act I's three repeats are written here. Later acts take doc 08's line as their variant 1 and reuse variants 2 and 3.*
 
 **LOOK Act I** 1 "Three from home. She is proud of me. She has been given no reason to be. Yet." · 2 "She asks about the weather here as though it were a place that has weather." · 3 "The most recent is six weeks old. It went to Sacramento and waited for me there."
-**LISTEN** 1 "Nothing. Paper is very quiet about this sort of thing." · 2 "Nothing." · 3 "Nothing. Three letters, and not one of them has asked me anything I would have to answer."
+**LISTEN** 1 "Nothing. Paper is very quiet about this sort of thing." · 2 "Nothing." · 3 "Nothing. Not one of them has asked me anything I would have to answer."
 
 **THE OUTGOING LETTER** — *Correction: doc 08 wrote its LOOK as a stage direction rather than a line, which cannot be wired. **These are the default lines, shown before any letter has been chosen, and they must always exist** — when the letters-home system lands it replaces variant 1 with the chosen text and leaves 2 and 3 alone.*
 

@@ -370,6 +370,9 @@
           "set": {
             "T_VESSEL_LOCATION": true
           },
+          "when": {
+            "T_RACCOON_NAMED": true
+          },
           "puzzle": {
             "B1": "complete"
           },

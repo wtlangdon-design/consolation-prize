@@ -643,6 +643,34 @@
           "echo": "I need a death certified. Mine."
         },
         {
+          "id": "winnie6",
+          "tag": "PROGRESS",
+          "text": "Now can I ask about Mott gold?",
+          "afterUse": "remove",
+          "say": "No Mott gold has ever crossed this window. Not one flake. Not in nine years. Not one.",
+          "set": {
+            "T_NO_MOTT_GOLD": true
+          },
+          "when": {
+            "T_NO_MOTT_GOLD": false
+          }
+        },
+        {
+          "id": "winnie7",
+          "tag": "PROGRESS",
+          "text": "Has nobody ever noticed?",
+          "afterUse": "remove",
+          "say": "I noticed. I wrote it down. I've been writing it down since eighteen and forty-nine, in a book that is not this book.",
+          "goto": "WIN_B3",
+          "set": {
+            "T_SECOND_LEDGER": true
+          },
+          "when": {
+            "T_NO_MOTT_GOLD": true,
+            "T_SECOND_LEDGER": false
+          }
+        },
+        {
           "id": "winniex",
           "tag": "EXIT",
           "text": "I've taken enough of your time. I'll be taking more later.",
@@ -713,7 +741,10 @@
               "say": "I know how many there are, Mr. Grubb. I wrote them down."
             }
           ],
-          "beat": "Long silence."
+          "beat": "Long silence.",
+          "when": {
+            "T_SECOND_LEDGER": true
+          }
         },
         {
           "id": "winnie4",

@@ -358,5 +358,43 @@
     "doc": "docs/133-playthrough-rulings.md"
    }
   ]
+ },
+ "statesNote": "Errata 382: in a state where some of a thing's lines are untrue, the ones still true are said. `lines` are chosen, word for word, from the lines the thing already has; the build fails if one is not among them.",
+ "states": {
+  "fanshawe_office": [
+   {
+    "target": "submission_log",
+    "verb": "LOOK_AT",
+    "when": {
+     "T_FUNERAL_DAY": true
+    },
+    "lines": [
+     "The spine is cracked in one place only, where it is opened most. Whatever is in it is consulted daily."
+    ]
+   },
+   {
+    "target": "submission_log",
+    "verb": "LISTEN_TO",
+    "when": {
+     "T_FUNERAL_DAY": true
+    },
+    "lines": [
+     "I have the distinct sense of the book listening back."
+    ]
+   }
+  ],
+  "boot_hill": [
+   {
+    "target": "pike_s_marker",
+    "verb": "LOOK_AT",
+    "when": {
+     "T_LETTER_DELIVERED": true
+    },
+    "lines": [
+     "Ezra Pike. The man who was going to give me my start.",
+     "A plain board, kept upright. The undertaker's work, and paid for, I would guess, by the undertaker."
+    ]
+   }
+  ]
  }
 }

@@ -599,6 +599,14 @@ export interface AmbientFile {
    * he is never seen to pop in. Doc 54 A5: "Three more raccoons arrive."
    */
   arrive?: AmbientExit;
+  /**
+   * A MAN WITH ROUNDS (errata 383). He stands at his place, and every `every` seconds walks `path` to its end and back
+   * to it. Doc 04 has Thad say of the watchman "He kept walking."; doc 10, "I have never once seen him stand still."
+   * He does not set off while anything is being said or done, or while the player stands near him; spoken to on the
+   * way, he turns and comes back to his place, and the conversation opens when he is there. He is always in the
+   * room, always clickable where he is drawn, and what he does conveys nothing (invariant 9).
+   */
+  rounds?: AmbientExit & { every: number; clearOf: number };
   loop?: AmbientExit & {
     pause?: number;
     offset?: number;

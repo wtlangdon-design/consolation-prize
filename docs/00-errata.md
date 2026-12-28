@@ -8872,3 +8872,34 @@ The shop drawing is crisper and higher in contrast than Thad, the usual "too sha
 The Reverend's Nugget sheet, cut the same twice-snapped way, was looked at frame by frame at 2x: his face is whole in all five.
 
 Lesson: doc 55 §8, "A sheet is snapped to the level once".
+
+## 382 · What the November review found and nobody fixed (Tyler, 2026-12-28: "Now that opus is up to opus 5.6, would it be worth running the game through it to audit it?", then "Go", then "Fix them")
+
+The Acts II to IV review's findings (errata 350) were checked one by one against the live game: the walkthrough played headless, every reachable room looked and listened to at 24 turning points, every main character spoken to at ten. Most were fixed in errata 350 to 381. The list of what was left is in the Consolation project (`claude/audit-2026-12-28.md`).
+
+**This errata: no new words.** Gates, one count, one cut, and rows that repeat lines already written. What needs a new line waits for Tyler, in one list.
+
+- **The nineteen names cannot be missed for good.** A man who took his assay and left the office lost "Now can I ask about Mott gold?" and "Has nobody ever noticed?" for the rest of the game, and in Act III could still say "Nineteen names, Miss Ledger." Both rows are in WIN_B4 as well (doc 04), while unasked; WIN_C1's row waits for `T_SECOND_LEDGER`.
+- **Nothing is spoken of before it exists.** Frame's "There's a raccoon in my hole with a name." waits for the name.
+- **The log on the Colonel's desk, on the funeral day,** says those of its own lines that are true with him out of the room.
+- **Pike's marker** no longer has the letter in Thad's coat once it is nailed to the board.
+- **The statute at the archive door lists three persons,** as Sump does, not four.
+- **Looked at and left alone.** THE NINETEEN on Boot Hill can be read before the second ledger: doc 54 means it ("a player who has not reads nine strangers"), over doc 05's older note. THE QUEUE BENCH stays through Acts II to IV as ruled (doc 36 Q24); that its lines speak of a queue already cut is on the list of lines for Tyler.
+- **His mother's letters** are not counted on the third LISTEN ("Three letters" stood beside Act IV's "Six").
+- **The map seller has no pink edge** (`tools/art/map-seller-fringe.py`): the key screen he was cut from. No image operation.
+
+`reference/act-line-gates.json` gains `states`, read by `tools/compile-room.mjs`; a state's lines must be the thing's own, word for word, or the build fails.
+
+Lesson: `tests/november-leftovers.test.mjs`: six tests, each failing on main before this.
+
+## 383 · Hob walks his rounds (Tyler, 2026-12-28, offered one character to move better as a test: "you decide on movement")
+
+Doc 04 has Thad say of the watchman "He kept walking."; doc 10, "The night watchman... I have never once seen him stand still." He stood still in the back alley, all game. He now walks: from the Company's side door along the barrels to the way to his shack, and back, about every twenty seconds, in his own approved walk and at his own pace. No image operation.
+
+- **The engine gains `rounds`** (`AmbientFile.rounds`; `engine/core/Ambient.ts`): a figure who leaves his place, walks a path and returns. He does not set off while anything is being said or done, or while Thad stands near him. He is clickable where he is drawn. Spoken to on the way, he turns and comes back, and the conversation opens when he is at his place, so every stand and every line over his head is as it was.
+- His standing sheet, place, conversation and running lines are unchanged. His rounds mean nothing and change with nothing (invariant 9).
+- It is general: the next figure with an approved walk needs a path and a sheet, no code.
+
+Seen in the build: a whole round, and Hob spoken to at the far end of one (`tools/gauntlet/hob-rounds.mjs`).
+
+Lesson: none -- a movement the documents describe, built; `tests/rounds.test.ts` holds it, and the walk and one-level tests now read `rounds` as they read the other walks.

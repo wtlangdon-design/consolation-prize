@@ -1679,7 +1679,7 @@ export class Renderer {
     const moversHidden = this.moversHidden;
     const props = (this.state.room.props ?? []).filter((prop) => this.state.flags.test(prop.when));
     // A figure on a loop is drawn where its walk has reached, not standing.
-    for (const figure of depthOrder(roomFigures(this.ambient.present.filter((npc) => !npc.loop),
+    for (const figure of depthOrder(roomFigures(this.ambient.present.filter((npc) => !npc.loop && !this.ambient.onRounds(npc.id)),
       this.actors.all(), props, this.ambient.departing))) {
       if (figure.mover?.id === this.state.content.actor.id
         && hiddenNow({ hidden: playerHidden, acting: this.poses?.some((pose) => pose.id === figure.mover!.id) ?? false })) continue;

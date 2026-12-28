@@ -93,7 +93,7 @@ const HEM = 0.72;
 const walks = [];
 for (const path of manifest.ambient) {
   const npc = read(path);
-  for (const kind of ['exit', 'loop', 'arrive']) {
+  for (const kind of ['exit', 'loop', 'arrive', 'rounds']) {
     const walk = npc[kind];
     if (walk?.frames?.length > 1) walks.push({ id: npc.id, kind, npc, walk });
   }

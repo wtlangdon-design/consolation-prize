@@ -282,6 +282,7 @@ export function planBoot(bundle: ContentBundle, opening: string = bundle.manifes
     // AND HIS LOOP (AmbientFile.loop): a walker is drawn walking from the first
     // frame in his room, so his walk sheet is wanted as the figure's is.
     if (npc.loop) required.set(npc.loop.sheet, { key: npc.loop.sheet, path: npc.loop.sheet });
+    if (npc.rounds) required.set(npc.rounds.sheet, { key: npc.rounds.sheet, path: npc.rounds.sheet });
   }
   for (const overlay of bundle.overlays.values()) {
     for (const state of Object.values(overlay.states)) {
