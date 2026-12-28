@@ -1038,10 +1038,10 @@
         210,
         202
       ],
-      "alpha": 0.35,
-      "amount": 5,
-      "rate": 0.35,
-      "rise": 110,
+      "alpha": 0.6,
+      "amount": 9,
+      "rate": 0.45,
+      "rise": 170,
       "drift": 10,
       "rect": [
         250,
@@ -1059,10 +1059,10 @@
         210,
         202
       ],
-      "alpha": 0.35,
-      "amount": 5,
-      "rate": 0.35,
-      "rise": 110,
+      "alpha": 0.6,
+      "amount": 9,
+      "rate": 0.45,
+      "rise": 170,
       "drift": 10,
       "rect": [
         382,
@@ -1081,10 +1081,10 @@
         210,
         202
       ],
-      "alpha": 0.35,
-      "amount": 5,
-      "rate": 0.35,
-      "rise": 110,
+      "alpha": 0.6,
+      "amount": 9,
+      "rate": 0.45,
+      "rise": 170,
       "drift": 10,
       "rect": [
         512,
@@ -1126,6 +1126,62 @@
       "amount": 0.5,
       "flame": true,
       "halo": 55
+    },
+    {
+      "kind": "fire",
+      "id": "copper_fire_middle",
+      "rect": [
+        416,
+        536,
+        27,
+        27
+      ],
+      "cast": 200,
+      "castAmount": 0.9,
+      "seed": 88,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+    },
+    {
+      "kind": "fire",
+      "id": "copper_fire_left",
+      "rect": [
+        294,
+        555,
+        27,
+        27
+      ],
+      "cast": 200,
+      "castAmount": 0.9,
+      "seed": 99,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+    },
+    {
+      "kind": "fire",
+      "id": "copper_fire_right",
+      "rect": [
+        532,
+        520,
+        18,
+        24
+      ],
+      "cast": 160,
+      "castAmount": 0.9,
+      "seed": 110,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+    },
+    {
+      "kind": "sway",
+      "id": "washing_outside",
+      "rect": [
+        1755,
+        195,
+        130,
+        75
+      ],
+      "amount": 5,
+      "rate": 0.45,
+      "seed": 121,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
     }
   ]
 }

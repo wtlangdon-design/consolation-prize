@@ -1142,14 +1142,14 @@
         205,
         210
       ],
-      "alpha": 0.38,
+      "alpha": 0.45,
       "rect": [
         905,
         450,
         20,
         4
       ],
-      "amount": 7,
+      "amount": 8,
       "rate": 0.2,
       "rise": 300,
       "drift": 10,
@@ -1208,10 +1208,24 @@
         240,
         280
       ],
-      "amount": 1,
-      "rate": 0.5,
+      "amount": 2,
+      "rate": 0.8,
       "id": "river",
       "note": ""
+    },
+    {
+      "kind": "fire",
+      "id": "campfire_flames",
+      "rect": [
+        832,
+        452,
+        48,
+        33
+      ],
+      "cast": 170,
+      "castAmount": 0.35,
+      "seed": 20,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
     }
   ]
 }

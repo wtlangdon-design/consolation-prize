@@ -273,6 +273,49 @@
    "rate": 0.2,
    "id": "lantern",
    "note": ""
+  },
+  {
+   "kind": "fire",
+   "id": "lantern_flame",
+   "rect": [
+    188,
+    444,
+    11,
+    20
+   ],
+   "on": "lantern",
+   "cast": 130,
+   "castAmount": 0.6,
+   "seed": 61,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+  },
+  {
+   "kind": "sway",
+   "id": "shirt",
+   "rect": [
+    455,
+    236,
+    125,
+    116
+   ],
+   "amount": 7,
+   "rate": 0.42,
+   "seed": 72,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
+  },
+  {
+   "kind": "sway",
+   "id": "trousers",
+   "rect": [
+    662,
+    236,
+    82,
+    152
+   ],
+   "amount": 9,
+   "rate": 0.36,
+   "seed": 83,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
   }
  ],
  "docBullets": [

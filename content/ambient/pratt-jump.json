@@ -77,29 +77,8 @@
     450
    ]
   ],
-  "rate": 0.25,
+  "rate": 0.9,
   "phase": 0.1,
-  "breaks": [
-   [
-    3,
-    4,
-    3,
-    4,
-    0
-   ],
-   [
-    3,
-    4,
-    0
-   ],
-   [
-    2,
-    2,
-    2,
-    0
-   ]
-  ],
-  "breakEvery": 7,
   "frameNote": "0 the mallet resting on the ground · 1 breath (derived) · 2 the mallet on his shoulder · 3 the mallet raised overhead · 4 struck down on the new stake. Every `breakEvery` seconds he drives the stake, or shoulders the mallet (errata 77). · ACTED ONLY (doc 95, errata 148; cast-unify 73): 5 the mallet resting, his head bowed, looking at his boots. Played by its direction, never as a break. Errata 263 (reference/final-look, reference/acted-directions-2): 6 his hand out, palm up, the mallet stood by his boot · 7 writing with the chalk at chest height. Acted only (doc 95 row 131). The whole sheet redrawn at the cast's proportions, 3.6% smaller so that the mallet raised overhead fits its cell.",
   "provenance": "reference/cast-unify-17.spec.json",
   "figureHeight": 405,
@@ -109,7 +88,30 @@
   "redrawn": "Errata 111 (Tyler, 2026-11-06): drawn from the locked cast master, cast-unify operation 19 (reference/cast-unify-17.txt), full figure, his mallet in every pose so it never appears or vanishes; cut with its own pixels and a clean edge on his feet; its own file.",
   "buildNote": "LEANER (Tyler, 2026-11-06: \"standing next to Thad Pratt look like a much 'thicker' character\"; he chose \"Leaner, still sturdy\"): redrawn in the same poses, an ordinary working man a little broader than Thad (cast-unify 49), cut by tools/art/cast-unify-cut.py; figureHeight is crown to sole, the hat not counted (tools/art/figure-height.py --hat).",
   "levelMan": 402.0833,
-  "levelManNote": "The image session snapped this sheet at 402.0833; drawn at 405 / 0.96 it is 4.9% off its level, inside the 5% tests/one-level.test.mjs holds (errata 263)."
+  "levelManNote": "The image session snapped this sheet at 402.0833; drawn at 405 / 0.96 it is 4.9% off its level, inside the 5% tests/one-level.test.mjs holds (errata 263).",
+  "plays": [
+   3,
+   4,
+   3,
+   4,
+   3,
+   4,
+   3,
+   4,
+   3,
+   4,
+   3,
+   4,
+   0,
+   1,
+   0,
+   2,
+   2,
+   2,
+   0
+  ],
+  "idleIsNotBreath": "At work, at the pace of the work, not breathing (errata 387).",
+  "playsNote": "Errata 387 (Tyler, 2026-12-28: 'do the rest'): what he did now and then he now goes on doing, frame after frame, from the poses already drawn. While he is talked to he stands and breathes, as before."
  },
  "exit": {
   "path": [

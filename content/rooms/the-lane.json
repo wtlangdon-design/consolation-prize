@@ -1361,6 +1361,62 @@
       "amount": 0.5,
       "flame": true,
       "halo": 110
+    },
+    {
+      "kind": "fire",
+      "id": "lantern_left_flame",
+      "rect": [
+        75,
+        406,
+        9,
+        20
+      ],
+      "cast": 130,
+      "castAmount": 0.6,
+      "seed": 56,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+    },
+    {
+      "kind": "fire",
+      "id": "lantern_right_flame",
+      "rect": [
+        1811,
+        416,
+        9,
+        22
+      ],
+      "cast": 130,
+      "castAmount": 0.6,
+      "seed": 67,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+    },
+    {
+      "kind": "fire",
+      "id": "tent_candle_flame",
+      "rect": [
+        1034,
+        484,
+        9,
+        18
+      ],
+      "cast": 130,
+      "castAmount": 0.6,
+      "seed": 78,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+    },
+    {
+      "kind": "fire",
+      "id": "photographer_lantern_flame",
+      "rect": [
+        746,
+        424,
+        9,
+        22
+      ],
+      "cast": 130,
+      "castAmount": 0.6,
+      "seed": 89,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
     }
   ],
   "peopleResponses": {

@@ -82,43 +82,37 @@
     502
    ]
   ],
-  "rate": 0.3,
+  "rate": 1.1,
   "phase": 0.4,
-  "breaks": [
-   [
-    2,
-    2,
-    2,
-    0
-   ],
-   [
-    3,
-    3,
-    3,
-    3,
-    0
-   ],
-   [
-    4,
-    4,
-    0,
-    2,
-    0
-   ],
-   [
-    3,
-    3,
-    0
-   ]
-  ],
-  "breakEvery": 5,
   "talkFrame": 2,
   "frameNote": "0 rest, his notebook at his side · 1 breath (derived) · 2 talking, a hand out · 3 taking a quote in his notebook, the pencil from behind his ear · 4 leaning in · 5 the Clarion lifted from his side, his notebook under the other arm · 6 the Clarion thrust out to his left, at Thad (doc 95 row 98; cast-unify 87, errata 214). Breathing on 0 and 1; every `breakEvery` seconds one break (errata 77). Errata 264 (reference/acted-directions-2): 7 locking the type with the key · 8 inking with the roller. Acted only (doc 95 row 132); the standing back that follows is frame_stood_back.",
   "provenance": "reference/cast-unify-16.spec.json",
   "redrawn": "Errata 111 (Tyler, 2026-11-06): drawn from the locked cast master, cast-unify operation 18 (reference/cast-unify-16.txt), full figure, holding his own thing in every pose so it never appears or vanishes; cut with its own pixels and a clean edge on his feet. Its own file: the sheet it replaces is written by an earlier cut.",
   "figureHeight": 502,
   "stature": 1.0,
-  "figureHeightNote": "Crown to sole of the rest frame (tools/art/figure-height.py); the engine draws him at the room's man there."
+  "figureHeightNote": "Crown to sole of the rest frame (tools/art/figure-height.py); the engine draws him at the room's man there.",
+  "plays": [
+   3,
+   3,
+   4,
+   4,
+   3,
+   2,
+   2,
+   3,
+   4,
+   3,
+   0,
+   2,
+   2,
+   4,
+   3,
+   3,
+   0,
+   0
+  ],
+  "idleIsNotBreath": "At work, at the pace of the work, not breathing (errata 387).",
+  "playsNote": "Errata 387 (Tyler, 2026-12-28: 'do the rest'): what he did now and then he now goes on doing, frame after frame, from the poses already drawn. While he is talked to he stands and breathes, as before."
  },
  "leaves": {
   "fade": 0.05,

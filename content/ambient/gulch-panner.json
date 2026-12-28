@@ -66,30 +66,43 @@
     380
    ]
   ],
-  "rate": 0.45,
+  "rate": 1,
   "phase": 0.2,
-  "breaks": [
-   [
-    2,
-    2,
-    2,
-    2,
-    0
-   ],
-   [
-    3,
-    3,
-    3,
-    0
-   ]
-  ],
-  "breakEvery": 9,
   "talkFrame": 5,
   "provenance": "art/staging/room-53/panner/panner.json",
   "frameNote": "0 rest, panning · 1 breath · 2 the swirl · 3 a look upstream · 4 his hand closed against his chest · 5 talking, a finger raised. Errata 264 (reference/acted-directions-2): 6 the snort, his head back. Acted only (doc 95 row 96). The whole sheet is redrawn as another man (Tyler, 2026-11-10, shown him beside Thad: he read as Thad in a hat. \"Redraw him, 1 op\"): older, grey-bearded, a brown check coat, a bowler.",
   "figureHeight": 350,
   "stature": 1,
-  "figureHeightNote": "ERRATA 235 (Tyler, 2026-11-09: everyone within 3% of Thad). Crown to sole, under his low-pulled hat, read from his eyes and chin: 350, and the sheet re-snapped to one level there (tools/art/one-level.py; Tyler, 2026-11-09, \"2 - yes\"). Was 377, the hat's top to his soles (0.93 of Thad), then 361 as far as the old snap allowed (0.97)."
+  "figureHeightNote": "ERRATA 235 (Tyler, 2026-11-09: everyone within 3% of Thad). Crown to sole, under his low-pulled hat, read from his eyes and chin: 350, and the sheet re-snapped to one level there (tools/art/one-level.py; Tyler, 2026-11-09, \"2 - yes\"). Was 377, the hat's top to his soles (0.93 of Thad), then 361 as far as the old snap allowed (0.97).",
+  "plays": [
+   2,
+   0,
+   2,
+   0,
+   2,
+   0,
+   2,
+   0,
+   2,
+   0,
+   2,
+   0,
+   3,
+   3,
+   3,
+   2,
+   0,
+   2,
+   0,
+   2,
+   0,
+   2,
+   0,
+   1,
+   0
+  ],
+  "idleIsNotBreath": "At work, at the pace of the work, not breathing (errata 387).",
+  "playsNote": "Errata 387 (Tyler, 2026-12-28: 'do the rest'): what he did now and then he now goes on doing, frame after frame, from the poses already drawn. While he is talked to he stands and breathes, as before."
  },
  "barksNote": "EXTRACTED from docs/109-fiddlers-gulch-lines.md (### THE PANNER) by tools/extract-content.mjs. Do not edit: change doc 109 and re-run. Said on approach, one a visit, in turn, the same in every reputation state.",
  "barkTurns": [

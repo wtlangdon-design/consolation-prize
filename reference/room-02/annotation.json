@@ -1471,6 +1471,118 @@
    ],
    "seed": 9,
    "note": "Errata 297: a few moths at the map seller's lantern."
+  },
+  {
+   "kind": "fire",
+   "id": "flame_1",
+   "rect": [
+    162,
+    462,
+    9,
+    20
+   ],
+   "cast": 130,
+   "castAmount": 0.6,
+   "seed": 15,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+  },
+  {
+   "kind": "fire",
+   "id": "flame_2",
+   "rect": [
+    525,
+    434,
+    9,
+    18
+   ],
+   "cast": 130,
+   "castAmount": 0.6,
+   "seed": 26,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+  },
+  {
+   "kind": "fire",
+   "id": "flame_3",
+   "rect": [
+    834,
+    434,
+    9,
+    18
+   ],
+   "cast": 130,
+   "castAmount": 0.6,
+   "seed": 37,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+  },
+  {
+   "kind": "fire",
+   "id": "flame_4",
+   "rect": [
+    1347,
+    458,
+    9,
+    20
+   ],
+   "cast": 130,
+   "castAmount": 0.6,
+   "seed": 48,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+  },
+  {
+   "kind": "fire",
+   "id": "flame_5",
+   "rect": [
+    2182,
+    428,
+    9,
+    20
+   ],
+   "cast": 130,
+   "castAmount": 0.6,
+   "seed": 59,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+  },
+  {
+   "kind": "fire",
+   "id": "flame_6",
+   "rect": [
+    2425,
+    434,
+    15,
+    18
+   ],
+   "cast": 130,
+   "castAmount": 0.6,
+   "seed": 70,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+  },
+  {
+   "kind": "fire",
+   "id": "flame_7",
+   "rect": [
+    3051,
+    486,
+    18,
+    20
+   ],
+   "cast": 130,
+   "castAmount": 0.6,
+   "seed": 81,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+  },
+  {
+   "kind": "fire",
+   "id": "flame_8",
+   "rect": [
+    1018,
+    440,
+    9,
+    16
+   ],
+   "cast": 130,
+   "castAmount": 0.6,
+   "seed": 92,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
   }
  ],
  "boardwalkLip": false,

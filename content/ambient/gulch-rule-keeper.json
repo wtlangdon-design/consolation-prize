@@ -81,24 +81,8 @@
     346
    ]
   ],
-  "rate": 0.4,
+  "rate": 0.8,
   "phase": 0.15,
-  "breaks": [
-   [
-    2,
-    2,
-    2,
-    0
-   ],
-   [
-    3,
-    3,
-    3,
-    3,
-    0
-   ]
-  ],
-  "breakEvery": 11,
   "talkFrame": 4,
   "provenance": "art/staging/room-52/rule-keeper/rule-keeper.json",
   "frameNote": "0 rest, glass and pebble bag · 1 breath · 2 drinking · 3 the pebble bag at his ear · 4 a rule, finger up · 5 playing, the bow one way · 6 the other. Errata 263 (reference/final-look, reference/acted-directions-2): 7 a finger tapping his temple, the glass on his knee · 8 leaning forward, the bag tipped, a pinch of dust falling. Acted only (doc 95 rows 84 and 90). The whole sheet redrawn at the cast's proportions; still stout.",
@@ -130,7 +114,26 @@
     },
     "note": "THE FIDDLE on its peg, drawn at the peg (tools/art/room52-empty-peg.py): frame 0, the plate's own fiddle; frame 1, the peg empty, while he is on a playing frame, so there is one fiddle and it is under his chin."
    }
-  ]
+  ],
+  "plays": [
+   0,
+   2,
+   2,
+   2,
+   0,
+   3,
+   3,
+   3,
+   0,
+   1,
+   2,
+   2,
+   0,
+   3,
+   3,
+   1
+  ],
+  "idleIsNotBreath": "At work, at the pace of the work, not breathing (errata 387)."
  },
  "barkTurns": [
   {

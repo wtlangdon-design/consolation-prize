@@ -1312,6 +1312,51 @@
       "rate": 0.15,
       "id": "stars",
       "note": "Errata 273: the room's own small motion (engine/render/MotionLayer.ts). Placed by eye on the plate; nothing here waits on a puzzle's flag."
+    },
+    {
+      "kind": "sway",
+      "id": "weed_1",
+      "rect": [
+        500,
+        395,
+        100,
+        90
+      ],
+      "amount": 5,
+      "rate": 0.31,
+      "hinge": "bottom",
+      "seed": 54,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
+    },
+    {
+      "kind": "sway",
+      "id": "weed_2",
+      "rect": [
+        1440,
+        500,
+        110,
+        180
+      ],
+      "amount": 7,
+      "rate": 0.27,
+      "hinge": "bottom",
+      "seed": 65,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
+    },
+    {
+      "kind": "sway",
+      "id": "weed_4",
+      "rect": [
+        1700,
+        0,
+        110,
+        95
+      ],
+      "amount": 5,
+      "rate": 0.3,
+      "hinge": "bottom",
+      "seed": 76,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
     }
   ]
 }

@@ -671,10 +671,52 @@
         1800,
         85
       ],
-      "amount": 1,
-      "rate": 0.45,
+      "amount": 2,
+      "rate": 0.8,
       "id": "water",
       "note": ""
+    },
+    {
+      "kind": "sway",
+      "id": "willow_1",
+      "rect": [
+        560,
+        0,
+        100,
+        200
+      ],
+      "amount": 8,
+      "rate": 0.24,
+      "seed": 37,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
+    },
+    {
+      "kind": "sway",
+      "id": "willow_2",
+      "rect": [
+        455,
+        0,
+        100,
+        190
+      ],
+      "amount": 7,
+      "rate": 0.28,
+      "seed": 48,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
+    },
+    {
+      "kind": "sway",
+      "id": "willow_3",
+      "rect": [
+        20,
+        0,
+        110,
+        230
+      ],
+      "amount": 8,
+      "rate": 0.22,
+      "seed": 59,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
     }
   ],
   "figureLight": {

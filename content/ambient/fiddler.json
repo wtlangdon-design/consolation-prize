@@ -198,7 +198,8 @@
    7,
    8
   ],
-  "perBeat": 2
+  "perBeat": 2,
+  "restRate": 1.2667
  },
  "barkCues": {
   "R_BORDERS_MOTT": "FID-FASTER",

@@ -26,19 +26,51 @@
  "sprite": {
   "sheet": "art/actors/room-23-hen.png",
   "frames": [
-   [2, 2, 74, 73],
-   [78, 2, 74, 73],
-   [154, 2, 74, 73],
-   [230, 2, 74, 73]
+   [
+    2,
+    2,
+    74,
+    73
+   ],
+   [
+    78,
+    2,
+    74,
+    73
+   ],
+   [
+    154,
+    2,
+    74,
+    73
+   ],
+   [
+    230,
+    2,
+    74,
+    73
+   ]
   ],
-  "rate": 0.3,
+  "rate": 1.2,
   "phase": 0.55,
-  "breaks": [
-   [2, 2, 2, 0],
-   [3, 3, 0, 3, 3, 0],
-   [2, 2, 0, 3, 0]
+  "frameNote": "0 rest · 1 a breath (derived) · 2 her head cocked, one eye up · 3 pecking at the ground (reference/act3-estate-sale/handback.md).",
+  "plays": [
+   3,
+   0,
+   3,
+   0,
+   3,
+   3,
+   0,
+   2,
+   2,
+   0,
+   3,
+   0,
+   1,
+   2
   ],
-  "breakEvery": 6,
-  "frameNote": "0 rest · 1 a breath (derived) · 2 her head cocked, one eye up · 3 pecking at the ground (reference/act3-estate-sale/handback.md)."
+  "idleIsNotBreath": "At work, at the pace of the work, not breathing (errata 387).",
+  "playsNote": "Errata 387 (Tyler, 2026-12-28: 'do the rest'): what he did now and then he now goes on doing, frame after frame, from the poses already drawn. While he is talked to he stands and breathes, as before."
  }
 }

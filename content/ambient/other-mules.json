@@ -45,33 +45,28 @@
     344
    ]
   ],
-  "rate": 0.2,
+  "rate": 0.7,
   "phase": 0.35,
-  "breaks": [
-   [
-    2,
-    2,
-    0
-   ],
-   [
-    3,
-    3,
-    3,
-    0
-   ],
-   [
-    4,
-    0
-   ],
-   [
-    2,
-    0,
-    3,
-    0
-   ]
-  ],
-  "breakEvery": 6,
   "frameNote": "0 rest (the darker looking at Grievance) · 1 breath · 2 ears · 3 both face out · 4 a snort and ears. Never in step (errata 77).",
-  "provenance": "art/staging/room-15/mules/mules.json"
+  "provenance": "art/staging/room-15/mules/mules.json",
+  "plays": [
+   0,
+   2,
+   2,
+   0,
+   3,
+   3,
+   0,
+   4,
+   0,
+   2,
+   0,
+   3,
+   1,
+   4,
+   0
+  ],
+  "idleIsNotBreath": "At work, at the pace of the work, not breathing (errata 387).",
+  "playsNote": "Errata 387 (Tyler, 2026-12-28: 'do the rest'): what he did now and then he now goes on doing, frame after frame, from the poses already drawn. While he is talked to he stands and breathes, as before."
  }
 }

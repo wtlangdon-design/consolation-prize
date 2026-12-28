@@ -1383,8 +1383,8 @@
         210,
         202
       ],
-      "alpha": 0.32,
-      "amount": 4,
+      "alpha": 0.5,
+      "amount": 7,
       "rate": 0.35,
       "rise": 60,
       "drift": 10,
@@ -1425,6 +1425,35 @@
       "flame": true,
       "halo": 63,
       "note": "Errata 298: the room's lit lamps and windows, found from the plate's own lit pixels (tools/art/place-glows.py), each swelling and sinking on its own period (errata 297)."
+    },
+    {
+      "kind": "fire",
+      "id": "stove_fire",
+      "rect": [
+        641,
+        456,
+        45,
+        33
+      ],
+      "cast": 300,
+      "castAmount": 0.9,
+      "seed": 90,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+    },
+    {
+      "kind": "fire",
+      "id": "counter_lamp_flame",
+      "rect": [
+        1342,
+        76,
+        12,
+        27
+      ],
+      "on": "lantern",
+      "cast": 210,
+      "castAmount": 0.4,
+      "seed": 101,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
     }
   ]
 }

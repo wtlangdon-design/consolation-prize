@@ -362,6 +362,109 @@
    "flame": true,
    "halo": 40,
    "note": "Errata 298: the room's lit lamps and windows, found from the plate's own lit pixels (tools/art/place-glows.py), each swelling and sinking on its own period (errata 297)."
+  },
+  {
+   "kind": "sway",
+   "id": "sage_1",
+   "rect": [
+    40,
+    670,
+    165,
+    95
+   ],
+   "amount": 6,
+   "rate": 0.3,
+   "hinge": "bottom",
+   "seed": 83,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
+  },
+  {
+   "kind": "sway",
+   "id": "sage_2",
+   "rect": [
+    160,
+    625,
+    115,
+    75
+   ],
+   "amount": 5,
+   "rate": 0.34,
+   "hinge": "bottom",
+   "seed": 94,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
+  },
+  {
+   "kind": "sway",
+   "id": "sage_3",
+   "rect": [
+    210,
+    562,
+    150,
+    60
+   ],
+   "amount": 5,
+   "rate": 0.27,
+   "hinge": "bottom",
+   "seed": 105,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
+  },
+  {
+   "kind": "sway",
+   "id": "sage_4",
+   "rect": [
+    1690,
+    630,
+    160,
+    110
+   ],
+   "amount": 7,
+   "rate": 0.31,
+   "hinge": "bottom",
+   "seed": 116,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
+  },
+  {
+   "kind": "sway",
+   "id": "sage_5",
+   "rect": [
+    1760,
+    795,
+    150,
+    68
+   ],
+   "amount": 6,
+   "rate": 0.36,
+   "hinge": "bottom",
+   "seed": 127,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
+  },
+  {
+   "kind": "sway",
+   "id": "sage_6",
+   "rect": [
+    375,
+    565,
+    95,
+    62
+   ],
+   "amount": 4,
+   "rate": 0.33,
+   "hinge": "bottom",
+   "seed": 138,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
+  },
+  {
+   "kind": "twinkle",
+   "id": "town_windows",
+   "rect": [
+    0,
+    370,
+    330,
+    70
+   ],
+   "amount": 40,
+   "rate": 0.8,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the lights come and go."
   }
  ],
  "figureLight": {

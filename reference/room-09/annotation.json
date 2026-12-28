@@ -365,6 +365,20 @@
    "seed": 901,
    "amount": 0.38,
    "note": "Errata 298: the room's lit lamps and windows, found from the plate's own lit pixels (tools/art/place-glows.py), each swelling and sinking on its own period (errata 297)."
+  },
+  {
+   "kind": "fire",
+   "id": "desk_lamp_flame",
+   "rect": [
+    1177,
+    380,
+    12,
+    22
+   ],
+   "cast": 210,
+   "castAmount": 0.4,
+   "seed": 65,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
   }
  ]
 }

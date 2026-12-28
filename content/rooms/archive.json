@@ -883,6 +883,34 @@
       "seed": 801,
       "amount": 0.38,
       "note": "Errata 298: the room's lit lamps and windows, found from the plate's own lit pixels (tools/art/place-glows.py), each swelling and sinking on its own period (errata 297)."
+    },
+    {
+      "kind": "fire",
+      "id": "lamp_flame",
+      "rect": [
+        401,
+        262,
+        12,
+        28
+      ],
+      "cast": 320,
+      "castAmount": 0.45,
+      "seed": 59,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+    },
+    {
+      "kind": "moth",
+      "id": "moth",
+      "rect": [
+        330,
+        190,
+        170,
+        160
+      ],
+      "amount": 1,
+      "rate": 0.3,
+      "seed": 70,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): at the lamp, round and round."
     }
   ]
 }

@@ -43,32 +43,28 @@
     79
    ]
   ],
-  "rate": 0.25,
+  "rate": 1.0,
   "phase": 0.2,
-  "breaks": [
-   [
-    2,
-    2,
-    2,
-    0
-   ],
-   [
-    3,
-    3,
-    3,
-    3,
-    0
-   ],
-   [
-    2,
-    3,
-    3,
-    0
-   ]
-  ],
-  "breakEvery": 7,
   "frameNote": "0 rest · 1 breath · 2 his head turned to look left · 3 eating. A break every `breakEvery` seconds (errata 77).",
-  "provenance": "art/staging/room-23/raccoon/raccoon.json"
+  "provenance": "art/staging/room-23/raccoon/raccoon.json",
+  "plays": [
+   3,
+   0,
+   3,
+   0,
+   3,
+   3,
+   2,
+   2,
+   0,
+   3,
+   1,
+   3,
+   0,
+   2
+  ],
+  "idleIsNotBreath": "At work, at the pace of the work, not breathing (errata 387).",
+  "playsNote": "Errata 387 (Tyler, 2026-12-28: 'do the rest'): what he did now and then he now goes on doing, frame after frame, from the poses already drawn. While he is talked to he stands and breathes, as before."
  },
  "exit": {
   "path": [

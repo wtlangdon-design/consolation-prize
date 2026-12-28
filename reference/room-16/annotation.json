@@ -1107,6 +1107,32 @@
    "amount": 0.5,
    "flame": true,
    "halo": 52
+  },
+  {
+   "kind": "fire",
+   "id": "stove_fire_right",
+   "rect": [
+    1442,
+    548,
+    14,
+    27
+   ],
+   "cast": 260,
+   "castAmount": 0.9,
+   "seed": 73,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+  },
+  {
+   "kind": "fire",
+   "id": "stove_fire_left",
+   "rect": [
+    1409,
+    548,
+    14,
+    27
+   ],
+   "seed": 84,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
   }
  ],
  "hotspotWhenNote340": "Errata 340: the survey map's Claim One waits for the filing, which is what tells Thad it is his neighbor. The survey is walked before the deed is filed, so in play it is not offered."

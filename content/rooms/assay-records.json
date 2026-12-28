@@ -886,8 +886,8 @@
         210,
         202
       ],
-      "alpha": 0.32,
-      "amount": 4,
+      "alpha": 0.5,
+      "amount": 7,
       "rate": 0.35,
       "rise": 60,
       "drift": 10,
@@ -947,6 +947,72 @@
       "amount": 0.5,
       "flame": true,
       "halo": 40
+    },
+    {
+      "kind": "fire",
+      "id": "lamp_flame",
+      "rect": [
+        1042,
+        254,
+        9,
+        24
+      ],
+      "cast": 210,
+      "castAmount": 0.4,
+      "seed": 36,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+    },
+    {
+      "kind": "fire",
+      "id": "stove_fire_left",
+      "rect": [
+        770,
+        470,
+        9,
+        17
+      ],
+      "cast": 200,
+      "castAmount": 0.8,
+      "seed": 47,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+    },
+    {
+      "kind": "fire",
+      "id": "stove_fire_middle",
+      "rect": [
+        782,
+        470,
+        9,
+        17
+      ],
+      "seed": 58,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+    },
+    {
+      "kind": "fire",
+      "id": "stove_fire_right",
+      "rect": [
+        793,
+        470,
+        9,
+        17
+      ],
+      "seed": 69,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+    },
+    {
+      "kind": "moth",
+      "id": "moth",
+      "rect": [
+        955,
+        185,
+        190,
+        160
+      ],
+      "amount": 1,
+      "rate": 0.3,
+      "seed": 80,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): at the lamp, round and round."
     }
   ]
 }

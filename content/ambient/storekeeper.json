@@ -49,33 +49,31 @@
     198
    ]
   ],
-  "rate": 0.25,
+  "rate": 0.8,
   "phase": 0.3,
-  "breaks": [
-   [
-    1,
-    0,
-    1,
-    0
-   ],
-   [
-    2,
-    2,
-    2,
-    2,
-    0
-   ],
-   [
-    3,
-    3,
-    3,
-    0
-   ]
-  ],
-  "breakEvery": 6,
   "frameNote": "He rests between 0 and 1; breaks write on the form (2) or lean forward (3), so a deliberate action comes at least every 15 s (tests/movement.test.mjs). Cut at the room's scale, drawn 1:1.",
   "provenance": "reference/mercantile-keeper/handback.md",
   "depthY": 679,
-  "depthYNote": "The depth his 1:1 scale belongs to: about one counter-depth behind the counter's foot, where the room's curve carried back makes a man 390 px, the height the cut snapped him at (tools/art/mercantile-keeper-cut.py). Read by the checks only (tests/one-level.test.mjs); the engine draws the sheet 1:1."
+  "depthYNote": "The depth his 1:1 scale belongs to: about one counter-depth behind the counter's foot, where the room's curve carried back makes a man 390 px, the height the cut snapped him at (tools/art/mercantile-keeper-cut.py). Read by the checks only (tests/one-level.test.mjs); the engine draws the sheet 1:1.",
+  "plays": [
+   2,
+   2,
+   1,
+   2,
+   2,
+   0,
+   2,
+   2,
+   2,
+   1,
+   3,
+   3,
+   0,
+   2,
+   2,
+   0
+  ],
+  "idleIsNotBreath": "At work, at the pace of the work, not breathing (errata 387).",
+  "playsNote": "Errata 387 (Tyler, 2026-12-28: 'do the rest'): what he did now and then he now goes on doing, frame after frame, from the poses already drawn. While he is talked to he stands and breathes, as before."
  }
 }

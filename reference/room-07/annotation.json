@@ -409,6 +409,34 @@
    "rate": 0.05,
    "seed": 702,
    "amount": 0.38
+  },
+  {
+   "kind": "fire",
+   "id": "lamp_left_flame",
+   "rect": [
+    1152,
+    324,
+    12,
+    30
+   ],
+   "cast": 210,
+   "castAmount": 0.4,
+   "seed": 58,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+  },
+  {
+   "kind": "fire",
+   "id": "lamp_right_flame",
+   "rect": [
+    1575,
+    324,
+    12,
+    32
+   ],
+   "cast": 210,
+   "castAmount": 0.4,
+   "seed": 69,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
   }
  ],
  "chainWaits": {

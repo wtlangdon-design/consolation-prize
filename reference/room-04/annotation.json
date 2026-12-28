@@ -335,8 +335,8 @@
     120,
     170
    ],
-   "amount": 3,
-   "rate": 0.2,
+   "amount": 6,
+   "rate": 0.3,
    "id": "lamp",
    "note": "Errata 273: the room's own small motion (engine/render/MotionLayer.ts). Placed by eye on the plate; nothing here waits on a puzzle's flag."
   },
@@ -358,6 +358,35 @@
    ],
    "id": "lamp_motes",
    "note": ""
+  },
+  {
+   "kind": "fire",
+   "id": "lamp_flame",
+   "rect": [
+    988,
+    118,
+    12,
+    27
+   ],
+   "on": "lamp",
+   "cast": 330,
+   "castAmount": 0.4,
+   "seed": 79,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+  },
+  {
+   "kind": "moth",
+   "id": "moth",
+   "rect": [
+    870,
+    90,
+    250,
+    150
+   ],
+   "amount": 2,
+   "rate": 0.3,
+   "seed": 90,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): at the lamp, round and round."
   }
  ]
 }
