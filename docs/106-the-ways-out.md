@@ -50,7 +50,7 @@
 
 ## ROOM 14 · BOOT HILL
 
-> **THE GATE** — LOOK 1 "The gate, and the whole town lit up below it. From up here Consolation looks as if it knows what it's doing." · 2 "Two posts, a crossbar, and half a gate hung on one side. Nobody up here has ever needed the other half." · 3 "The path goes down through it toward the lights. I've walked it more often than most of the residents ever will." | LISTEN 1 "Wind through the gateway, carrying a little of the town up the hill with it." · 2 "The half gate knocking against its post, once, when the wind remembers it." · 3 "The town below, too far off to make out, and close enough to know it's there."
+> **THE GATE** — LOOK 1 "The gate, and the whole town lit up below! From up here you'd swear it knew what it was doing." · 2 "Two posts, a crossbar and half a gate. I suppose nobody's ever tried to leave in a hurry." · 3 "The path goes down through it to the lights. I'm one of the few who gets to use it in that direction." | LISTEN 1 "Wind through the gateway, with a little of the town in it." · 2 "The half gate, knocking once against its post." · 3 "The town, too far off to make out, and close enough to know it's there."
 
 ## ROOM 20 · THE BACK ALLEY
 
@@ -90,7 +90,7 @@
 
 ## ROOM 28 · SHENG'S LAUNDRY
 
-> **THE ROAD** — LOOK 1 "The front door, propped open for the steam. Outside, the washing on the line has a better view of the road than anyone in town." · 2 "A shirt on the line just outside, waiting for its owner. Some of them have waited years." · 3 "The doorstep is swept, and swept again. The mud stops here. It has been told." | LISTEN 1 "The coppers behind me, the road in front, and the doorway deciding between them." · 2 "Washing flapping on the line outside, very slowly, as if it were being paid by the hour." · 3 "The road outside, and nobody on it in a hurry. Nobody brings laundry in a hurry."
+> **THE ROAD** — LOOK 1 "The front door, propped open for the steam. The washing's got a better view of the road than I have." · 2 "There's a shirt on the line just outside, waiting for its owner. Some of them have waited years." · 3 "The doorstep's been swept, and then swept again. The mud stops here. I think he's spoken to it." | LISTEN 1 "The coppers behind me, the road in front." · 2 "Washing, flapping very slowly, as if it's paid by the hour." · 3 "A road with nobody hurrying on it. Nobody's ever hurried to a laundry."
 
 ## ROOM 29 · THE HIGH RIDGE
 

@@ -148,22 +148,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A pewter plate, going down the line of mourners hand to hand, for the second time.",
+            "say": "A pewter plate, going down the line hand to hand for the second time.",
             "repeat": [
-              "It is heavier at every pair of hands. Nobody here knew Mr. Pike, and they are paying for it.",
-              "Silver, mostly, and one button. There is always one button."
+              "It's heavier at every pair of hands. Nobody here knew Mr. Pike, and they're paying for him anyway. I've decided to be proud of them.",
+              "Silver, mostly, and one button. There's always one button."
             ],
             "then": [
-              "The first time, the Reverend was not satisfied."
+              "The Reverend wasn't satisfied with the first."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A coin, and a pause, and the next coin. The pause is the plate being looked into.",
+            "say": "A coin, and a pause, and the next coin. The pause is somebody looking in the plate.",
             "repeat": [
-              "Somebody makes change out of it, quietly, and is watched doing it.",
-              "It rings lower each time it is passed. A full plate has a very comfortable note."
+              "Somebody making change out of it, quietly, and being watched.",
+              "It rings lower each time it's passed. That's a very comfortable note, a full plate."
             ]
           }
         ],
@@ -416,22 +416,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A cartwheel of lilies, left against a headboard six years too late.",
+            "say": "A cartwheel of lilies, six years too late. The ribbon says SINCERELY.",
             "repeat": [
-              "It is the largest thing on Boot Hill that is not a grievance.",
-              "Nobody will come back for it. It has done what it was sent to do, which was to be seen arriving."
-            ],
-            "then": [
-              "The ribbon says SINCERELY."
+              "It's the biggest thing on the hill that isn't a mule.",
+              "Nobody's coming back for it. It's done its job. It was seen arriving."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Lilies, settling. Wire under them, doing the real work.",
+            "say": "Lilies, settling, and the wire doing the real work.",
             "repeat": [
-              "The ribbon, lifting in the wind and laying itself straight again.",
-              "Nothing. Flowers are quiet about who paid."
+              "The ribbon, lifting in the wind and lying straight again.",
+              "Leaves, going dry already."
             ]
           }
         ],
@@ -530,10 +527,10 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A rail fence down one side of the hill, as far as the gate.",
+            "say": "A rail fence, down one side of the hill as far as the gate.",
             "repeat": [
-              "Split rails, pegged rather than nailed, and every peg tight. Somebody walks this fence.",
-              "It runs from the gate to the edge of the hill and stops, as if it had made its point."
+              "Split rails, pegged, and every peg's tight. Somebody walks this fence. I like whoever it is.",
+              "It runs from the gate to the edge of the hill and stops, as if it'd made its point."
             ],
             "then": [
               "The other sides are left to good manners."
@@ -544,14 +541,14 @@
           {
             "say": "Wind in the rails, a low hum with no tune in it. I've looked for one.",
             "repeat": [
-              "A rail ticking as the night cools it. It's the only thing up here keeping time.",
-              "Nothing. Up here even the fence is careful how loud it is."
+              "A rail ticking as the night cools it.",
+              "Even the fence is careful how loud it is, up here."
             ]
           }
         ]
       },
       "overrides": {
-        "PUSH": "It holds. The undertaker maintains it. His clients do not leave, but their reputation for it must be kept up."
+        "PUSH": "It holds. The undertaker sees to that. Nobody inside has ever tried it, but he likes to be sure."
       }
     },
     {
@@ -570,19 +567,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Reverend Sowerby, with his book open at the place, ready to see me off.",
+            "say": "The Reverend, book open at the place, ready to see me off.",
             "repeat": [
-              "There is a pencil behind his ear, for the counting.",
-              "He has not looked at me once. The clergy see the soul, and I am keeping mine out of sight."
+              "There's a pencil behind his ear. That'll be for the counting.",
+              "He hasn't looked at me once. He's here for my soul, and I'm keeping it well under my hat."
+            ],
+            "then": [
+              "He looks as if he's looking forward to it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "He is turning pages to find his place, and finding it twice.",
+            "say": "Pages, turning. He's lost his place, and found it, and lost it.",
             "repeat": [
-              "He hums the opening of a hymn under his breath, to see if it still fits.",
-              "Nothing. He is saving it."
+              "He's humming the start of a hymn, to see if it still fits him. It's a third too high.",
+              "A breath in, and held. He's saving it."
             ]
           }
         ],
@@ -630,7 +630,7 @@
         ]
       },
       "overrides": {
-        "PICK_UP": "He would charge for it."
+        "PICK_UP": "He'd charge for it."
       },
       "walkTo": {
         "x": 1180,
@@ -834,22 +834,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The undertaker, at Grievance's head in his good apron.",
+            "say": "The undertaker, at Grievance's head, in his good apron. He's the only man here who knows that box is empty, and he's sweating enough for both of us.",
             "repeat": [
-              "He keeps not looking at me, which is very nearly the same thing as looking at me.",
-              "He has a hand on her bridle. She allows it, the way she allows weather."
-            ],
-            "then": [
-              "He is the only man here who knows the coffin is empty, and he is sweating for both of us."
+              "He keeps not looking at me. He's doing it so hard that people are going to notice.",
+              "He's got a hand on her bridle. She allows it, the way she allows weather."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "He is murmuring to the mule. It sounds like an apology.",
+            "say": "He's murmuring to the mule. It sounds like an apology.",
             "repeat": [
-              "His boots shift on the gravel. He would like to be anywhere else, the box included.",
-              "Nothing. He has stopped murmuring. It was not working."
+              "His boots, shifting on the gravel.",
+              "He's stopped murmuring. I don't think it was working."
             ]
           }
         ],
@@ -868,7 +865,7 @@
         ]
       },
       "overrides": {
-        "PICK_UP": "He is holding the mule. Somebody has to."
+        "PICK_UP": "He's holding the mule. Somebody has to."
       },
       "walkTo": {
         "x": 1690,
@@ -894,11 +891,11 @@
           {
             "say": "Half the town, in black, at the gate.",
             "repeat": [
-              "They are standing the way people stand at a stopped coach, politely, looking at their watches.",
-              "Not one of them has looked at me twice. A funeral is the one place nobody looks anybody in the face."
+              "They're standing the way people stand by a stopped coach, politely, looking at their watches.",
+              "Not one of them's looked at me twice. A funeral's the one place nobody looks anybody in the face."
             ],
             "then": [
-              "Nobody here has buried me before, and they would like to get it right."
+              "They've never buried me before, and they want to get it right."
             ]
           }
         ],
@@ -906,11 +903,11 @@
           {
             "say": "Somebody says I was a quiet sort of fellow. Somebody else says I was new.",
             "repeat": [
-              "A watch being wound, and then a second watch, out of sympathy.",
-              "Somebody asks whether the mule always does this. The undertaker says she has never done it before. Everybody looks at the coffin."
+              "A watch being wound, and then a second watch, to keep it company.",
+              "Somebody asks if the mule always does this. The undertaker says never. Everybody looks at the coffin."
             ],
             "then": [
-              "They agree that will be it."
+              "They agree that'll be it."
             ]
           }
         ],
@@ -925,7 +922,7 @@
         ]
       },
       "overrides": {
-        "PICK_UP": "They have come to carry me. It would confuse things to carry them."
+        "PICK_UP": "They've come to carry me. If I start carrying them, we'll be here all night."
       },
       "walkTo": {
         "x": 500,
@@ -949,13 +946,13 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Grievance, in black harness, standing at the gate as if it were a wall.",
+            "say": "Grievance, in black, standing at the gate as if it were a wall.",
             "repeat": [
-              "She has carried every coffin in Consolation up this hill. She has never once been fooled, and she does not mean to start with mine.",
-              "Her ears are flat. The livery man would call it professional."
+              "She's carried every coffin in Consolation up this hill, and she's never once been fooled. She doesn't mean to start with mine.",
+              "Her ears are flat. The livery man would call that professional."
             ],
             "then": [
-              "Her head is turned toward the hearse."
+              "She's looking at the hearse."
             ]
           }
         ],
@@ -963,8 +960,8 @@
           {
             "say": "A long breath out through the nose, aimed at the coffin.",
             "repeat": [
-              "Her harness creaks as she shifts her weight. She shifts it away from the hill.",
-              "Nothing. She has said what she has to say."
+              "Her harness creaks. She's shifted her weight, and she's shifted it away from the hill.",
+              "Not a breath. She's said what she's got to say."
             ]
           }
         ],
@@ -976,9 +973,9 @@
         ]
       },
       "overrides": {
-        "PULL": "She considers the request, declines it, and goes on looking at the coffin.",
-        "PUSH": "From behind? At a funeral? I would be the second thing they buried.",
-        "PICK_UP": "She is in harness, and in no mood."
+        "PULL": "She thinks it over, says no, and goes back to looking at the coffin.",
+        "PUSH": "From behind? At a funeral? I'd be the second thing they buried.",
+        "PICK_UP": "She's in harness, and in no mood."
       },
       "walkTo": {
         "x": 1560,
@@ -1099,10 +1096,10 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "My coffin is inside, behind the glass.",
+            "say": "My coffin's inside, behind the glass.",
             "repeat": [
-              "Black lacquer, brass lamps and a plume on the roof. I have never traveled in such style, and I am not traveling now.",
-              "The rear of the hearse shuts on a latch. It is the kind of latch that assumes nobody inside will want out."
+              "Black lacquer, brass lamps, a plume! I've never traveled in such style. I'm not traveling now, either.",
+              "The back shuts on a latch. It's the kind of latch that assumes nobody inside will want out."
             ],
             "then": [
               "The curtains are drawn, out of respect for a man who isn't there."
@@ -1111,10 +1108,10 @@
         ],
         "LISTEN_TO": [
           {
-            "say": "The coffin shifts an inch every time the wind leans on the hearse.",
+            "say": "The coffin shifts an inch every time the wind leans on it.",
             "repeat": [
-              "The brass lamps creak on their brackets whenever the wind comes over the hill.",
-              "Not a sound out of the coffin. That is the whole problem."
+              "The brass lamps, creaking on their brackets.",
+              "Not a sound out of the coffin. That's the whole trouble."
             ],
             "then": [
               "It weighs nothing, and she knows it."
@@ -1205,9 +1202,9 @@
         ]
       },
       "overrides": {
-        "PUSH": "The deceased does not push. It would look keen.",
-        "PULL": "It is attached to the mule, and the mule is attached to the ground.",
-        "PICK_UP": "With what is in it, I very nearly could."
+        "PUSH": "The deceased doesn't push. It'd look keen.",
+        "PULL": "It's attached to the mule, and the mule's attached to the ground.",
+        "PICK_UP": "With what's in it, I very nearly could."
       },
       "walkTo": {
         "x": 1000,
@@ -1281,25 +1278,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The gate, and the whole town lit up below it. From up here Consolation looks as if it knows what it's doing.",
+            "say": "The gate, and the whole town lit up below! From up here you'd swear it knew what it was doing.",
             "repeat": [
-              "Two posts, a crossbar, and half a gate hung on one side. Nobody up here has ever needed the other half.",
-              "The path goes down through it toward the lights. I've walked it more often than most of the residents ever will."
+              "Two posts, a crossbar and half a gate. I suppose nobody's ever tried to leave in a hurry.",
+              "The path goes down through it to the lights. I'm one of the few who gets to use it in that direction."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind through the gateway, carrying a little of the town up the hill with it.",
+            "say": "Wind through the gateway, with a little of the town in it.",
             "repeat": [
-              "The half gate knocking against its post, once, when the wind remembers it.",
-              "The town below, too far off to make out, and close enough to know it's there."
+              "The half gate, knocking once against its post.",
+              "The town, too far off to make out, and close enough to know it's there."
             ]
           }
         ]
       },
       "overrides": {
-        "CLOSE": "It swings back. The latch is broken in the direction of welcome, which is not the direction you want a graveyard broken in."
+        "CLOSE": "It swings open again. The latch has broken in the welcoming direction, and I'm not sure I like that in a graveyard."
       },
       "fallback": [],
       "defaultVerb": "WALK_TO",

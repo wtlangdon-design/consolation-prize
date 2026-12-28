@@ -106,101 +106,101 @@
     {
       "name": "THE FENCE",
       "LOOK_AT": [
-        "A rail fence down one side of the hill, as far as the gate. The other sides are left to good manners.",
-        "Split rails, pegged rather than nailed, and every peg tight. Somebody walks this fence.",
-        "It runs from the gate to the edge of the hill and stops, as if it had made its point."
+        "A rail fence, down one side of the hill as far as the gate. The other sides are left to good manners.",
+        "Split rails, pegged, and every peg's tight. Somebody walks this fence. I like whoever it is.",
+        "It runs from the gate to the edge of the hill and stops, as if it'd made its point."
       ],
       "LISTEN_TO": [
         "Wind in the rails, a low hum with no tune in it. I've looked for one.",
-        "A rail ticking as the night cools it. It's the only thing up here keeping time.",
-        "Nothing. Up here even the fence is careful how loud it is."
+        "A rail ticking as the night cools it.",
+        "Even the fence is careful how loud it is, up here."
       ],
       "overrides": {
-        "PUSH": "It holds. The undertaker maintains it. His clients do not leave, but their reputation for it must be kept up."
+        "PUSH": "It holds. The undertaker sees to that. Nobody inside has ever tried it, but he likes to be sure."
       }
     },
     {
       "name": "THE HEARSE",
       "LOOK_AT": [
-        "My coffin is inside, behind the glass. The curtains are drawn, out of respect for a man who isn't there.",
-        "Black lacquer, brass lamps and a plume on the roof. I have never traveled in such style, and I am not traveling now.",
-        "The rear of the hearse shuts on a latch. It is the kind of latch that assumes nobody inside will want out."
+        "My coffin's inside, behind the glass. The curtains are drawn, out of respect for a man who isn't there.",
+        "Black lacquer, brass lamps, a plume! I've never traveled in such style. I'm not traveling now, either.",
+        "The back shuts on a latch. It's the kind of latch that assumes nobody inside will want out."
       ],
       "LISTEN_TO": [
-        "The coffin shifts an inch every time the wind leans on the hearse. It weighs nothing, and she knows it.",
-        "The brass lamps creak on their brackets whenever the wind comes over the hill.",
-        "Not a sound out of the coffin. That is the whole problem."
+        "The coffin shifts an inch every time the wind leans on it. It weighs nothing, and she knows it.",
+        "The brass lamps, creaking on their brackets.",
+        "Not a sound out of the coffin. That's the whole trouble."
       ],
       "overrides": {
-        "PUSH": "The deceased does not push. It would look keen.",
-        "PULL": "It is attached to the mule, and the mule is attached to the ground.",
-        "PICK_UP": "With what is in it, I very nearly could."
+        "PUSH": "The deceased doesn't push. It'd look keen.",
+        "PULL": "It's attached to the mule, and the mule's attached to the ground.",
+        "PICK_UP": "With what's in it, I very nearly could."
       }
     },
     {
       "name": "GRIEVANCE, AT THE GATE",
       "LOOK_AT": [
-        "Grievance, in black harness, standing at the gate as if it were a wall. Her head is turned toward the hearse.",
-        "She has carried every coffin in Consolation up this hill. She has never once been fooled, and she does not mean to start with mine.",
-        "Her ears are flat. The livery man would call it professional."
+        "Grievance, in black, standing at the gate as if it were a wall. She's looking at the hearse.",
+        "She's carried every coffin in Consolation up this hill, and she's never once been fooled. She doesn't mean to start with mine.",
+        "Her ears are flat. The livery man would call that professional."
       ],
       "LISTEN_TO": [
         "A long breath out through the nose, aimed at the coffin.",
-        "Her harness creaks as she shifts her weight. She shifts it away from the hill.",
-        "Nothing. She has said what she has to say."
+        "Her harness creaks. She's shifted her weight, and she's shifted it away from the hill.",
+        "Not a breath. She's said what she's got to say."
       ],
       "overrides": {
-        "PULL": "She considers the request, declines it, and goes on looking at the coffin.",
-        "PUSH": "From behind? At a funeral? I would be the second thing they buried.",
-        "PICK_UP": "She is in harness, and in no mood."
+        "PULL": "She thinks it over, says no, and goes back to looking at the coffin.",
+        "PUSH": "From behind? At a funeral? I'd be the second thing they buried.",
+        "PICK_UP": "She's in harness, and in no mood."
       }
     },
     {
       "name": "THE MOURNERS",
       "LOOK_AT": [
-        "Half the town, in black, at the gate. Nobody here has buried me before, and they would like to get it right.",
-        "They are standing the way people stand at a stopped coach, politely, looking at their watches.",
-        "Not one of them has looked at me twice. A funeral is the one place nobody looks anybody in the face."
+        "Half the town, in black, at the gate. They've never buried me before, and they want to get it right.",
+        "They're standing the way people stand by a stopped coach, politely, looking at their watches.",
+        "Not one of them's looked at me twice. A funeral's the one place nobody looks anybody in the face."
       ],
       "LISTEN_TO": [
-        "Somebody says I was a quiet sort of fellow. Somebody else says I was new. They agree that will be it.",
-        "A watch being wound, and then a second watch, out of sympathy.",
-        "Somebody asks whether the mule always does this. The undertaker says she has never done it before. Everybody looks at the coffin."
+        "Somebody says I was a quiet sort of fellow. Somebody else says I was new. They agree that'll be it.",
+        "A watch being wound, and then a second watch, to keep it company.",
+        "Somebody asks if the mule always does this. The undertaker says never. Everybody looks at the coffin."
       ],
       "overrides": {
-        "PICK_UP": "They have come to carry me. It would confuse things to carry them."
+        "PICK_UP": "They've come to carry me. If I start carrying them, we'll be here all night."
       }
     },
     {
       "name": "THE UNDERTAKER",
       "LOOK_AT": [
-        "The undertaker, at Grievance's head in his good apron. He is the only man here who knows the coffin is empty, and he is sweating for both of us.",
-        "He keeps not looking at me, which is very nearly the same thing as looking at me.",
-        "He has a hand on her bridle. She allows it, the way she allows weather."
+        "The undertaker, at Grievance's head, in his good apron. He's the only man here who knows that box is empty, and he's sweating enough for both of us.",
+        "He keeps not looking at me. He's doing it so hard that people are going to notice.",
+        "He's got a hand on her bridle. She allows it, the way she allows weather."
       ],
       "LISTEN_TO": [
-        "He is murmuring to the mule. It sounds like an apology.",
-        "His boots shift on the gravel. He would like to be anywhere else, the box included.",
-        "Nothing. He has stopped murmuring. It was not working."
+        "He's murmuring to the mule. It sounds like an apology.",
+        "His boots, shifting on the gravel.",
+        "He's stopped murmuring. I don't think it was working."
       ],
       "overrides": {
-        "PICK_UP": "He is holding the mule. Somebody has to."
+        "PICK_UP": "He's holding the mule. Somebody has to."
       }
     },
     {
       "name": "REVEREND SOWERBY, AT THE GATE",
       "LOOK_AT": [
-        "Reverend Sowerby, with his book open at the place, ready to see me off.",
-        "There is a pencil behind his ear, for the counting.",
-        "He has not looked at me once. The clergy see the soul, and I am keeping mine out of sight."
+        "The Reverend, book open at the place, ready to see me off. He looks as if he's looking forward to it.",
+        "There's a pencil behind his ear. That'll be for the counting.",
+        "He hasn't looked at me once. He's here for my soul, and I'm keeping it well under my hat."
       ],
       "LISTEN_TO": [
-        "He is turning pages to find his place, and finding it twice.",
-        "He hums the opening of a hymn under his breath, to see if it still fits.",
-        "Nothing. He is saving it."
+        "Pages, turning. He's lost his place, and found it, and lost it.",
+        "He's humming the start of a hymn, to see if it still fits him. It's a third too high.",
+        "A breath in, and held. He's saving it."
       ],
       "overrides": {
-        "PICK_UP": "He would charge for it."
+        "PICK_UP": "He'd charge for it."
       }
     },
     {
@@ -222,14 +222,14 @@
     {
       "name": "THE COLLECTION PLATE",
       "LOOK_AT": [
-        "A pewter plate, going down the line of mourners hand to hand, for the second time. The first time, the Reverend was not satisfied.",
-        "It is heavier at every pair of hands. Nobody here knew Mr. Pike, and they are paying for it.",
-        "Silver, mostly, and one button. There is always one button."
+        "A pewter plate, going down the line hand to hand for the second time. The Reverend wasn't satisfied with the first.",
+        "It's heavier at every pair of hands. Nobody here knew Mr. Pike, and they're paying for him anyway. I've decided to be proud of them.",
+        "Silver, mostly, and one button. There's always one button."
       ],
       "LISTEN_TO": [
-        "A coin, and a pause, and the next coin. The pause is the plate being looked into.",
-        "Somebody makes change out of it, quietly, and is watched doing it.",
-        "It rings lower each time it is passed. A full plate has a very comfortable note."
+        "A coin, and a pause, and the next coin. The pause is somebody looking in the plate.",
+        "Somebody making change out of it, quietly, and being watched.",
+        "It rings lower each time it's passed. That's a very comfortable note, a full plate."
       ]
     },
     {
@@ -248,20 +248,20 @@
     {
       "name": "THE COLONEL'S WREATH",
       "LOOK_AT": [
-        "A cartwheel of lilies, left against a headboard six years too late. The ribbon says SINCERELY.",
-        "It is the largest thing on Boot Hill that is not a grievance.",
-        "Nobody will come back for it. It has done what it was sent to do, which was to be seen arriving."
+        "A cartwheel of lilies, six years too late. The ribbon says SINCERELY.",
+        "It's the biggest thing on the hill that isn't a mule.",
+        "Nobody's coming back for it. It's done its job. It was seen arriving."
       ],
       "LISTEN_TO": [
-        "Lilies, settling. Wire under them, doing the real work.",
-        "The ribbon, lifting in the wind and laying itself straight again.",
-        "Nothing. Flowers are quiet about who paid."
+        "Lilies, settling, and the wire doing the real work.",
+        "The ribbon, lifting in the wind and lying straight again.",
+        "Leaves, going dry already."
       ]
     }
   ],
   "exitsAndUnplaced": {
     "THE GATE": {
-      "CLOSE": "It swings back. The latch is broken in the direction of welcome, which is not the direction you want a graveyard broken in."
+      "CLOSE": "It swings open again. The latch has broken in the welcoming direction, and I'm not sure I like that in a graveyard."
     }
   }
 }

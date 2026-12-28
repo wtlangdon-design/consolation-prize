@@ -162,22 +162,22 @@
 
 **THE COPPERS**
 > **LOOK:** "Four coppers, steaming, and a system for moving between them that I could not describe but which is clearly correct."
-> **LISTEN:** "Water, and a rhythm to it. Somebody has worked out the fastest way to do this and has been doing it that way for years."
+> **LISTEN:** "There's a rhythm to it. He's found the quickest way there is, and he's kept to it for years."
 
 **THE LEDGER**
-> **LOOK:** "Laundry accounts. And, in the same book, in the same hand, in a column headed nothing at all, rather larger numbers."
+> **LOOK:** "Laundry accounts. And in the same book, in the same hand, a column with no heading, and rather larger numbers."
 > **LISTEN:** "Nothing."
 
 **THE COLLARS**
-> **LOOK:** "Two hundred collars, boxed, by name. Every important man in Consolation is in this box."
-> **LISTEN:** "Nothing. Starch is silent."
+> **LOOK:** "Two hundred collars, boxed, by name. Every important man in Consolation is in here somewhere!"
+> **LISTEN:** "A box, easing in the steam."
 
 **THE THURSDAY BOOK**
-> **LOOK:** "A separate book for Thursdays. Thursdays appear to be different."
-> **LISTEN:** "Nothing."
+> **LOOK:** "A separate book, just for Thursdays. I've never known a day of the week to get a book of its own."
+> **LISTEN:** "The cover, easing."
 
 **THE LINE** · **THE IRONS** · **THE BACK ROOM** · **THE STOVE** · **THE CHAIR BY THE DOOR** · **THE SCALE** · **THE STREET WINDOW**
-> *(The chair — **LOOK:** "A chair by the door, facing out, worn smooth. He sits here and watches the street and everyone assumes he is resting." **LISTEN:** "Nothing.")*
+> *(The chair — **LOOK:** "It's worn smooth. He sits here and watches the street, and everyone thinks he's resting." **LISTEN:** "Nothing.")*
 
 ---
 

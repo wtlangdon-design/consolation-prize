@@ -138,8 +138,8 @@ With it, doc 57's three lines stand, "I have borrowed the lamp from my room" amo
 *Built with doc 115, II-5 and II-1. The wreath is at Pike's marker from the time the Colonel is out of his door.*
 
 **THE COLONEL'S WREATH** · *at Pike's marker*
-**LOOK** 1 "A cartwheel of lilies, left against a headboard six years too late. The ribbon says SINCERELY." · 2 "It is the largest thing on Boot Hill that is not a grievance." · 3 "Nobody will come back for it. It has done what it was sent to do, which was to be seen arriving."
-**LISTEN** 1 "Lilies, settling. Wire under them, doing the real work." · 2 "The ribbon, lifting in the wind and laying itself straight again." · 3 "Nothing. Flowers are quiet about who paid."
+**LOOK** 1 "A cartwheel of lilies, six years too late. The ribbon says SINCERELY." · 2 "It's the biggest thing on the hill that isn't a mule." · 3 "Nobody's coming back for it. It's done its job. It was seen arriving."
+**LISTEN** 1 "Lilies, settling, and the wire doing the real work." · 2 "The ribbon, lifting in the wind and lying straight again." · 3 "Leaves, going dry already."
 
 **THE WREATH, AT THE MARKER**
 - PICK UP, *while the town is on the hill* — "Not while he is forty feet off, counting who looks at it."

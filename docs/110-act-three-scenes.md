@@ -100,24 +100,24 @@ Funeral day, after the séance. The procession has reached the foot of Boot Hill
 **THE WAY ON** · *walk through, while stalled* — "The funeral is waiting on the mule. So am I."
 
 **THE HEARSE**
-**LOOK** 1 "My coffin is inside, behind the glass. The curtains are drawn, out of respect for a man who isn't there." · 2 "Black lacquer, brass lamps and a plume on the roof. I have never traveled in such style, and I am not traveling now." · 3 "The rear of the hearse shuts on a latch. It is the kind of latch that assumes nobody inside will want out."
-**LISTEN** 1 "The coffin shifts an inch every time the wind leans on the hearse. It weighs nothing, and she knows it." · 2 "The brass lamps creak on their brackets whenever the wind comes over the hill." · 3 "Not a sound out of the coffin. That is the whole problem."
+**LOOK** 1 "My coffin's inside, behind the glass. The curtains are drawn, out of respect for a man who isn't there." · 2 "Black lacquer, brass lamps, a plume! I've never traveled in such style. I'm not traveling now, either." · 3 "The back shuts on a latch. It's the kind of latch that assumes nobody inside will want out."
+**LISTEN** 1 "The coffin shifts an inch every time the wind leans on it. It weighs nothing, and she knows it." · 2 "The brass lamps, creaking on their brackets." · 3 "Not a sound out of the coffin. That's the whole trouble."
 
 **GRIEVANCE, AT THE GATE**
-**LOOK** 1 "Grievance, in black harness, standing at the gate as if it were a wall. Her head is turned toward the hearse." · 2 "She has carried every coffin in Consolation up this hill. She has never once been fooled, and she does not mean to start with mine." · 3 "Her ears are flat. The livery man would call it professional."
-**LISTEN** 1 "A long breath out through the nose, aimed at the coffin." · 2 "Her harness creaks as she shifts her weight. She shifts it away from the hill." · 3 "Nothing. She has said what she has to say."
+**LOOK** 1 "Grievance, in black, standing at the gate as if it were a wall. She's looking at the hearse." · 2 "She's carried every coffin in Consolation up this hill, and she's never once been fooled. She doesn't mean to start with mine." · 3 "Her ears are flat. The livery man would call that professional."
+**LISTEN** 1 "A long breath out through the nose, aimed at the coffin." · 2 "Her harness creaks. She's shifted her weight, and she's shifted it away from the hill." · 3 "Not a breath. She's said what she's got to say."
 
 **THE MOURNERS**
-**LOOK** 1 "Half the town, in black, at the gate. Nobody here has buried me before, and they would like to get it right." · 2 "They are standing the way people stand at a stopped coach, politely, looking at their watches." · 3 "Not one of them has looked at me twice. A funeral is the one place nobody looks anybody in the face."
-**LISTEN** 1 "Somebody says I was a quiet sort of fellow. Somebody else says I was new. They agree that will be it." · 2 "A watch being wound, and then a second watch, out of sympathy." · 3 "Somebody asks whether the mule always does this. The undertaker says she has never done it before. Everybody looks at the coffin."
+**LOOK** 1 "Half the town, in black, at the gate. They've never buried me before, and they want to get it right." · 2 "They're standing the way people stand by a stopped coach, politely, looking at their watches." · 3 "Not one of them's looked at me twice. A funeral's the one place nobody looks anybody in the face."
+**LISTEN** 1 "Somebody says I was a quiet sort of fellow. Somebody else says I was new. They agree that'll be it." · 2 "A watch being wound, and then a second watch, to keep it company." · 3 "Somebody asks if the mule always does this. The undertaker says never. Everybody looks at the coffin."
 
 **THE UNDERTAKER**
-**LOOK** 1 "The undertaker, at Grievance's head in his good apron. He is the only man here who knows the coffin is empty, and he is sweating for both of us." · 2 "He keeps not looking at me, which is very nearly the same thing as looking at me." · 3 "He has a hand on her bridle. She allows it, the way she allows weather."
-**LISTEN** 1 "He is murmuring to the mule. It sounds like an apology." · 2 "His boots shift on the gravel. He would like to be anywhere else, the box included." · 3 "Nothing. He has stopped murmuring. It was not working."
+**LOOK** 1 "The undertaker, at Grievance's head, in his good apron. He's the only man here who knows that box is empty, and he's sweating enough for both of us." · 2 "He keeps not looking at me. He's doing it so hard that people are going to notice." · 3 "He's got a hand on her bridle. She allows it, the way she allows weather."
+**LISTEN** 1 "He's murmuring to the mule. It sounds like an apology." · 2 "His boots, shifting on the gravel." · 3 "He's stopped murmuring. I don't think it was working."
 
 **REVEREND SOWERBY, AT THE GATE**
-**LOOK** 1 "Reverend Sowerby, with his book open at the place, ready to see me off." · 2 "There is a pencil behind his ear, for the counting." · 3 "He has not looked at me once. The clergy see the soul, and I am keeping mine out of sight."
-**LISTEN** 1 "He is turning pages to find his place, and finding it twice." · 2 "He hums the opening of a hymn under his breath, to see if it still fits." · 3 "Nothing. He is saving it."
+**LOOK** 1 "The Reverend, book open at the place, ready to see me off. He looks as if he's looking forward to it." · 2 "There's a pencil behind his ear. That'll be for the counting." · 3 "He hasn't looked at me once. He's here for my soul, and I'm keeping it well under my hat."
+**LISTEN** 1 "Pages, turning. He's lost his place, and found it, and lost it." · 2 "He's humming the start of a hymn, to see if it still fits him. It's a third too high." · 3 "A breath in, and held. He's saving it."
 
 **TALK TO THE UNDERTAKER** · *while stalled*
 > **UNDERTAKER:** "She's never carried an empty box up this hill. I don't know how she can tell."
@@ -161,15 +161,15 @@ Funeral day, after the séance. The procession has reached the foot of Boot Hill
 
 **THE WRONG TRIES** · *while stalled*
 - **GRIEVANCE, AT THE GATE** · USE THE TUNING FORK — the existing line: "She has heard it. She does not need to hear it twice."
-- **THE HEARSE** · PUSH — "The deceased does not push. It would look keen."
-- **THE HEARSE** · PULL — "It is attached to the mule, and the mule is attached to the ground."
-- **GRIEVANCE, AT THE GATE** · PULL — "She considers the request, declines it, and goes on looking at the coffin."
-- **GRIEVANCE, AT THE GATE** · PUSH — "From behind? At a funeral? I would be the second thing they buried."
-- **GRIEVANCE, AT THE GATE** · PICK UP — "She is in harness, and in no mood."
-- **THE MOURNERS** · PICK UP — "They have come to carry me. It would confuse things to carry them."
-- **THE UNDERTAKER** · PICK UP — "He is holding the mule. Somebody has to."
-- **REVEREND SOWERBY, AT THE GATE** · PICK UP — "He would charge for it."
-- **THE HEARSE** · PICK UP — "With what is in it, I very nearly could."
+- **THE HEARSE** · PUSH — "The deceased doesn't push. It'd look keen."
+- **THE HEARSE** · PULL — "It's attached to the mule, and the mule's attached to the ground."
+- **GRIEVANCE, AT THE GATE** · PULL — "She thinks it over, says no, and goes back to looking at the coffin."
+- **GRIEVANCE, AT THE GATE** · PUSH — "From behind? At a funeral? I'd be the second thing they buried."
+- **GRIEVANCE, AT THE GATE** · PICK UP — "She's in harness, and in no mood."
+- **THE MOURNERS** · PICK UP — "They've come to carry me. If I start carrying them, we'll be here all night."
+- **THE UNDERTAKER** · PICK UP — "He's holding the mule. Somebody has to."
+- **REVEREND SOWERBY, AT THE GATE** · PICK UP — "He'd charge for it."
+- **THE HEARSE** · PICK UP — "With what's in it, I very nearly could."
 
 ---
 
