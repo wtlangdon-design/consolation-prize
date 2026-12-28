@@ -1044,52 +1044,52 @@ The only prose line in the entire room, on the correct spot:
 *Twelve hotspots. The collar advertisement.*
 
 **THE COPPERS**
-> **LOOK:** "Three copper boilers at a rolling steam. Ah-Lam Sheng runs the only business in the district with repeat customers and clean margins, and the town has decided not to notice."
-> **LISTEN:** "Water at the boil, cloth turning in it. Industry, actually happening."
+> **LOOK:** "Three copper boilers, going like a ship! It's the only business in the district with customers who come back, and the whole town's decided not to notice."
+> **LISTEN:** "Water at the boil, and cloth turning in it. Something's actually getting done."
 
 **THE MANGLE**
-> **LOOK:** "A hand-cranked mangle, the single most reliable machine in the territory. It has never broken. Nobody else can say that about anything they own."
-> **LISTEN:** "Rollers, waiting. A machine that keeps its promises keeps them quietly."
+> **LOOK:** "A hand-cranked mangle, and it's never broken down! There's nobody else in town who can say that about anything they own."
+> **LISTEN:** "Rollers, waiting."
 
 **THE DRYING LINES**
-> **LOOK:** "Lines of shirts drying in ridge wind, whiter than anything else for a hundred miles. From the diggings it looks like the hillside is surrendering."
-> **LISTEN:** "Cloth, filling and luffing. The hill wearing sails."
+> **LOOK:** "What a sight! Whiter than anything for a hundred miles. From the diggings it must look as if the hillside's surrendering."
+> **LISTEN:** "Cloth, filling and falling. The hill's got its sails up."
 
 **THE COLLAR ADVERTISEMENT**
 > **LOOK:** "A printed advertisement for detachable collars, pinned inside the door. The gentleman modeling them is square-jawed, confident, and — I am increasingly sure — the same man as in every printed image in this town."
 > **LISTEN:** "Paper on a nail. The gentleman keeps his own counsel."
 
 **THE TICKET RAIL**
-> **LOOK:** "Claim tickets on a wire, numbered in two scripts. Sheng's numbering has never once been disputed, which makes it the district's most trusted ledger."
-> **LISTEN:** "Paper tags, ticking along the wire. A small abacus of shirts."
+> **LOOK:** "Tickets on a wire, numbered in two scripts. Nobody's ever argued with one, and this is a town that argues about where the mud starts."
+> **LISTEN:** "Paper tags, ticking along the wire."
 
 **THE STARCH CROCK**
-> **LOOK:** "Starch, mixed stiff. Consolation's collars stand up straight even when their owners cannot."
-> **LISTEN:** "A thick, patient bubble. Rigidity, brewing."
+> **LOOK:** "Starch, mixed stiff! Everyone's collar in Consolation stands up straight, even when the man inside can't."
+> **LISTEN:** "One thick, patient bubble."
 
 **THE STOVE & IRONS**
-> **LOOK:** "Flat irons in ranks on the stove top, rotated by weight and heat in an order I could not learn in a year."
-> **LISTEN:** "Iron on iron, set down and taken up. A steady percussion. It's the closest thing this town has to a metronome, and I'd know."
+> **LOOK:** "Flat irons in ranks, moved round by weight and heat. I've watched him do it, and I couldn't learn it in a year. It's like watching somebody play."
+> **LISTEN:** "Iron on iron, set down and taken up. It's the nearest thing this town has to a metronome, and I'd know."
 
 **THE MENDING BASKET**
-> **LOOK:** "Torn shirts awaiting needles. The territory is hard on elbows. Half the mending is the same three men's."
-> **LISTEN:** "Nothing. Damage, at rest."
+> **LOOK:** "Torn shirts, waiting their turn. Half of them belong to the same three men. This is hard country on an elbow."
+> **LISTEN:** "A needle, slipping out of the cloth and ticking on the floor."
 
 **THE HIGH RIDGE PATH**
-> **LOOK:** "The path up the ridge starts at the door, which is why the laundry gets the wind and the wind gets the shirts. It climbs like it means it."
-> **LISTEN:** "Wind, arriving from a long way off with nothing in its pockets."
+> **LOOK:** "The path up the ridge starts at the door, so the laundry gets the wind, and the wind gets the shirts."
+> **LISTEN:** "Wind, from a long way off, with nothing in its pockets."
 
 **THE PAYMENT TIN**
-> **LOOK:** "Coins in a tin, exact change encouraged by a sign in two languages and one universal tone."
-> **LISTEN:** "Honest weight. It does not rattle; it is past rattling."
+> **LOOK:** "A tin of coins, and a sign asking for exact change in two languages. It manages the same tone in both!"
+> **LISTEN:** "It doesn't rattle. It's too full to rattle."
 
 **SHENG'S CHAIR**
-> **LOOK:** "A chair by the door, angled at the ridge, for the ten minutes a day the boilers allow. The view is the wage."
-> **LISTEN:** "The chair is still warm-sounding, if that is a thing. The ten minutes were recent."
+> **LOOK:** "A chair by the door, turned to the ridge, for the ten minutes a day the boilers allow him. He's chosen the best view in town, and I don't think he's told anyone."
+> **LISTEN:** "The rush seat, still easing. He's not long up."
 
 **THE WINDOW, STEAMED**
-> **LOOK:** "The one window, permanently fogged from inside. The town appears through it as coloured weather, which flatters it."
-> **LISTEN:** "A drop of condensation running. The window keeps time in its own way."
+> **LOOK:** "The one window, fogged from inside. The whole town goes by it as colored weather. It's an improvement."
+> **LISTEN:** "A drop, running down the glass, taking its time."
 
 ---
 
@@ -1156,39 +1156,39 @@ The only prose line in the entire room, on the correct spot:
 *Act III. Nine hotspots. The deceased is attending.*
 
 **THE COFFIN** *(occupied, officially)*
-> **LOOK:** "My coffin. Pine, with handles and a name plate. I am given to understand I look natural."
-> **LISTEN:** "Nothing from inside, which is the least I can do."
+> **LOOK:** "My coffin. Pine, with handles and a name plate! It's the finest thing I've ever owned, and I'd give it back tomorrow."
+> **LISTEN:** "Not a sound from inside. It's the least I can do."
 
 **THE NAME PLATE**
 > **LOOK:** "THADDEUS GRUB, it says. Even my death is missing a B. I'd complain, but the plate was free, and so, apparently, was I."
 > **LISTEN:** "Brass. It rings a little flat, which in this town is house style."
 
 **THE MOURNERS**
-> **LOOK:** "A respectable turnout for a man of my brief acquaintance. Several are here for the singing. One is here for the will. There is no will."
-> **LISTEN:** "Shuffling, a cough, and somewhere in the middle of it, genuine crying. I was not prepared for the crying."
+> **LOOK:** "What a turnout! Several are here for the singing, and one's here for the will. There isn't a will."
+> **LISTEN:** "Shuffling, a cough, and in the middle of it, somebody really crying. I wasn't ready for the crying."
 
 **REVEREND SOWERBY, OFFICIATING**
 > **LOOK:** "Three words and a free amen! I bought the smallest funeral in the district, and I'm proud of every inch of it. He keeps almost catching my eye and electing not to."
 > **LISTEN:** "'He was present.' He's trying it under his breath, three different ways."
 
 **THE FLOWERS, WAXED**
-> **LOOK:** "The undertaker's wax lilies, making their weekly appearance. We are old colleagues by now, the lilies and I."
-> **LISTEN:** "Nothing. They are beyond all that, as previously established."
+> **LOOK:** "The undertaker's wax lilies! We're old colleagues by now, the lilies and I."
+> **LISTEN:** "They're wax. They've got nothing to add."
 
 **THE GRAVE**
-> **LOOK:** "Dug neat, in a good spot, uphill of the seepage — the undertaker does honest work for dishonest occasions. I am oddly touched by the drainage."
-> **LISTEN:** "Loose soil trickling back in. The ground, impatient."
+> **LOOK:** "It's dug neat, in a good spot, well uphill of the damp. He does honest work, the undertaker, even for a dishonest occasion. I'm oddly moved by the drainage."
+> **LISTEN:** "Loose soil, trickling back in. It's in more of a hurry than I am."
 
 **THE HEADBOARD**
-> **LOOK:** "A board, painted while the paint lasted: my name, one date, and HE TUNED. As epitaphs in Boot Hill run, that is generous and accurate, which puts it in rare company."
-> **LISTEN:** "Wet paint, drying. My legacy, curing in the night air."
+> **LOOK:** "A board with my name, one date, and HE TUNED. I couldn't have put it better, and I've been trying to for years."
+> **LISTEN:** "Wet paint, drying in the night air."
 
 **GRIEVANCE, IN BLACK**
-> **LOOK:** "Grievance in the hearse harness, wearing black well, as advertised. She has attended more funerals than the Reverend and behaves better at them."
-> **LISTEN:** "A slow breath through the nose. Professional composure."
+> **LOOK:** "Grievance, in the hearse harness, and black suits her. She's been to more funerals than the Reverend, and she behaves better at them."
+> **LISTEN:** "A slow breath through the nose."
 
 **THE ONE WHO KNOWS** *(at the back)*
-> **LOOK:** "At the back, not singing: Hob, hat in hand, watching a funeral he knows to be empty with an expression I cannot price. It takes one to know one, I suppose."
+> **LOOK:** "At the back, not singing: Hob, with his hat in his hand. He's watching a funeral he knows is empty, and I can't read his face at all."
 > **LISTEN:** "Nothing from him. He mourns the way he watches. Completely, and without comment."
 
 ---

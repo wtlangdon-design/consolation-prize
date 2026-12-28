@@ -28,7 +28,7 @@ export const NEEDED = {
   'four minutes': "the coffin (E7, E8): the player is sealed in for that long, and Hob counts it (errata 52, 71)",
   'Four minutes, he said': 'the coffin (E7): Hob said how long, and the player is living it',
   'ten minutes a day': "the boilermen's break at the chair: a fact of their day, not of his",
-  'The ten minutes': "the boilermen's break, again",
+  'his ten minutes': "Sheng's break at the chair, again",
   'thirty days': 'the statute F5 turns on: a claim worked by its holder within thirty days, so Mott must come forward',
   'ninety days': 'the ninety-day rule is D1-D6: the number is the puzzle',
   'Six weeks': "the lost dog's story: how long he has been lost is the joke of where he was",

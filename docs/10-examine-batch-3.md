@@ -101,11 +101,11 @@
 *Nine hotspots. Thad is present at his own, and can examine all of it, which is the joke and also not the joke.*
 
 **THE MOURNERS**
-> **LOOK:** "Seven people have come to my funeral. I have been in Consolation less than a month. I do not know what to do with this and I am going to have to get into the box shortly."
-> **LISTEN:** "Nothing. Seven people, not talking."
+> **LOOK:** "Seven people! I've been here less than a month. I don't know what to do with that, and I've got to get into the box in a minute."
+> **LISTEN:** "Seven people, not talking."
 
 **HOB, AT THE EDGE**
-> **LOOK:** "The night watchman, standing at the back, off his rounds. I have never once seen him stand still."
+> **LOOK:** "The night watchman, off his rounds. I've never once seen him stand still."
 > **LISTEN:** "Nothing."
 
 **THE MARKER**
@@ -122,10 +122,10 @@
 
 **THE DIRT PILE**
 > **LOOK:** "The dirt that was in the hole, beside the hole, waiting."
-> **LISTEN:** "Nothing."
+> **LISTEN:** "A few crumbs, settling."
 
 **THE HATS** · **THE SKY** · **BOOT HILL, BEYOND**
-> *(The hats — **LOOK:** "Every man here has taken his hat off. For me. On the strength of a notice in the Clarion that misspelled my name.")*
+> *(The hats — **LOOK:** "Every man here has taken his hat off. For me! On the strength of a notice in the Clarion that misspelled my name.")*
 
 ---
 

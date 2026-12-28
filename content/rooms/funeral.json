@@ -36,10 +36,10 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The rest of Boot Hill, rising behind in rows. My new neighbors, keeping a respectful distance.",
+            "say": "The rest of the hill, going up in rows. They're my new neighbors, and so far they've been very good about the noise.",
             "repeat": [
-              "Ezra Pike is up there, third row, second from the end. I came a very long way to join him.",
-              "From here the markers look like a crowd that came early and sat down."
+              "Ezra Pike's up there, third row, second from the end. I came a very long way to join him.",
+              "From down here the markers look like a crowd that came early and sat down."
             ]
           }
         ],
@@ -47,8 +47,8 @@
           {
             "say": "Wind through the grass between the rows.",
             "repeat": [
-              "Nothing. The neighborhood is quiet, as advertised.",
-              "A loose board on some marker up the hill, tapping, like somebody keeping time for the service."
+              "Quiet neighbors.",
+              "A loose board up the hill, tapping, like somebody keeping time for the service."
             ]
           }
         ]
@@ -267,8 +267,8 @@
           {
             "say": "THADDEUS GRUB, it says. Even my death is missing a B.",
             "repeat": [
-              "The engraver gave the G a flourish he could not afford to give the rest.",
-              "It will be on the lid, over my face, for the next few minutes of my life. I'd have liked it spelled right for that."
+              "The engraver's given the G a lovely flourish. I think he'd run out of money by the B's.",
+              "That'll be on the lid, over my face, in a few minutes. I'd have liked it spelled right for that."
             ],
             "then": [
               "I'd complain, but the plate was free, and so, apparently, was I."
@@ -279,8 +279,8 @@
           {
             "say": "Brass. It rings a little flat, which in this town is house style.",
             "repeat": [
-              "A faint ring when the wind catches the lid. Flat, as noted.",
-              "Nothing. Brass keeps its opinions about spelling to itself."
+              "A faint ring when the wind catches the lid. No less flat.",
+              "It's stopped ringing. I almost miss it."
             ]
           }
         ]
@@ -307,22 +307,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The undertaker's wax lilies, making their weekly appearance.",
+            "say": "The undertaker's wax lilies! We're old colleagues by now, the lilies and I.",
             "repeat": [
-              "Somebody has wiped the dust off them for the occasion. That is the undertaker's idea of grief, and I find I accept it.",
-              "They lean toward the grave, the way everything here eventually does."
-            ],
-            "then": [
-              "We are old colleagues by now, the lilies and I."
+              "He's wiped the dust off them, specially. I'm more touched by that than I expected to be.",
+              "They lean a little toward the grave. I'm trying not to do the same."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. They are beyond all that, as previously established.",
+            "say": "They're wax. They've got nothing to add.",
             "repeat": [
-              "A faint tap of wax on wax when the wind finds them.",
-              "Nothing. They have outlived everyone they were ever arranged for, and they will outlive me, technically."
+              "A faint tap, petal on petal, when the wind finds them.",
+              "Wind, going round them."
             ]
           }
         ]
@@ -349,22 +346,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A board, painted while the paint lasted: my name, one date, and HE TUNED.",
+            "say": "A board with my name, one date, and HE TUNED.",
             "repeat": [
               "THADEUS GRUBBE. Frame supplied the spelling. It's a comfort to know that somebody else is buried here.",
-              "The paint has run on the D's. My name is weeping slightly, which is more than I expected of it."
+              "The paint's run on the D. My name's weeping a little. That makes one of us."
             ],
             "then": [
-              "As epitaphs in Boot Hill run, that is generous and accurate, which puts it in rare company."
+              "I couldn't have put it better, and I've been trying to for years."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wet paint, drying. My legacy, curing in the night air.",
+            "say": "Wet paint, drying in the night air.",
             "repeat": [
               "The board knocking against its stake whenever the wind pushes.",
-              "Nothing now. The paint has set. It is official."
+              "It's stopped knocking. The paint's set. I'm official."
             ]
           }
         ]
@@ -395,7 +392,7 @@
               "T_GOOD_TURNOUT": false,
               "T_GRAVE_LOOKED": true
             },
-            "say": "Six feet, measured. I am two inches shorter than the hole, which is the first time this town has given me room.",
+            "say": "Six feet, measured. I'm two inches shorter than the hole. It's the first time this town has given me room.",
             "then": [
               {
                 "speaker": "hob",
@@ -412,10 +409,10 @@
             "sceneLine": "docs/48-act-turn-beats.md::## S2 · THE FUNERAL (Act III opening) · beat 3"
           },
           {
-            "say": "Dug neat, in a good spot, uphill of the seepage — the undertaker does honest work for dishonest occasions. I am oddly touched by the drainage.",
+            "say": "It's dug neat, in a good spot, well uphill of the damp. He does honest work, the undertaker, even for a dishonest occasion. I'm oddly moved by the drainage.",
             "repeat": [
-              "Six feet, measured. I am two inches shorter than the hole, which is the first time this town has given me room.",
-              "A plank is laid across it for the pallbearers. It looks like a very short bridge to nowhere in particular."
+              "Six feet, measured. I'm two inches shorter than the hole. It's the first time this town has given me room.",
+              "There's a plank across it for the pallbearers. It looks like a very short bridge to nowhere in particular."
             ],
             "set": {
               "T_GRAVE_LOOKED": true
@@ -424,16 +421,16 @@
         ],
         "LISTEN_TO": [
           {
-            "say": "Loose soil trickling back in. The ground, impatient.",
+            "say": "Loose soil, trickling back in. It's in more of a hurry than I am.",
             "repeat": [
-              "A clod falling from the edge, then another. The ground is in a hurry.",
-              "Nothing for a moment. Then the wind across the top of it, a low, open note."
+              "A clod falling from the edge, then another.",
+              "The wind across the top of it. A low, open note."
             ]
           }
         ]
       },
       "overrides": {
-        "CLOSE": "Not yet. There is a man not in that box counting on the delay."
+        "CLOSE": "Not yet. There's a man not in that box who's counting on the delay."
       },
       "walkTo": {
         "x": 930,
@@ -458,10 +455,13 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "At the back, not singing: Hob, hat in hand, watching a funeral he knows to be empty with an expression I cannot price. It takes one to know one, I suppose.",
+            "say": "At the back, not singing: Hob, with his hat in his hand.",
             "repeat": [
-              "The night watchman, standing at the back, off his rounds. I have never once seen him stand still.",
-              "He has not looked at the coffin once. He has looked at me twice."
+              "The night watchman, off his rounds. I've never once seen him stand still.",
+              "He hasn't looked at the coffin once. He's looked at me twice."
+            ],
+            "then": [
+              "He's watching a funeral he knows is empty, and I can't read his face at all."
             ]
           }
         ],
@@ -509,10 +509,10 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Every man here has taken his hat off. For me.",
+            "say": "Every man here has taken his hat off. For me!",
             "repeat": [
-              "Hats of every class, held against every chest. A hat is the only formal clothing most of these men own.",
-              "One man is holding two hats. I would like to know whose the other one is, and I am not going to ask at a funeral."
+              "Good hats and bad hats, held to all those chests. I didn't know I'd mind so much.",
+              "One man's holding two hats. I'd love to know whose the other one is, but you can't ask at a funeral. Least of all your own."
             ],
             "then": [
               "On the strength of a notice in the Clarion that misspelled my name."
@@ -521,10 +521,10 @@
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Nobody fans himself with a hat at a funeral.",
+            "say": "Felt, being turned round by the brim.",
             "repeat": [
-              "A brim being turned in nervous fingers, round and round.",
-              "Nothing. Seven hats, held still."
+              "A brim in nervous fingers, round and round.",
+              "Seven hats, held still."
             ]
           }
         ]
@@ -553,17 +553,17 @@
           {
             "say": "The dirt that was in the hole, beside the hole, waiting.",
             "repeat": [
-              "A shovel stands upright in it, waiting for a volunteer, and nobody is looking at it.",
-              "It is exactly the size of the hole. Nothing is ever wasted at the undertaker's."
+              "There's a shovel standing up in it, and everybody's being very careful not to look at the shovel.",
+              "It's exactly the size of the hole. I don't know why I expected some left over."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing.",
+            "say": "A few crumbs, settling.",
             "repeat": [
-              "Loose earth sliding down its side, rehearsing.",
-              "Nothing. It is very patient, for dirt."
+              "Loose earth sliding down its side. Practicing.",
+              "It's very patient, for dirt."
             ]
           }
         ]
@@ -638,22 +638,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Clear, very high and full of stars.",
+            "say": "Clear, and very high, and full of stars.",
             "repeat": [
               "One cloud, keeping to itself across the moon.",
-              "I am going to want to remember this sky in a few minutes. I am trying to look at it properly."
+              "I'll want to remember this sky in a few minutes. I'm trying to look at it properly."
             ],
             "then": [
-              "It is a beautiful night to be buried, if one has to be."
+              "It's a beautiful night to be buried, if you've got to be."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "An owl, somewhere up the hill, asking one long question.",
+            "say": "An owl up the hill somewhere, asking one long question.",
             "repeat": [
-              "Nothing up there. The sky is not attending.",
-              "Wind, high and thin. The last open-air sound for a while."
+              "Nothing up there. It isn't really about me.",
+              "Wind, high and thin. The last I'll hear outdoors for a while."
             ]
           }
         ]
@@ -680,19 +680,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "My coffin. Pine, with handles and a name plate. I am given to understand I look natural.",
+            "say": "My coffin. Pine, with handles and a name plate!",
             "repeat": [
-              "The lid is propped against the trestle, waiting for me, like a coat held out by a valet.",
-              "Someone has put a cushion in it. I suspect the undertaker, and I suspect he will charge."
+              "The lid's propped against the trestle, waiting, like a coat held out by a valet.",
+              "Somebody's put a cushion in it. That'll be the undertaker. I expect it's on the bill."
+            ],
+            "then": [
+              "It's the finest thing I've ever owned, and I'd give it back tomorrow."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing from inside, which is the least I can do.",
+            "say": "Not a sound from inside. It's the least I can do.",
             "repeat": [
-              "The handles, knocking softly as somebody brushes past. They were extra.",
-              "Nothing yet. That changes shortly, and I am trying not to think about it."
+              "The handles, knocking softly as somebody brushes past.",
+              "Quiet, so far. That changes shortly, and I'm trying not to think about it."
             ]
           }
         ],
@@ -723,8 +726,8 @@
         ]
       },
       "overrides": {
-        "OPEN": "Ahead of schedule. The lid stays shut; the plan requires my absence and I am contractually elsewhere.",
-        "USE": "It is in use. By me. Officially. The paperwork is immaculate."
+        "OPEN": "Not yet! The lid stays shut while they're looking. I'm supposed to be in there.",
+        "USE": "It's in use. By me. The paperwork's immaculate."
       },
       "walkTo": {
         "x": 436,
@@ -748,28 +751,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Grievance in the hearse harness, wearing black well, as advertised.",
+            "say": "Grievance, in the hearse harness, and black suits her.",
             "repeat": [
-              "A black ribbon is plaited into her mane. She has allowed this, which is a greater tribute than anything Sowerby will say.",
-              "She keeps her head turned a little toward the coffin. I do not think she is fooled."
+              "There's a black ribbon plaited into her mane. She let somebody do that. I don't think I'll get a better tribute tonight.",
+              "She keeps her head turned a little toward the coffin. I don't believe she's fooled for a moment."
             ],
             "then": [
-              "She has attended more funerals than the Reverend and behaves better at them."
+              "She's been to more funerals than the Reverend, and she behaves better at them."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A slow breath through the nose. Professional composure.",
+            "say": "A slow breath through the nose.",
             "repeat": [
               "A hoof shifting once in the soft earth, then still.",
-              "Nothing. She is standing at attention, and she means it more than the mourners do."
+              "Standing at attention, and she means it."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "She is working."
+        "PICK_UP": "She's working."
       },
       "walkTo": {
         "x": 178,
@@ -793,31 +796,31 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A respectable turnout for a man of my brief acquaintance.",
+            "say": "What a turnout! Several are here for the singing, and one's here for the will.",
             "repeat": [
-              "Seven people have come to my funeral. I have been in Consolation less than a month. I do not know what to do with this and I am going to have to get into the box shortly.",
-              "One of them is holding his hat over his heart and his other hand over his wallet. He has been to funerals here before."
+              "Seven people! I've been here less than a month. I don't know what to do with that, and I've got to get into the box in a minute.",
+              "One of them's got his hat over his heart and his other hand over his wallet. He's been to funerals here before."
             ],
             "then": [
-              "Several are here for the singing. One is here for the will. There is no will."
+              "There isn't a will."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Shuffling, a cough, and somewhere in the middle of it, genuine crying.",
+            "say": "Shuffling, a cough, and in the middle of it, somebody really crying.",
             "repeat": [
-              "Nothing. Seven people, not talking.",
+              "Seven people, not talking.",
               "A sniff at the back, and then a nose blown into a sleeve with real feeling."
             ],
             "then": [
-              "I was not prepared for the crying."
+              "I wasn't ready for the crying."
             ]
           }
         ]
       },
       "overrides": {
-        "TALK_TO": "A stranger offered me comfort at my own funeral. I said the departed sounded like a fine man, taken too soon. He agreed, with feeling. I'm having a very strange week."
+        "TALK_TO": "A stranger comforted me at my own funeral. I told him the departed sounded like a fine man, taken too soon. He agreed, with feeling. I'm having a very strange week."
       },
       "walkTo": {
         "x": 1493,

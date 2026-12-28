@@ -110,9 +110,9 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 14 — BOOT HILL
 
-**THE GATE** · CLOSE — "It swings back. The latch is broken in the direction of welcome, which is not the direction you want a graveyard broken in."
+**THE GATE** · CLOSE — "It swings open again. The latch has broken in the welcoming direction, and I'm not sure I like that in a graveyard."
 **PIKE'S HEADBOARD** · TALK_TO — "I read him my letter of introduction. It seemed only right. Then I told him I'd manage on my own. I think he'd have liked that."
-**THE FENCE** · PUSH — "It holds. The undertaker maintains it. His clients do not leave, but their reputation for it must be kept up."
+**THE FENCE** · PUSH — "It holds. The undertaker sees to that. Nobody inside has ever tried it, but he likes to be sure."
 **THE WILD OATS** · PICK_UP — "Boot Hill's only harvest. I left it. It's theirs."
 **PLOT ELEVEN** · USE — "It's in use. That's the entire and only thing a plot can be."
 
@@ -296,16 +296,16 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 28 — SHENG'S LAUNDRY
 
-**THE MANGLE** · USE — "He let me turn the crank once. It was the most useful thing I've done in the territory, and we both knew it."
-**THE COPPERS** · OPEN — "Steam took my hat's shape briefly. Sheng did not look up: 'Collars are extra.'"
-**THE TICKET RAIL** · PULL — "The district's one uncorrupted ledger, on a wire. I withdrew my hand with the reverence it was owed."
+**THE MANGLE** · USE — "He let me turn the crank once. It's the most useful thing I've done since I got here, and we both knew it."
+**THE COPPERS** · OPEN — "The steam took the shape of my hat for a moment. Sheng didn't look up. 'Collars are extra.'"
+**THE TICKET RAIL** · PULL — "It's the one honest ledger in the district, and it's hanging on a wire. I took my hand away very slowly."
 **THE COLLAR ADVERTISEMENT** · TALK_TO — "I asked the gentleman who he really was. He kept his jaw square and his counsel. He is the most consistent man in Consolation and he does not exist."
-**THE PAYMENT TIN** · OPEN — "It does not rattle and it does not open for customers. Sheng's bank has one teller and no robberies. The Company should take the tour."
+**THE PAYMENT TIN** · OPEN — "It doesn't open for customers. Sheng's bank has one teller, and it's never been robbed. The Company ought to come and look."
 
 *New lines, errata 123 (Tyler, 2026-11-06, the permission of errata 113-114, for the rooms players click most):*
 **THE MENDING BASKET** · USE — "I can sew on a button. I can't sew one on in front of Ah-Lam Sheng."
-**SHENG'S CHAIR** · USE — "It's angled at the ridge for the ten minutes a day the boilers allow. They aren't my ten minutes."
-**THE WINDOW, STEAMED** · OPEN — "Fogged from inside and stuck from outside. It's a wall with ambitions."
+**SHENG'S CHAIR** · USE — "It's for the ten minutes a day the boilers allow him. They're not my ten minutes."
+**THE WINDOW, STEAMED** · OPEN — "It's fogged from inside and stuck from outside. It's really a wall with ambitions."
 
 ## ROOM 29 — THE HIGH RIDGE
 
@@ -323,10 +323,10 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 31 — THE FUNERAL
 
-**THE COFFIN (MINE)** · OPEN — "Ahead of schedule. The lid stays shut; the plan requires my absence and I am contractually elsewhere."
-**THE COFFIN (MINE)** · USE — "It is in use. By me. Officially. The paperwork is immaculate."
-**THE MOURNERS** · TALK_TO — "A stranger offered me comfort at my own funeral. I said the departed sounded like a fine man, taken too soon. He agreed, with feeling. I'm having a very strange week."
-**THE GRAVE** · CLOSE — "Not yet. There is a man not in that box counting on the delay."
+**THE COFFIN (MINE)** · OPEN — "Not yet! The lid stays shut while they're looking. I'm supposed to be in there."
+**THE COFFIN (MINE)** · USE — "It's in use. By me. The paperwork's immaculate."
+**THE MOURNERS** · TALK_TO — "A stranger comforted me at my own funeral. I told him the departed sounded like a fine man, taken too soon. He agreed, with feeling. I'm having a very strange week."
+**THE GRAVE** · CLOSE — "Not yet. There's a man not in that box who's counting on the delay."
 
 ## ROOM 32 — INSIDE THE COFFIN
 

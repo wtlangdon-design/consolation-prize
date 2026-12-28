@@ -13,30 +13,30 @@
     {
       "name": "THE COPPERS",
       "LOOK_AT": [
-        "Three copper boilers at a rolling steam. Ah-Lam Sheng runs the only business in the district with repeat customers and clean margins, and the town has decided not to notice.",
-        "Each copper has its own fire and its own temper, and he knows both.",
-        "The water in the last copper is the clearest in Consolation. It has been boiled into honesty."
+        "Three copper boilers, going like a ship! It's the only business in the district with customers who come back, and the whole town's decided not to notice.",
+        "Each one's got its own fire and its own temper, and he knows all three.",
+        "The water in the last copper's the clearest in Consolation. I'd drink it before I'd drink anything at the Nugget."
       ],
       "LISTEN_TO": [
-        "Water at the boil, cloth turning in it. Industry, actually happening.",
-        "Water, and a rhythm to it. Somebody has worked out the fastest way to do this and has been doing it that way for years.",
-        "The lid on the middle copper lifting and settling, like a man about to object and deciding it is not worth it."
+        "Water at the boil, and cloth turning in it. Something's actually getting done.",
+        "There's a rhythm to it. He's found the quickest way there is, and he's kept to it for years.",
+        "The lid on the middle one, lifting and settling, like a man about to object."
       ],
       "overrides": {
-        "OPEN": "Steam took my hat's shape briefly. Sheng did not look up: 'Collars are extra.'"
+        "OPEN": "The steam took the shape of my hat for a moment. Sheng didn't look up. 'Collars are extra.'"
       }
     },
     {
       "name": "THE MANGLE",
       "LOOK_AT": [
-        "A hand-cranked mangle, the single most reliable machine in the territory. It has never broken. Nobody else can say that about anything they own.",
-        "The rollers are wood, worn so smooth they shine. Ten thousand shirts have gone through them and come out flatter and better.",
-        "A brass plate on the frame gives a maker and a city. It is the only thing in Consolation that came from somewhere and still works."
+        "A hand-cranked mangle, and it's never broken down! There's nobody else in town who can say that about anything they own.",
+        "The rollers are worn so smooth they shine. Ten thousand shirts have gone through there and come out flatter and better. I've met men it'd do good.",
+        "There's a brass plate, with a maker and a city. It's come all that way, and it still works. I'm trying to take heart from it."
       ],
       "LISTEN_TO": [
-        "Rollers, waiting. A machine that keeps its promises keeps them quietly.",
+        "Rollers, waiting.",
         "A slow creak as the crank settles back a quarter turn.",
-        "Nothing. It is resting, and it has earned it more than anyone in town."
+        "It's resting. It's earned it."
       ],
       "acts": [
         {
@@ -48,7 +48,7 @@
         }
       ],
       "overrides": {
-        "USE": "He let me turn the crank once. It was the most useful thing I've done in the territory, and we both knew it."
+        "USE": "He let me turn the crank once. It's the most useful thing I've done since I got here, and we both knew it."
       }
     },
     {
@@ -57,14 +57,14 @@
         "THE LINE"
       ],
       "LOOK_AT": [
-        "Lines of shirts drying in ridge wind, whiter than anything else for a hundred miles. From the diggings it looks like the hillside is surrendering.",
-        "Every shirt is pegged by the tail, shoulders down, so the collar dries straight. There is a method to all of it.",
-        "My own shirt is up there, the better one. It looks more respectable on the line than it has ever looked on me."
+        "What a sight! Whiter than anything for a hundred miles. From the diggings it must look as if the hillside's surrendering.",
+        "Every shirt's pegged by the tail, shoulders down, so the collar dries straight. I've been doing it wrong my whole life.",
+        "My own shirt's up there, the better one. It looks more respectable without me."
       ],
       "LISTEN_TO": [
-        "Cloth, filling and luffing. The hill wearing sails.",
-        "A peg snapping shut on a corner as the wind takes it.",
-        "A long gust that fills every shirt at once. A whole congregation, breathing in."
+        "Cloth, filling and falling. The hill's got its sails up.",
+        "A peg, snapping as the wind takes a corner.",
+        "One long gust that fills every shirt at once. A whole congregation, breathing in."
       ]
     },
     {
@@ -89,30 +89,30 @@
     {
       "name": "THE TICKET RAIL",
       "LOOK_AT": [
-        "Claim tickets on a wire, numbered in two scripts. Sheng's numbering has never once been disputed, which makes it the district's most trusted ledger.",
-        "Each ticket is torn in half. He keeps one half and you keep the other, and the two halves have never once failed to meet.",
-        "My own ticket is on the wire: one shirt, one collar. My entire wardrobe, in Sheng's custody."
+        "Tickets on a wire, numbered in two scripts. Nobody's ever argued with one, and this is a town that argues about where the mud starts.",
+        "Each ticket's torn in half. You keep one half, he keeps the other, and they've never once failed to meet. I find that very romantic.",
+        "That's my ticket on the wire! One shirt, one collar. It's my whole wardrobe, and I've never known it be in better hands."
       ],
       "LISTEN_TO": [
-        "Paper tags, ticking along the wire. A small abacus of shirts.",
-        "The tags sliding as he moves a shirt along the rail.",
-        "Nothing, for a moment. The wire waiting for the next number."
+        "Paper tags, ticking along the wire.",
+        "The tags sliding, as he moves a shirt along.",
+        "The wire, humming a little. Close to A."
       ],
       "overrides": {
-        "PULL": "The district's one uncorrupted ledger, on a wire. I withdrew my hand with the reverence it was owed."
+        "PULL": "It's the one honest ledger in the district, and it's hanging on a wire. I took my hand away very slowly."
       }
     },
     {
       "name": "THE STARCH CROCK",
       "LOOK_AT": [
-        "Starch, mixed stiff. Consolation's collars stand up straight even when their owners cannot.",
-        "There is a paddle standing upright in it, unsupported. That is how stiff it is.",
-        "He mixes it by eye and is never wrong. I tune by ear. We have a professional understanding."
+        "Starch, mixed stiff! Everyone's collar in Consolation stands up straight, even when the man inside can't.",
+        "There's a paddle standing up in it, all by itself. That's how stiff it is.",
+        "He mixes it by eye, and he's never wrong. I tune by ear. I like to think we'd recognize each other in the dark."
       ],
       "LISTEN_TO": [
-        "A thick, patient bubble. Rigidity, brewing.",
-        "A slow bubble breaking the surface, considering.",
-        "Nothing. Even the starch here stands to attention."
+        "One thick, patient bubble.",
+        "Another, thinking about it.",
+        "It's set. Even the starch stands to attention in here."
       ]
     },
     {
@@ -122,27 +122,27 @@
         "THE STOVE"
       ],
       "LOOK_AT": [
-        "Flat irons in ranks on the stove top, rotated by weight and heat in an order I could not learn in a year.",
-        "Each handle is wrapped in rag of a different color, so he knows which iron is which without looking.",
-        "One iron is smaller than the rest. It is for collars, and it has done more for this town's dignity than the church."
+        "Flat irons in ranks, moved round by weight and heat. I've watched him do it, and I couldn't learn it in a year. It's like watching somebody play.",
+        "Every handle's wrapped in a different color of rag, so he knows which is which without looking. I do that with tuning levers. I use string.",
+        "There's a little one, just for collars. It's done more for this town's dignity than the church has."
       ],
       "LISTEN_TO": [
-        "Iron on iron, set down and taken up. A steady percussion. It's the closest thing this town has to a metronome, and I'd know.",
-        "A hiss as he tests an iron with a wet finger.",
-        "Iron set down, iron taken up. Still the steadiest time in town."
+        "Iron on iron, set down and taken up. It's the nearest thing this town has to a metronome, and I'd know.",
+        "A hiss, as he tries one with a wet finger.",
+        "Set down, taken up. Still the steadiest time in town."
       ]
     },
     {
       "name": "THE MENDING BASKET",
       "LOOK_AT": [
-        "Torn shirts awaiting needles. The territory is hard on elbows. Half the mending is the same three men's.",
-        "One shirt has been mended so often it is mostly mending. The original shirt is a rumor.",
-        "The needles are stuck in a pincushion shaped like a strawberry. It is the only frivolous object in the building."
+        "Torn shirts, waiting their turn. Half of them belong to the same three men. This is hard country on an elbow.",
+        "One shirt's been mended so often it's mostly mending. I don't believe there's any shirt left to save.",
+        "There's a pincushion shaped like a strawberry! It's the only silly thing in the building, and I'm very glad it's here."
       ],
       "LISTEN_TO": [
-        "Nothing. Damage, at rest.",
-        "Nothing. Torn cloth, waiting its turn.",
-        "Nothing. The damage has been sorted by owner."
+        "A needle, slipping out of the cloth and ticking on the floor.",
+        "Torn cotton, giving a little more.",
+        "A basket, creaking under everybody's elbows."
       ],
       "overrides": {
         "USE": "I can sew on a button. I can't sew one on in front of Ah-Lam Sheng."
@@ -151,30 +151,30 @@
     {
       "name": "THE HIGH RIDGE PATH",
       "LOOK_AT": [
-        "The path up the ridge starts at the door, which is why the laundry gets the wind and the wind gets the shirts. It climbs like it means it.",
-        "The first stretch is stepped with flat stones, carefully set. Past the laundry, nobody bothered.",
-        "It climbs to the only place in the district with a view, and it starts at the only place in town that works."
+        "The path up the ridge starts at the door, so the laundry gets the wind, and the wind gets the shirts.",
+        "The first stretch is stepped with flat stones, set carefully. After that, nobody bothered. You can tell where Sheng stopped.",
+        "It goes up to the only view in the district, and it starts at the only place in town that works. I'm sure there's a moral in it, and I'm sure I'm too low down to see it."
       ],
       "LISTEN_TO": [
-        "Wind, arriving from a long way off with nothing in its pockets.",
-        "Boots coming down it, slowly. Someone who went up to decide something.",
-        "The wind coming down the path, and the shirts turning to meet it."
+        "Wind, from a long way off, with nothing in its pockets.",
+        "Boots coming down it, slowly. Somebody went up there to decide something.",
+        "The wind on the path, and all the shirts turning to meet it."
       ]
     },
     {
       "name": "THE PAYMENT TIN",
       "LOOK_AT": [
-        "Coins in a tin, exact change encouraged by a sign in two languages and one universal tone.",
-        "The sign says EXACT CHANGE, and underneath, in English only, PLEASE. The please is for the English.",
-        "He has never once counted it in front of a customer. He does not need to."
+        "A tin of coins, and a sign asking for exact change in two languages. It manages the same tone in both!",
+        "EXACT CHANGE, it says, and underneath, in English only, PLEASE. The please is for the English.",
+        "He's never counted it in front of a customer. He doesn't need to. I've counted it with my eyes twice."
       ],
       "LISTEN_TO": [
-        "Honest weight. It does not rattle; it is past rattling.",
-        "Nothing. Sheng's money does not discuss itself.",
-        "A coin settling as the shelf takes my elbow. One clean note, and done."
+        "It doesn't rattle. It's too full to rattle.",
+        "Tin, minding its own business.",
+        "A coin settling as my elbow finds the shelf. One clean note."
       ],
       "overrides": {
-        "OPEN": "It does not rattle and it does not open for customers. Sheng's bank has one teller and no robberies. The Company should take the tour."
+        "OPEN": "It doesn't open for customers. Sheng's bank has one teller, and it's never been robbed. The Company ought to come and look."
       }
     },
     {
@@ -183,17 +183,17 @@
         "THE CHAIR BY THE DOOR"
       ],
       "LOOK_AT": [
-        "A chair by the door, angled at the ridge, for the ten minutes a day the boilers allow. The view is the wage.",
-        "A chair by the door, facing out, worn smooth. He sits here and watches the street and everyone assumes he is resting.",
-        "A cup of tea on the floor beside it, gone cold. The ten minutes were interrupted."
+        "A chair by the door, turned to the ridge, for the ten minutes a day the boilers allow him. He's chosen the best view in town, and I don't think he's told anyone.",
+        "It's worn smooth. He sits here and watches the street, and everyone thinks he's resting.",
+        "There's a cup of tea beside it, gone cold. Somebody interrupted his ten minutes. I hope it wasn't me."
       ],
       "LISTEN_TO": [
-        "The chair is still warm-sounding, if that is a thing. The ten minutes were recent.",
+        "The rush seat, still easing. He's not long up.",
         "Nothing.",
-        "Nothing. The chair is empty, and he is at work, which is where he usually is."
+        "An empty chair, and the iron going behind me."
       ],
       "overrides": {
-        "USE": "It's angled at the ridge for the ten minutes a day the boilers allow. They aren't my ten minutes."
+        "USE": "It's for the ten minutes a day the boilers allow him. They're not my ten minutes."
       }
     },
     {
@@ -202,82 +202,82 @@
         "THE STREET WINDOW"
       ],
       "LOOK_AT": [
-        "The one window, permanently fogged from inside. The town appears through it as coloured weather, which flatters it.",
-        "A small clear circle is wiped in the fog at the height of a seated man. He watches the street through it.",
-        "Through the clear spot, Main Street, very small and very sharp, like a picture in a locket."
+        "The one window, fogged from inside. The whole town goes by it as colored weather. It's an improvement.",
+        "There's a clear circle wiped in the steam, just where a man's eye comes when he's sitting down. He doesn't miss much.",
+        "Through the clear spot there's Main Street, very small and very sharp, like a picture in a locket."
       ],
       "LISTEN_TO": [
-        "A drop of condensation running. The window keeps time in its own way.",
-        "Steam ticking against the glass, then running.",
+        "A drop, running down the glass, taking its time.",
+        "Steam ticking against the pane.",
         "The street, muffled to almost nothing. The coppers win."
       ],
       "overrides": {
-        "OPEN": "Fogged from inside and stuck from outside. It's a wall with ambitions."
+        "OPEN": "It's fogged from inside and stuck from outside. It's really a wall with ambitions."
       }
     },
     {
       "name": "THE LEDGER",
       "LOOK_AT": [
-        "Laundry accounts. And, in the same book, in the same hand, in a column headed nothing at all, rather larger numbers.",
-        "The laundry columns total to the cent. The other column totals to a great deal more than laundry.",
-        "He saw me reading it and did not close it. In this town that is a kind of respect."
+        "Laundry accounts. And in the same book, in the same hand, a column with no heading, and rather larger numbers.",
+        "The laundry adds up to the cent. The other column adds up to a great deal more than laundry.",
+        "He saw me reading it, and he didn't close it. I'm going to take that as a compliment."
       ],
       "LISTEN_TO": [
         "Nothing.",
-        "Nothing. Figures that balance make no noise.",
-        "The page lifting in the steam and settling again, heavy with damp and arithmetic."
+        "Not a rustle. It balances, so it's got nothing to worry about.",
+        "A page lifting in the steam and settling again, heavy with damp and arithmetic."
       ]
     },
     {
       "name": "THE COLLARS",
       "LOOK_AT": [
-        "Two hundred collars, boxed, by name. Every important man in Consolation is in this box.",
-        "Each box is labeled with a name. The Colonel has six. The Reverend has one, very clean.",
-        "There is a box with my name on it. It holds one collar, which is the right number. One day it'll need a bigger box."
+        "Two hundred collars, boxed, by name. Every important man in Consolation is in here somewhere!",
+        "The Colonel has six. The Reverend has one, very clean.",
+        "There's a box with my name on it! It's got one collar in it, which is the right number. One day it'll need a bigger box."
       ],
       "LISTEN_TO": [
-        "Nothing. Starch is silent.",
-        "Nothing. Starch keeps a straight face.",
-        "A box lid settling. Somebody's dignity, put away for the week."
+        "A box, easing in the steam.",
+        "Two hundred stiff collars, not saying a word.",
+        "A lid settling. Somebody's dignity, put away for the week."
       ]
     },
     {
       "name": "THE THURSDAY BOOK",
       "LOOK_AT": [
-        "A separate book for Thursdays. Thursdays appear to be different.",
-        "The entries are short: a date, a name, a sum. Every date is a Thursday.",
-        "It is shelved a hand's width from the laundry book. A hand's width is the distance between washing and banking in this town."
+        "A separate book, just for Thursdays. I've never known a day of the week to get a book of its own.",
+        "A date, a name, a sum. A date, a name, a sum. Every date's a Thursday.",
+        "It sits a hand's width from the laundry book. In this town, that's the distance between washing and banking."
       ],
       "LISTEN_TO": [
-        "Nothing.",
+        "The cover, easing.",
         "Nothing. Thursdays are kept quiet.",
-        "The spine creaking as I lean near it. It is not used to visitors on a Monday."
+        "The spine, creaking as I lean in. I don't think it gets many visitors."
       ]
     },
     {
       "name": "THE BACK ROOM",
       "LOOK_AT": [
-        "A curtain across a doorway, and behind it a room I'm not invited into.",
-        "The curtain is clean. Everything here is clean, including, I suspect, the business behind it.",
-        "Once the curtain moved, and I saw a desk and a lamp and a great many papers in very good order. Then it moved back."
+        "A curtain across a doorway, and a room behind it I'm not invited into. I've never wanted to see a room so much.",
+        "It's a very clean curtain. Everything's clean in here. I expect whatever's behind it is, too.",
+        "The curtain moved, once, and I saw a desk and a lamp and a great many papers in very good order. Then it moved back."
       ],
       "LISTEN_TO": [
-        "Nothing behind the curtain, or nothing I'm meant to hear.",
+        "Not much. Not much that I'm meant to hear, anyway.",
         "A pen, somewhere back there, adding.",
-        "Nothing. Sheng's back room is where the town's noise goes to be counted."
+        "The curtain, brushing the floor."
       ]
     },
     {
       "name": "THE SCALE",
       "LOOK_AT": [
-        "A brass scale for weighing laundry by the pound. It is as accurate as the one at the assay office, and it weighs shirts.",
-        "The weights are stamped and checked. A man who weighs collars this honestly would weigh anything honestly.",
-        "I put my hat on it. Eleven ounces. Sheng did not charge me."
+        "A brass scale, for weighing washing by the pound. It's every bit as true as the one at the assay office, and it gets better news.",
+        "The weights are all stamped and checked. If a man's this honest about a collar, I'd trust him with anything.",
+        "I weighed my hat. Eleven ounces! I'd have guessed more, with everything that's been going on under it."
       ],
       "LISTEN_TO": [
         "A small tick as the pan settles level.",
-        "Nothing. It is perfectly balanced, and has nothing to add.",
-        "The beam rocking once when the door goes, and finding level again without help."
+        "It's perfectly balanced, and it's got nothing to add.",
+        "The beam, rocking once when the door goes, and finding level again by itself."
       ]
     }
   ],

@@ -107,8 +107,8 @@ Nothing here changes a flag the rest of the game reads, a puzzle's answer outsid
 *Boot Hill on the funeral day, Sheng's task open, the town coming down and the plate going along it. The day now lasts until the plate is settled (errata 246): a player who goes back for something finds the town still on the hill.*
 
 **THE COLLECTION PLATE** · *in the line*
-**LOOK** 1 "A pewter plate, going down the line of mourners hand to hand, for the second time. The first time, the Reverend was not satisfied." · 2 "It is heavier at every pair of hands. Nobody here knew Mr. Pike, and they are paying for it." · 3 "Silver, mostly, and one button. There is always one button."
-**LISTEN** 1 "A coin, and a pause, and the next coin. The pause is the plate being looked into." · 2 "Somebody makes change out of it, quietly, and is watched doing it." · 3 "It rings lower each time it is passed. A full plate has a very comfortable note."
+**LOOK** 1 "A pewter plate, going down the line hand to hand for the second time. The Reverend wasn't satisfied with the first." · 2 "It's heavier at every pair of hands. Nobody here knew Mr. Pike, and they're paying for him anyway. I've decided to be proud of them." · 3 "Silver, mostly, and one button. There's always one button."
+**LISTEN** 1 "A coin, and a pause, and the next coin. The pause is somebody looking in the plate." · 2 "Somebody making change out of it, quietly, and being watched." · 3 "It rings lower each time it's passed. That's a very comfortable note, a full plate."
 
 **MR. PIKE'S COLLECTION** · *in Thad's hands, the Reverend's hand on it*
 **LOOK** 1 "Mr. Pike's collection, in my hands, with the Reverend's thumb on the rim. I can see my face in it, between a dollar and the button." · 2 "He holds it the way a man holds a hymn he means to finish. So do I." · 3 "Nine funerals of linen are in here somewhere. I can very nearly count them."

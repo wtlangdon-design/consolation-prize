@@ -42,7 +42,7 @@ The audit found that the price is never stated before Sheng states it. The joke 
 
 ### E7 · the coffin, before the turnout (Room 31, until Hob's "Good turnout.")
 
-The audit found that the coffin's refusal before the turnout ("It is in use. By me. Officially. The paperwork is immaculate.") reads as a final no. Gated on not `T_GOOD_TURNOUT`. The new line says "not yet", and says where to stand first. Doc 49's line stays in the coffin's ordinary answers.
+The audit found that the coffin's refusal before the turnout ("It's in use. By me. The paperwork's immaculate.") reads as a final no. Gated on not `T_GOOD_TURNOUT`. The new line says "not yet", and says where to stand first. Doc 49's line stays in the coffin's ordinary answers.
 
 **THE COFFIN** · USE — "Not yet. I should stand at my own graveside a moment first. A man only gets the one."
 

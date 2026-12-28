@@ -802,41 +802,41 @@
 
 ## Repeats
 
-**THE COFFIN** — LOOK 2 "The lid is propped against the trestle, waiting for me, like a coat held out by a valet." · 3 "Someone has put a cushion in it. I suspect the undertaker, and I suspect he will charge." | LISTEN 3 "Nothing yet. That changes shortly, and I am trying not to think about it."
+**THE COFFIN** — LOOK 2 "The lid's propped against the trestle, waiting, like a coat held out by a valet." · 3 "Somebody's put a cushion in it. That'll be the undertaker. I expect it's on the bill." | LISTEN 3 "Quiet, so far. That changes shortly, and I'm trying not to think about it."
 
-**THE NAME PLATE** — LOOK 2 "The engraver gave the G a flourish he could not afford to give the rest." · 3 "It will be on the lid, over my face, for the next few minutes of my life. I'd have liked it spelled right for that." | LISTEN 2 "A faint ring when the wind catches the lid. Flat, as noted." · 3 "Nothing. Brass keeps its opinions about spelling to itself."
+**THE NAME PLATE** — LOOK 2 "The engraver's given the G a lovely flourish. I think he'd run out of money by the B's." · 3 "That'll be on the lid, over my face, in a few minutes. I'd have liked it spelled right for that." | LISTEN 2 "A faint ring when the wind catches the lid. No less flat." · 3 "It's stopped ringing. I almost miss it."
 
-**THE MOURNERS** — LOOK 3 "One of them is holding his hat over his heart and his other hand over his wallet. He has been to funerals here before." | LISTEN 3 "A sniff at the back, and then a nose blown into a sleeve with real feeling."
+**THE MOURNERS** — LOOK 3 "One of them's got his hat over his heart and his other hand over his wallet. He's been to funerals here before." | LISTEN 3 "A sniff at the back, and then a nose blown into a sleeve with real feeling."
 
 **REVEREND SOWERBY, OFFICIATING** — LOOK 3 "He has the face of a man with a great deal more to say and nobody paying for it." | LISTEN 3 "A deep breath. Far too deep for three words."
 
-**THE FLOWERS, WAXED** — LOOK 2 "Somebody has wiped the dust off them for the occasion. That is the undertaker's idea of grief, and I find I accept it." · 3 "They lean toward the grave, the way everything here eventually does." | LISTEN 2 "A faint tap of wax on wax when the wind finds them." · 3 "Nothing. They have outlived everyone they were ever arranged for, and they will outlive me, technically."
+**THE FLOWERS, WAXED** — LOOK 2 "He's wiped the dust off them, specially. I'm more touched by that than I expected to be." · 3 "They lean a little toward the grave. I'm trying not to do the same." | LISTEN 2 "A faint tap, petal on petal, when the wind finds them." · 3 "Wind, going round them."
 
-**THE GRAVE** — LOOK 2 "Six feet, measured. I am two inches shorter than the hole, which is the first time this town has given me room." · 3 "A plank is laid across it for the pallbearers. It looks like a very short bridge to nowhere in particular." | LISTEN 2 "A clod falling from the edge, then another. The ground is in a hurry." · 3 "Nothing for a moment. Then the wind across the top of it, a low, open note."
+**THE GRAVE** — LOOK 2 "Six feet, measured. I'm two inches shorter than the hole. It's the first time this town has given me room." · 3 "There's a plank across it for the pallbearers. It looks like a very short bridge to nowhere in particular." | LISTEN 2 "A clod falling from the edge, then another." · 3 "The wind across the top of it. A low, open note."
 
-**THE HEADBOARD** — LOOK 3 "The paint has run on the D's. My name is weeping slightly, which is more than I expected of it." | LISTEN 3 "Nothing now. The paint has set. It is official."
+**THE HEADBOARD** — LOOK 3 "The paint's run on the D. My name's weeping a little. That makes one of us." | LISTEN 3 "It's stopped knocking. The paint's set. I'm official."
 
-**GRIEVANCE, IN BLACK** — LOOK 2 "A black ribbon is plaited into her mane. She has allowed this, which is a greater tribute than anything Sowerby will say." · 3 "She keeps her head turned a little toward the coffin. I do not think she is fooled." | LISTEN 2 "A hoof shifting once in the soft earth, then still." · 3 "Nothing. She is standing at attention, and she means it more than the mourners do."
+**GRIEVANCE, IN BLACK** — LOOK 2 "There's a black ribbon plaited into her mane. She let somebody do that. I don't think I'll get a better tribute tonight." · 3 "She keeps her head turned a little toward the coffin. I don't believe she's fooled for a moment." | LISTEN 2 "A hoof shifting once in the soft earth, then still." · 3 "Standing at attention, and she means it."
 
-**THE ONE WHO KNOWS** — LOOK 3 "He has not looked at the coffin once. He has looked at me twice." | LISTEN 3 "Nothing. I have never heard a man be so quiet on purpose."
+**THE ONE WHO KNOWS** — LOOK 3 "He hasn't looked at the coffin once. He's looked at me twice." | LISTEN 3 "Nothing. I have never heard a man be so quiet on purpose."
 
-**THE DIRT PILE** — LOOK 2 "A shovel stands upright in it, waiting for a volunteer, and nobody is looking at it." · 3 "It is exactly the size of the hole. Nothing is ever wasted at the undertaker's." | LISTEN 2 "Loose earth sliding down its side, rehearsing." · 3 "Nothing. It is very patient, for dirt."
+**THE DIRT PILE** — LOOK 2 "There's a shovel standing up in it, and everybody's being very careful not to look at the shovel." · 3 "It's exactly the size of the hole. I don't know why I expected some left over." | LISTEN 2 "Loose earth sliding down its side. Practicing." · 3 "It's very patient, for dirt."
 
-**THE HATS** — LOOK 2 "Hats of every class, held against every chest. A hat is the only formal clothing most of these men own." · 3 "One man is holding two hats. I would like to know whose the other one is, and I am not going to ask at a funeral." | LISTEN 1 "Nothing. Nobody fans himself with a hat at a funeral." · 2 "A brim being turned in nervous fingers, round and round." · 3 "Nothing. Seven hats, held still."
+**THE HATS** — LOOK 2 "Good hats and bad hats, held to all those chests. I didn't know I'd mind so much." · 3 "One man's holding two hats. I'd love to know whose the other one is, but you can't ask at a funeral. Least of all your own." | LISTEN 1 "Felt, being turned round by the brim." · 2 "A brim in nervous fingers, round and round." · 3 "Seven hats, held still."
 
 ### THE SKY
-**LOOK** 1 "Clear, very high and full of stars. It is a beautiful night to be buried, if one has to be." · 2 "One cloud, keeping to itself across the moon." · 3 "I am going to want to remember this sky in a few minutes. I am trying to look at it properly."
-**LISTEN** 1 "An owl, somewhere up the hill, asking one long question." · 2 "Nothing up there. The sky is not attending." · 3 "Wind, high and thin. The last open-air sound for a while."
+**LOOK** 1 "Clear, and very high, and full of stars. It's a beautiful night to be buried, if you've got to be." · 2 "One cloud, keeping to itself across the moon." · 3 "I'll want to remember this sky in a few minutes. I'm trying to look at it properly."
+**LISTEN** 1 "An owl up the hill somewhere, asking one long question." · 2 "Nothing up there. It isn't really about me." · 3 "Wind, high and thin. The last I'll hear outdoors for a while."
 
 ### BOOT HILL, BEYOND
-**LOOK** 1 "The rest of Boot Hill, rising behind in rows. My new neighbors, keeping a respectful distance." · 2 "Ezra Pike is up there, third row, second from the end. I came a very long way to join him." · 3 "From here the markers look like a crowd that came early and sat down."
-**LISTEN** 1 "Wind through the grass between the rows." · 2 "Nothing. The neighborhood is quiet, as advertised." · 3 "A loose board on some marker up the hill, tapping, like somebody keeping time for the service."
+**LOOK** 1 "The rest of the hill, going up in rows. They're my new neighbors, and so far they've been very good about the noise." · 2 "Ezra Pike's up there, third row, second from the end. I came a very long way to join him." · 3 "From down here the markers look like a crowd that came early and sat down."
+**LISTEN** 1 "Wind through the grass between the rows." · 2 "Quiet neighbors." · 3 "A loose board up the hill, tapping, like somebody keeping time for the service."
 
 ## Overrides
 
 > **REVEREND SOWERBY** · TALK TO, *during the service* — "He has three words to get through. If I interrupt, I'll be a third of my own eulogy."
 > **THE ONE WHO KNOWS** · TALK TO, *before S2 beat 3* — "Not here. Not with the whole town watching me be dead."
-> **GRIEVANCE, IN BLACK** · PICK UP — "She is working."
+> **GRIEVANCE, IN BLACK** · PICK UP — "She's working."
 
 ---
 
@@ -1026,43 +1026,43 @@
 
 ## Repeats
 
-**THE COPPERS** — LOOK 2 "Each copper has its own fire and its own temper, and he knows both." · 3 "The water in the last copper is the clearest in Consolation. It has been boiled into honesty." | LISTEN 3 "The lid on the middle copper lifting and settling, like a man about to object and deciding it is not worth it."
+**THE COPPERS** — LOOK 2 "Each one's got its own fire and its own temper, and he knows all three." · 3 "The water in the last copper's the clearest in Consolation. I'd drink it before I'd drink anything at the Nugget." | LISTEN 3 "The lid on the middle one, lifting and settling, like a man about to object."
 
-**THE MANGLE** — LOOK 2 "The rollers are wood, worn so smooth they shine. Ten thousand shirts have gone through them and come out flatter and better." · 3 "A brass plate on the frame gives a maker and a city. It is the only thing in Consolation that came from somewhere and still works." | LISTEN 2 "A slow creak as the crank settles back a quarter turn." · 3 "Nothing. It is resting, and it has earned it more than anyone in town."
+**THE MANGLE** — LOOK 2 "The rollers are worn so smooth they shine. Ten thousand shirts have gone through there and come out flatter and better. I've met men it'd do good." · 3 "There's a brass plate, with a maker and a city. It's come all that way, and it still works. I'm trying to take heart from it." | LISTEN 2 "A slow creak as the crank settles back a quarter turn." · 3 "It's resting. It's earned it."
 
-**THE DRYING LINES** — LOOK 2 "Every shirt is pegged by the tail, shoulders down, so the collar dries straight. There is a method to all of it." · 3 "My own shirt is up there, the better one. It looks more respectable on the line than it has ever looked on me." | LISTEN 2 "A peg snapping shut on a corner as the wind takes it." · 3 "A long gust that fills every shirt at once. A whole congregation, breathing in."
+**THE DRYING LINES** — LOOK 2 "Every shirt's pegged by the tail, shoulders down, so the collar dries straight. I've been doing it wrong my whole life." · 3 "My own shirt's up there, the better one. It looks more respectable without me." | LISTEN 2 "A peg, snapping as the wind takes a corner." · 3 "One long gust that fills every shirt at once. A whole congregation, breathing in."
 
 **THE COLLAR ADVERTISEMENT** — LOOK 3 "Up close, the printing is very fine. He has a dimple. I hadn't noticed the dimple in the Clarion." | LISTEN 3 "The paper lifting at one corner when the door opens, and lying flat again."
 
-**THE TICKET RAIL** — LOOK 2 "Each ticket is torn in half. He keeps one half and you keep the other, and the two halves have never once failed to meet." · 3 "My own ticket is on the wire: one shirt, one collar. My entire wardrobe, in Sheng's custody." | LISTEN 2 "The tags sliding as he moves a shirt along the rail." · 3 "Nothing, for a moment. The wire waiting for the next number."
+**THE TICKET RAIL** — LOOK 2 "Each ticket's torn in half. You keep one half, he keeps the other, and they've never once failed to meet. I find that very romantic." · 3 "That's my ticket on the wire! One shirt, one collar. It's my whole wardrobe, and I've never known it be in better hands." | LISTEN 2 "The tags sliding, as he moves a shirt along." · 3 "The wire, humming a little. Close to A."
 
-**THE STARCH CROCK** — LOOK 2 "There is a paddle standing upright in it, unsupported. That is how stiff it is." · 3 "He mixes it by eye and is never wrong. I tune by ear. We have a professional understanding." | LISTEN 2 "A slow bubble breaking the surface, considering." · 3 "Nothing. Even the starch here stands to attention."
+**THE STARCH CROCK** — LOOK 2 "There's a paddle standing up in it, all by itself. That's how stiff it is." · 3 "He mixes it by eye, and he's never wrong. I tune by ear. I like to think we'd recognize each other in the dark." | LISTEN 2 "Another, thinking about it." · 3 "It's set. Even the starch stands to attention in here."
 
-**THE STOVE & IRONS** — LOOK 2 "Each handle is wrapped in rag of a different color, so he knows which iron is which without looking." · 3 "One iron is smaller than the rest. It is for collars, and it has done more for this town's dignity than the church." | LISTEN 2 "A hiss as he tests an iron with a wet finger." · 3 "Iron set down, iron taken up. Still the steadiest time in town."
+**THE STOVE & IRONS** — LOOK 2 "Every handle's wrapped in a different color of rag, so he knows which is which without looking. I do that with tuning levers. I use string." · 3 "There's a little one, just for collars. It's done more for this town's dignity than the church has." | LISTEN 2 "A hiss, as he tries one with a wet finger." · 3 "Set down, taken up. Still the steadiest time in town."
 
-**THE MENDING BASKET** — LOOK 2 "One shirt has been mended so often it is mostly mending. The original shirt is a rumor." · 3 "The needles are stuck in a pincushion shaped like a strawberry. It is the only frivolous object in the building." | LISTEN 2 "Nothing. Torn cloth, waiting its turn." · 3 "Nothing. The damage has been sorted by owner."
+**THE MENDING BASKET** — LOOK 2 "One shirt's been mended so often it's mostly mending. I don't believe there's any shirt left to save." · 3 "There's a pincushion shaped like a strawberry! It's the only silly thing in the building, and I'm very glad it's here." | LISTEN 2 "Torn cotton, giving a little more." · 3 "A basket, creaking under everybody's elbows."
 
-**THE HIGH RIDGE PATH** — LOOK 2 "The first stretch is stepped with flat stones, carefully set. Past the laundry, nobody bothered." · 3 "It climbs to the only place in the district with a view, and it starts at the only place in town that works." | LISTEN 2 "Boots coming down it, slowly. Someone who went up to decide something." · 3 "The wind coming down the path, and the shirts turning to meet it."
+**THE HIGH RIDGE PATH** — LOOK 2 "The first stretch is stepped with flat stones, set carefully. After that, nobody bothered. You can tell where Sheng stopped." · 3 "It goes up to the only view in the district, and it starts at the only place in town that works. I'm sure there's a moral in it, and I'm sure I'm too low down to see it." | LISTEN 2 "Boots coming down it, slowly. Somebody went up there to decide something." · 3 "The wind on the path, and all the shirts turning to meet it."
 
-**THE PAYMENT TIN** — LOOK 2 "The sign says EXACT CHANGE, and underneath, in English only, PLEASE. The please is for the English." · 3 "He has never once counted it in front of a customer. He does not need to." | LISTEN 2 "Nothing. Sheng's money does not discuss itself." · 3 "A coin settling as the shelf takes my elbow. One clean note, and done."
+**THE PAYMENT TIN** — LOOK 2 "EXACT CHANGE, it says, and underneath, in English only, PLEASE. The please is for the English." · 3 "He's never counted it in front of a customer. He doesn't need to. I've counted it with my eyes twice." | LISTEN 2 "Tin, minding its own business." · 3 "A coin settling as my elbow finds the shelf. One clean note."
 
-**SHENG'S CHAIR** — LOOK 3 "A cup of tea on the floor beside it, gone cold. The ten minutes were interrupted." | LISTEN 3 "Nothing. The chair is empty, and he is at work, which is where he usually is."
+**SHENG'S CHAIR** — LOOK 3 "There's a cup of tea beside it, gone cold. Somebody interrupted his ten minutes. I hope it wasn't me." | LISTEN 3 "An empty chair, and the iron going behind me."
 
-**THE WINDOW, STEAMED** — LOOK 2 "A small clear circle is wiped in the fog at the height of a seated man. He watches the street through it." · 3 "Through the clear spot, Main Street, very small and very sharp, like a picture in a locket." | LISTEN 2 "Steam ticking against the glass, then running." · 3 "The street, muffled to almost nothing. The coppers win."
+**THE WINDOW, STEAMED** — LOOK 2 "There's a clear circle wiped in the steam, just where a man's eye comes when he's sitting down. He doesn't miss much." · 3 "Through the clear spot there's Main Street, very small and very sharp, like a picture in a locket." | LISTEN 2 "Steam ticking against the pane." · 3 "The street, muffled to almost nothing. The coppers win."
 
-**THE LEDGER** — LOOK 2 "The laundry columns total to the cent. The other column totals to a great deal more than laundry." · 3 "He saw me reading it and did not close it. In this town that is a kind of respect." | LISTEN 2 "Nothing. Figures that balance make no noise." · 3 "The page lifting in the steam and settling again, heavy with damp and arithmetic."
+**THE LEDGER** — LOOK 2 "The laundry adds up to the cent. The other column adds up to a great deal more than laundry." · 3 "He saw me reading it, and he didn't close it. I'm going to take that as a compliment." | LISTEN 2 "Not a rustle. It balances, so it's got nothing to worry about." · 3 "A page lifting in the steam and settling again, heavy with damp and arithmetic."
 
-**THE COLLARS** — LOOK 2 "Each box is labeled with a name. The Colonel has six. The Reverend has one, very clean." · 3 "There is a box with my name on it. It holds one collar, which is the right number. One day it'll need a bigger box." | LISTEN 2 "Nothing. Starch keeps a straight face." · 3 "A box lid settling. Somebody's dignity, put away for the week."
+**THE COLLARS** — LOOK 2 "The Colonel has six. The Reverend has one, very clean." · 3 "There's a box with my name on it! It's got one collar in it, which is the right number. One day it'll need a bigger box." | LISTEN 2 "Two hundred stiff collars, not saying a word." · 3 "A lid settling. Somebody's dignity, put away for the week."
 
-**THE THURSDAY BOOK** — LOOK 2 "The entries are short: a date, a name, a sum. Every date is a Thursday." · 3 "It is shelved a hand's width from the laundry book. A hand's width is the distance between washing and banking in this town." | LISTEN 2 "Nothing. Thursdays are kept quiet." · 3 "The spine creaking as I lean near it. It is not used to visitors on a Monday."
+**THE THURSDAY BOOK** — LOOK 2 "A date, a name, a sum. A date, a name, a sum. Every date's a Thursday." · 3 "It sits a hand's width from the laundry book. In this town, that's the distance between washing and banking." | LISTEN 2 "Nothing. Thursdays are kept quiet." · 3 "The spine, creaking as I lean in. I don't think it gets many visitors."
 
 ### THE BACK ROOM
-**LOOK** 1 "A curtain across a doorway, and behind it a room I'm not invited into." · 2 "The curtain is clean. Everything here is clean, including, I suspect, the business behind it." · 3 "Once the curtain moved, and I saw a desk and a lamp and a great many papers in very good order. Then it moved back."
-**LISTEN** 1 "Nothing behind the curtain, or nothing I'm meant to hear." · 2 "A pen, somewhere back there, adding." · 3 "Nothing. Sheng's back room is where the town's noise goes to be counted."
+**LOOK** 1 "A curtain across a doorway, and a room behind it I'm not invited into. I've never wanted to see a room so much." · 2 "It's a very clean curtain. Everything's clean in here. I expect whatever's behind it is, too." · 3 "The curtain moved, once, and I saw a desk and a lamp and a great many papers in very good order. Then it moved back."
+**LISTEN** 1 "Not much. Not much that I'm meant to hear, anyway." · 2 "A pen, somewhere back there, adding." · 3 "The curtain, brushing the floor."
 
 ### THE SCALE
-**LOOK** 1 "A brass scale for weighing laundry by the pound. It is as accurate as the one at the assay office, and it weighs shirts." · 2 "The weights are stamped and checked. A man who weighs collars this honestly would weigh anything honestly." · 3 "I put my hat on it. Eleven ounces. Sheng did not charge me."
-**LISTEN** 1 "A small tick as the pan settles level." · 2 "Nothing. It is perfectly balanced, and has nothing to add." · 3 "The beam rocking once when the door goes, and finding level again without help."
+**LOOK** 1 "A brass scale, for weighing washing by the pound. It's every bit as true as the one at the assay office, and it gets better news." · 2 "The weights are all stamped and checked. If a man's this honest about a collar, I'd trust him with anything." · 3 "I weighed my hat. Eleven ounces! I'd have guessed more, with everything that's been going on under it."
+**LISTEN** 1 "A small tick as the pan settles level." · 2 "It's perfectly balanced, and it's got nothing to add." · 3 "The beam, rocking once when the door goes, and finding level again by itself."
 
 ## Overrides
 
@@ -1304,8 +1304,8 @@
 *Tyler, 2026-11-08, of objects drawn on the plates that doc 49 writes refusals for and no pass ever described: "Write them". One voice, under doc 59 and doc 99; true in every act; nothing the plate does not show. The fence runs from the gate down the left of the hill and nowhere else.*
 
 ### THE FENCE
-**LOOK** 1 "A rail fence down one side of the hill, as far as the gate. The other sides are left to good manners." · 2 "Split rails, pegged rather than nailed, and every peg tight. Somebody walks this fence." · 3 "It runs from the gate to the edge of the hill and stops, as if it had made its point."
-**LISTEN** 1 "Wind in the rails, a low hum with no tune in it. I've looked for one." · 2 "A rail ticking as the night cools it. It's the only thing up here keeping time." · 3 "Nothing. Up here even the fence is careful how loud it is."
+**LOOK** 1 "A rail fence, down one side of the hill as far as the gate. The other sides are left to good manners." · 2 "Split rails, pegged, and every peg's tight. Somebody walks this fence. I like whoever it is." · 3 "It runs from the gate to the edge of the hill and stops, as if it'd made its point."
+**LISTEN** 1 "Wind in the rails, a low hum with no tune in it. I've looked for one." · 2 "A rail ticking as the night cools it." · 3 "Even the fence is careful how loud it is, up here."
 
 ## Repeats
 

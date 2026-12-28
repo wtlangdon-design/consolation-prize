@@ -8962,3 +8962,15 @@ Errata 384 gave the Nugget a man who never stops and fires that burn, and held t
 No image operation. The other rooms' own artwork is unchanged.
 
 Lesson: `tests/rooms-alive.test.mjs`.
+
+## 388 · The funeral, Boot Hill and the laundry in Thad's voice (Tyler, 2026-12-28: "Approve")
+
+The next three of the room descriptions, stiffest first (errata 386), approved as drafted (project, `claude/room-lines-funeral-boot-hill-laundry-draft.md`): the lines changed where they stood in docs 05, 08, 10, 49, 54, 106, 110, 115, 118 and 133.
+
+- **The funeral is quieter, not funnier.** It is the last thing before the coffin.
+- **Boot Hill keeps its silences:** Pike, Mott, the nineteen names, the open grave and Thad's own plot are untouched, "Nothing." and all, so it is not held to one.
+- **The laundry's Act I lines** for the ticket rail and the collars follow the new wording and keep their own third line (errata 385). `reference/act-line-gates.json` can now quote a line that is shown in two beats.
+- Two approved lines changed by a few words, each a phrase Thad already says three times: the name plate is "No less flat" (was "Still flat"), and the Reverend at the gate takes "A breath in, and held" (was "A long breath").
+- Objects, facts and clues are unchanged.
+
+Lesson: `tests/one-nothing.test.mjs` holds the funeral and the laundry to it.
