@@ -1265,7 +1265,7 @@ export class GameScene extends Phaser.Scene {
       if (!sprite) return false;
       // One who keeps time with the bed turns over on the bed's beat.
       if (sprite.keepsTime === 'music' && tempo) {
-        const timed = { ...sprite, rate: tempo / 120, phase: 0 };
+        const timed = { ...sprite, rate: (tempo / 120) * (sprite.perBeat ?? 1), phase: 0 };
         return ambientFrameAt(timed, 0, this.musicBefore) !== ambientFrameAt(timed, 0, this.musicNow);
       }
       const phase = sprite.phase ?? 0;
