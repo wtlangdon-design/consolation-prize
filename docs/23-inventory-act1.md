@@ -181,7 +181,7 @@
 ## THE ATTESTATION
 *Document D. Sworn at D6. Lodged with Sump at E0, with A and B, for Document C. (Errata 247.)*
 
-**LOOK** 1 "Nickel Pratt's sworn attestation that I have occupied Claim Two for ninety days. Document D. I have occupied it for eleven." · 2 "He has signed with an X and then, underneath, his name in full, in case the X was misunderstood." · 3 "Notarized, stamped, accepted. It is false in every particular, and it is the soundest document I own."
+**LOOK** 1 "Nickel Pratt's sworn attestation that I have occupied Claim Two for ninety days. Document D. I have occupied it since the day I bought it." · 2 "He has signed with an X and then, underneath, his name in full, in case the X was misunderstood." · 3 "Notarized, stamped, accepted. It is false in every particular, and it is the soundest document I own."
 **LISTEN** 1 "Paper, with a stamp pressed into it." · 2 "Nothing." · 3 "Nothing. Perjury is very quiet once it has been notarized."
 
 ## THE CERTIFICATE

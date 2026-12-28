@@ -2358,6 +2358,16 @@
           "by": "sowerby_gate",
           "sceneLine": "docs/115-the-three-papers.md::### II-1 · The collection: the lines · **THE REVEREND, AT THE GATE** - TALK TO, *the plate his again*"
         }
+      ],
+      "LOOK_AT": [
+        {
+          "sceneLine": true,
+          "say": "He never knew Ezra Pike, and he's weeping. That's either faith or craftsmanship.",
+          "repeat": [
+            "He's dabbing the dry eye. The other one's real.",
+            "I came to town with a letter for Mr. Pike. The Reverend's delivering it, more or less."
+          ]
+        }
       ]
     }
   },

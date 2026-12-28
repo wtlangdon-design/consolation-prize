@@ -149,6 +149,13 @@
       "responses": {
         "LOOK_AT": [
           {
+            "when": {
+              "T_LOG_WITH_WINNIE": true
+            },
+            "sceneLine": true,
+            "say": "Three weeks! It was eight months before that log was read. I've never been so popular with a book."
+          },
+          {
             "say": "Eight months of names. Two-thirds of them in the same hand.",
             "repeat": [
               "Two-thirds of these entries are in the same hand and the same ink.",
@@ -157,6 +164,13 @@
           }
         ],
         "LISTEN_TO": [
+          {
+            "when": {
+              "T_LOG_WITH_WINNIE": true
+            },
+            "sceneLine": true,
+            "say": "Paper, and a lot less patience needed."
+          },
           {
             "say": "Paper.",
             "repeat": [
@@ -406,6 +420,17 @@
       "responses": {
         "LOOK_AT": [
           {
+            "when": {
+              "T_LOG_WITH_WINNIE": false
+            },
+            "sceneLine": true,
+            "say": "It seats nine, and there are two on it. The other seven only exist in the book.",
+            "repeat": [
+              "Nine places. I'd like one, and I'd like the names in front of me to come and sit in theirs.",
+              "The two men on it haven't moved. I think they've been hired."
+            ]
+          },
+          {
             "say": "The bench seats nine and holds two.",
             "repeat": [
               "Seven empty places. The bench hasn't adjusted to the improvement.",
@@ -417,6 +442,13 @@
           }
         ],
         "LISTEN_TO": [
+          {
+            "when": {
+              "T_LOG_WITH_WINNIE": false
+            },
+            "sceneLine": true,
+            "say": "Two men, waiting for nine."
+          },
           {
             "say": "Two people shifting. There is room between them.",
             "repeat": [
@@ -470,7 +502,7 @@
             "say": "Ticking. Working.",
             "repeat": [
               "Ticking.",
-              "Nothing. It's been let go out, and the room is colder for it."
+              "Settling. Even the stove in here keeps to a schedule."
             ]
           }
         ]

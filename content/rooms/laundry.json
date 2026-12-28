@@ -65,7 +65,7 @@
           {
             "say": "A printed advertisement for detachable collars, pinned inside the door. The gentleman modeling them is square-jawed, confident, and — I am increasingly sure — the same man as in every printed image in this town.",
             "repeat": [
-              "A portrait of a gentleman in an excellent collar, advertising the excellence of the collar. I have seen this man before. He is on the front page of the Clarion once a month and his name there is Obadiah Mott.",
+              "A portrait of a gentleman in an excellent collar, advertising the excellence of the collar. I've seen this man somewhere. It's a very good chin, and I don't forget a chin.",
               "Up close, the printing is very fine. He has a dimple. I hadn't noticed the dimple in the Clarion."
             ]
           }
@@ -372,6 +372,17 @@
       "responses": {
         "LOOK_AT": [
           {
+            "when": {
+              "ACT": 1
+            },
+            "sceneLine": true,
+            "say": "Two hundred collars, boxed, by name. Every important man in Consolation is in this box.",
+            "repeat": [
+              "Each box is labeled with a name. The Colonel has six. The Reverend has one, very clean.",
+              "There's no box with my name on it. I give it a month."
+            ]
+          },
+          {
             "say": "Two hundred collars, boxed, by name. Every important man in Consolation is in this box.",
             "repeat": [
               "Each box is labeled with a name. The Colonel has six. The Reverend has one, very clean.",
@@ -429,6 +440,17 @@
       "defaultVerb": "LOOK_AT",
       "responses": {
         "LOOK_AT": [
+          {
+            "when": {
+              "ACT": 1
+            },
+            "sceneLine": true,
+            "say": "Claim tickets on a wire, numbered in two scripts. Sheng's numbering has never once been disputed, which makes it the district's most trusted ledger.",
+            "repeat": [
+              "Each ticket is torn in half. He keeps one half and you keep the other, and the two halves have never once failed to meet.",
+              "There's a bare hook at the end. I've got a shirt that would look very well on it."
+            ]
+          },
           {
             "say": "Claim tickets on a wire, numbered in two scripts. Sheng's numbering has never once been disputed, which makes it the district's most trusted ledger.",
             "repeat": [

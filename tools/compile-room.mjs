@@ -2855,12 +2855,16 @@ if (staleGeometry.length) {
 {
   const table = JSON.parse(read('reference/act-line-gates.json'));
   for (const entry of table.states?.[built.id] ?? []) {
-    const rules = built.hotspots.find((one) => one.id === entry.target)?.responses?.[entry.verb];
+    const rules = entry.person ? (((built.peopleResponses ??= {})[entry.person] ??= {})[entry.verb] ??= [])
+      : built.hotspots.find((one) => one.id === entry.target)?.responses?.[entry.verb];
     if (!rules) fail(`act-line-gates states: ${built.id} ${entry.target} does not answer ${entry.verb}`);
     const own = rules.flatMap((rule) => [rule.say, ...(rule.repeat ?? [])]);
-    for (const line of entry.lines) if (!own.includes(line)) fail(`act-line-gates states: "${line}" is not a line of ${built.id} ${entry.target}`);
+    const written = entry.doc ? read(entry.doc) : '';
+    for (const line of entry.lines) {
+      if (!own.includes(line) && !written.includes(`"${line}"`)) fail(`act-line-gates states: "${line}" is not a line of ${built.id} ${entry.target ?? entry.person}${entry.doc ? `, nor in ${entry.doc}` : ''}`);
+    }
     const [say, ...repeat] = entry.lines;
-    rules.unshift({ when: entry.when, sceneLine: true, say, ...(repeat.length ? { repeat } : {}) });
+    rules.unshift({ ...(entry.when ? { when: entry.when } : {}), sceneLine: true, say, ...(repeat.length ? { repeat } : {}) });
   }
 }
 // A PERSON'S LINES, MOST PARTICULAR FIRST (errata 357). The engine says the first rule whose condition holds, so an

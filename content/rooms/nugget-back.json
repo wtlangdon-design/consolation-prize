@@ -582,6 +582,18 @@
           },
           "say": "Not across the line. There are amendments."
         }
+      ],
+      "LOOK_AT": [
+        {
+          "sceneLine": true,
+          "say": "Deke Vessel! Same hat, smaller room."
+        }
+      ],
+      "LISTEN_TO": [
+        {
+          "sceneLine": true,
+          "say": "He's humming. It stopped when I came in."
+        }
       ]
     },
     "room_04_judge_1": {

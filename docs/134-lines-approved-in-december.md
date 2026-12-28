@@ -1,0 +1,33 @@
+# THE LAST CLAIM IN CONSOLATION
+## 134 · Lines approved in December: true when they are heard
+
+*Errata 385 (Tyler, 2026-12-28, of the thirty-two items in `claude/new-lines-2026-12-28.md`: "approve"). The December audit found people nobody had written a look for, and lines that were untrue in some of the states they could be heard in. The conversations are in docs 04 and 27, and lines replaced outright are changed where they stood. Below are the ones a thing or a person says only in one place or one state. Each run is the first answer and its repeats, the last holding; `reference/act-line-gates.json` says when.*
+
+**REVEREND SOWERBY** · *in the church*
+- LOOK — "The Reverend! That is a voice built for a cathedral, and it's living in a shed." · "He looks at everyone as if they might need burying. He's very hopeful about it." · "He's smiling at me. I think I've been priced."
+
+**REVEREND SOWERBY** · *at the gate on the day of Pike's memorial*
+- LOOK — "He never knew Ezra Pike, and he's weeping. That's either faith or craftsmanship." · "He's dabbing the dry eye. The other one's real." · "I came to town with a letter for Mr. Pike. The Reverend's delivering it, more or less."
+
+**THE MAN ON THE LADDER** · *at the coach stop, the last morning*
+- LOOK — "A man up a ladder at dawn, with a paintbrush. I like him already." · "He's lettering the sign one stroke at a time, as if there's no hurry left in the world." · "I'd call up and wish him well, but he's on a ladder, and I've done enough to this town."
+
+**DEKE VESSEL** · *in the Nugget's back room*
+- LOOK — "Deke Vessel! Same hat, smaller room."
+- LISTEN — "He's humming. It stopped when I came in."
+
+**THE QUEUE BOOK** · *once Winnie has read the log and cut the queue*
+- LOOK — "Three weeks! It was eight months before that log was read. I've never been so popular with a book."
+- LISTEN — "Paper, and a lot less patience needed."
+
+**THE QUEUE BENCH** · *before that*
+- LOOK — "It seats nine, and there are two on it. The other seven only exist in the book." · "Nine places. I'd like one, and I'd like the names in front of me to come and sit in theirs." · "The two men on it haven't moved. I think they've been hired."
+- LISTEN — "Two men, waiting for nine."
+
+**THE TICKET RAIL** · *in Act I*
+- LOOK, *third* — "There's a bare hook at the end. I've got a shirt that would look very well on it."
+
+**THE COLLARS** · *in Act I*
+- LOOK, *third* — "There's no box with my name on it. I give it a month."
+
+**THE SIDEBOARD DRAWER** · *what the drawer in Fanshawe's office is called until Thad has seen what is in it.*

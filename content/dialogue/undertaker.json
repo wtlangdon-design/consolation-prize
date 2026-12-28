@@ -180,9 +180,58 @@
           "ends": true
         }
       ]
+    },
+    "UND_C2": {
+      "id": "UND_C2",
+      "noPrompt": true,
+      "exceptionReason": "Doc 04 writes UND_C2 as a table only.",
+      "options": [
+        {
+          "id": "undertaker_f1",
+          "tag": "TOPIC",
+          "afterUse": "remove",
+          "text": "Good afternoon. I'm Mr. Grubb.",
+          "say": "I know. I measured you."
+        },
+        {
+          "id": "undertaker_f2",
+          "tag": "TOPIC",
+          "afterUse": "remove",
+          "text": "You said the lid would stay loose.",
+          "say": "Sowerby kept talking. My hands get restless."
+        },
+        {
+          "id": "undertaker_f3",
+          "tag": "COMIC",
+          "afterUse": "remove",
+          "text": "Could I have my money back?",
+          "say": "It's been used. Once is used.",
+          "echo": "Could I have my money back? I'm not using it."
+        },
+        {
+          "id": "undertaker_f4",
+          "tag": "TOPIC",
+          "afterUse": "remove",
+          "text": "Aren't you surprised to see me?",
+          "say": "I'm patient."
+        },
+        {
+          "id": "undertaker_fx",
+          "tag": "EXIT",
+          "text": "I've taken enough of your time. I'll be taking more later.",
+          "universal": true,
+          "ends": true
+        }
+      ]
     }
   },
   "entries": [
+    {
+      "when": {
+        "T_FUNERAL_DONE": true
+      },
+      "node": "UND_C2"
+    },
     {
       "when": {
         "T_NEED_TO_DIE": true

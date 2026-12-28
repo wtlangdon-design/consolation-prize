@@ -789,7 +789,7 @@
 
 # ROOM 31 · THE FUNERAL
 
-*Merged: doc 05's nine and doc 10's nine, thirteen objects. Doc 48 S2 governs the staging: "the examine layer carries the comedy … the player is free to wander their own funeral." S2's beat 3 fires on the **second** LOOK at the grave, so THE GRAVE's LOOK 2 below plays and then Hob speaks. One contradiction, decided for doc 05 (errata 68 H): the coffin has handles and a plate — UND_C1 orders "best pine, handles, plate" — so doc 10's "Plain. Not Respectable, and certainly not Handsome" is dropped. Doc 10's marker line is the errata's corrected one ("THADDEUS GRUBB … got it right, once"), now applied at source.*
+*Merged: doc 05's nine and doc 10's nine, thirteen objects. Doc 48 S2 governs the staging: "the examine layer carries the comedy … the player is free to wander their own funeral." S2's beat 3 fires on the **second** LOOK at the grave, so THE GRAVE's LOOK 2 below plays and then Hob speaks. One contradiction, decided for doc 05 (errata 68 H): the coffin has handles and a plate — UND_C1 orders "best pine, handles, plate" — so doc 10's "Plain. Not Respectable, and certainly not Handsome" is dropped. Doc 10's marker line is errata 385's: misspelled, as it is in the obituary and from the gate.*
 
 ## Same object, both passes
 
@@ -808,7 +808,7 @@
 
 **THE MOURNERS** — LOOK 3 "One of them is holding his hat over his heart and his other hand over his wallet. He has been to funerals here before." | LISTEN 3 "A sniff at the back, and then a nose blown into a sleeve with real feeling."
 
-**REVEREND SOWERBY, OFFICIATING** — LOOK 3 "He has a card in his palm with the adjectives on it and is ticking them off as he goes. I'm getting exactly what I paid for." | LISTEN 3 "'…a man who came among us, and stayed…' — that one was free, I think. He has thrown it in."
+**REVEREND SOWERBY, OFFICIATING** — LOOK 3 "He has the face of a man with a great deal more to say and nobody paying for it." | LISTEN 3 "A deep breath. Far too deep for three words."
 
 **THE FLOWERS, WAXED** — LOOK 2 "Somebody has wiped the dust off them for the occasion. That is the undertaker's idea of grief, and I find I accept it." · 3 "They lean toward the grave, the way everything here eventually does." | LISTEN 2 "A faint tap of wax on wax when the wind finds them." · 3 "Nothing. They have outlived everyone they were ever arranged for, and they will outlive me, technically."
 
@@ -834,7 +834,7 @@
 
 ## Overrides
 
-> **REVEREND SOWERBY** · TALK TO, *during the service* — "He is mid-adjective. Interrupting would cost us both."
+> **REVEREND SOWERBY** · TALK TO, *during the service* — "He has three words to get through. If I interrupt, I'll be a third of my own eulogy."
 > **THE ONE WHO KNOWS** · TALK TO, *before S2 beat 3* — "Not here. Not with the whole town watching me be dead."
 > **GRIEVANCE, IN BLACK** · PICK UP — "She is working."
 

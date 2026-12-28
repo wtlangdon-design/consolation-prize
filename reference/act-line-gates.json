@@ -359,7 +359,7 @@
    }
   ]
  },
- "statesNote": "Errata 382: in a state where some of a thing's lines are untrue, the ones still true are said. `lines` are chosen, word for word, from the lines the thing already has; the build fails if one is not among them.",
+ "statesNote": "Errata 382, 385: in a state where some of a thing's lines are untrue, these are said instead. Each line is one the thing already has, or is written in `doc`, word for word, or the build fails. `person` names a figure by its id instead of a `target`; no `when` holds always.",
  "states": {
   "fanshawe_office": [
    {
@@ -394,6 +394,122 @@
      "Ezra Pike. The man who was going to give me my start.",
      "A plain board, kept upright. The undertaker's work, and paid for, I would guess, by the undertaker."
     ]
+   },
+   {
+    "person": "sowerby_gate",
+    "verb": "LOOK_AT",
+    "lines": [
+     "He never knew Ezra Pike, and he's weeping. That's either faith or craftsmanship.",
+     "He's dabbing the dry eye. The other one's real.",
+     "I came to town with a letter for Mr. Pike. The Reverend's delivering it, more or less."
+    ],
+    "doc": "docs/134-lines-approved-in-december.md"
+   }
+  ],
+  "church": [
+   {
+    "person": "sowerby",
+    "verb": "LOOK_AT",
+    "lines": [
+     "The Reverend! That is a voice built for a cathedral, and it's living in a shed.",
+     "He looks at everyone as if they might need burying. He's very hopeful about it.",
+     "He's smiling at me. I think I've been priced."
+    ],
+    "doc": "docs/134-lines-approved-in-december.md"
+   }
+  ],
+  "nugget_back": [
+   {
+    "person": "deke_vessel",
+    "verb": "LOOK_AT",
+    "lines": [
+     "Deke Vessel! Same hat, smaller room."
+    ],
+    "doc": "docs/134-lines-approved-in-december.md"
+   },
+   {
+    "person": "deke_vessel",
+    "verb": "LISTEN_TO",
+    "lines": [
+     "He's humming. It stopped when I came in."
+    ],
+    "doc": "docs/134-lines-approved-in-december.md"
+   }
+  ],
+  "assay_office": [
+   {
+    "target": "queue_book",
+    "verb": "LOOK_AT",
+    "when": {
+     "T_LOG_WITH_WINNIE": true
+    },
+    "lines": [
+     "Three weeks! It was eight months before that log was read. I've never been so popular with a book."
+    ],
+    "doc": "docs/134-lines-approved-in-december.md"
+   },
+   {
+    "target": "queue_bench",
+    "verb": "LOOK_AT",
+    "when": {
+     "T_LOG_WITH_WINNIE": false
+    },
+    "lines": [
+     "It seats nine, and there are two on it. The other seven only exist in the book.",
+     "Nine places. I'd like one, and I'd like the names in front of me to come and sit in theirs.",
+     "The two men on it haven't moved. I think they've been hired."
+    ],
+    "doc": "docs/134-lines-approved-in-december.md"
+   },
+   {
+    "target": "queue_book",
+    "verb": "LISTEN_TO",
+    "when": {
+     "T_LOG_WITH_WINNIE": true
+    },
+    "lines": [
+     "Paper, and a lot less patience needed."
+    ],
+    "doc": "docs/134-lines-approved-in-december.md"
+   },
+   {
+    "target": "queue_bench",
+    "verb": "LISTEN_TO",
+    "when": {
+     "T_LOG_WITH_WINNIE": false
+    },
+    "lines": [
+     "Two men, waiting for nine."
+    ],
+    "doc": "docs/134-lines-approved-in-december.md"
+   }
+  ],
+  "laundry": [
+   {
+    "target": "ticket_rail",
+    "verb": "LOOK_AT",
+    "when": {
+     "ACT": 1
+    },
+    "lines": [
+     "Claim tickets on a wire, numbered in two scripts. Sheng's numbering has never once been disputed, which makes it the district's most trusted ledger.",
+     "Each ticket is torn in half. He keeps one half and you keep the other, and the two halves have never once failed to meet.",
+     "There's a bare hook at the end. I've got a shirt that would look very well on it."
+    ],
+    "doc": "docs/134-lines-approved-in-december.md"
+   },
+   {
+    "target": "collars",
+    "verb": "LOOK_AT",
+    "when": {
+     "ACT": 1
+    },
+    "lines": [
+     "Two hundred collars, boxed, by name. Every important man in Consolation is in this box.",
+     "Each box is labeled with a name. The Colonel has six. The Reverend has one, very clean.",
+     "There's no box with my name on it. I give it a month."
+    ],
+    "doc": "docs/134-lines-approved-in-december.md"
    }
   ]
  }

@@ -379,6 +379,13 @@ export class DialogueRunner {
       if (node.onOpen.gives?.length) this.milestones.grant?.(node.onOpen.gives);
     }
     if (once) this.flags.set(once, true);
+    const now = this.openingNow(node);
+    if (now?.once) this.flags.set(now.once, true);
+  }
+
+  /** The opening this state gives a node in place of its own (DialogueNode.openingWhen), if one holds. */
+  private openingNow(node: DialogueNode | undefined): NonNullable<DialogueNode['openingWhen']>[number] | undefined {
+    return node?.openingWhen?.find((one) => this.flags.test(one.when) && (!one.once || this.flags.get(one.once) !== true));
   }
 
   /** The entry a tree opens through right now: the first whose flags hold and whose puzzle, if any, is complete. */
@@ -422,6 +429,8 @@ export class DialogueRunner {
     const entry = this.entryFor(tree);
     if (entry?.puzzle && !viaAction) return [];
     const node = tree.nodes[entry?.node ?? tree.start];
+    const now = this.openingNow(node);
+    if (now) return now.opening;
     // AN OPENING PLAYED ONCE (doc 57 B4: "The first TALK TO plays..."): its
     // flag records that it has been heard, and `start` sets it.
     if (node?.openingOnce && this.flags.get(node.openingOnce) === true) return node.returnOpening ?? [];

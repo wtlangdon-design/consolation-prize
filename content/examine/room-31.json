@@ -61,17 +61,17 @@
         "REVEREND SOWERBY"
       ],
       "LOOK_AT": [
-        "Sowerby at grade-two sincerity, which I paid for, delivering me to my reward. He keeps almost catching my eye and electing not to.",
-        "He is preparing to deliver four words for fifty cents and he is preparing thoroughly.",
-        "He has a card in his palm with the adjectives on it and is ticking them off as he goes. I'm getting exactly what I paid for."
+        "Three words and a free amen! I bought the smallest funeral in the district, and I'm proud of every inch of it. He keeps almost catching my eye and electing not to.",
+        "He's got the whole service written on one thumbnail. He keeps checking it.",
+        "He has the face of a man with a great deal more to say and nobody paying for it."
       ],
       "LISTEN_TO": [
-        "'…a man of music, taken flat…' — he wrote that this morning and is proud of it.",
+        "'He was present.' He's trying it under his breath, three different ways.",
         "Nothing yet.",
-        "'…a man who came among us, and stayed…' — that one was free, I think. He has thrown it in."
+        "A deep breath. Far too deep for three words."
       ],
       "overrides": {
-        "TALK_TO (during the service)": "He is mid-adjective. Interrupting would cost us both."
+        "TALK_TO (during the service)": "He has three words to get through. If I interrupt, I'll be a third of my own eulogy."
       }
     },
     {
@@ -110,7 +110,7 @@
       ],
       "LOOK_AT": [
         "A board, painted while the paint lasted: my name, one date, and HE TUNED. As epitaphs in Boot Hill run, that is generous and accurate, which puts it in rare company.",
-        "THADDEUS GRUBB. Frame supplied the spelling and got it right, once, for a grave I am not going to be in.",
+        "THADEUS GRUBBE. Frame supplied the spelling. It's a comfort to know that somebody else is buried here.",
         "The paint has run on the D's. My name is weeping slightly, which is more than I expected of it."
       ],
       "LISTEN_TO": [

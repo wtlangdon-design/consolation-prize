@@ -3167,13 +3167,14 @@ function minorTrees() {
           // node's opening, the greeting is performed before the options, the
           // same route every act-root greeting already takes.
           opening: [rootSpeech[0]],
+          ...openingsWhen(body, who.speaker),
           ...(returnSpeech.length ? { openingOnce: who.metFlag ?? (() => { throw new Error(`doc 27: ${title} has a return root and no metFlag`); })(),
             returnOpening: returnSpeech } : {}),
           options,
         },
         ...(actTwo ? { VES_B1: vesselBackFromTheGulch(actTwo.node) } : {}),
         ...(actFour ? { VES_F1: actFour.node } : {}),
-        ...(actThree ? { UND_C1: actThree.node } : {}),
+        ...(actThree ? { UND_C1: actThree.node, UND_C2: actThree.afterNode } : {}),
       },
       ...(actTwo ? { entries: [...(actFour?.entries ?? []), ...actTwo.entries] } : {}),
       // Doc 03's Duel One opening, said in the Gulch at THE FIND (doc 109; reference/room-52/annotation.json's scene).
@@ -5449,7 +5450,11 @@ function fanshaweTree() {
     // is what carries doc 57's beat 3, THE HANDKERCHIEF, T_DINED and A10 now. Option 6 is said, the Colonel agrees,
     // and the dish is still there: it stays on the menu and answers again (`dinner.six`).
     'FAN_A2:6': { then: dinner.six.then, retain: true, repeat: dinner.six.repeat },
-    'FAN_B1:1': { goto: 'FAN_B2' },
+    // Errata 385: asked until he has read the filing it asks for; what FAN_B2 alone held is offered here after that.
+    'FAN_B1:1': { goto: 'FAN_B2', when: { T_CLAIM1_BLANK: false } },
+    'FAN_B1:7': { when: { ACT: 3 } },
+    'FAN_B1:8': { when: { T_CLAIM1_BLANK: true, T_BUENA_VISTA: false }, set: { T_BUENA_VISTA: true } },
+    'FAN_B2:3': { set: { T_BUENA_VISTA: true } },
     // THE WAR'S PAYOFF (errata 184): "available in Act III with all five" (doc 04, THE WAR).
     'FAN_B1:6': { when: { ACT: { atLeast: 3 }, WAR_CONTRADICTIONS: { atLeast: 5 } } },
     'FAN_C1:1': { then: turns.map((line) => ({ speaker: 'thad', line })), set: { ACT: 3, ...(actOpenings()[3] ? { [actOpenings()[3].due]: true } : {}) }, puzzle: { E0b: 'complete' } },
@@ -5552,7 +5557,7 @@ function fanshaweTree() {
     }
     nodes[id] = { id, ...(lastOwn ? { prompt: lastOwn.line } : { noPrompt: true,
       exceptionReason: 'Doc 04 writes this node as a table only.' }),
-      ...(opening.length ? { opening } : {}), options };
+      ...(opening.length ? { opening } : {}), ...openingsWhen(text, SPEAKER), options };
   }
   for (const want of ['FAN_A0', 'FAN_A1', 'FAN_A2', 'FAN_B1', 'FAN_B2', 'FAN_C1', 'FAN_E1']) {
     if (!nodes[want]) throw new Error(`doc 04: ${want} was not extracted`);
@@ -5667,12 +5672,28 @@ function storeItems() {
  * Doc 04 writes the node as a table only, so it has no prompt; a universal
  * exit from doc 04's pool closes it. Every string is the document's.
  */
+/**
+ * WHAT AN OPENING BECOMES IN A STATE (errata 385): `*Opening, when `FLAG`, once `HEARD`:* "..."` under a node's own, or
+ * `when `ACT` is 3`. The node carries them as `openingWhen`; one with `once` is said the first time only.
+ */
+function openingsWhen(text, speaker) {
+  const out = [...text.matchAll(/^\*Opening, when `([A-Z_0-9]+)`(?: is (\d))?(?:, once `([A-Z_0-9]+)`)?:\* "([^"]+)"$/gm)]
+    .map(([, flag, value, once, line]) => ({ when: { [flag]: value ? Number(value) : true }, ...(once ? { once } : {}), opening: [{ speaker, line }] }));
+  return out.length ? { openingWhen: out } : {};
+}
+
 function undertakerActThree() {
   const doc = read('docs/04-dialogue-trees.md');
   const from = doc.indexOf('## THE UNDERTAKER — two nodes');
   const to = doc.indexOf('\n---', from);
   if (from < 0 || to < 0) throw new Error('doc 04: no UNDERTAKER section');
-  const body = doc.slice(doc.indexOf('**`UND_C1`', from), to);
+  const body = doc.slice(doc.indexOf('**`UND_C1`', from), doc.indexOf('**`UND_C2`', from));
+  // AFTER THE FUNERAL (errata 385): the fitting is over, and he is told so. The same grammar, one answer each.
+  const after = [...doc.slice(doc.indexOf('**`UND_C2`', from), to).matchAll(/^\| (\d+) \| (.+?) \| (.+?) \| (.+?) \|$/gm)].map(([, number, optionCell, tagCell, responseCell]) => {
+    const tag = /\[([A-Z]+)(?:\s*·\s*([a-z-]+))?\]/.exec(tagCell);
+    return { id: `undertaker_f${number}`, tag: tag[1], afterUse: tag[2], text: quoted(optionCell)[0], say: quoted(responseCell)[0] };
+  });
+  if (after.length !== 4) throw new Error(`doc 04 UND_C2: ${after.length} options, not 4`);
   const POOL = [...doc.slice(doc.indexOf('## Universal exit lines'), doc.indexOf('# PART TWO')).matchAll(/^> "(.+?)"/gm)].map((m) => m[1]);
   const options = [];
   for (const [, number, optionCell, tagCell, responseCell] of body.matchAll(/^\| (\d+) \| (.+?) \| (.+?) \| (.+?) \|$/gm)) {
@@ -5692,7 +5713,9 @@ function undertakerActThree() {
   options.push({ id: 'undertaker_cx', tag: 'EXIT', text: POOL[0], universal: true, ends: true });
   return {
     node: { id: 'UND_C1', noPrompt: true, exceptionReason: 'Doc 04 writes UND_C1 as a table only.', options },
-    entries: [{ when: { T_NEED_TO_DIE: true }, node: 'UND_C1' }],
+    afterNode: { id: 'UND_C2', noPrompt: true, exceptionReason: 'Doc 04 writes UND_C2 as a table only.',
+      options: [...after, { id: 'undertaker_fx', tag: 'EXIT', text: POOL[1], universal: true, ends: true }] },
+    entries: [{ when: { T_FUNERAL_DONE: true }, node: 'UND_C2' }, { when: { T_NEED_TO_DIE: true }, node: 'UND_C1' }],
   };
 }
 
@@ -5767,7 +5790,7 @@ function liveryTree() {
       + 'The universal exit line is doc 04 part one\'s pool.',
     entries: [],
     start: 'LIV_A1',
-    nodes: { LIV_A1: { id: 'LIV_A1', noPrompt: true, exceptionReason: 'Doc 04 writes LIV_A1 as a table only.', options } },
+    nodes: { LIV_A1: { id: 'LIV_A1', noPrompt: true, exceptionReason: 'Doc 04 writes LIV_A1 as a table only.', ...openingsWhen(body, SPEAKER), options } },
   });
 }
 
@@ -6114,7 +6137,7 @@ function prattTree() {
   // THE ESTATE SALE (doc 111, C; errata 237): PRA_E3, at his claim after E3.1, until the sale.
   const E3 = estateSalePrattNode(SPEAKER, POOL);
   const counts = { PRA_A1: A1.options.length, PRA_B1: B1.options.length, PRA_D6: D6.options.length, PRA_D2: D2.options.length };
-  if (counts.PRA_A1 !== 8 || counts.PRA_B1 !== 8 || counts.PRA_D6 !== 6 || counts.PRA_D2 !== 4) throw new Error(`doc 04 PRATT: option counts ${JSON.stringify(counts)}`);
+  if (counts.PRA_A1 !== 8 || counts.PRA_B1 !== 8 || counts.PRA_D6 !== 7 || counts.PRA_D2 !== 4) throw new Error(`doc 04 PRATT: option counts ${JSON.stringify(counts)}`);
   const note = 'EXTRACTED from docs/04-dialogue-trees.md (NICKEL PRATT) by tools/extract-content.mjs. Do not edit: change doc 04 and re-run. '
     + 'Plain quotes in a reply are his, italic quotes Thad\'s. `closing` is doc 04\'s offer run, "It never stops" (errata 97).';
   return [

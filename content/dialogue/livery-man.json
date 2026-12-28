@@ -12,6 +12,20 @@
       "id": "LIV_A1",
       "noPrompt": true,
       "exceptionReason": "Doc 04 writes LIV_A1 as a table only.",
+      "openingWhen": [
+        {
+          "when": {
+            "T_FANSHAWE_BEATEN": true
+          },
+          "once": "T_LIVERY_DUEL_SAID",
+          "opening": [
+            {
+              "speaker": "livery_man",
+              "line": "Grievance heard. She looked round. I'd frame that, if I were you."
+            }
+          ]
+        }
+      ],
       "options": [
         {
           "id": "livery_man1",
@@ -193,6 +207,29 @@
               "T_DUEL_ONE_LOST": true
             }
           ]
+        },
+        {
+          "id": "livery_man11",
+          "tag": "COMIC",
+          "afterUse": "remove",
+          "text": "Did anyone here miss me when I died?",
+          "exchange": [
+            {
+              "speaker": "livery_man",
+              "line": "Grievance took it hard. She stopped at the gate and wouldn't go in."
+            },
+            {
+              "speaker": "thad",
+              "line": "She does that everywhere."
+            },
+            {
+              "speaker": "livery_man",
+              "line": "She meant it this time."
+            }
+          ],
+          "when": {
+            "T_FUNERAL_DONE": true
+          }
         },
         {
           "id": "livery_manx",

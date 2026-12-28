@@ -1168,8 +1168,8 @@ The only prose line in the entire room, on the correct spot:
 > **LISTEN:** "Shuffling, a cough, and somewhere in the middle of it, genuine crying. I was not prepared for the crying."
 
 **REVEREND SOWERBY, OFFICIATING**
-> **LOOK:** "Sowerby at grade-two sincerity, which I paid for, delivering me to my reward. He keeps almost catching my eye and electing not to."
-> **LISTEN:** "'…a man of music, taken flat…' — he wrote that this morning and is proud of it."
+> **LOOK:** "Three words and a free amen! I bought the smallest funeral in the district, and I'm proud of every inch of it. He keeps almost catching my eye and electing not to."
+> **LISTEN:** "'He was present.' He's trying it under his breath, three different ways."
 
 **THE FLOWERS, WAXED**
 > **LOOK:** "The undertaker's wax lilies, making their weekly appearance. We are old colleagues by now, the lilies and I."

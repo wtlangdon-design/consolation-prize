@@ -109,7 +109,7 @@
 > **LISTEN:** "Nothing."
 
 **THE MARKER**
-> **LOOK:** "THADDEUS GRUBB. Frame supplied the spelling and got it right, once, for a grave I am not going to be in." *(Errata ruling, doc 00 line ~104; applied at source 2026-10-31.)*
+> **LOOK:** "THADEUS GRUBBE. Frame supplied the spelling. It's a comfort to know that somebody else is buried here." *(Errata 385: misspelled, as it is from the gate and in the obituary.)*
 > **LISTEN:** "Nothing."
 
 **THE COFFIN**
@@ -117,7 +117,7 @@
 > **LISTEN:** "Nothing."
 
 **REVEREND SOWERBY**
-> **LOOK:** "He is preparing to deliver four words for fifty cents and he is preparing thoroughly."
+> **LOOK:** "He's got the whole service written on one thumbnail. He keeps checking it."
 > **LISTEN:** "Nothing yet."
 
 **THE DIRT PILE**

@@ -157,7 +157,7 @@
 *Twelve hotspots. Contains the stock photograph, in the window, advertising collars.*
 
 **THE WINDOW ADVERTISEMENT**
-> **LOOK:** "A portrait of a gentleman in an excellent collar, advertising the excellence of the collar. I have seen this man before. He is on the front page of the Clarion once a month and his name there is Obadiah Mott."
+> **LOOK:** "A portrait of a gentleman in an excellent collar, advertising the excellence of the collar. I've seen this man somewhere. It's a very good chin, and I don't forget a chin."
 > **LISTEN:** "Nothing."
 
 **THE COPPERS**

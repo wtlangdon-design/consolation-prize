@@ -47,6 +47,7 @@
 | 3 | "I have four. Could four be persuaded?" | `[PROGRESS]` · after 2 | "Then you have four dollars and no room. Those are compatible." *(again)* "Four dollars, no room. Still compatible." *(rephrases after A3 to "I have nothing. Could nothing be persuaded?" → "Then you have nothing and no room. Those are compatible.")* |
 | 4 | "Your piano is out of tune, you know. A quarter-tone, at least." | `[PROGRESS]` · after 3 | "It is." — *"I could put it right."* — *(pause)* "For a room?" — *"For a room."* — *(He turns the register round.)* "Nineteen." *(again)* "The piano first, Mr. Grubbe. Then nineteen." → opens the A2 combination |
 | 5 | "Is there anything cheaper?" | `[COMIC]` · after 2 | "There is the road." *(again)* "The road, as given. It keeps no register, which is its only appeal." |
+| 8 | "I believe I'm deceased." | `[COMIC]` · when `T_FUNERAL_DONE` | "It's in the register. Grubbe, departed." — *"And if I'd like a room?"* — "Five dollars. The dead don't get a rate." *(again)* "Departed, Mr. Grubbe. It's in ink." |
 | 6 | `[EXIT]` "I'll think about it." | | "Mr. Grubbe." |
 
 *Errata 322: option 3 is said as it stands once Deke has the four dollars (A3), so a man who bought the deed first does not offer money he no longer has. Errata 172: asked-again answers throughout. Option 7 gives him his point of view (doc 99): the register is his, and the building is only where it's kept.*
@@ -92,12 +93,15 @@
 
 **Root:** "What'll it be?"
 
+*Opening, when `T_FANSHAWE_BEATEN`, once `T_BARMAN_DUEL_SAID`:* "Heard you out-talked the Colonel. First one's on the house. It's water."
+
 | # | Option | Tag | Response |
 |---|---|---|---|
 | 1 | "Is that piano ever in tune?" | `[TOPIC]` | "Not since it came over the pass. Everything else in here, I keep. That, I can't." *(beat)* "Two dollars to any man who can put it right." *(again)* "Still two dollars. Still no man." |
 | 2 | "I could put it right." | `[PROGRESS]` · after 1 | *(He looks at the piano, then at Thad.)* "Then there's two dollars on this bar the day it sounds like a piano." *(again)* "The day it sounds like a piano. Not the day before." → `T_PIANO_JOB` |
 | 3 | "Your piano's in tune." | `[PROGRESS]` · when `T_PIANO_OWED` | "So I hear. Nobody's looked up, which is how I know." *(He sets two dollars on the bar.)* "Two dollars, as promised. Obliged to you." — *"Earned. It's the most professional transaction of my life."* *(again)* "Two dollars. Obliged again." → THE FILING FEE · **A8** |
 | 4 | "Is the whiskey any good?" | `[COMIC]` | "It's wet, and it's here." *(again)* "Still wet. Still here." |
+| 6 | "What does a dead man drink here?" | `[COMIC]` · when `T_FUNERAL_DONE` | "Same as the rest. He pays first." |
 | 5 | `[EXIT]` "Carry on." | | "Always do." |
 
 *Errata 331 (Tyler, 2026-11-15): the barman says what the piano is worth before it is tuned, and pays for it, thanking Thad, after. Row 1 is the offer and row 2 takes it. Row 3 is the payment, said across the bar, and is offered only while he owes for a tuning (doc 57 A8). It pays every time it is offered, not only the first. The first time completes A8, and the asked-again answer is every later payment.*
@@ -119,6 +123,7 @@
 | 4 | "Your scales lean to one side." | `[COMIC]` | "Toward me. Everything in here does, eventually." |
 | 5 | "Do you know Ezra Pike?" | `[TOPIC]` · unless `T_PIKE_DEAD` | "Pike's account is closed." — *"Paid up?"* — "Ruled off. The undertaker has the rest of him." |
 | 6 | "You knew Pike was dead." | `[TOPIC]` · when `T_PIKE_DEAD` | "I ruled him off. I don't rule off the living. It's bad for business." |
+| 8 | "You'll have ruled off my account." | `[COMIC]` · when `T_FUNERAL_DONE` | "I did. Then you walked in, so I ruled it back on. There's a fee for the ruling." |
 | 7 | `[EXIT]` "Just looking." | | "Look all you like. It's free until you touch something." |
 
 *Errata 335 (Tyler, 2026-11-15): Tyler chose to have him drawn, and approved these lines. Row 5 is the town's Pike thread (doc 98), and "ruled off" is what Thad finds on his own account in Act III (THE CREDIT LEDGER, doc 54).*

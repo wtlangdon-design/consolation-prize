@@ -340,6 +340,19 @@
           "line": "Mr. Grubb! A man of property. Sit, sit. What can the Company do for you?"
         }
       ],
+      "openingWhen": [
+        {
+          "when": {
+            "ACT": 3
+          },
+          "opening": [
+            {
+              "speaker": "fanshawe",
+              "line": "Mr. Grubb! The contract is where you left it, and so is my affection. Sit."
+            }
+          ]
+        }
+      ],
       "options": [
         {
           "id": "fanshawe1",
@@ -356,6 +369,9 @@
               "line": "Sump is a dear friend. I shall send a note ahead; Sump respects notes the way other men respect weather."
             }
           ],
+          "when": {
+            "T_CLAIM1_BLANK": false
+          },
           "goto": "FAN_B2"
         },
         {
@@ -435,6 +451,46 @@
           }
         },
         {
+          "id": "fanshawe7",
+          "tag": "TOPIC",
+          "text": "Is it still eleven thousand?",
+          "afterUse": "remove",
+          "say": "It is still eleven thousand dollars. I find a figure like that grows on a man, if he sits near it.",
+          "when": {
+            "ACT": 3
+          }
+        },
+        {
+          "id": "fanshawe8",
+          "tag": "TOPIC",
+          "text": "Buena Vista must have been something.",
+          "afterUse": "remove",
+          "exchange": [
+            {
+              "speaker": "fanshawe",
+              "line": "Buena Vista! Spring of '48. I shall never forget it."
+            },
+            {
+              "speaker": "thad",
+              "line": "I'd have said February of '47."
+            },
+            {
+              "speaker": "fanshawe",
+              "line": "Then I remember it twice, Mr. Grubb."
+            }
+          ],
+          "set": {
+            "T_BUENA_VISTA": true
+          },
+          "add": {
+            "WAR_CONTRADICTIONS": 1
+          },
+          "when": {
+            "T_CLAIM1_BLANK": true,
+            "T_BUENA_VISTA": false
+          }
+        },
+        {
           "id": "fanshawex",
           "tag": "EXIT",
           "text": "Thank you. This has been clarifying.",
@@ -507,6 +563,9 @@
               "line": "Then I remember it twice, Mr. Grubb."
             }
           ],
+          "set": {
+            "T_BUENA_VISTA": true
+          },
           "add": {
             "WAR_CONTRADICTIONS": 1
           }
@@ -676,7 +735,7 @@
       "opening": [
         {
           "speaker": "fanshawe",
-          "line": "Mr. Grubb! I read your obituary at breakfast. They spelled you correctly, which I took as a mark of respect."
+          "line": "Mr. Grubb! I read your obituary at breakfast. They spelled you in an entirely new way, which I took as a mark of respect."
         },
         {
           "speaker": "thad",
