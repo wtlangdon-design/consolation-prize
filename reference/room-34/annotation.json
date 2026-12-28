@@ -256,7 +256,12 @@
    "sheet": "art/props/room-34-tuning-fork.png",
    "x": 636,
    "y": 600,
-   "frame": [0, 0, 60, 60],
+   "frame": [
+    0,
+    0,
+    60,
+    60
+   ],
    "note": "Errata 369: the tuning fork, drawn alone (room-34-fork attempt 1) and laid over the stump on both plates, 85 px tip to tip at the room's 4 px block; the old fork is painted out of both plates under it (tools/art/room34-fork.py). It lies on the stump top, so its foot is the stump's; Thad always stands in front of it."
   }
  ],
@@ -314,6 +319,20 @@
    "seed": 3401,
    "amount": 0.38,
    "note": "Errata 298: the room's lit lamps and windows, found from the plate's own lit pixels (tools/art/place-glows.py), each swelling and sinking on its own period (errata 297)."
+  },
+  {
+   "kind": "fire",
+   "id": "lamp_flame",
+   "rect": [
+    562,
+    492,
+    12,
+    27
+   ],
+   "cast": 300,
+   "castAmount": 0.4,
+   "seed": 12,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
   }
  ],
  "onEnterSay": {

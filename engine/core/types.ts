@@ -945,6 +945,8 @@ export interface AmbientFile {
      */
     plays?: number[];
     perBeat?: number;
+    /** With `plays`: the pace of frames 0 and 1 while he is talked to, in cycles a second. A breath, 0.3, unless it says. */
+    restRate?: number;
     /**
      * ONCE, ON HIS ARRIVAL (errata 121 B): `frames` played `at` seconds after
      * Thad comes into the room, `frameSeconds` each. Doc 48 S7 beat 3's man on
@@ -971,7 +973,7 @@ export interface AmbientFile {
 /** One thing in a room that moves by itself. See RoomFile.motion and engine/render/MotionLayer.ts. */
 export interface RoomMotion {
   id: string;
-  kind: 'smoke' | 'shimmer' | 'twinkle' | 'sway' | 'motes' | 'scroll' | 'glow' | 'fire';
+  kind: 'smoke' | 'shimmer' | 'twinkle' | 'sway' | 'motes' | 'scroll' | 'glow' | 'fire' | 'moth';
   /** Room pixels: smoke rises from the top of it; the others move inside it. */
   rect: [number, number, number, number];
   /** Cycles per second (smoke: puffs' lives per second). */
@@ -997,6 +999,8 @@ export interface RoomMotion {
    * and how strong that light is at its height, 0-1. */
   cast?: number;
   castAmount?: number;
+  /** Fire: the id of the `sway` it hangs in, whose swing it goes with (errata 387): a lantern's flame, in the lantern. */
+  on?: string;
   /** Only while the room shows one of these pictures (the plate's own path). Absent: always. */
   plates?: string[];
   note?: string;

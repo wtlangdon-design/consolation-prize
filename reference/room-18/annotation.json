@@ -387,6 +387,62 @@
    "amount": 0.5,
    "flame": true,
    "halo": 46
+  },
+  {
+   "kind": "fire",
+   "id": "desk_lamp_flame",
+   "rect": [
+    1147,
+    262,
+    9,
+    26
+   ],
+   "cast": 210,
+   "castAmount": 0.4,
+   "seed": 7,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+  },
+  {
+   "kind": "fire",
+   "id": "door_lamp_flame",
+   "rect": [
+    258,
+    262,
+    9,
+    26
+   ],
+   "cast": 210,
+   "castAmount": 0.4,
+   "seed": 18,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+  },
+  {
+   "kind": "fire",
+   "id": "far_lamp_flame",
+   "rect": [
+    1684,
+    278,
+    9,
+    26
+   ],
+   "cast": 210,
+   "castAmount": 0.4,
+   "seed": 29,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+  },
+  {
+   "kind": "fire",
+   "id": "stove_fire",
+   "rect": [
+    1602,
+    520,
+    27,
+    27
+   ],
+   "cast": 260,
+   "castAmount": 0.9,
+   "seed": 40,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
   }
  ]
 }

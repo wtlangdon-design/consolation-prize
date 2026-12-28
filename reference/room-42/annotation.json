@@ -299,6 +299,20 @@
    "amount": 0.5,
    "flame": true,
    "halo": 52
+  },
+  {
+   "kind": "fire",
+   "id": "chair_lamp_flame",
+   "rect": [
+    1216,
+    108,
+    12,
+    33
+   ],
+   "cast": 300,
+   "castAmount": 0.35,
+   "seed": 58,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
   }
  ]
 }

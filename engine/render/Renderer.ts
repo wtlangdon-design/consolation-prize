@@ -692,7 +692,8 @@ export function conversationFrameAt(
   if (speaking) return declared.talkFrame ?? 0;
   if (declared.beatEvery || !declared.rate) return 0;
   const idleFrames = Math.min(2, declared.frames.length);
-  return Math.floor(((clock * declared.rate) / (declared.perBeat ?? 1) + phase) * 2) % idleFrames;
+  const pace = declared.plays ? declared.restRate ?? 0.3 : declared.rate;
+  return Math.floor((clock * pace + phase) * 2) % idleFrames;
 }
 
 export function ambientFrameAt(

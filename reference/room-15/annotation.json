@@ -326,6 +326,21 @@
    ],
    "id": "hay_dust",
    "note": ""
+  },
+  {
+   "kind": "fire",
+   "id": "lantern_flame",
+   "rect": [
+    1228,
+    310,
+    12,
+    26
+   ],
+   "on": "lantern",
+   "cast": 280,
+   "castAmount": 0.45,
+   "seed": 85,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
   }
  ],
  "peopleExamine": {

@@ -59,31 +59,8 @@
     293
    ]
   ],
-  "rate": 0.4,
+  "rate": 0.9,
   "phase": 0.5,
-  "breaks": [
-   [
-    2,
-    2,
-    2,
-    0
-   ],
-   [
-    3,
-    3,
-    3,
-    3,
-    0
-   ],
-   [
-    4,
-    4,
-    4,
-    4,
-    0
-   ]
-  ],
-  "breakEvery": 9,
   "talkFrame": 5,
   "provenance": "art/staging/room-54/man-upstream/man-upstream.json",
   "frameNote": "0 rest, guarding · 1 breath · 2 the shovel tapping, warningly · 3 a look down the river · 4 a long sigh · 5 talking, pointing.",
@@ -91,7 +68,33 @@
   "stature": 1,
   "figureHeightNote": "ERRATA 235 (Tyler, 2026-11-09: everyone within 3% of Thad). Crown to sole under his hat, read from his eyes and chin: 282. Was 293, the hat's top to his soles: 0.96 of Thad.",
   "levelMan": 293,
-  "levelManNote": "ERRATA 235: the man its sheet was snapped to one level at (errata 112 G), kept while it is drawn at its new height without a re-snap; the drift is held to 5% (tests/one-level.test.mjs)."
+  "levelManNote": "ERRATA 235: the man its sheet was snapped to one level at (errata 112 G), kept while it is drawn at its new height without a re-snap; the drift is held to 5% (tests/one-level.test.mjs).",
+  "plays": [
+   2,
+   0,
+   2,
+   0,
+   2,
+   0,
+   2,
+   0,
+   3,
+   3,
+   3,
+   0,
+   2,
+   0,
+   2,
+   0,
+   2,
+   0,
+   4,
+   4,
+   4,
+   0
+  ],
+  "idleIsNotBreath": "At work, at the pace of the work, not breathing (errata 387).",
+  "playsNote": "Errata 387 (Tyler, 2026-12-28: 'do the rest'): what he did now and then he now goes on doing, frame after frame, from the poses already drawn. While he is talked to he stands and breathes, as before."
  },
  "barksNote": "EXTRACTED from docs/109-fiddlers-gulch-lines.md (### THE MAN UPSTREAM) by tools/extract-content.mjs. Do not edit: change doc 109 and re-run. Said on approach, one a visit, in turn, the same in every reputation state.",
  "barkTurns": [

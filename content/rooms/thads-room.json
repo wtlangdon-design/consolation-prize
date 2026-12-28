@@ -1149,6 +1149,34 @@
       "plates": [
         "art/backgrounds/room-19-thads-room.png"
       ]
+    },
+    {
+      "kind": "fire",
+      "id": "lamp_flame",
+      "rect": [
+        782,
+        408,
+        12,
+        27
+      ],
+      "cast": 320,
+      "castAmount": 0.4,
+      "seed": 5,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+    },
+    {
+      "kind": "moth",
+      "id": "moth",
+      "rect": [
+        700,
+        320,
+        180,
+        180
+      ],
+      "amount": 2,
+      "rate": 0.3,
+      "seed": 16,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): at the lamp, round and round."
     }
   ],
   "figureLightWhen": [

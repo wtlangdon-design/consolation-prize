@@ -659,6 +659,107 @@
       "seed": 3,
       "id": "camp_smoke",
       "note": ""
+    },
+    {
+      "kind": "twinkle",
+      "id": "town_lights",
+      "rect": [
+        400,
+        380,
+        520,
+        50
+      ],
+      "amount": 60,
+      "rate": 1.2,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the lights come and go."
+    },
+    {
+      "kind": "twinkle",
+      "id": "camp_lights",
+      "rect": [
+        1050,
+        300,
+        600,
+        120
+      ],
+      "amount": 60,
+      "rate": 0.9,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the lights come and go."
+    },
+    {
+      "kind": "sway",
+      "id": "grass_1",
+      "rect": [
+        650,
+        755,
+        140,
+        90
+      ],
+      "amount": 6,
+      "rate": 0.32,
+      "hinge": "bottom",
+      "seed": 86,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
+    },
+    {
+      "kind": "sway",
+      "id": "grass_2",
+      "rect": [
+        600,
+        630,
+        80,
+        45
+      ],
+      "amount": 4,
+      "rate": 0.36,
+      "hinge": "bottom",
+      "seed": 97,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
+    },
+    {
+      "kind": "sway",
+      "id": "grass_3",
+      "rect": [
+        1670,
+        740,
+        110,
+        60
+      ],
+      "amount": 5,
+      "rate": 0.3,
+      "hinge": "bottom",
+      "seed": 108,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
+    },
+    {
+      "kind": "sway",
+      "id": "grass_4",
+      "rect": [
+        1460,
+        745,
+        70,
+        45
+      ],
+      "amount": 4,
+      "rate": 0.38,
+      "hinge": "bottom",
+      "seed": 119,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
+    },
+    {
+      "kind": "sway",
+      "id": "grass_5",
+      "rect": [
+        1110,
+        670,
+        60,
+        40
+      ],
+      "amount": 4,
+      "rate": 0.34,
+      "hinge": "bottom",
+      "seed": 130,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
     }
   ]
 }

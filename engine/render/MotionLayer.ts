@@ -79,7 +79,8 @@ export function shimmerShift(motion: RoomMotion, row: number, seconds: number, b
 export function swayShift(motion: RoomMotion, row: number, seconds: number): number {
   const [, y, , h] = motion.rect;
   const from = motion.hinge === 'bottom' ? (y + h - row) / h : (row - y) / h;
-  const swing = Math.sin(seconds * (motion.rate ?? 0.3) * Math.PI * 2);
+  // Each of several things in one wind starts from its own place in the swing, when it has a seed (errata 387).
+  const swing = Math.sin((seconds * (motion.rate ?? 0.3) + (motion.seed === undefined ? 0 : hash(motion.seed))) * Math.PI * 2);
   return Math.round(swing * (motion.amount ?? 4) * Math.max(0, Math.min(1, from)));
 }
 
@@ -151,6 +152,29 @@ export function heatColour(heat: number): [number, number, number] {
   return [196, 62, 20];
 }
 
+/** A wing or a body of a moth: where, how wide, how tall. */
+export interface Wing { x: number; y: number; w: number; h: number }
+
+/**
+ * A MOTH AT A LAMP (errata 387): round it and never settling, on two circles of unrelated periods, its wings open and
+ * shut from one step to the next. It is what is moving in a room whose only light is a lamp. `amount` is how many.
+ */
+export function mothsAt(motion: RoomMotion, seconds: number, block: number): Wing[] {
+  const [x, y, w, h] = motion.rect;
+  const out: Wing[] = [];
+  const step = Math.floor(seconds * 10);
+  for (let n = 0; n < (motion.amount ?? 1); n += 1) {
+    const s = hash((motion.seed ?? 0) + n * 37);
+    const t = (step / 10) * (motion.rate ?? 0.3) * (1 + n * 0.23) + s;
+    const mx = x + w / 2 + (0.34 * Math.sin(t * Math.PI * 2) + 0.12 * Math.sin((t * 3.7 + s) * Math.PI * 2)) * w;
+    const my = y + h / 2 + (0.3 * Math.cos((t * 1.31 + s) * Math.PI * 2) + 0.16 * Math.sin((t * 4.3 + s * 5) * Math.PI * 2)) * h;
+    const px = snap(mx, block); const py = snap(my, block);
+    if ((step + n) % 2) out.push({ x: px - block, y: py - block, w: block, h: block }, { x: px + block, y: py - block, w: block, h: block }, { x: px, y: py, w: block, h: block });
+    else out.push({ x: px, y: py - block, w: block, h: block * 2 });
+  }
+  return out;
+}
+
 /** How far a `scroll` has run, in whole rows, within its repeat: `rate` rows a second. */
 export function scrollOffset(motion: RoomMotion, seconds: number, period: number): number {
   return Math.floor(seconds * (motion.rate ?? 8)) % period;
@@ -192,9 +216,17 @@ export class MotionLayer {
         }
         continue;
       }
+      if (motion.kind === 'moth') {
+        const [r, g, b] = motion.colour ?? [232, 214, 176];
+        ctx.fillStyle = ['rgb(', r, ',', g, ',', b, ')'].join('');
+        for (const wing of mothsAt(motion, seconds, motion.block ?? 3)) ctx.fillRect(wing.x, wing.y, wing.w, wing.h);
+        continue;
+      }
       if (!plate) continue;
       const [x, y, w, h] = motion.rect;
       if (motion.kind === 'fire') {
+        const hung = motion.on ? motions.find((one) => one.id === motion.on && one.kind === 'sway') : undefined;
+        const swing = hung ? swayShift(hung, y + h / 2, seconds) : 0;
         // THE LIGHT IT THROWS: the plate's own pixels round it, added to themselves and warmed, so the boards and the
         // floor catch the fire. Never a fog laid over them (errata 54).
         if (motion.cast) {
@@ -208,14 +240,14 @@ export class MotionLayer {
             ctx.save();
             ctx.globalCompositeOperation = 'lighter';
             ctx.globalAlpha = Math.min(1, (motion.castAmount ?? 0.6) * castOf(motion, seconds));
-            ctx.drawImage(pool, Math.round(x + w / 2 - motion.cast), Math.round(y + h / 2 - motion.cast));
+            ctx.drawImage(pool, Math.round(x + w / 2 - motion.cast) + swing, Math.round(y + h / 2 - motion.cast));
             ctx.restore();
           }
         }
         for (const flame of fireAt(motion, seconds, motion.block ?? 3)) {
           const [r, g, b] = heatColour(flame.heat);
           ctx.fillStyle = ['rgb(', r, ',', g, ',', b, ')'].join('');
-          ctx.fillRect(flame.x, flame.y, flame.size, flame.size);
+          ctx.fillRect(flame.x + swing, flame.y, flame.size, flame.size);
         }
         continue;
       }

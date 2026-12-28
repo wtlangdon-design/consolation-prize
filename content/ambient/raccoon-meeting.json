@@ -50,30 +50,26 @@
     100
    ]
   ],
-  "rate": 0.3,
+  "rate": 0.8,
   "phase": 0.6,
-  "breaks": [
-   [
-    2,
-    3,
-    2,
-    0
-   ],
-   [
-    4,
-    4,
-    0
-   ],
-   [
-    3,
-    2,
-    3,
-    0
-   ]
-  ],
-  "breakEvery": 6,
   "frameNote": "0-4 the three sitting either side of the hole, turning and settling, never in step. A break every `breakEvery` seconds (errata 77).",
-  "provenance": "art/staging/room-23/raccoon/meeting.json"
+  "provenance": "art/staging/room-23/raccoon/meeting.json",
+  "plays": [
+   1,
+   2,
+   3,
+   2,
+   4,
+   4,
+   0,
+   2,
+   3,
+   1,
+   4,
+   0
+  ],
+  "idleIsNotBreath": "At work, at the pace of the work, not breathing (errata 387).",
+  "playsNote": "Errata 387 (Tyler, 2026-12-28: 'do the rest'): what he did now and then he now goes on doing, frame after frame, from the poses already drawn. While he is talked to he stands and breathes, as before."
  },
  "arrive": {
   "path": [

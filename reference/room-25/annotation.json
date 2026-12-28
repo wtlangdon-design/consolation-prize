@@ -263,14 +263,14 @@
     150,
     165
    ],
-   "alpha": 0.38,
+   "alpha": 0.45,
    "rect": [
     868,
     490,
     24,
     4
    ],
-   "amount": 6,
+   "amount": 8,
    "rate": 0.22,
    "rise": 150,
    "drift": 20,
@@ -298,6 +298,20 @@
    "seed": 4,
    "id": "shack_pipe",
    "note": ""
+  },
+  {
+   "kind": "fire",
+   "id": "campfire_flames",
+   "rect": [
+    856,
+    504,
+    45,
+    15
+   ],
+   "cast": 110,
+   "castAmount": 0.4,
+   "seed": 22,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
   }
  ],
  "figureLight": {

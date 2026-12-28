@@ -66,31 +66,33 @@
   ],
   "figureHeight": 94,
   "stature": 0.68,
-  "rate": 0.4,
+  "rate": 0.9,
   "phase": 0.31,
-  "breaks": [
-   [
-    2,
-    2,
-    2,
-    2,
-    2,
-    2,
-    2
-   ],
-   [
-    3,
-    3,
-    3,
-    3,
-    3
-   ]
-  ],
-  "breakEvery": 11,
   "talkFrame": 4,
   "frameNote": "0 rest, the note in his hand · 1 breath (derived) · 2 looks back over his shoulder down the street · 3 flips his penny, the coin in the air · 4 TALK, the note raised. A child: stature 0.68 of the room's man (errata 110).",
   "provenance": "art/staging/townspeople-110/message-boy/sheet-03.png (townspeople-110), cut by tools/art/townspeople-cut.py (errata 115)",
-  "rateNote": "Errata 273 (Tyler, 2026-11-10: \"The man seems to be breathing rapidly (shoulders rising and falling too quickly)\"): 0.4, was 0.7. A breath at rest is a slow thing; tests/movement.test.mjs holds a standing person's breath to 0.5 a second at most."
+  "rateNote": "Errata 273 (Tyler, 2026-11-10: \"The man seems to be breathing rapidly (shoulders rising and falling too quickly)\"): 0.4, was 0.7. A breath at rest is a slow thing; tests/movement.test.mjs holds a standing person's breath to 0.5 a second at most.",
+  "plays": [
+   0,
+   1,
+   2,
+   2,
+   0,
+   3,
+   3,
+   0,
+   1,
+   2,
+   2,
+   2,
+   0,
+   3,
+   3,
+   3,
+   0
+  ],
+  "idleIsNotBreath": "At work, at the pace of the work, not breathing (errata 387).",
+  "playsNote": "Errata 387 (Tyler, 2026-12-28: 'do the rest'): what he did now and then he now goes on doing, frame after frame, from the poses already drawn. While he is talked to he stands and breathes, as before."
  },
  "faces": "right"
 }

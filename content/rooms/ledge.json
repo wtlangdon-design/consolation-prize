@@ -557,8 +557,8 @@
         160,
         220
       ],
-      "amount": 1,
-      "rate": 0.5,
+      "amount": 2,
+      "rate": 0.8,
       "id": "river",
       "note": "Errata 273: the room's own small motion (engine/render/MotionLayer.ts). Placed by eye on the plate; nothing here waits on a puzzle's flag."
     },

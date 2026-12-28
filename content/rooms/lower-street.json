@@ -1701,6 +1701,20 @@
       "amount": 0.5,
       "flame": true,
       "halo": 40
+    },
+    {
+      "kind": "fire",
+      "id": "livery_lantern_flame",
+      "rect": [
+        1458,
+        462,
+        9,
+        20
+      ],
+      "cast": 130,
+      "castAmount": 0.6,
+      "seed": 50,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
     }
   ],
   "occluders": [

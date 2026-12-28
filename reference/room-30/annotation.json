@@ -231,6 +231,33 @@
    "drift": 10,
    "id": "town_smoke",
    "note": ""
+  },
+  {
+   "kind": "sway",
+   "id": "bucket",
+   "rect": [
+    1245,
+    330,
+    85,
+    150
+   ],
+   "amount": 8,
+   "rate": 0.28,
+   "seed": 32,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
+  },
+  {
+   "kind": "twinkle",
+   "id": "town_lights",
+   "rect": [
+    1250,
+    150,
+    640,
+    45
+   ],
+   "amount": 60,
+   "rate": 1.0,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the lights come and go."
   }
  ]
 }

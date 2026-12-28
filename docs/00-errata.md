@@ -8948,3 +8948,17 @@ November's dialogue pass finished the conversations. The room descriptions had t
 - Thad is in his own looks: his trousers, a man who hung his tuning levers the same way, the claim next door that he is proud of. The sounds are short, and the room keeps one "Nothing."
 
 Lesson: `tests/one-nothing.test.mjs` holds the room to it.
+
+## 387 · The rest of the town comes alive (Tyler, 2026-12-28: "do the rest")
+
+Errata 384 gave the Nugget a man who never stops and fires that burn, and held the other rooms until Tyler had seen it. "do the rest". Measured first: in most rooms something visibly moved in fewer than one moment in twenty (the hotel and the church 4 in a hundred, the Mercantile and the laundry 3, Prosperity 1).
+
+- **Flames burn** in the twenty-eight other rooms with a painted lamp, stove, hearth or oven, and in Main Street's eight lanterns. A lantern that swings carries its flame and its light with it (`on`). The light a lamp throws is kept gentler than the Nugget's stove: a whole small room brightening ten times a second is a strobe.
+- **People go on with their work** instead of stopping between bouts of it: thirty figures, among them Winnie, Sheng, the letter-writer, the undertaker, the barber, the photographer, Pratt with his rake, the clerks, the two boundary men arguing turn about, the horses and the raccoon. Every pose was already drawn. In conversation each of them breathes at rest pace. A pose that belongs to an acted moment is not used, and the pie woman and the bell-ringer, whose breaks speak, are as they were.
+- **Wind and small life:** washing, sage, weeds, the willow and Mott's bucket move; moths go round six lamps (`moth`); the town's windows twinkle from the road and the ridge.
+- **Left quiet on purpose:** the coffin and the listening chamber (invariants 2 and 8), the funeral, Boot Hill, the empty storefront, the mine, the endings, and Ozymandia at Prosperity in Act IV. The rooms with nobody in them (Thad's room, the watchman's shack, the records room, the archive) have a lamp and a moth and no more.
+- **Nothing points at a puzzle** (invariant 9): a flame by the Clarion's press and a weed by Prosperity's marker were taken out because they did.
+
+No image operation. The other rooms' own artwork is unchanged.
+
+Lesson: `tests/rooms-alive.test.mjs`.

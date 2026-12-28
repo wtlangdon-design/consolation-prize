@@ -566,8 +566,8 @@
         210,
         202
       ],
-      "alpha": 0.32,
-      "amount": 4,
+      "alpha": 0.5,
+      "amount": 7,
       "rate": 0.35,
       "rise": 60,
       "drift": 10,
@@ -606,6 +606,32 @@
       "rate": 0.28,
       "seed": 3702,
       "amount": 0.38
+    },
+    {
+      "kind": "fire",
+      "id": "hearth_fire",
+      "rect": [
+        948,
+        404,
+        60,
+        50
+      ],
+      "cast": 420,
+      "castAmount": 0.9,
+      "seed": 21,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+    },
+    {
+      "kind": "fire",
+      "id": "mantel_lamp_flame",
+      "rect": [
+        1081,
+        194,
+        9,
+        26
+      ],
+      "seed": 32,
+      "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
     }
   ],
   "peopleResponses": {

@@ -161,34 +161,8 @@
     ],
     "depthY": 585,
     "depthYNote": "The floor row of the depth he stands at: the pulpit's platform at the back of the church, behind the pulpit's front (its base meets the floor near y 600). The room's depth curve, carried back to here, makes a man about 285 px; he is drawn at a man's waist-up for that (tools/art/room17-sowerby-scale.py). Tyler, 2026-11-08: \"he looks enormous behind the podium\" -- he was the waist-up of a man of nearly 500.",
-    "rate": 0.22,
+    "rate": 0.8,
     "phase": 0.15,
-    "breaks": [
-     [
-      2,
-      2,
-      2,
-      0
-     ],
-     [
-      3,
-      3,
-      0
-     ],
-     [
-      4,
-      4,
-      0
-     ],
-     [
-      2,
-      2,
-      0,
-      3,
-      0
-     ]
-    ],
-    "breakEvery": 6,
     "talkFrame": 2,
     "frameNote": "0 rest, hands on the reading desk · 1 breath (derived) · 2 preaching, a finger raised · 3 counting adjectives on his fingers · 4 a hand on his heart. A break every `breakEvery` seconds (errata 77). He preaches as he talks.",
     "provenance": "reference/cast-unify-18.spec.json",
@@ -222,7 +196,26 @@
      ],
      "below": 303,
      "note": "The pulpit's reading desk and top are the PLATE's (errata 112 R): his frames draw nothing there but his hands (tools/art/room17-sowerby-desk.py). Each pose of the sheet had drawn its own desk, so the book-rest jumped when he gestured."
-    }
+    },
+    "plays": [
+     2,
+     0,
+     2,
+     2,
+     3,
+     3,
+     0,
+     4,
+     4,
+     2,
+     2,
+     3,
+     0,
+     3,
+     1,
+     2
+    ],
+    "idleIsNotBreath": "At work, at the pace of the work, not breathing (errata 387)."
    },
    "clipPlane": 1
   }

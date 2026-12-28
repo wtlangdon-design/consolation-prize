@@ -206,6 +206,21 @@
    "rate": 0.2,
    "id": "lamp",
    "note": "Errata 273: the room's own small motion (engine/render/MotionLayer.ts). Placed by eye on the plate; nothing here waits on a puzzle's flag."
+  },
+  {
+   "kind": "fire",
+   "id": "lamp_flame",
+   "rect": [
+    1287,
+    38,
+    12,
+    32
+   ],
+   "on": "lamp",
+   "cast": 330,
+   "castAmount": 0.4,
+   "seed": 39,
+   "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
   }
  ],
  "docBullets": [
