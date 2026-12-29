@@ -136,7 +136,7 @@ test('Q35: every line of panel text clears the line below it and the frame edge'
     + Math.max(0, Math.floor((rect.height - font.height) / 2));
   const lines = [
     { id: 'sentence line', top: panel.sentence.y },
-    ...[0, 1, 2, 3].map((row) => ({ id: `verb row ${row}`, top: labelY(panel.verbButton(0, row)) })),
+    ...content.panel.verbs.rows.map((_, row) => ({ id: `verb row ${row}`, top: labelY(panel.verbButton(0, row)) })),
   ];
 
   // ONE GLYPH PIXEL OF LEADING, MINIMUM. Not an arbitrary threshold: it is the

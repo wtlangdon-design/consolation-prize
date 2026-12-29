@@ -1459,6 +1459,24 @@
    "date": "2026-12-29",
    "kind": "loosened",
    "why": "Not loosened in what it proves: it found the digging line by its old opening, 'Days of it', and that line now opens 'It took days' (errata 406, approved by Tyler 2026-12-29). The lamp must still come before the digging."
-  }
- ]
+  },
+    {
+      "check": "tests/item-icons-scale.test.ts",
+      "date": "2026-12-29",
+      "kind": "loosened",
+      "why": "Errata 407: the icon is fitted to the brass well inside the slot (168x80), not the slot (176x88). Still a whole number for every icon."
+    },
+    {
+      "check": "tools/check-item-names.mjs",
+      "date": "2026-12-29",
+      "kind": "loosened",
+      "why": "Errata 407: the tray stands beside the sentence, so one too long for the space is drawn at three or two. The longest allowed is the same 1848 as before; being drawn smaller is new."
+    },
+    {
+      "check": "tests/interface.test.ts",
+      "date": "2026-12-29",
+      "kind": "loosened",
+      "why": "Errata 407: the panel has three rows of verbs, the fourth unused since errata 282 and now gone. Every row the file declares is still measured."
+    }
+  ]
 }

@@ -873,6 +873,12 @@
   "T_CONTRACT_SERVED": false
  },
  "onEnterSetNote": "Errata 248 (doc 120 I-1): a dinner left by the door starts again, and the dish is covered again (\"The table will keep.\").",
+ "grounding": {
+  "shadow": 0.8,
+  "side": 1,
+  "reach": 1500,
+  "note": "Errata 407: the desk lamp lights Thad's right side and the Colonel's left."
+ },
  "figureLight": {
   "figures": [
    "thad"

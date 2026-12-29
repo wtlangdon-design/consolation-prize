@@ -140,12 +140,14 @@ export function check() {
   if (!agreesWithEngine(report)) return report;
 
   // THE REAL REGION. The sentence line is drawn by `Renderer.drawPanel` with
-  // `this.panelFont` at `panel.sentence` -- x 36, y 872 -- which is inside the
-  // 216-row verb panel, not in the play area. It is inset by the same amount
-  // at the right, and nothing else occupies that row: the verb grid starts at
-  // y 911 and the inventory arrows at x 1836 are below it. So the width it
-  // holds is the frame's, less the inset twice, in SCREEN units.
-  const room = FRAME_WIDTH - panel.sentence.x * 2;
+  // `this.panelFont` at `panel.sentence` -- x 36, y 886 -- which is inside the
+  // 216-row verb panel, not in the play area. Since errata 407 the inventory's
+  // tray stands beside it, from its own x down the whole panel, so the width a
+  // sentence has is what lies between its inset and the tray's edge. One too long for it at the panel's scale is
+  // drawn at three, or at two (engine's sentenceScale), so the longest must fit there at two -- and no name may be
+  // longer than the whole bar held before the tray.
+  const room = Math.min(FRAME_WIDTH - panel.sentence.x * 2,
+    (panel.inventory.x - 12 - panel.sentence.x) * PANEL_GLYPH_SCALE / 2);
   const drawn = new Map();
   let pending = 0;
   let worstWidth = 0;

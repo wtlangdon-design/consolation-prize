@@ -10,7 +10,7 @@ that agrees with a description of the layout rather than with the layout is
 worse than no render, because it looks like evidence.
 
 ERRATA 29 replaced the text list with a grid of icons. What is drawn here is
-what the game draws: the same sheet, the same cells, the same geometry, read
+what the game draws WITHOUT its skin (errata 407): the same sheet, the same cells, the same geometry, read
 from the same JSON. The names have not gone anywhere -- they draw in the
 sentence line on hover and on selection, which is ruling 29's first condition,
 and the top panel shows one doing it.

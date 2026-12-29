@@ -1,7 +1,7 @@
 /**
  * EVERY ITEM ICON IS DRAWN AT A WHOLE-NUMBER SCALE (errata 142, 143).
  *
- * The inventory slot is 180x80 (content/ui/panel.json) and Renderer.drawInventory
+ * The inventory slot's brass well is 168x80 (content/ui/panel.json's skin, errata 407; the slot was 180x80 before) and Renderer.drawInventory
  * fits each icon by min(slotWidth / w, slotHeight / h). The old 30x21 cells came
  * to x3.81: some art pixels drew three screen pixels wide and some four, against
  * CLAUDE.md's integer scaling and errata 112 B's "never enlarged". Redrawn at
@@ -25,7 +25,7 @@ const read = (path: string) => JSON.parse(readFileSync(resolve(ROOT, path), 'utf
 const manifest = read('content/manifest.json');
 const panel = read('content/ui/panel.json');
 const table = read('content/ui/item-icons.json');
-const [slotW, slotH] = panel.inventory.cell as [number, number];
+const [, , slotW, slotH] = panel.skin.well as [number, number, number, number];
 
 /** The scale drawInventory draws a w x h cell at, if it is a whole number; null otherwise. */
 const wholeScale = (w: number, h: number): number | null => {
@@ -50,7 +50,7 @@ test('every icon cell is drawn into its slot at a whole-number scale', () => {
 });
 
 test('the old 30x21 cell is what this catches', () => {
-  assert.equal(wholeScale(30, 21), null, '180x80 over 30x21 is x3.81');
+  assert.equal(wholeScale(30, 21), null, '80 rows over 21 is x3.81');
 });
 
 test('the sheet holds every cell, and no icon pixel is at the key colour\'s hue', () => {

@@ -930,5 +930,11 @@
     "say": [
       "The wall gave way, and I came round through the dark, and I was at the back of my own tunnel. And there's a seam, right across it, and the lamp won't look at anything else. Mott said it was here. He was right, and he never knew."
     ]
+  },
+  "grounding": {
+    "shadow": 0.85,
+    "side": 1.1,
+    "reach": 1100,
+    "note": "Errata 407: one lamp on a stump, and everything in the mine turned toward it."
   }
 }

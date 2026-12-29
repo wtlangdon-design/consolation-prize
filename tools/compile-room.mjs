@@ -2575,6 +2575,7 @@ for (const [spec, rule] of personBullets) {
   else delete built.tally;
   // Tyler, 2026-11-01: the room's light on the figures drawn apart from it.
   if (ann.figureLight) built.figureLight = ann.figureLight;
+  if (ann.grounding) built.grounding = ann.grounding;
   // WHAT HE HOLDS WHILE A CONDITION HOLDS (Room.actorPoses; errata 246): the annotation's own, passed through.
   if (ann.actorPoses) built.actorPoses = ann.actorPoses;
   // A LINE AT A WAY THAT IS NOT OPEN JUST NOW (doc 115: the Company's door "is full of Colonel"; Boot Hill's gate while

@@ -4,10 +4,10 @@
   "errata54": "Q35 AS RULED: the panel's type is at PANEL_GLYPH_SCALE 4, not the play area's 6, and these rows are authored for a 28-unit glyph. Errata 54 moved the panel from 320x56 to 1920x216, which is NOT the play area's exact 6x: 216/56 is 3.857, because the panel was re-proportioned rather than scaled -- that is how 1080 works at all, being 5.4x of 200. The face came along at 6x anyway, into the one region where 6 is provably the wrong factor, and five lines of 42-unit glyphs need 210 of 216 rows before a single gap. TALK TO and MENU were one unbroken 83-row run of ink and the last row ended one pixel from the frame; on a 1366x768 Chromebook, FIT-scaled to 0.711, that pixel is spent and MENU, MAP and FULL are cut off. At 4 the same five lines take 140 of 216 and leave 35.2% as leading, against the original 320x56 panel's 37.5%. What is preserved is the SHAPE errata 26 and 29 specify -- three columns of four verb cells, MENU and the map and fullscreen in the fourth row, a four-by-two inventory grid on the right, arrows at the right edge, sentence line full width above. Re-author these rows the day Q6's font lands; the scale is derived from the panel's own migration factor and will survive a face that keeps a 7-row cell.",
   "sentence": {
     "x": 36,
-    "y": 872
+    "y": 886
   },
   "verbs": {
-    "note": "Errata 282 (Tyler, 2026-11-11: \"Add GIVE as a 10th verb\"). Monkey Island 2's panel, which had nine verbs with GIVE among them, as it laid them out -- Give, Pick up, Use / Open, Look at, Push / Close, Talk to, Pull -- with a fourth column for this game's own LISTEN TO, MENU and MAP. Four columns of 252 hold \"Listen to\" (216 at the panel's glyph) and SKIP SCENE (240). The fourth row is no longer used. Pitch 42 against a 28-unit glyph is 14 units of leading, and a 33-unit cell centres the label at +2.",
+    "note": "Errata 282 (Tyler, 2026-11-11: \"Add GIVE as a 10th verb\"). Monkey Island 2's panel, which had nine verbs with GIVE among them, as it laid them out -- Give, Pick up, Use / Open, Look at, Push / Close, Talk to, Pull -- with a fourth column for this game's own LISTEN TO, MENU and MAP. Four columns of 252 hold \"Listen to\" (216 at the panel's glyph) and SKIP SCENE (240). The fourth row is no longer used. Pitch 42 against a 28-unit glyph is 14 units of leading, and a 33-unit cell centres the label at +2. ERRATA 407: the brass rail takes the top 16 units, so the sentence is at 886 and the three rows stand at 924, 968 and 1012, 44 apart; the fourth row, unused since errata 282, is gone.",
     "cols": [
       24,
       288,
@@ -15,13 +15,12 @@
       816
     ],
     "rows": [
-      911,
-      953,
-      995,
-      1037
+      924,
+      968,
+      1012
     ],
     "width": 252,
-    "height": 33
+    "height": 36
   },
   "menuButton": {
     "col": 3,
@@ -29,18 +28,30 @@
   },
   "inventory": {
     "note": "Eight visible, the top of ruling 29's six-to-eight. Four columns across the right-hand block, two rows. The ITEM NAME still draws in the sentence line on hover and on selection -- ruling 29 condition 1, and it is not optional: an icon must never be the only way an item is identified, which is also why ruling 26's authored display names stand unchanged.",
-    "x": 1092,
-    "y": 911,
+    "x": 1128,
+    "y": 888,
     "cell": [
-      180,
-      80
+      176,
+      88
     ],
     "cols": 4,
     "rows": 2,
     "arrows": {
       "note": "Drawn as triangles, not typed. A typed arrow would put an interface shape into the writing font -- true of the void 5x7 face and true of whatever replaces it.",
-      "x": 1836,
-      "width": 60
+      "x": 1844,
+      "width": 52,
+      "up": [
+        1844,
+        892,
+        52,
+        56
+      ],
+      "down": [
+        1844,
+        956,
+        52,
+        56
+      ]
     }
   },
   "mapButton": {
@@ -49,12 +60,95 @@
     "row": 2
   },
   "fullscreenButton": {
-    "note": "ERRATA 39's toggle, in the panel as the ruling says. Errata 282: ten verbs, MENU and MAP fill the grid, so it sits at the right end of the sentence line, where no sentence reaches (the longest, a held form given to the undertaker, ends near x 1120).",
+    "note": "ERRATA 39's toggle, in the panel as the ruling says. ERRATA 407: a small button with four corners on it under the arrows, growing when a click would fill the screen and shrinking when it would come back; the menu's own row still says it in words.",
+    "icon": true,
     "rect": [
-      1800,
-      868,
-      96,
-      33
+      1844,
+      1020,
+      52,
+      44
     ]
+  },
+  "skin": {
+    "note": "ERRATA 407. The panel's picture, drawn by tools/art/panel-skin.py from the geometry in this file: run it again after changing any of it. No word is painted; the inks below are the words' colours on it.",
+    "sheet": "art/ui/panel.png",
+    "ink": "#e6cb98",
+    "inkBright": "#fff2cf",
+    "inkDim": "#86694a",
+    "shade": "#120b07",
+    "base": [
+      0,
+      0,
+      1920,
+      216
+    ],
+    "plain": [
+      0,
+      216,
+      1920,
+      216
+    ],
+    "verb": [
+      0,
+      436,
+      252,
+      36
+    ],
+    "well": [
+      256,
+      436,
+      168,
+      80
+    ],
+    "shrink": [
+      428,
+      436,
+      52,
+      44
+    ],
+    "brass": "#c48e42",
+    "drawnFrom": {
+      "cols": [
+        24,
+        288,
+        552,
+        816
+      ],
+      "rows": [
+        924,
+        968,
+        1012
+      ],
+      "verb": [
+        252,
+        36
+      ],
+      "tray": [
+        1128,
+        888,
+        4,
+        2,
+        176,
+        88
+      ],
+      "up": [
+        1844,
+        892,
+        52,
+        56
+      ],
+      "down": [
+        1844,
+        956,
+        52,
+        56
+      ],
+      "fullscreen": [
+        1844,
+        1020,
+        52,
+        44
+      ]
+    }
   }
 }
