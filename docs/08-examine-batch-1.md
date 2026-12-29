@@ -47,48 +47,48 @@
 *Sixteen hotspots. The highest density of jokes in the game, and Act I's shopping trip runs through all of them.*
 
 **THE PRICE LIST**
-> **LOOK:** "Flour, twelve dollars the barrel. In Providence it is two. I have read this list four times looking for the error and the error is that I came here."
-> **LISTEN:** "Nothing. It's entirely comfortable with itself."
+> **LOOK:** "Flour's twelve dollars a barrel. In Providence it's two! I've been down this list four times, looking for the mistake. I think it was coming here."
+> **LISTEN:** "It's perfectly comfortable with itself."
 
 **THE SHOVELS**
-> **LOOK:** "Forty shovels. There are two thousand men in Consolation and forty shovels, and somehow this has never become a problem, which tells you something about the men."
+> **LOOK:** "He keeps forty shovels, and there are two thousand men in this town, and he's never once run short. I did that sum twice, and then I looked at the men."
 > **LISTEN:** "Nothing."
 
 **THE PANS**
-> **LOOK:** "Gold pans, stacked to the ceiling. He has never had to reorder."
-> **LISTEN:** "They ring, faintly, when the door opens. Tin. Flat, obviously."
+> **LOOK:** "Gold pans, right up to the ceiling! He says he's never had to order any more. I thought that was good news."
+> **LISTEN:** "They ring when the doors go. It's tin, so it's flat."
 
 **THE PICKAXE**
-> **LOOK:** "A pickaxe with a loose head, marked down accordingly. It is the only honest transaction available in this building."
-> **LISTEN:** "The head, shifting. It has an opinion about being carried."
+> **LOOK:** "There's one with a loose head, so he's marked it down, and he's told you why. I think that's the only time he's ever done it."
+> **LISTEN:** "That's the loose one, shifting. It'd sooner stay here."
 
 **THE UNSOLD SCALES**
-> **LOOK:** "A dozen assayer's scales, still in their paper. He ordered them in the first year, for all the men who would need to weigh things."
-> **LISTEN:** "Nothing. They've never been out of the paper."
+> **LOOK:** "There's a dozen assayer's scales up there, still in their paper. He got them in the first year, for all the men who were going to need to weigh something."
+> **LISTEN:** "They haven't been out of the paper since they came."
 
 **THE DYNAMITE**
 > **LOOK:** "A crate of dynamite, kept beside the stove, which I have decided not to think about."
-> **LISTEN:** "…No. I'd rather not."
+> **LISTEN:** "No. I'd rather not."
 
 **THE CATALOGUE — cover**
 > **LOOK:** "A mail-order catalogue, four hundred pages, six months old. Every man in Consolation has read it cover to cover. It is the most-read book in the territory and it is a list of prices in Chicago."
 > **LISTEN:** "Nothing."
 
 **THE CATALOGUE — furniture pages**
-> **LOOK:** "Parlor suites. Somebody has turned down the corner of this page. Several somebodies. The corner is soft."
-> **LISTEN:** "Nothing."
+> **LOOK:** "Parlor suites. Somebody's turned that corner down. A lot of people have. It's gone as soft as a handkerchief."
+> **LISTEN:** "It's a very soft page to be so quiet about it."
 
 **THE CATALOGUE — the page on pianos**
-> **LOOK:** "Uprights, from ninety dollars. Delivery not available west of St. Louis."
-> **LISTEN:** "Nothing. It's a picture of a piano. I'm aware I'm doing this."
+> **LOOK:** "Upright pianos, from ninety dollars! They don't deliver past St. Louis. I read that bit again, in case it had changed."
+> **LISTEN:** "It's a picture of a piano. I know what I'm doing. I'm doing it anyway."
 
 **THE DEBT LEDGER**
-> **LOOK:** "Every man in town, and a number beside him. The numbers only go one way. He isn't worried. They can't leave until they pay, and they can't pay."
+> **LOOK:** "There's a number beside every man, and it only ever goes the one way. He isn't worried. They can't leave till they've paid, and they can't pay."
 > **LISTEN:** "Nothing."
 
 **THE BOOTS** · **THE TINNED GOODS** · **THE BOLTS OF CLOTH** · **THE NAILS** · **THE LAMP OIL** · **THE STOVE**
-> *(Tinned goods — **LOOK:** "Peaches, from Baltimore, at a dollar the tin. Men here look at those as if they were gold.")*
-> *(Cloth — **LISTEN:** "Nothing. It's the softest thing within two hundred miles, and nobody in here has touched it.")*
+> *(Tinned goods — **LOOK:** "Peaches, from Baltimore. They're a dollar a tin. I've seen men come in here only to look at them.")*
+> *(Cloth — **LISTEN:** "That's the softest thing for two hundred miles, and it's been left on a shelf.")*
 
 ---
 
@@ -96,8 +96,8 @@
 *Nine hotspots. The letters home live here. Available in every act, and every hotspot has an act variant.*
 
 **THE DESK**
-> **LOOK:** "A desk, a chair, and a window facing an alley. For five dollars a week, I'd expected a slightly worse alley." *(Five, not four: doc 02 A2 prices the room at five, and doc 26 says five. Errata 69 C.)*
-> **LISTEN:** "Nothing. It is the only place in Consolation where nobody is talking."
+> **LOOK:** "I've got a desk, and a chair, and an alley to look out on. It's five dollars a week! I'd thought that'd run to a better alley." *(Five, not four: doc 02 A2 prices the room at five, and doc 26 says five. Errata 69 C.)*
+> **LISTEN:** "It's the only spot in Consolation where I can't hear anybody talking. I gave it a minute, and then I missed them."
 
 **HIS MOTHER'S LETTERS**
 > **LOOK Act I:** "Three from home. She is proud of me. She has been given no reason to be. Yet."
@@ -111,17 +111,17 @@
 > **LISTEN:** "Nothing."
 
 **THE TUNING FORK CASE**
-> **LOOK:** "Velvet-lined, and worth more than the fork. My father's idea of a sensible investment."
-> **LISTEN:** "Nothing, closed. It is a very good case."
+> **LOOK:** "It's velvet inside, and it cost more than the fork did. That was my father. He thought a thing ought to have somewhere to live."
+> **LISTEN:** "It's shut. It shuts beautifully."
 
 **THE WINDOW**
-> **LOOK Acts I–III:** "The alley. A cat, some barrels, and a view of the back of the Improvement Company."
+> **LOOK Acts I–III:** "I've got a view! It's the alley. There's a cat, and some barrels, and the back end of the Improvement Company."
 > **LOOK Act IV:** "The alley. The cat has gone. The barrels are the same."
-> **LISTEN:** "Somebody unloading, two streets over. It goes on all night. I've stopped minding it, which worries me."
+> **LISTEN:** "Somebody's unloading, out there in the dark. He goes on till morning. I've got so I can sleep through it, and I don't know that I like that."
 
 **THE BED** · **THE WASHSTAND** · **THE COAT ON THE DOOR** · **THE WALL**
-> *(The coat — **LOOK Act I:** "My good coat. It is the only thing I own that suggests I was once somebody's son with prospects." **LOOK Act III:** "My good coat. It has been in a grave.")*
-> *(The wall — **LISTEN:** "Two men, next door, discussing where Mott's strike is. They are very sure. They are sure in completely different directions.")*
+> *(The coat — **LOOK Act I:** "That's my good coat. It's the one thing I've got that looks as if I'm going to amount to something." **LOOK Act III:** "My good coat. It has been in a grave.")*
+> *(The wall — **LISTEN:** "There are two men in the next room, and they can both tell you just where Mott's strike is! It's in two different places.")*
 
 ---
 

@@ -78,13 +78,10 @@
             "sceneLine": true
           },
           {
-            "say": "He is in my hole.",
+            "say": "He's in my hole! He says it was his hole first. He hasn't said it. You can tell.",
             "repeat": [
-              "He has arranged the hole to his satisfaction. There is a pine cone positioned with real intent.",
-              "We have looked at each other for some time. He is winning, in the sense that he is comfortable."
-            ],
-            "then": [
-              "He was in my hole before it was my hole, which he clearly regards as decisive."
+              "He's done the place up. He's got a pine cone in there, and he's thought about where to put it.",
+              "We've been looking at each other for some time now. He's winning. He's sitting down."
             ]
           }
         ],
@@ -97,10 +94,10 @@
             "sceneLine": true
           },
           {
-            "say": "Breathing. Slowly. In a way I would describe as editorial.",
+            "say": "He's breathing at me. It's slow, and it's got an opinion in it.",
             "repeat": [
-              "A small, contented grinding. He is eating something, and it was mine.",
-              "He's breathing at me again. I've been reviewed and found tenantable."
+              "A happy little grinding noise. He's eating something, and I think it was mine.",
+              "He's breathing at me again. I've a feeling I've been looked over, and I'll do."
             ]
           }
         ],
@@ -337,22 +334,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Somewhere past that stake is the most famous piece of ground in the territory.",
+            "say": "The most famous bit of ground in the whole territory starts right there, on the other side of that stake! It looks exactly like my bit.",
             "repeat": [
-              "A boundary stake, older than mine and sunk deeper. Someone meant it.",
-              "On that side, the most valuable ground in the territory. On this side, mine. The raccoon cannot tell the difference, and has not tried."
-            ],
-            "then": [
-              "It looks exactly like this piece of ground."
+              "That's the boundary stake. It's older than mine, and it's in a lot deeper. Whoever put that in meant it.",
+              "On that side it's worth a fortune, and on this side it's mine. The raccoon goes back and forth all day. He's never noticed."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The same. Exactly the same.",
+            "say": "It's the same. It's exactly the same.",
             "repeat": [
-              "Wind, crossing from his land to mine without a survey.",
-              "Exactly the same. I have listened for the difference twice now, and the difference is the price."
+              "The wind's blowing from his side over to mine, and it hasn't asked either of us.",
+              "I listened to his, and I listened to mine. I think the only difference is the price."
             ]
           }
         ]
@@ -396,19 +390,19 @@
             "say": "Prosperity. Named by a liar, bought by a fool, and correct the entire time. There is a sermon in that and Sowerby cannot have it."
           },
           {
-            "say": "A stake with a number on it, and the number is mine! My first property, my first anything. Beyond it, forty feet of land that is legally, indisputably mine.",
+            "say": "It's a stake, and it's got a number on it, and the number's mine! I've never owned any land before. I've never owned any anything. That's forty feet, and it's all mine, right down to the bottom.",
             "repeat": [
-              "The number is cut into the wood, deep, by somebody who expected an argument.",
-              "It leans. I straightened it, and it went back to leaning, which I respect as a position."
+              "They've cut the number in good and deep. Whoever did that was expecting an argument.",
+              "It leans. I put it straight, and I turned round, and it was leaning again. I think I respect it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind. It is not impressed either.",
+            "say": "Wind.",
             "repeat": [
-              "The stake creaks in the wind like a man trying to remember something.",
-              "Wind again. It comes through here on its way to somewhere better."
+              "It creaks, like an old man trying to think of a name.",
+              "The wind again. It comes through here on its way to somewhere better. I told it to stop by any time."
             ]
           }
         ],
@@ -483,8 +477,8 @@
         ]
       },
       "overrides": {
-        "PUSH": "Mine now, lean and all. I have decided the lean is jaunty.",
-        "TALK_TO": "'Prosperity,' I told it, 'you and I are going to be the punchline of something.' I was righter than I knew."
+        "PUSH": "It's mine now, lean and all. I'm going to call that jaunty.",
+        "TALK_TO": "'Prosperity,' I said, 'you and I are going to be the end of somebody's joke.' I'd no idea."
       },
       "walkTo": {
         "x": 268,
@@ -505,19 +499,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A creek, low and brown, running past the foot of my claim and declining to stop.",
+            "say": "I've got a creek! It goes along the bottom of my claim.",
             "repeat": [
-              "Men upstream pan it every day. By the time it reaches me it has been thoroughly searched.",
-              "It is the only thing on my property that is going anywhere."
+              "They pan it all day long, further up. So by the time it gets to me, it's been searched.",
+              "That's the only thing on the property that's going anywhere. I'm trying to learn from it."
+            ],
+            "then": [
+              "It doesn't stop, but it goes along it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Water over stones, talking to itself the way water does, cheerfully and without content.",
+            "say": "Water, going over stones.",
             "repeat": [
-              "The same water. It has said nothing new since I arrived, which makes it the most reliable voice in the district.",
-              "A pan scraping, far upstream. Somebody hoping. The creek carries that down too."
+              "It's still saying the same thing. I find that very restful, after town.",
+              "There's a pan scraping, a long way up. I can hear him hoping from here."
             ]
           }
         ]
@@ -578,10 +575,10 @@
             "sceneLine": "docs/57-puzzle-completion.md::## F1 · One last look at Prosperity · Act IV"
           },
           {
-            "say": "A hole. Forty feet of my property goes down into it and does not come back.",
+            "say": "My property goes down that, and I don't know how far.",
             "repeat": [
-              "The edges are old and smooth. Whatever dug this was in no hurry.",
-              "Forty feet of my land, and this is the only part of it that has shown any initiative."
+              "It's worn quite smooth round the edges. Whoever dug this wasn't in a rush.",
+              "I've got forty feet of land, and that's the only bit of it that's showing any get-up-and-go."
             ]
           }
         ],
@@ -689,8 +686,8 @@
         ]
       },
       "overrides": {
-        "CLOSE": "I can't close a hole. I can only fill it, and I don't have anything to spare, including — on some mornings — the inclination.",
-        "TALK_TO": "I said good morning down it. The echo said it back warmer than the town does."
+        "CLOSE": "You can't shut a hole. You can only fill it in, and I haven't got anything I can spare.",
+        "TALK_TO": "I called good morning down it, and it said good morning back. It sounded warmer than they do in town."
       },
       "walkTo": {
         "x": 955,
@@ -711,22 +708,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The ridge above the claims, bare to the sky.",
+            "say": "That's the high ridge, up over the claims. They say you get the whole district from there.",
             "repeat": [
-              "There is a path up it, worn by men going to look at what they cannot have.",
-              "It was here before the town and expects to be here after. It has the patience of a creditor."
+              "There's a path going up. People go up there to look at what they haven't got.",
+              "It was here before there was a town. I don't think it's learned anybody's name yet."
             ],
             "then": [
-              "From up there, I am told, you can see the whole district and none of its prospects."
+              "I've got a better view from here. I can see mine."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind along the top, steady as a held note.",
+            "say": "The wind's going along the top, all on one note.",
             "repeat": [
-              "The wind again, a little sharp. Somebody should see to that.",
-              "Nothing coming down from it. Whatever is up there is keeping it to itself."
+              "There it is again, a bit sharp. Somebody ought to have a word with that ridge.",
+              "If there's anything going on up there, it's keeping it to itself."
             ]
           }
         ]
@@ -750,19 +747,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Approximately forty percent mud, thirty percent rock, and thirty percent a substance I haven't yet identified.",
+            "say": "I'd say that's four parts mud, and three parts rock, and three parts I couldn't tell you. I'm calling it potential.",
             "repeat": [
-              "Having stood in it, I can report on the unidentified thirty percent. It is cold, and it is personal.",
-              "This is the mud I own. I keep expecting to feel differently about it than about other mud. I do, a little. It's mine."
+              "I've stood in the potential now. It's cold, and it takes it personally.",
+              "This is my mud. I didn't think I'd feel any different about it from other people's. I do, though! I wiped my feet before I stepped on it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wet. Working at it.",
+            "say": "It's wet, and it's working at it.",
             "repeat": [
-              "It sucks at my boot as I lift it. Possessive, for something I bought.",
-              "A slow settling. It has nowhere else to be, and neither, it turns out, do I."
+              "It didn't want to give me my boot back. I think it's getting attached.",
+              "It's settling. It hasn't got anywhere to be. It turns out that I haven't, either."
             ]
           }
         ],
@@ -777,7 +774,7 @@
         ]
       },
       "overrides": {
-        "USE": "I did use it. I filed it. It is the most administrated mud in the territory."
+        "USE": "I have used it! I filed it. That mud's been stamped more times than I have."
       }
     }
   ],
@@ -796,19 +793,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The way back down to the road, past my claim post. Forty feet is not far, and I mean to walk it a great many times.",
+            "say": "That's the way back down to the road, past my post. It's only forty feet. I'm going to walk it every day, just to go past the post.",
             "repeat": [
-              "The path down is worn a little by a raccoon, and soon by me.",
-              "Down there are the town and everybody who knows exactly what this claim is worth. They're wrong. I can feel it."
+              "The raccoon's worn a bit of a path there. I'm helping.",
+              "They're all down there in town, and they all know just what this claim's worth. They're wrong! I can feel it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The road below, empty, and the wind deciding which way to go along it.",
+            "say": "The road's empty. The wind can't decide which way to take it.",
             "repeat": [
-              "Dry scrub rattling. It's the busiest thing on the hill.",
-              "Far down, a cart on the road, going somewhere with something in it."
+              "Dry scrub, rattling. That's as busy as it gets up here.",
+              "There's a cart, a long way down. It's got something in it. I can hear it being heavy."
             ]
           }
         ]
@@ -841,19 +838,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Next door, Pratt's claim, swept and squared. Even his trickle of water runs in a straight line.",
+            "say": "That's Mr. Pratt's, next door. He's swept it. He's swept his dirt! Even his bit of water runs in a straight line.",
             "repeat": [
-              "The trickle that crosses from his side is the only thing on his claim that has ever come toward mine of its own accord.",
-              "There's a fire over there most nights. He works by it, or sits by it and watches my side."
+              "That trickle comes across from his side. It's the only thing of his that ever has.",
+              "He's got a fire going, most nights. He works by it, or else he sits by it and looks over here. I wave."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Water running over stones next door, in a hurry to be somewhere else.",
+            "say": "That's his water, going over his stones. It sounds as if it's been told to.",
             "repeat": [
-              "His fire, popping. It's the only warm sound on this side of the hill.",
-              "Nothing from Pratt. Pratt is quiet the way a man is quiet when he's listening."
+              "His fire popped. It's a warm sort of sound to have next door.",
+              "I can't hear Mr. Pratt. I think it's because he's listening."
             ]
           }
         ]
@@ -889,19 +886,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "My tunnel. I dug it. It goes down further than anything I've done in my life, in every sense.",
+            "say": "That's my tunnel. I dug that! It goes down further than anything I've ever done.",
             "repeat": [
-              "Warm air coming up out of it, which is not what holes in the ground are supposed to do.",
-              "The raccoon's hole, enlarged by a man with a pickaxe and nothing left to lose."
+              "There's warm air coming up out of it. I didn't think a hole in the ground was supposed to do that.",
+              "It used to be the raccoon's. It's been extended, by a man with a pickaxe who'd run out of other ideas."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Warm air breathing out of it, slow and steady.",
+            "say": "Warm air, coming up slow and steady.",
             "repeat": [
-              "Loose earth trickling down the sides and settling in the dark.",
-              "Nothing coming up but the warm air. It doesn't say where it has been."
+              "A bit of loose dirt, going down the side, and a long wait, and then the bottom.",
+              "It's only the warm air. It doesn't say where it's been."
             ]
           }
         ]

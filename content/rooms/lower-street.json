@@ -378,7 +378,7 @@
         ]
       },
       "overrides": {
-        "TALK_TO": "I said a short word for my claim. It was received the way the Registrar receives things: in silence, and filed."
+        "TALK_TO": "I said a short word. It was received the way the Registrar receives things: in silence, and filed."
       },
       "walkTo": {
         "x": 870,

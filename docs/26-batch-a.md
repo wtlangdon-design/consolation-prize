@@ -60,24 +60,24 @@
 ## Newly written
 
 ### THE BED
-**LOOK** 1 "A bed, made, narrow, and the sheets are clean. I hadn't expected the sheets to be clean." · 2 "It is the only thing in Consolation that has exceeded my expectations." · 3 "Five dollars a week. I have decided the sheets are most of it."
-**LISTEN** 1 "Nothing." · 2 "Nothing." · 3 "Nothing. It is a bed and it is waiting, which is what they do."
+**LOOK** 1 "It's narrow, and it's been made, and the sheets are clean! I hadn't expected clean sheets. I stood and looked at them." · 2 "It's the only thing in this town that's turned out better than I hoped. I told it so." · 3 "It's five dollars a week, for the room. I think I'm mostly paying for the sheets."
+**LISTEN** 1 "Nothing." · 2 "Nothing." · 3 "It's waiting. That's all a bed's got to do, and it's very good at it."
 
 ### THE WASHSTAND
-**LOOK** 1 "A washstand, a jug, a basin, and a piece of mirror the size of my hand." · 2 "The water is brought up cold at six and is cold at six." · 3 "I shave in a piece of mirror the size of my hand, and I'm beginning to take a view about it."
-**LISTEN** 1 "Nothing. Water, when I move it." · 2 "Nothing." · 3 "Nothing."
+**LOOK** 1 "They've given me a mirror about as big as my hand. I can do my face in four goes." · 2 "They bring up the hot water at six. It's cold at six." · 3 "I've been shaving in that mirror for a while now. I'm beginning to think that's all there is of me."
+**LISTEN** 1 "Water, if I move it." · 2 "Nothing." · 3 "Nothing."
 
 ### THE COAT ON THE DOOR
-**LOOK Acts I–II** 1 "It hangs straighter on the nail than it does on me." · 2 "It has mud to the knee, and I've stopped attending to it." · 3 "Providence made this coat for a man walking to an office."
+**LOOK Acts I–II** 1 "It hangs better on that hook than it does on me. I try not to stand next to it." · 2 "It's got mud up to the knee, and I've stopped brushing it off. It only encourages the mud." · 3 "They made that coat in Providence, for a man who walks to an office. I haven't told it yet."
 **LISTEN** 1 "Nothing." · 2 "Nothing." · 3 "Nothing."
 
 ### THE WALL
-**LOOK** 1 "Boards, papered once, and the paper has given up in two corners." · 2 "Somebody before me wrote a number on the wall beside the bed and crossed it out." · 3 "The number was two hundred. I have not worked out what it was counting and I have stopped trying."
-**LISTEN** 1 "They've each drawn it on something. I can hear the pencils." · 2 "Still sure. Still different." · 3 "One of them has gone to sleep mid-sentence. The other has not noticed."
+**LOOK** 1 "It's been papered, once. The paper's coming away at two of the corners. It's done its best." · 2 "Somebody's written a number on the wall, there by the bed, and then he's crossed it out." · 3 "It was two hundred. I lay there half the night trying to think what you'd have two hundred of."
+**LISTEN** 1 "They've each got a map out now. I can hear the pencils." · 2 "They're still certain. They're still not certain of the same thing." · 3 "One of them's fallen asleep in the middle of a sentence, and the other one hasn't noticed."
 
 ## Repeat variants for doc 08's five
 
-**THE DESK** — LOOK 2 "A desk, a chair, and a window facing an alley. For four dollars a week I had expected a slightly worse alley." · 3 "The chair does not match the desk. Neither matches the room." | LISTEN 2 "Nothing." · 3 "Nothing. It is the only place in Consolation where nobody is talking at me."
+**THE DESK** — LOOK 2 "A desk, a chair, and a window facing an alley. For four dollars a week I had expected a slightly worse alley." · 3 "The chair doesn't go with the desk, and neither of them goes with the room. I feel quite at home." | LISTEN 2 "Nothing." · 3 "Nothing. It is the only place in Consolation where nobody is talking at me."
 
 **HIS MOTHER'S LETTERS** — *Correction: I sent this to doc 23 in error. Doc 23 is inventory; the act-variant lines are doc 08's and they are ACT variants, not repeat variants. Act I's three repeats are written here. Later acts take doc 08's line as their variant 1 and reuse variants 2 and 3.*
 
@@ -89,23 +89,23 @@
 **LOOK** 1 "A sheet, begun. 'Dear Mother —' and then a space where the rest of it should be." · 2 "I have started it four times. The four beginnings are identical." · 3 "It goes out Thursday, with whatever is on it by Thursday."
 **LISTEN** 1 "Nothing." · 2 "Nothing." · 3 "Nothing. It has not been written yet and it is being quiet about that too."
 
-**THE TUNING FORK CASE** — LOOK 2 "Velvet-lined, and worth more than the fork it was made for." · 3 "It is the most cared-for object I own and it is a box." | LISTEN 2 "Nothing, closed." · 3 "Nothing."
+**THE TUNING FORK CASE** — LOOK 2 "I've kept it nicer than I've kept myself." · 3 "It's only a box, and I'd go back into a fire for it." | LISTEN 2 "If you put your ear right down on it, there's still an A in there. It might be me." · 3 "Nothing."
 
-**THE WINDOW** — LOOK 2 "The cat has the barrels. The barrels have the alley. Nobody has contested either." · 3 "One story, from here. From the street it's three. I've checked from both." | LISTEN 2 "The cat is on the barrels again. She gets up there and then reconsiders." · 3 "Nothing. Whoever was unloading has stopped, and the quiet is worse." *(Both rewritten — the old 2 and 3 were doc 08's variant 1 cut in half.)*
+**THE WINDOW** — LOOK 2 "The cat's got the barrels, and the barrels have got the alley. They seem to have it all worked out." · 3 "It's one story up on this side, and it's three from the street. I went and counted them both ways. I still don't see it." | LISTEN 2 "The cat's got up on the barrels again. She does that, and then she has second thoughts." · 3 "He's stopped unloading. It's too quiet now." *(Both rewritten — the old 2 and 3 were doc 08's variant 1 cut in half.)*
 
 ## Overrides
 
-> **THE BED** · USE — "Not now. A man doesn't make his fortune lying down."
+> **THE BED** · USE — "Not now! You don't make your fortune lying down. I've looked into it."
 > **THE WASHSTAND** · USE — "I have washed. It made less difference than I hoped."
 > **HIS MOTHER'S LETTERS** · PICK UP — "I have them. I have had them since Sacramento."
-> **THE COAT** · PICK UP — "It's my only good coat. It stays on the hook until there's an occasion."
-> **THE WALL** · PUSH — "It gives. I am going to stop pushing it."
+> **THE COAT** · PICK UP — "It's my only good one. It stays up there until there's an occasion. I'm expecting an occasion."
+> **THE WALL** · PUSH — "It gave. I'm going to stop pushing it."
 
 ## Exit
 
 **THE DOOR → Room 18**
-**LOOK** 1 "The door down to the lobby. Number nineteen, in brass, hung slightly crooked." · 2 "Nineteen. The nine has been on and off more than once." · 3 "It locks. It's the only door I've ever had that locks, and I don't lock it."
-**LISTEN** 1 "The lobby. A clock, and somebody on the landing." · 2 "Still the clock." · 3 "Nothing."
+**LOOK** 1 "That's the way down to the lobby. I'm number nineteen, in brass, on a bit of a slant." · 2 "Nineteen. The nine's been off and on a few times. I might've been a six." · 3 "It locks! I've never had a door that locked before. I leave it open. I like to know I could."
+**LISTEN** 1 "That's the lobby. There's a clock, and there's somebody on the landing." · 2 "It's only the clock now." · 3 "Nothing."
 
 ---
 

@@ -105,23 +105,23 @@
 
 *(Part Two-B's Act IV LOOK for the marker names it THE CLAIM MARKER (MINE). It is this stake; its variant replaces LOOK only, as Part Two-B's doctrine says single-verb variants do.)*
 
-**THE CLAIM MARKER** — LOOK 2 "The number is cut into the wood, deep, by somebody who expected an argument." · 3 "It leans. I straightened it, and it went back to leaning, which I respect as a position." | LISTEN 2 "The stake creaks in the wind like a man trying to remember something." · 3 "Wind again. It comes through here on its way to somewhere better."
+**THE CLAIM MARKER** — LOOK 2 "They've cut the number in good and deep. Whoever did that was expecting an argument." · 3 "It leans. I put it straight, and I turned round, and it was leaning again. I think I respect it." | LISTEN 2 "It creaks, like an old man trying to think of a name." · 3 "The wind again. It comes through here on its way to somewhere better. I told it to stop by any time."
 
-**THE MUD** — LOOK 2 "Having stood in it, I can report on the unidentified thirty percent. It is cold, and it is personal." · 3 "This is the mud I own. I keep expecting to feel differently about it than about other mud. I do, a little. It's mine." | LISTEN 2 "It sucks at my boot as I lift it. Possessive, for something I bought." · 3 "A slow settling. It has nowhere else to be, and neither, it turns out, do I."
+**THE MUD** — LOOK 2 "I've stood in the potential now. It's cold, and it takes it personally." · 3 "This is my mud. I didn't think I'd feel any different about it from other people's. I do, though! I wiped my feet before I stepped on it." | LISTEN 2 "It didn't want to give me my boot back. I think it's getting attached." · 3 "It's settling. It hasn't got anywhere to be. It turns out that I haven't, either."
 
-**THE HOLE** — LOOK 2 "The edges are old and smooth. Whatever dug this was in no hurry." · 3 "Forty feet of my land, and this is the only part of it that has shown any initiative." | LISTEN 2 "Air. Moving. It's warmer than the day." · 3 "Air. Moving. It's warmer than the day."
+**THE HOLE** — LOOK 2 "It's worn quite smooth round the edges. Whoever dug this wasn't in a rush." · 3 "I've got forty feet of land, and that's the only bit of it that's showing any get-up-and-go." | LISTEN 2 "Air. Moving. It's warmer than the day." · 3 "Air. Moving. It's warmer than the day."
 
-**THE RACCOON** — LOOK 2 "He has arranged the hole to his satisfaction. There is a pine cone positioned with real intent." · 3 "We have looked at each other for some time. He is winning, in the sense that he is comfortable." | LISTEN 2 "A small, contented grinding. He is eating something, and it was mine." · 3 "He's breathing at me again. I've been reviewed and found tenantable."
+**THE RACCOON** — LOOK 2 "He's done the place up. He's got a pine cone in there, and he's thought about where to put it." · 3 "We've been looking at each other for some time now. He's winning. He's sitting down." | LISTEN 2 "A happy little grinding noise. He's eating something, and I think it was mine." · 3 "He's breathing at me again. I've a feeling I've been looked over, and I'll do."
 
-**CLAIM ONE'S BOUNDARY** — LOOK 2 "A boundary stake, older than mine and sunk deeper. Someone meant it." · 3 "On that side, the most valuable ground in the territory. On this side, mine. The raccoon cannot tell the difference, and has not tried." | LISTEN 2 "Wind, crossing from his land to mine without a survey." · 3 "Exactly the same. I have listened for the difference twice now, and the difference is the price."
+**CLAIM ONE'S BOUNDARY** — LOOK 2 "That's the boundary stake. It's older than mine, and it's in a lot deeper. Whoever put that in meant it." · 3 "On that side it's worth a fortune, and on this side it's mine. The raccoon goes back and forth all day. He's never noticed." | LISTEN 2 "The wind's blowing from his side over to mine, and it hasn't asked either of us." · 3 "I listened to his, and I listened to mine. I think the only difference is the price."
 
 ### THE CREEK
-**LOOK** 1 "A creek, low and brown, running past the foot of my claim and declining to stop." · 2 "Men upstream pan it every day. By the time it reaches me it has been thoroughly searched." · 3 "It is the only thing on my property that is going anywhere."
-**LISTEN** 1 "Water over stones, talking to itself the way water does, cheerfully and without content." · 2 "The same water. It has said nothing new since I arrived, which makes it the most reliable voice in the district." · 3 "A pan scraping, far upstream. Somebody hoping. The creek carries that down too."
+**LOOK** 1 "I've got a creek! It goes along the bottom of my claim. It doesn't stop, but it goes along it." · 2 "They pan it all day long, further up. So by the time it gets to me, it's been searched." · 3 "That's the only thing on the property that's going anywhere. I'm trying to learn from it."
+**LISTEN** 1 "Water, going over stones." · 2 "It's still saying the same thing. I find that very restful, after town." · 3 "There's a pan scraping, a long way up. I can hear him hoping from here."
 
 ### THE RIDGE
-**LOOK** 1 "The ridge above the claims, bare to the sky. From up there, I am told, you can see the whole district and none of its prospects." · 2 "There is a path up it, worn by men going to look at what they cannot have." · 3 "It was here before the town and expects to be here after. It has the patience of a creditor."
-**LISTEN** 1 "Wind along the top, steady as a held note." · 2 "The wind again, a little sharp. Somebody should see to that." · 3 "Nothing coming down from it. Whatever is up there is keeping it to itself."
+**LOOK** 1 "That's the high ridge, up over the claims. They say you get the whole district from there. I've got a better view from here. I can see mine." · 2 "There's a path going up. People go up there to look at what they haven't got." · 3 "It was here before there was a town. I don't think it's learned anybody's name yet."
+**LISTEN** 1 "The wind's going along the top, all on one note." · 2 "There it is again, a bit sharp. Somebody ought to have a word with that ridge." · 3 "If there's anything going on up there, it's keeping it to itself."
 
 ## Overrides
 
@@ -269,30 +269,30 @@
 
 ## Repeats
 
-**THE ROAD** — LOOK 3 "I've walked it enough times now to have a favorite rut. It's the one that doesn't fill with water." | LISTEN 2 "Boots far up the road, coming or going. From here you cannot tell which, and often neither can they." · 3 "The hum again, low. The road sounds best when nobody is on it."
+**THE ROAD** — LOOK 3 "I've picked out a favorite rut. It's that one. It doesn't fill up with water." | LISTEN 2 "Boots, a long way up. I can't tell if they're coming or going. I don't suppose they always can." · 3 "There's that hum, down low. It's at its best when there's nobody on it."
 
-**THE MILE POST** — LOOK 3 "The paint is fresh on the CLAIMS side and peeling on the TOWN side. The post knows which way the money walks." | LISTEN 3 "The knock, slower now. The wind is tired, or the post is."
+**THE MILE POST** — LOOK 3 "The paint's fresh on the side that says CLAIMS, and it's peeling on the side that says TOWN. They only ever do the one." | LISTEN 3 "There it goes again, slower. I think it's starting over from one."
 
-**THE BOOT** — LOOK 2 "It is laced. Whoever left it took the time to lace it first." · 3 "Somebody has put a wildflower in it, and somebody else has taken it out. The boot is a matter of local controversy." | LISTEN 2 "Wind across its mouth, a low note, a little flat." · 3 "Nothing. Whatever it saw, it is not telling."
+**THE BOOT** — LOOK 2 "It's laced up! He took it off, and he left it here, and he did it up first." · 3 "Somebody put a wildflower in it, and somebody else took it out. I gather there are two sides to it." | LISTEN 2 "The wind's got into the top of it. It's a low note, and it's just a bit flat. I took my hat off anyway." · 3 "Whatever it saw, it isn't telling me."
 
-**THE VIEW BACK AT TOWN** — LOOK 2 "From this distance you cannot see that the fronts are false. It is the distance the town was built to be seen from." · 3 "A thread of smoke from the Nugget's chimney, straight up. Even the smoke goes there first." | LISTEN 2 "The bell, and a hammer that keeps a little behind it." · 3 "A dog, very small with distance, objecting to something on principle."
+**THE VIEW BACK AT TOWN** — LOOK 2 "You can't tell from here that it's all front. I think they built it to be looked at from about where I'm standing." · 3 "There's smoke going up from the Nugget, dead straight. Even the smoke's in a hurry to get there." | LISTEN 2 "That's the bell. The hammer's a bit behind it. I keep waiting for him to catch up." · 3 "There's a dog, about as big as a pea, and he's telling somebody off."
 
-**THE VIEW AHEAD** — LOOK 2 "From here every claim looks promising. Distance is an optimist." · 3 "Above it all, a bare ridge. Nobody digs up there. Nobody has a reason to." | LISTEN 2 "Picks, and between the picks a man swearing in a steady, careful rhythm, like a hymn." · 3 "Picks, still. Somebody up there is always certain it is the next swing."
+**THE VIEW AHEAD** — LOOK 2 "They all look like good ones from here. I'd take any of them." · 3 "There's a bare ridge, up over the top of it all. They don't dig up there. I suppose they'd have to carry it." | LISTEN 2 "Picks, and in between them there's a man swearing, nice and steady. He's got a real feeling for the beat." · 3 "They're still at it. There's always one who's sure it's the next swing."
 
-**THE MEN GOING OUT** — LOOK 2 "Every one of them is carrying something he bought at the Mercantile. The Mercantile is the only claim in the district that pays." · 3 "They walk fast. Optimism has a pace, and it is brisk. I keep up easily." | LISTEN 2 "Plans, mostly. Each man is explaining to the man beside him what he will do with it." · 3 "A whistle somewhere in the middle, out of tune and cheerful about it."
+**THE MEN GOING OUT** — LOOK 2 "They've every one of them got something he bought at the Mercantile. I've worked out which claim it is that pays." · 3 "My, but they walk fast! I fell in with them for a bit. You can't help it." | LISTEN 2 "It's plans, mostly. Each of them's telling the next man what he's going to spend it on." · 3 "Somebody's whistling, right in the middle of them. He's out of tune, and he couldn't be happier. I let it go."
 
-**THE MEN COMING BACK** — LOOK 2 "Nobody is carrying anything he did not take out." · 3 "They walk slower than they walked out, and all at the same pace, without anyone having agreed to it." | LISTEN 2 "Boots. Only boots. Nobody even swears." · 3 "Nothing. Tomorrow they will talk again on the way out. This is the part nobody talks about."
+**THE MEN COMING BACK** — LOOK 2 "They've each got just what they took out with them. I counted the shovels. I don't know why. I wanted one of them to have two." · 3 "They're a lot slower than they were, and they're all in step. I don't think they know." | LISTEN 2 "Boots. It's only boots." · 3 "They'll all be talking again tomorrow, on the way out. Nobody talks about this bit."
 
 ### THE SCRUB
-**LOOK** 1 "Sage and greasewood, gray-green and low, holding the hillside together out of habit." · 2 "Something lives in it. I've seen it move with nobody near." · 3 "It was here before the road and will be here after. It has never needed the gold, or anything else."
-**LISTEN** 1 "Dry leaves, rattling like a gourd." · 2 "A rustle, then stillness. Whatever it is, it heard me first." · 3 "Wind through it, a long hiss. The hillside, breathing out."
+**LOOK** 1 "It's sage, mostly. It's holding the whole hillside together, and I don't believe it's been thanked." · 2 "There's something living in there. It moved, and I hadn't." · 3 "It was here before the road was. It's never wanted any gold. I felt a bit foolish, standing there with my hands in my pockets."
+**LISTEN** 1 "Dry leaves. They rattle like seeds in a gourd." · 2 "A rustle. And then it stopped, and I stopped, and we both waited." · 3 "The wind's going through it, in one long hiss. I think the hill's just sat down."
 
 ## Merge decisions *(errata 68 H)*
 
 - **THE MILE POST.** **Decided:** doc 05's (1 MI. each way, both sides convinced); doc 10's line 1 is dropped, and the sequence is doc 05's line and this batch's line 3, with one more written below.
 - **THE ROAD, LOOK.** "A foot deep" twice. **Decided:** kept — doc 10's line makes a second point (boots moved more dirt than digging) and the repeat is two words.
 
-**THE MILE POST** — LOOK 2 "Somebody has carved an arrow under TOWN pointing at the claims, and somebody else an arrow under CLAIMS pointing at town. The argument continues in pocketknife."
+**THE MILE POST** — LOOK 2 "Somebody's cut an arrow under TOWN, and it's pointing at the claims. Then somebody's cut one under CLAIMS, pointing at town. I'd have liked to hear that conversation."
 
 ---
 
@@ -751,33 +751,33 @@
 
 ## Repeats
 
-**THE BELL ROPE** — LOOK 3 "A second knot is tied higher up, for a taller ringer. Nobody has needed it since Sowerby came." | LISTEN 3 "A faint hum down the rope from above. The bell is never entirely silent; it is only flat quietly."
+**THE BELL ROPE** — LOOK 3 "There's another knot up there, for a taller man. They haven't needed that one since the Reverend came." | LISTEN 3 "There's a hum coming down it, ever so faint. It never quite stops. It's just being flat under its breath."
 
-**THE BELL** — LOOK 2 "A dark ring on the ceiling boards around the hole, where years of ringing have shaken the dust loose." · 3 "I've never seen it, and I could draw you its crack." | LISTEN 2 "Nothing at the moment, and I can still hear exactly how wrong it is." · 3 "The beam it hangs from ticks in the heat. The bell is saving its error for the morning."
+**THE BELL** — LOOK 2 "There's a dark ring on the boards all round it, where it's shaken the dust off the ceiling. It isn't only me, then. The building minds, too." · 3 "There's a crack in it, just there. I'd worked out where it was before I ever saw it." | LISTEN 2 "It's hanging perfectly still, and I can hear exactly how wrong it's going to be." · 3 "The beam creaked. It's saving itself for the morning. I wish it wouldn't."
 
-**THE PEWS** — LOOK 3 "The back pew is worn smoother than the front. The town's devotion is strongest nearest the door." | LISTEN 3 "A pew creaking under nobody. Old wood remembering a Sunday."
+**THE PEWS** — LOOK 3 "The back one's worn a lot smoother than the front one. They're at their most devout just by the door." | LISTEN 3 "One of them creaked, and there's nobody in it. It's only remembering Sunday."
 
-**THE HYMNAL** — LOOK 2 "Somebody has pressed a flower in Hymn 41. It has outlasted whoever meant it." · 3 "Every hymn has its key printed at the top. Not one of them is the key this town sings in." | LISTEN 3 "Nothing. It's waiting for Sunday, when it'll be overruled."
+**THE HYMNAL** — LOOK 2 "There's a flower pressed in Hymn 41. It's lasted longer than the hand that pressed it." · 3 "It's got the right key printed at the top of every hymn. I've a feeling nobody consults it." | LISTEN 3 "It's waiting for Sunday. It'll be overruled."
 
-**THE PULPIT** — LOOK 2 "There is a step behind it for a shorter preacher. Sowerby uses neither." · 3 "On the shelf inside, a sermon in Sowerby's hand, priced in the margin." | LISTEN 2 "The boards behind it creak when the door opens, as though someone were about to begin." · 3 "Nothing. A pulpit nobody climbs is the quietest furniture in town."
+**THE PULPIT** — LOOK 2 "There's a step up, for a shorter man. He doesn't use that, either." · 3 "There's a sermon on the shelf in there, in his own hand, and he's put the prices in the margin." | LISTEN 2 "The boards creaked behind it, as if somebody were about to start." · 3 "It's only a very tall piece of furniture until somebody gets up in it."
 
-**THE MEETING TABLE** — LOOK 2 "Rings from coffee cups at one end and from whiskey glasses at the other. The town divides along the table." · 3 "The minutes book lies open at the last meeting. Item one: the Company's proposal. Carried. Item two: nothing." | LISTEN 2 "The wobble again when I lean on it. The motion is seconded." · 3 "Nothing. The town isn't in session."
+**THE MEETING TABLE** — LOOK 2 "It's coffee rings down this end, and whiskey rings down that one. You can see where everybody stands." · 3 "The minutes are lying open. Item one, the Company's proposal. Carried. Item two. And then it stops." | LISTEN 2 "It wobbled again. I think that's seconded." · 3 "They're not in session. You'd know. You'd hear it from the livery."
 
-**THE STOVE, CHURCH-SIZED** — LOOK 2 "Gilt letters on the door: GIVEN BY COL. A. FANSHAWE. Even the stove is grateful in public." · 3 "The front pews have their paint blistered from it and the back pews have frost in January. Theology, by distance." | LISTEN 2 "A slow tick as it cools, like a clock with nothing to count." · 3 "Nothing. Cold iron, waiting for the cold months to give it something to say."
+**THE STOVE, CHURCH-SIZED** — LOOK 2 "There's gold lettering on the door: GIVEN BY COL. A. FANSHAWE. You can't even get warm in here without thanking him." · 3 "The paint's blistered on the front pew, and there's frost on the back one in January. That's the whole of religion, that is, if you sit in the right order." | LISTEN 2 "A coal dropped. I sat up straight." · 3 "It's settling down in there. It's a very comfortable sort of sermon."
 
-**THE WINDOW GLASS** — LOOK 3 "There is a bubble in one pane, low in the corner. The whole street bends around it a little, like a congregation around a stranger." | LISTEN 3 "The wind again, nearly sung. It never quite reaches the note."
+**THE WINDOW GLASS** — LOOK 3 "There's a bubble in that pane, down in the corner, and the whole street has to go round it. I've met men like that." | LISTEN 3 "There it is again! Up, and up, and it never quite gets there. I could've wept."
 
-**THE COLLECTION PLATE** — LOOK 3 "Somebody has scratched a small cross on the rim and somebody else a small dollar sign, and both have been polished over equally." | LISTEN 3 "A last ring as the plate settles on its bolt. Fuller than it is, again."
+**THE COLLECTION PLATE** — LOOK 3 "Somebody's scratched a little cross on the rim, and somebody's scratched a little dollar sign. The Reverend's polished over them both just the same." | LISTEN 3 "That's the bolt, ticking. Yes, it's bolted."
 
-**THE DOOR, ALWAYS UNLOCKED** — LOOK 2 "The hinge pin has been tapped half out and tapped back in. Somebody tried to oil it and was overruled." · 3 "It stands open more than it is shut. Sowerby says a church should be easy to enter. He says nothing about leaving." | LISTEN 2 "The hinge, as I pass. It has my name ready." · 3 "The street through the gap, and the hinge waiting to comment on whoever comes next."
+**THE DOOR, ALWAYS UNLOCKED** — LOOK 2 "Somebody's had that hinge pin half out, and it's been banged back in again. He was only trying to help. I'd have done it myself." · 3 "It's nearly always open. He says a church ought to be easy to get into. He hasn't mentioned getting out." | LISTEN 2 "It did it as I went by! It might as well have said my name." · 3 "That's the street, in the gap, and that's the hinge, waiting for the next one."
 
-**THE SUBSCRIPTION LIST** — LOOK 2 "The Colonel's name is in gilt four times. Everyone else's is in ink once, and some have been crossed out and written in again, smaller." · 3 "At the bottom, in pencil: ORGAN FUND — $3.15. It has been $3.15 for some years. When I'm rich, I'm putting in the rest. Then I'm tuning it." | LISTEN 2 "Nothing. Gratitude, framed and hung, makes no sound." · 3 "The frame tapping the wall when the door goes. The Colonel, knocking politely."
+**THE SUBSCRIPTION LIST** — LOOK 2 "He's up there four times, in gold. The rest of them are in there once, in ink, and some have been crossed out and put in again for less." · 3 "Down at the bottom, in pencil: ORGAN FUND, $3.15. It's said that for years. When I'm rich I'm going to put in the rest, and then I'm going to tune it." | LISTEN 2 "You'd think all that gold would hum." · 3 "The frame knocked on the wall when the door moved. That'll be the Colonel, being polite."
 
-**THE FLOOR** — LOOK 2 "A worn path runs from the door to the stove and another from the stove to the door. The pews are mostly decorative." · 3 "Not a nail head standing proud in the whole floor. Whoever laid it believed in something." | LISTEN 1 "Solid underfoot. Not a creak in it, which in this town is a kind of miracle." · 2 "My own footsteps, sounding more certain than I feel." · 3 "Nothing. It was built to be quiet, and it is."
+**THE FLOOR** — LOOK 2 "There's a path worn from the door to the stove, and there's another one back. They don't seem to have needed the pews." · 3 "There isn't one nail sticking up. I went all the way along, looking. Whoever laid that floor believed in something." | LISTEN 1 "It doesn't creak! It's the only floor in Consolation that hasn't got a comment." · 2 "That's me, walking. I sound as if I know where I'm going." · 3 "It was built to be quiet, and it's quiet. I wish more things were like that."
 
 ### THE NOTICE OF SERVICES
-**LOOK** 1 "SERVICES SUNDAY. FUNERALS AS REQUIRED. A schedule of fees below, in a smaller hand." · 2 "The fees are by the word, and the longer words cost more." · 3 "WEDDINGS has been painted out. There is room under it for something new, and nothing has been put there."
-**LISTEN** 1 "Nothing. Paper, pinned flat." · 2 "The pin rattling in the draft from the door." · 3 "Nothing. A schedule with one fixed day has very little to say."
+**LOOK** 1 "SERVICES SUNDAY. FUNERALS AS REQUIRED. And then there's what it costs, in much smaller writing." · 2 "He charges by the word, and the long words are extra. I'd be all right. I'd ask for 'nice.'" · 3 "They've painted out WEDDINGS. There's a gap there, and they haven't thought of anything to put in it."
+**LISTEN** 1 "Paper, pinned down flat." · 2 "The pin's rattling. There's a draft from the door." · 3 "It's only got the one day in it. It's made its announcement."
 
 ## Overrides
 
@@ -906,11 +906,11 @@
 
 ## Repeats
 
-**THE WARDROBE** — LOOK 2 "The bottom drawer sticks. I don't have anything to put in it, so we've come to an accommodation." · 3 "Somebody left a single glove on the top shelf. Nobody in Consolation owns gloves, so it was a visitor, and he lost the other one too." | LISTEN 2 "The door drifting on its hinge, a long, thin creak." · 3 "Nothing. My second shirt has nothing to say for itself."
+**THE WARDROBE** — LOOK 2 "The door won't stay shut. I think it's hoping I'll buy something." · 3 "Somebody's left one glove, up on the shelf. I've put it where he'd see it, in case he comes back with the other one." | LISTEN 2 "The door's drifting open again. It takes its time over it." · 3 "That's my other shirt in there. It's never had much to say."
 
-**THE LAMP** — LOOK 2 "A notice is tacked beside it: GUESTS WILL KINDLY NOT TURN UP THE WICK. Kindly is underlined." · 3 "I turned it up a quarter inch. Nobody came. I turned it back down anyway." | LISTEN 2 "A small flutter when the door opens. It does not like visitors either." · 3 "Nothing. It burns at the volume management prefers."
+**THE LAMP** — LOOK 2 "There's a notice. GUESTS WILL KINDLY NOT TURN UP THE WICK. They've underlined 'kindly.'" · 3 "I turned it up, just a hair. Nobody came. I turned it down again anyway." | LISTEN 2 "It fluttered when the door opened. It isn't used to company." · 3 "It's burning just as loud as it's allowed to."
 
-**THE FLOORBOARDS** — LOOK 2 "One board is newer than the others, and nailed down harder." · 3 "At night the lobby lamp shines up through the gaps, and the floor glows in stripes, like a cell, or a keyboard." | LISTEN 2 "The clerk below, turning a page." · 3 "Somebody crossing the lobby slowly and stopping at the foot of the stairs. Then going on."
+**THE FLOORBOARDS** — LOOK 2 "That board's newer than the others, and they've nailed it down a lot harder. I've put my bed on this side." · 3 "At night the lamp in the lobby comes up through the cracks, and I get a floor in stripes. If I squint, it's a keyboard! I've been walking on the black notes." | LISTEN 2 "That's the clerk, turning over a page." · 3 "Somebody's crossing the lobby. He's stopped at the bottom of the stairs. No. He's gone on."
 
 ---
 
@@ -1156,47 +1156,47 @@
 
 ## Repeats
 
-**THE COUNTER** — LOOK 2 "There is a groove worn in it where coins slide, exactly the width of a dollar." · 3 "A brass rule is let into the edge for measuring cloth. It is the only straight thing in the building." | LISTEN 2 "A coin, somewhere, being set down very firmly." · 3 "Nothing. Wood that has heard every argument about price has stopped taking sides."
+**THE COUNTER** — LOOK 2 "There's a groove worn in the top, exactly as wide as a dollar." · 3 "He's let a brass rule into the edge, for measuring the cloth. It's the only straight thing in the building." | LISTEN 2 "A coin went down, hard. He'd rather have kept it." · 3 "It's stopped taking sides. It's the storekeeper's counter. I suppose it never did."
 
-**THE SCALES** — LOOK 2 "A little dish of lead shot sits beside them, for adjustments. The adjustments are made out of sight." · 3 "They are the brightest object in the store. Something that busy keeps its shine." | LISTEN 2 "The pan settling, still to the same side." · 3 "Nothing. They are between customers, and between opinions."
+**THE SCALES** — LOOK 2 "There's a little dish of lead shot beside them, for putting them right. I've only known him put them right in one direction." · 3 "They're the brightest thing in here. You don't get a shine like that standing idle." | LISTEN 2 "The pan's come down. It's the same side." · 3 "They're between customers. They're having a rest from being fair."
 
-**THE CREDIT LEDGER** — LOOK 3 "The ink changes color halfway down the page, where he ran out and carried on in whatever was nearest." | LISTEN 3 "A page turning back on itself, as if it would rather not look forward."
+**THE CREDIT LEDGER** — LOOK 3 "The ink changes halfway down the page. He ran out, and he couldn't bear to stop." | LISTEN 3 "A page turned back. I think it liked it better before."
 
-**TINNED GOODS** — LOOK 3 "Every tin is dented in the same place at the same height. They came over the same mountain in the same crate." | LISTEN 2 "The fizz again, from the tin marked MEAT. I am moving away from it." · 3 "Nothing from the peaches. They are above all this."
+**TINNED GOODS** — LOOK 3 "They've all got the same dent in the same place. They must've all come over the same mountain, and hit the same bump." | LISTEN 2 "It's the one that says MEAT. I'm going to stand over here." · 3 "Not a sound out of the peaches. They're above all this."
 
-**THE PICKLE JAR** — LOOK 2 "A wooden spoon hangs beside it on a string, for fishing. The string is short and the jar is deep. It is a test of character." · 3 "The eggs have been in brine so long they have the color of old ivory and the confidence of old money." | LISTEN 2 "A slow bubble rising through the brine and arriving with nothing to say." · 3 "Nothing. The eggs are waiting, and they have time."
+**THE PICKLE JAR** — LOOK 2 "There's a wooden spoon on a string, to fish them out with. It's a short string, and it's a deep jar. I think they do it for the entertainment." · 3 "They've been in there so long that they've gone the color of piano keys. I can't tell you how much I wish I hadn't noticed that." | LISTEN 2 "One bubble. It came all that way up, and it had nothing to add." · 3 "They're only waiting. They've got all the time in the world."
 
-**DR. PURVIS'S TONIC** — LOOK 2 "The label shows Dr. Purvis himself, bearded and benevolent. The same beard is on the hair restorer, the cough syrup and the horse liniment." · 3 "Ingredients: 'Restorative Principles.' I'd like to meet the chemist who isolated them." | LISTEN 2 "A faint fizz against the glass when I tilt the shelf." · 3 "Nothing, which is somehow worse."
+**DR. PURVIS'S TONIC** — LOOK 2 "That's Dr. Purvis on the label, with the beard. He's on the hair restorer, too, and the cough syrup, and the horse liniment. He's a very busy man." · 3 "It's made of 'Restorative Principles.' I turned it round to see which. That's the whole list." | LISTEN 2 "It fizzed at me when I tilted it." · 3 "It's stopped. I liked it better when it was fizzing."
 
-**THE PICKAXES** — LOOK 3 "The handles are numbered in chalk. Somebody is keeping count of how much optimism has left the store." | LISTEN 3 "The loose one again, clicking on its haft. It is the only one of them that has ever told the truth."
+**THE PICKAXES** — LOOK 3 "The handles are numbered, in chalk. He likes to know how many hopes he's sold." | LISTEN 3 "There it goes again, clicking. You always know where you are with that one."
 
-**THE DYNAMITE CRATE** — LOOK 2 "The lid is open, and a newspaper is laid over the sticks. The newspaper is the Clarion. It seems an appropriate use." · 3 "Somebody has chalked FRAGILE on it, and somebody else has added, smaller, BUT FINE." | LISTEN 3 "Nothing. I've listened as long as I'm prepared to."
+**THE DYNAMITE CRATE** — LOOK 2 "It's got no lid. He's laid a newspaper over it. It's the Clarion. I don't think that's going to be enough." · 3 "Somebody's chalked FRAGILE on it. Somebody else has put BUT FINE." | LISTEN 3 "I've listened as long as I'm going to."
 
-**THE STOVE** — LOOK 2 "A ring of chairs around it, each claimed by habit. Nobody has ever asked who sits where; everybody knows." · 3 "A coffee pot on the back has never been washed, on principle. It is said to improve." | LISTEN 2 "A log settling in the firebox, and the chairs going quiet, as if someone important had come in." · 3 "Iron ticking. Yesterday's opinions, cooling."
+**THE STOVE** — LOOK 2 "They've each got their own chair. There aren't any names on them. I sat in one, and the whole store went very polite." · 3 "That coffee pot's never been washed. It's a rule. They say it's getting better." | LISTEN 2 "A log dropped, and I'd swear the chairs sat up." · 3 "Iron, ticking. That'll be last night's opinions, warming through."
 
-**THE CALICO** — LOOK 2 "A card is pinned to the bolt: PROSPERITY, 12¢ THE YARD. It is the cheapest prosperity in town, and nobody is buying." · 3 "The blue flowers have faded on the outside of the bolt, where the window light reaches. Even Prosperity fades in public." | LISTEN 3 "A thread catching on my sleeve and letting go."
+**THE CALICO** — LOOK 2 "There's a card pinned to it. PROSPERITY, 12¢ THE YARD. You won't get it cheaper than that, and nobody's touched it." · 3 "The blue's all faded on the outside of the roll. It's still bright further in. You'd just have to keep going." | LISTEN 3 "A thread caught on my sleeve, and dropped off again. I nearly said something to it."
 
-**THE CATALOGUE** — LOOK 2 "The spine has been mended with flour paste and a strip of the Clarion. It holds." · 3 "Every page is thumbed at the bottom corner except the page on trusses, which is thumbed at the top, quickly." | LISTEN 3 "Pages riffling when the door opens. Civilization, in a draft."
+**THE CATALOGUE** — LOOK 2 "The back's been mended with flour paste and a strip of the Clarion. It's holding. It's the most use I've seen that paper put to." · 3 "They've thumbed every page at the bottom corner, except for the one with the trusses. They've thumbed that at the top, and fast." | LISTEN 3 "The doors swung, and the pages all riffled. That's the whole East, in a draft."
 
-**THE CATALOGUE — LADIES' NOTIONS** — LOOK 2 "Someone has ticked a pair of gloves in pencil, crossed the tick out, and ticked it again." · 3 "The prices are in Chicago dollars. Out here a Chicago dollar buys about a third of a ribbon." | LISTEN 2 "A pin dropping somewhere in the store. Nothing to do with the page." · 3 "A page lifting and falling back. Somebody's wish, reconsidered."
+**THE CATALOGUE — LADIES' NOTIONS** — LOOK 2 "Somebody's ticked a pair of gloves, and crossed it out, and ticked it again. I'm on her side." · 3 "The prices are in Chicago dollars. A Chicago dollar out here gets you about a third of a ribbon." | LISTEN 2 "A pin dropped, somewhere in the store. I heard it! I'd always wondered." · 3 "One page lifted up, and fell back. She's thinking it over."
 
-**THE CATALOGUE — PATENT MACHINES** — LOOK 2 "A machine for peeling, coring and slicing an apple at once. There is not an apple within two hundred miles." · 3 "The Improved Posture Brace is endorsed by a bishop. The bishop, in the engraving, is stooping." | LISTEN 2 "Nothing. On paper they are all very quiet machines." · 3 "Nothing, and it is trying even harder."
+**THE CATALOGUE — PATENT MACHINES** — LOOK 2 "This one peels an apple, and cores it, and slices it, all at once. There isn't an apple within two hundred miles. I want one badly." · 3 "The Improved Posture Brace. A bishop swears by it. There's a picture of the bishop, and he's stooping." | LISTEN 2 "They're all wonderfully quiet, on paper. I'll bet that's how they sell them." · 3 "I tried making the noise for them. The storekeeper looked up."
 
-**THE CATALOGUE — FIREARMS** — LOOK 2 "Someone has drawn a mustache on the man demonstrating the revolver. It suits him." · 3 "The cheapest revolver costs less than the cheapest hymnal. I draw no conclusion. The territory does." | LISTEN 2 "Nothing. Paper guns go off very quietly." · 3 "Nothing. The safest page in the book, and the most read after the pianos."
+**THE CATALOGUE — FIREARMS** — LOOK 2 "Somebody's drawn a mustache on the man showing you how to hold it. It suits him." · 3 "The cheapest revolver's less than the cheapest hymnal. I'm not going to say anything about that in front of the Reverend." | LISTEN 2 "They go off very quietly, in here." · 3 "That page has been turned a lot. Only the pianos are more worn, and that was me."
 
-**THE CATALOGUE — MUSICAL INSTRUMENTS** — LOOK 3 "In the corner of the page, a tuning fork, eleven cents. Mine cost my father considerably more, and was worth it." | LISTEN 3 "Nothing. I have stopped pretending otherwise."
+**THE CATALOGUE — MUSICAL INSTRUMENTS** — LOOK 3 "There's a tuning fork down in the corner, for eleven cents. My father paid a lot more for mine. He was right to." | LISTEN 3 "If I hum the A, I can pretend it started it."
 
-**THE CATALOGUE — ORDER FORM** — LOOK 2 "Under ITEM someone has written PIANO, under QUANTITY, ONE, and under PAYMENT, nothing at all." · 3 "Delivery in six to ten weeks, it promises. It does not say from when." | LISTEN 2 "The carbon, faintly, as the page settles: everything said twice, quietly." · 3 "Nothing. An order not sent is very patient."
+**THE CATALOGUE — ORDER FORM** — LOOK 2 "Somebody's started one. ITEM: PIANO. QUANTITY: ONE. PAYMENT, and then he's stopped. I know that man, whoever he is." · 3 "Six to ten weeks, it says. It doesn't say six to ten weeks from what." | LISTEN 2 "The carbon again, as the page went down. The carbon again." · 3 "It's never been sent. It doesn't seem to mind."
 
-**THE PRICE LIST** — LOOK 2 "Coffee, a dollar the pound. I have stopped converting. Converting only makes it worse." · 3 "At the bottom: CREDIT EXTENDED TO ESTABLISHED CUSTOMERS. In this town that is everyone." | LISTEN 2 "The board ticking against the wall when the door goes." · 3 "Nothing. Prices this high have no need to raise their voices."
+**THE PRICE LIST** — LOOK 2 "Coffee's a dollar a pound. I used to work out what that'd be at home. I've stopped. It was spoiling the coffee." · 3 "CREDIT EXTENDED TO ESTABLISHED CUSTOMERS, it says at the bottom. I asked how you get established. You go into debt." | LISTEN 2 "It flaps a bit when the doors swing. Go on, it says. Look again." · 3 "A price like that doesn't have to shout."
 
-**THE SHOVELS** — LOOK 2 "Each has a price tag on a string, and the strings have been retied as the price went up." · 3 "Somebody scratched his initials into one handle before buying it, and has not come back for it." | LISTEN 2 "Nothing. Forty shovels, standing at ease." · 3 "A faint scrape as one leans into another."
+**THE SHOVELS** — LOOK 2 "They've all got a price on a string. The string's been untied and tied again, every time it went up." · 3 "Somebody's scratched his initials in that handle, and he hasn't been back for it. I hope that's because he's rich." | LISTEN 2 "They're standing easy. They're not expecting to be called on." · 3 "A scrape. One of them's leaned on another."
 
-**THE PANS** — LOOK 2 "The top pan has a dent in the middle the shape of a fist. Somebody returned it." · 3 "They nest perfectly, one inside the next, all the way to the ceiling. It is the most orderly hope in the district." | LISTEN 2 "The ring again, a little flat, when a wagon passes." · 3 "Nothing between wagons. Tin, waiting to be disappointed."
+**THE PANS** — LOOK 2 "There's a dent in the top one, about the shape of a fist. Somebody's brought that back." · 3 "They all fit, one inside the other, all the way up. I've never seen hope stacked so neatly." | LISTEN 2 "That was a wagon, and that was the pans, poor things." · 3 "A lull. There'll be another wagon."
 
-**THE UNSOLD SCALES** — LOOK 2 "The paper on them has yellowed and the scales underneath are still new. It is a strange kind of age." · 3 "He has never marked them down. He is still waiting for the men who would need to weigh things." | LISTEN 2 "Nothing. A dozen scales, perfectly balanced, with nothing to weigh." · 3 "The paper crackling as I lean on the shelf. That is as close as they have come to being used."
+**THE UNSOLD SCALES** — LOOK 2 "The paper's gone yellow, and I'll bet the scales are still like new. That's a sad way to stay young." · 3 "He's never marked them down. I think if he did, he'd have to say why." | LISTEN 2 "There are twelve of them up there, all perfectly balanced, and no takers." · 3 "The paper crackled when I leaned on the shelf. I felt I'd got their hopes up."
 
-**THE CATALOGUE — furniture pages** — LOOK 2 "A parlor suite in red plush, freight extra. The freight is more than the suite." · 3 "Somebody has penciled a small man sitting on the settee. He looks very comfortable. He is the only comfortable man in Consolation." | LISTEN 2 "Nothing. Soft furniture, on paper, is softer still." · 3 "Nothing. The page is too worn to rustle."
+**THE CATALOGUE — furniture pages** — LOOK 2 "A whole parlor, in red plush! The freight's more than the parlor is." · 3 "There's a little man penciled in on the settee. He looks so comfortable. He's the only man in Consolation who is." | LISTEN 2 "A sigh. That was me." · 3 "It's been turned so many times that it's stopped rustling."
 
 ## Overrides *(errata 68 A)*
 
@@ -1208,16 +1208,16 @@
 > **THE PICKAXES** · PICK UP, *again* — "One pickaxe is equipment. Two is a statement, and I have nothing to say."
 
 ### THE BOOTS
-**LOOK** 1 "Boots in pairs, tied together by the laces and hung on a nail. The only things in town guaranteed to go everywhere together." · 2 "The leather is good and the price is better than the leather. That is not a compliment." · 3 "One boot without a partner, marked down to half. I know a monument on the claims road it would suit."
-**LISTEN** 1 "Leather creaking as the pairs turn on their nail." · 2 "Nothing. New boots have not been anywhere to talk about." · 3 "The laces tapping together, like two people agreeing quietly."
+**LOOK** 1 "Boots, tied together in pairs. They're the only two of anything in this town that you can count on to leave together." · 2 "It's good leather, and it's a better price. I mean better for him." · 3 "There's one on its own, marked down to half. I'd like to hear how that happened. I'd like to hear it from the man."
+**LISTEN** 1 "They creak a bit, going round on the nail." · 2 "New boots. They haven't been anywhere to talk about." · 3 "The laces are tapping together, like two people agreeing under their breath."
 
 ### THE NAILS
-**LOOK** 1 "Nails by the pound in a keg, every size mixed. You buy them and sort them yourself, at no extra charge." · 2 "Most of the town is held together with nails from this keg, and the town shows it." · 3 "A magnet on a string hangs by the keg, for fishing out the size you want. It is the best tool in the store, and it is not for sale."
-**LISTEN** 1 "A small metallic shifting when the floor moves." · 2 "Nothing. Nails keep their points to themselves." · 3 "The magnet clicking against the keg's rim as it sways."
+**LOOK** 1 "It's a keg of nails, a dollar a pound, with all the sizes mixed up together. You sort them out yourself, and he doesn't charge you for that." · 2 "Most of the town's held together with nails out of this keg. I've leaned on most of the town. You can tell." · 3 "There's a scoop, but nobody uses it. They all want to put their hands in. I did, and I don't recommend it."
+**LISTEN** 1 "They shift about when the floor does." · 2 "Nails. They're keeping their points to themselves." · 3 "One of them slid all the way down to the bottom. It'll be there for years."
 
 ### THE LAMP OIL
-**LOOK** 1 "Lamp oil in a drum with a tap, a funnel, and a sign saying NO LIGHTS. The stove is four feet away." · 2 "The tap drips. A thin dark ring on the floor records every drop since the drum arrived." · 3 "The town runs on this after dark. It is the only thing in Consolation that keeps the lights on, and it is sold by the pint."
-**LISTEN** 1 "A drip, slow and oily, into the tray." · 2 "Nothing. Oil is in no hurry." · 3 "The drip again. Somebody should tighten that tap, and somebody never does."
+**LOOK** 1 "It's lamp oil, shelves of it, and there's a card saying NO LIGHTS. The stove's about four feet away. The lamp's nearer." · 2 "One of the cans has a drip. There's a ring under it, and then a ring round that ring. It's been dripping since it came." · 3 "The whole town runs on this after dark. Somebody's got to keep the lights on in Consolation, and he does it by the pint."
+**LISTEN** 1 "A drip. It's slow, and it's oily, and it's landing on something." · 2 "Oil doesn't rush." · 3 "There's that drip. Somebody ought to see to it. Everybody says so."
 
 ---
 

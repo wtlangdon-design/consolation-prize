@@ -13,14 +13,14 @@
     {
       "name": "THE ROAD",
       "LOOK_AT": [
-        "Rutted a foot deep by everything the diggings ever needed. The town pours up this road each morning and drains back each night.",
-        "Worn a foot deep in twelve years. This much dirt was moved by boots, not by digging, and it is more than anybody has moved on purpose.",
-        "I've walked it enough times now to have a favorite rut. It's the one that doesn't fill with water."
+        "It's rutted a foot deep. The whole town goes up this in the morning, and the whole town comes down it again at night.",
+        "Boots did that. They've shifted more dirt walking up and down here than they ever have on purpose.",
+        "I've picked out a favorite rut. It's that one. It doesn't fill up with water."
       ],
       "LISTEN_TO": [
-        "Wind in the ruts. The road hums when it's empty, like a bottle.",
-        "Boots far up the road, coming or going. From here you cannot tell which, and often neither can they.",
-        "The hum again, low. The road sounds best when nobody is on it."
+        "The wind gets down in the ruts, and the whole road hums, like a man blowing on a bottle.",
+        "Boots, a long way up. I can't tell if they're coming or going. I don't suppose they always can.",
+        "There's that hum, down low. It's at its best when there's nobody on it."
       ]
     },
     {
@@ -29,47 +29,47 @@
         "THE MILEPOST"
       ],
       "LOOK_AT": [
-        "A post with distances: THE CLAIMS 1 MI. TOWN 1 MI. Both sides written by men certain the other direction was the mistake.",
-        "The paint is fresh on the CLAIMS side and peeling on the TOWN side. The post knows which way the money walks.",
-        "Somebody has carved an arrow under TOWN pointing at the claims, and somebody else an arrow under CLAIMS pointing at town. The argument continues in pocketknife."
+        "THE CLAIMS, 1 MI. TOWN, 1 MI. So I'm exactly in the middle of nowhere! It's nice to have it confirmed.",
+        "The paint's fresh on the side that says CLAIMS, and it's peeling on the side that says TOWN. They only ever do the one.",
+        "Somebody's cut an arrow under TOWN, and it's pointing at the claims. Then somebody's cut one under CLAIMS, pointing at town. I'd have liked to hear that conversation."
       ],
       "LISTEN_TO": [
-        "It knocks in the wind. A slow, patient count.",
-        "Nothing.",
-        "The knock, slower now. The wind is tired, or the post is."
+        "It knocks in the wind. It's counting something, very patiently.",
+        "The wind's dropped. It's lost its place.",
+        "There it goes again, slower. I think it's starting over from one."
       ],
       "overrides": {
-        "PUSH": "It leans toward town. Push it and it leans toward the diggings. The post is the district's mood, on a stick."
+        "PUSH": "It leans toward town. I pushed it, and now it leans toward the diggings. I don't think it minds which. It only likes to lean."
       }
     },
     {
       "name": "THE BOOT",
       "LOOK_AT": [
-        "One boot, upright, beside the road, weathered to stone. Everyone knows it. Nobody moves it. It is the district's smallest monument.",
-        "It is laced. Whoever left it took the time to lace it first.",
-        "Somebody has put a wildflower in it, and somebody else has taken it out. The boot is a matter of local controversy."
+        "It's a boot. It's standing up by the side of the road, and it's been out in the weather so long that it's nearly stone. They all walk round it. I walked round it, too.",
+        "It's laced up! He took it off, and he left it here, and he did it up first.",
+        "Somebody put a wildflower in it, and somebody else took it out. I gather there are two sides to it."
       ],
       "LISTEN_TO": [
-        "Nothing. It has said its piece.",
-        "Wind across its mouth, a low note, a little flat.",
-        "Nothing. Whatever it saw, it is not telling."
+        "It's said its piece, I think.",
+        "The wind's got into the top of it. It's a low note, and it's just a bit flat. I took my hat off anyway.",
+        "Whatever it saw, it isn't telling me."
       ],
       "overrides": {
-        "PICK_UP": "You do not move the boot. I knew that before anyone told me. Some monuments explain themselves.",
-        "TALK_TO": "I asked it whose it was. The wind went through the eyelets. Take from that what you will; the district does."
+        "PICK_UP": "You don't move the boot. I knew that, and nobody'd even told me.",
+        "TALK_TO": "I asked it whose it was. The wind went through the eyelets. I said I was sorry to hear it."
       }
     },
     {
       "name": "THE VIEW BACK AT TOWN",
       "LOOK_AT": [
-        "From here Consolation is a shelf of painted fronts under a church spire, like crockery that argues.",
-        "From this distance you cannot see that the fronts are false. It is the distance the town was built to be seen from.",
-        "A thread of smoke from the Nugget's chimney, straight up. Even the smoke goes there first."
+        "That's Consolation! It's all lined up along there with its lights on, like china on a shelf. You'd never know it argued.",
+        "You can't tell from here that it's all front. I think they built it to be looked at from about where I'm standing.",
+        "There's smoke going up from the Nugget, dead straight. Even the smoke's in a hurry to get there."
       ],
       "LISTEN_TO": [
-        "The town, reduced to its bell and its hammering.",
-        "The bell, and a hammer that keeps a little behind it.",
-        "A dog, very small with distance, objecting to something on principle."
+        "It's shrunk right down to a bell and a hammer.",
+        "That's the bell. The hammer's a bit behind it. I keep waiting for him to catch up.",
+        "There's a dog, about as big as a pea, and he's telling somebody off."
       ],
       "acts": [
         {
@@ -84,53 +84,53 @@
     {
       "name": "THE VIEW AHEAD",
       "LOOK_AT": [
-        "The hills, opened up in a hundred places, brown wounds in green hide. Somewhere in that is everyone's fortune, still playing hard to get.",
-        "From here every claim looks promising. Distance is an optimist.",
-        "Above it all, a bare ridge. Nobody digs up there. Nobody has a reason to."
+        "That's the diggings! They've opened up those hills in a hundred places. There's a fortune up there somewhere, and it's playing hard to get.",
+        "They all look like good ones from here. I'd take any of them.",
+        "There's a bare ridge, up over the top of it all. They don't dig up there. I suppose they'd have to carry it."
       ],
       "LISTEN_TO": [
-        "Picks. Always, somewhere, picks.",
-        "Picks, and between the picks a man swearing in a steady, careful rhythm, like a hymn.",
-        "Picks, still. Somebody up there is always certain it is the next swing."
+        "Picks. There are always picks, somewhere.",
+        "Picks, and in between them there's a man swearing, nice and steady. He's got a real feeling for the beat.",
+        "They're still at it. There's always one who's sure it's the next swing."
       ]
     },
     {
       "name": "THE MEN GOING OUT",
       "LOOK_AT": [
-        "Men walking out with tools over their shoulders, early and brisk. They are talking. Several of them are talking at once.",
-        "Every one of them is carrying something he bought at the Mercantile. The Mercantile is the only claim in the district that pays.",
-        "They walk fast. Optimism has a pace, and it is brisk. I keep up easily."
+        "Look at them all! They've got their picks on their shoulders, and they're off up the hill, and they're all talking at once.",
+        "They've every one of them got something he bought at the Mercantile. I've worked out which claim it is that pays.",
+        "My, but they walk fast! I fell in with them for a bit. You can't help it."
       ],
       "LISTEN_TO": [
-        "Talk. A great deal of it, all at the same volume, none of it listened to. It's cheerful.",
-        "Plans, mostly. Each man is explaining to the man beside him what he will do with it.",
-        "A whistle somewhere in the middle, out of tune and cheerful about it."
+        "It's all talk, and they're all as loud as each other, and there isn't one of them listening. It's wonderful!",
+        "It's plans, mostly. Each of them's telling the next man what he's going to spend it on.",
+        "Somebody's whistling, right in the middle of them. He's out of tune, and he couldn't be happier. I let it go."
       ]
     },
     {
       "name": "THE MEN COMING BACK",
       "LOOK_AT": [
-        "The same men, walking in, as the light goes. Same tools. Same road.",
-        "Nobody is carrying anything he did not take out.",
-        "They walk slower than they walked out, and all at the same pace, without anyone having agreed to it."
+        "It's the same men, and they've got the same picks, and it's the same road.",
+        "They've each got just what they took out with them. I counted the shovels. I don't know why. I wanted one of them to have two.",
+        "They're a lot slower than they were, and they're all in step. I don't think they know."
       ],
       "LISTEN_TO": [
-        "Nothing. Two dozen men on a road and not one of them is saying anything.",
-        "Boots. Only boots. Nobody even swears.",
-        "Nothing. Tomorrow they will talk again on the way out. This is the part nobody talks about."
+        "Nothing. There are two dozen men on this road, and not one of them's saying a word.",
+        "Boots. It's only boots.",
+        "They'll all be talking again tomorrow, on the way out. Nobody talks about this bit."
       ]
     },
     {
       "name": "THE SCRUB",
       "LOOK_AT": [
-        "Sage and greasewood, gray-green and low, holding the hillside together out of habit.",
-        "Something lives in it. I've seen it move with nobody near.",
-        "It was here before the road and will be here after. It has never needed the gold, or anything else."
+        "It's sage, mostly. It's holding the whole hillside together, and I don't believe it's been thanked.",
+        "There's something living in there. It moved, and I hadn't.",
+        "It was here before the road was. It's never wanted any gold. I felt a bit foolish, standing there with my hands in my pockets."
       ],
       "LISTEN_TO": [
-        "Dry leaves, rattling like a gourd.",
-        "A rustle, then stillness. Whatever it is, it heard me first.",
-        "Wind through it, a long hiss. The hillside, breathing out."
+        "Dry leaves. They rattle like seeds in a gourd.",
+        "A rustle. And then it stopped, and I stopped, and we both waited.",
+        "The wind's going through it, in one long hiss. I think the hill's just sat down."
       ]
     }
   ]

@@ -126,11 +126,11 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 23 & 24 — PROSPERITY, AND THE HOLE
 
-**THE CLAIM MARKER (MINE)** · PUSH — "Mine now, lean and all. I have decided the lean is jaunty."
-**THE CLAIM MARKER (MINE)** · TALK_TO — "'Prosperity,' I told it, 'you and I are going to be the punchline of something.' I was righter than I knew."
-**THE MUD (DEEDED)** · USE — "I did use it. I filed it. It is the most administrated mud in the territory."
-**THE HOLE** · CLOSE — "I can't close a hole. I can only fill it, and I don't have anything to spare, including — on some mornings — the inclination."
-**THE HOLE** · TALK_TO — "I said good morning down it. The echo said it back warmer than the town does."
+**THE CLAIM MARKER (MINE)** · PUSH — "It's mine now, lean and all. I'm going to call that jaunty."
+**THE CLAIM MARKER (MINE)** · TALK_TO — "'Prosperity,' I said, 'you and I are going to be the end of somebody's joke.' I'd no idea."
+**THE MUD (DEEDED)** · USE — "I have used it! I filed it. That mud's been stamped more times than I have."
+**THE HOLE** · CLOSE — "You can't shut a hole. You can only fill it in, and I haven't got anything I can spare."
+**THE HOLE** · TALK_TO — "I called good morning down it, and it said good morning back. It sounded warmer than they do in town."
 **THE RACCOON'S FORMER RESIDENCE** · OPEN — "Vacant, per the eviction. The warm air keeps it aired. Best-ventilated address I own."
 
 ## ROOM 4 — NUGGET BACK ROOM
@@ -168,19 +168,19 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 12 — THE MERCANTILE
 
-**THE PICKLE JAR** · OPEN — "The brine and I regarded each other. I resealed the arrangement."
-**THE DYNAMITE CRATE** · USE — "The proprietor says it's perfectly safe. The proprietor stores it by the stove. I decline both the product and the reasoning."
-**THE SCALES** · USE — "I weighed my four dollars. The scales say three-eighty. I've decided not to argue with furniture."
-**THE CATALOGUE** · PICK_UP — "The store copy stays. The store copy always stays. It is the town's one shared scripture and this is its altar."
-**THE STOVE** · TALK_TO — "I addressed it as the true mayor of Consolation. It warmed to the subject."
-**THE CALICO** · PULL — "Forty yards would come off that bolt at a tug, and the proprietor knows the sound a tug makes."
+**THE PICKLE JAR** · OPEN — "I had the lid off for a moment. The brine and I looked at each other, and I put it back."
+**THE DYNAMITE CRATE** · USE — "He says it's perfectly safe. He keeps it next to the stove. I'm going to look at the eggs."
+**THE SCALES** · USE — "I weighed my four dollars, and it came to three-eighty. You can't argue with a scale. I had a try."
+**THE CATALOGUE** · PICK_UP — "That one stays on the counter. Everybody in town's got a share in it. They'd come after me with the buttons page."
+**THE STOVE** · TALK_TO — "I addressed it as the real mayor of Consolation. It warmed to me."
+**THE CALICO** · PULL — "Forty yards would come off that roll in one go, and he knows the sound. I saw him look up when I thought of it."
 
 *New lines, errata 123 (Tyler, 2026-11-06, the permission of errata 113-114, for the rooms players click most):*
-**THE BOOTS** · PICK_UP — "Tied in pairs, so nobody walks off in one. Somebody here was robbed exactly that way, once."
+**THE BOOTS** · PICK_UP — "He ties them in pairs, so that you can't walk off in one. I'd have thought you'd have to be very determined."
 **THE NAILS** · PICK_UP — "A dollar the pound, every size mixed. I'd be buying a pound of problems and sorting them for free."
-**THE SHOVELS** · PICK_UP — "Forty shovels, two thousand men. I'm not going to be the one who starts that arithmetic."
-**THE LAMP OIL** · OPEN — "NO LIGHTS, says the sign. Opening it would be the first half of a very short story."
-**THE CATALOGUE — FIREARMS** · USE — "I order nothing. A piano tuner has never needed a revolver. Only patience, which ships free."
+**THE SHOVELS** · PICK_UP — "If I take one, that's thirty-nine for two thousand. I don't want to be there when they work it out."
+**THE LAMP OIL** · OPEN — "NO LIGHTS, it says. If I opened it, that'd be the start of a very short story."
+**THE CATALOGUE — FIREARMS** · USE — "I'm not ordering one. I've never met a piano that needed it."
 
 ## ROOM 13 — THE UNDERTAKER'S
 
@@ -208,11 +208,11 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 17 — CHURCH & MEETING HALL
 
-**THE BELL ROPE** · PULL — "The whole town orders its morning by that flat note, and it was not morning. Sowerby appeared before the echo died. We have agreed it was the wind."
+**THE BELL ROPE** · PULL — "The whole town gets up by that bell, and it wasn't time to get up. The Reverend was there before it had finished. We've agreed that it was the wind."
 **THE COLLECTION PLATE** · PICK_UP — "It's bolted down, which I take to be doctrine informed by experience."
-**THE PULPIT** · USE — "I stood at it a moment while the hall was empty. It faces a room of chairs the way my claim faces the future: expectantly, on faith."
-**THE HYMNAL** · USE — "I corrected the penciled corrections. Somebody has since corrected mine. The hymnal is now a debate."
-**THE STOVE** · TALK_TO — "I asked it to extend its range to the back pews. It ticked noncommittally, like everything else in this building with a congregation."
+**THE PULPIT** · USE — "I stood up in it for a minute, while there was nobody here. You look out at all those empty seats, and you feel you ought to promise them something."
+**THE HYMNAL** · USE — "I corrected the corrections. The next time I looked, somebody'd corrected mine. I think we're becoming friends."
+**THE STOVE** · TALK_TO — "I asked it if it could do a bit more for the back pews. It ticked. I don't think it was a yes."
 
 ## ROOM 18 — HOTEL LOBBY
 
@@ -228,11 +228,11 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 19 — THAD'S HOTEL ROOM
 
-**THE BED** · PUSH — "I moved it off the valley. I woke in the valley. The bed and the floor have seniority."
-**THE WASHSTAND DRIP** · USE — "I muffled it with a sock. It transposed. The drip has range."
-**THE WARDROBE** · CLOSE — "The door drifts open again in the night, at the same slow speed each time, like it's checking on me."
-**THE FLOORBOARDS** · PULL — "The gap by the window lifts. Beneath: dust, a button, and one playing card. The eight of diamonds. Some other tenant's whole story, in three items."
-**THE LAMP** · TALK_TO — "I bade it goodnight. It didn't flicker. Management has trained it well."
+**THE BED** · PUSH — "I pushed it up out of the valley, and I woke up in the valley. The floor and that bed go back a long way."
+**THE WASHSTAND DRIP** · USE — "I put a sock under the drip. It went down a third. That's a very gifted drip."
+**THE WARDROBE** · CLOSE — "It opens again, in the night, and always at just the same speed. I think it's looking in on me."
+**THE FLOORBOARDS** · PULL — "This one lifts! There's some dust, and a button, and one playing card. It's the eight of diamonds. That's somebody's whole story, and I've only got the ending."
+**THE LAMP** · TALK_TO — "I bade it good night. It didn't so much as flicker. They've trained it."
 
 ## ROOM 20 — THE BACK ALLEY
 
@@ -251,7 +251,7 @@ where the two conflicted, the better line won and is noted in doc 13.
 *New lines, errata 161 (Tyler, 2026-11-07: "Lower Street and the Lane"), written with doc 97.*
 **THE BELL** · TALK_TO — "I told it it was flat. It took it better than most of the people I've told things to here."
 **THE BELL** · USE — "Not without the mallet, and not without the man who owns the mallet, and ideally not at all."
-**THE CHURCH** · TALK_TO — "I said a short word for my claim. It was received the way the Registrar receives things: in silence, and filed."
+**THE CHURCH** · TALK_TO — "I said a short word. It was received the way the Registrar receives things: in silence, and filed."
 **SUMP'S WINDOW** · OPEN — "It doesn't open. The Registrar's business is done through the door, in the order received."
 **THE TROUGH** · USE — "I washed my face in it. Now I'm dusty and wet, which out here passes for clean."
 **THE STREET** · PICK_UP — "Lower Street's mud is Main Street's, only less looked at. I'll leave it its privacy."
@@ -268,9 +268,9 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 22 — THE ROAD TO THE CLAIMS
 
-**THE BOOT** · PICK_UP — "You do not move the boot. I knew that before anyone told me. Some monuments explain themselves."
-**THE BOOT** · TALK_TO — "I asked it whose it was. The wind went through the eyelets. Take from that what you will; the district does."
-**THE MILE POST** · PUSH — "It leans toward town. Push it and it leans toward the diggings. The post is the district's mood, on a stick."
+**THE BOOT** · PICK_UP — "You don't move the boot. I knew that, and nobody'd even told me."
+**THE BOOT** · TALK_TO — "I asked it whose it was. The wind went through the eyelets. I said I was sorry to hear it."
+**THE MILE POST** · PUSH — "It leans toward town. I pushed it, and now it leans toward the diggings. I don't think it minds which. It only likes to lean."
 
 ## ROOM 25 — PRATT'S CLAIM
 

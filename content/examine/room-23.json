@@ -16,14 +16,14 @@
         "THE CLAIM MARKER (MINE)"
       ],
       "LOOK_AT": [
-        "A stake with a number on it, and the number is mine! My first property, my first anything. Beyond it, forty feet of land that is legally, indisputably mine.",
-        "The number is cut into the wood, deep, by somebody who expected an argument.",
-        "It leans. I straightened it, and it went back to leaning, which I respect as a position."
+        "It's a stake, and it's got a number on it, and the number's mine! I've never owned any land before. I've never owned any anything. That's forty feet, and it's all mine, right down to the bottom.",
+        "They've cut the number in good and deep. Whoever did that was expecting an argument.",
+        "It leans. I put it straight, and I turned round, and it was leaning again. I think I respect it."
       ],
       "LISTEN_TO": [
-        "Wind. It is not impressed either.",
-        "The stake creaks in the wind like a man trying to remember something.",
-        "Wind again. It comes through here on its way to somewhere better."
+        "Wind.",
+        "It creaks, like an old man trying to think of a name.",
+        "The wind again. It comes through here on its way to somewhere better. I told it to stop by any time."
       ],
       "acts": [
         {
@@ -35,32 +35,32 @@
         }
       ],
       "overrides": {
-        "PUSH": "Mine now, lean and all. I have decided the lean is jaunty.",
-        "TALK_TO": "'Prosperity,' I told it, 'you and I are going to be the punchline of something.' I was righter than I knew."
+        "PUSH": "It's mine now, lean and all. I'm going to call that jaunty.",
+        "TALK_TO": "'Prosperity,' I said, 'you and I are going to be the end of somebody's joke.' I'd no idea."
       }
     },
     {
       "name": "THE MUD",
       "LOOK_AT": [
-        "Approximately forty percent mud, thirty percent rock, and thirty percent a substance I haven't yet identified.",
-        "Having stood in it, I can report on the unidentified thirty percent. It is cold, and it is personal.",
-        "This is the mud I own. I keep expecting to feel differently about it than about other mud. I do, a little. It's mine."
+        "I'd say that's four parts mud, and three parts rock, and three parts I couldn't tell you. I'm calling it potential.",
+        "I've stood in the potential now. It's cold, and it takes it personally.",
+        "This is my mud. I didn't think I'd feel any different about it from other people's. I do, though! I wiped my feet before I stepped on it."
       ],
       "LISTEN_TO": [
-        "Wet. Working at it.",
-        "It sucks at my boot as I lift it. Possessive, for something I bought.",
-        "A slow settling. It has nowhere else to be, and neither, it turns out, do I."
+        "It's wet, and it's working at it.",
+        "It didn't want to give me my boot back. I think it's getting attached.",
+        "It's settling. It hasn't got anywhere to be. It turns out that I haven't, either."
       ],
       "overrides": {
-        "USE": "I did use it. I filed it. It is the most administrated mud in the territory."
+        "USE": "I have used it! I filed it. That mud's been stamped more times than I have."
       }
     },
     {
       "name": "THE HOLE",
       "LOOK_AT": [
-        "A hole. Forty feet of my property goes down into it and does not come back.",
-        "The edges are old and smooth. Whatever dug this was in no hurry.",
-        "Forty feet of my land, and this is the only part of it that has shown any initiative."
+        "My property goes down that, and I don't know how far.",
+        "It's worn quite smooth round the edges. Whoever dug this wasn't in a rush.",
+        "I've got forty feet of land, and that's the only bit of it that's showing any get-up-and-go."
       ],
       "LISTEN_TO": [
         "Air. Moving. It's warmer than the day.",
@@ -68,22 +68,22 @@
         "Air. Moving. It's warmer than the day."
       ],
       "overrides": {
-        "CLOSE": "I can't close a hole. I can only fill it, and I don't have anything to spare, including — on some mornings — the inclination.",
-        "TALK_TO": "I said good morning down it. The echo said it back warmer than the town does.",
+        "CLOSE": "You can't shut a hole. You can only fill it in, and I haven't got anything I can spare.",
+        "TALK_TO": "I called good morning down it, and it said good morning back. It sounded warmer than they do in town.",
         "OPEN": "Vacant, per the eviction. The warm air keeps it aired. Best-ventilated address I own."
       }
     },
     {
       "name": "THE RACCOON",
       "LOOK_AT": [
-        "He is in my hole. He was in my hole before it was my hole, which he clearly regards as decisive.",
-        "He has arranged the hole to his satisfaction. There is a pine cone positioned with real intent.",
-        "We have looked at each other for some time. He is winning, in the sense that he is comfortable."
+        "He's in my hole! He says it was his hole first. He hasn't said it. You can tell.",
+        "He's done the place up. He's got a pine cone in there, and he's thought about where to put it.",
+        "We've been looking at each other for some time now. He's winning. He's sitting down."
       ],
       "LISTEN_TO": [
-        "Breathing. Slowly. In a way I would describe as editorial.",
-        "A small, contented grinding. He is eating something, and it was mine.",
-        "He's breathing at me again. I've been reviewed and found tenantable."
+        "He's breathing at me. It's slow, and it's got an opinion in it.",
+        "A happy little grinding noise. He's eating something, and I think it was mine.",
+        "He's breathing at me again. I've a feeling I've been looked over, and I'll do."
       ],
       "overrides": {
         "PICK_UP": "No. He is in residence, and I am not his landlord in any sense he recognizes.",
@@ -94,40 +94,40 @@
     {
       "name": "CLAIM ONE'S BOUNDARY",
       "LOOK_AT": [
-        "Somewhere past that stake is the most famous piece of ground in the territory. It looks exactly like this piece of ground.",
-        "A boundary stake, older than mine and sunk deeper. Someone meant it.",
-        "On that side, the most valuable ground in the territory. On this side, mine. The raccoon cannot tell the difference, and has not tried."
+        "The most famous bit of ground in the whole territory starts right there, on the other side of that stake! It looks exactly like my bit.",
+        "That's the boundary stake. It's older than mine, and it's in a lot deeper. Whoever put that in meant it.",
+        "On that side it's worth a fortune, and on this side it's mine. The raccoon goes back and forth all day. He's never noticed."
       ],
       "LISTEN_TO": [
-        "The same. Exactly the same.",
-        "Wind, crossing from his land to mine without a survey.",
-        "Exactly the same. I have listened for the difference twice now, and the difference is the price."
+        "It's the same. It's exactly the same.",
+        "The wind's blowing from his side over to mine, and it hasn't asked either of us.",
+        "I listened to his, and I listened to mine. I think the only difference is the price."
       ]
     },
     {
       "name": "THE CREEK",
       "LOOK_AT": [
-        "A creek, low and brown, running past the foot of my claim and declining to stop.",
-        "Men upstream pan it every day. By the time it reaches me it has been thoroughly searched.",
-        "It is the only thing on my property that is going anywhere."
+        "I've got a creek! It goes along the bottom of my claim. It doesn't stop, but it goes along it.",
+        "They pan it all day long, further up. So by the time it gets to me, it's been searched.",
+        "That's the only thing on the property that's going anywhere. I'm trying to learn from it."
       ],
       "LISTEN_TO": [
-        "Water over stones, talking to itself the way water does, cheerfully and without content.",
-        "The same water. It has said nothing new since I arrived, which makes it the most reliable voice in the district.",
-        "A pan scraping, far upstream. Somebody hoping. The creek carries that down too."
+        "Water, going over stones.",
+        "It's still saying the same thing. I find that very restful, after town.",
+        "There's a pan scraping, a long way up. I can hear him hoping from here."
       ]
     },
     {
       "name": "THE RIDGE",
       "LOOK_AT": [
-        "The ridge above the claims, bare to the sky. From up there, I am told, you can see the whole district and none of its prospects.",
-        "There is a path up it, worn by men going to look at what they cannot have.",
-        "It was here before the town and expects to be here after. It has the patience of a creditor."
+        "That's the high ridge, up over the claims. They say you get the whole district from there. I've got a better view from here. I can see mine.",
+        "There's a path going up. People go up there to look at what they haven't got.",
+        "It was here before there was a town. I don't think it's learned anybody's name yet."
       ],
       "LISTEN_TO": [
-        "Wind along the top, steady as a held note.",
-        "The wind again, a little sharp. Somebody should see to that.",
-        "Nothing coming down from it. Whatever is up there is keeping it to itself."
+        "The wind's going along the top, all on one note.",
+        "There it is again, a bit sharp. Somebody ought to have a word with that ridge.",
+        "If there's anything going on up there, it's keeping it to itself."
       ]
     }
   ],

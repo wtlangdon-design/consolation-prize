@@ -11,7 +11,7 @@ import test from 'node:test';
  * The rooms in tests/data/first-night-rooms.json are open before the swindle. No line in them that is not gated
  * may speak of the swindle or of what it gives him: a deed, a claim of his own, the raccoon in it.
  */
-const SPENT = /\b((?:been|was|got|I.m) robbed|swindl\w*|my claim|my deed|my marker|belongs to me|mine included|mine is near|the deed says|the raccoon|raccoon.s|my raccoon)\b/i;
+const SPENT = /\b((?<!never )(?:been|was|got|I.m) robbed|swindl\w*|my claim|my deed|my marker|belongs to me|mine included|mine is near|the deed says|the raccoon|raccoon.s|my raccoon)\b/i;
 
 type Rule = { when?: unknown; say?: string | string[]; then?: string[]; repeat?: (string | { say?: string })[] };
 const rooms = (JSON.parse(readFileSync(new URL('./data/first-night-rooms.json', import.meta.url), 'utf8')) as { rooms: string[] }).rooms;
@@ -23,6 +23,10 @@ test('no ungated line in a room open before the swindle assumes it has happened'
       { id: string; hotspots?: { id: string; when?: unknown; responses?: Record<string, Rule | Rule[]> }[]; exits?: { id: string; when?: unknown; responses?: Record<string, Rule | Rule[]> }[] };
     for (const target of [...(room.hotspots ?? []), ...(room.exits ?? [])]) {
       if (target.when) continue;
+      // What a wrong verb gets is read on the first night too (errata 393: the church's pulpit spoke of his claim).
+      for (const [verb, line] of Object.entries((target as { overrides?: Record<string, unknown> }).overrides ?? {})) {
+        if (typeof line === 'string' && SPENT.test(line)) faults.push(`${room.id}/${target.id} ${verb}: ${line}`);
+      }
       for (const [verb, rules] of Object.entries(target.responses ?? {})) {
         for (const rule of Array.isArray(rules) ? rules : [rules]) {
           if (!rule || typeof rule !== 'object' || rule.when) continue;
