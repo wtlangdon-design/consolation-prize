@@ -517,36 +517,36 @@ The only prose line in the entire room, on the correct spot:
 *The Assay duels are held here. Eight hotspots.*
 
 **THE LONG TABLE**
-> **LOOK:** "One table, two chairs facing, and a great deal of floor for standing around it. The architecture of an argument."
-> **LISTEN:** "The wood is still. Between duels it keeps its own counsel."
+> **LOOK:** "There are three chairs behind it, and there aren't any on this side. So I know where I stand. It's here."
+> **LISTEN:** "It's good thick wood. You could bang on that all night, and I'm told they do."
 
 **THE JUDGES' PENCIL**
-> **LOOK:** "The pencil the judges score with, chained to the table like something precious. It's sharpened at both ends, and nobody will explain why."
-> **LISTEN:** "Nothing. It's written every verdict in town and holds no opinion."
+> **LOOK:** "That's the pencil they score with, and it's on a chain. It's sharp at both ends, and nobody'll tell me why."
+> **LISTEN:** "It doesn't give a thing away. You'd want that, in a pencil."
 
 **THE SCOREBOARD**
-> **LOOK:** "A slate of past Assays. My name isn't on it. There's room. The same three names win and the same eleven lose, and all fourteen keep playing."
-> **LISTEN:** "Chalk dust, settling. The sound of standings."
+> **LOOK:** "It's got all the winners, and it's got all the losers. And there's a bit of room at the bottom, just about as long as 'Grubb.'"
+> **LISTEN:** "That's chalk dust, coming down. It's very quiet, for glory."
 
 **THE LAMP OVER THE TABLE**
-> **LOOK:** "Hung low, so the light lands on the liars and leaves the judges dark. Somebody thought about this."
-> **LISTEN:** "The flame leans when the door opens. It attends every duel."
+> **LOOK:** "They've hung it low, so that it's all on the liars, and the judges are in the dark. I don't think that's an accident."
+> **LISTEN:** "It leans over when the door opens. It doesn't like to miss anything."
 
 **THE CHAIRS**
-> **LOOK:** "Two chairs, worn in different places. The challenger's is worn at the edge of the seat; the champion's, at the back."
-> **LISTEN:** "A creak waiting to happen."
+> **LOOK:** "There's one for each of you. The challenger's is worn right at the front, and the champion's is worn at the back."
+> **LISTEN:** "It hasn't creaked yet. It's letting me wonder."
 
 **THE DOOR TO THE BAR**
-> **LOOK:** "The noise of the Nugget comes through it in outline. Bets travel the other way."
-> **LISTEN:** "Money, changing its mind."
+> **LOOK:** "It's a good thick door, and all the noise of the Nugget's leaning on the other side."
+> **LISTEN:** "That's money, changing its mind."
 
 **THE SPIT LINE**
-> **LOOK:** "A line scored in the floorboards. You stand behind it to boast. The floor in front of it is stained with the history of emphasis."
-> **LISTEN:** "Nothing. The line has heard it all twice."
+> **LOOK:** "There's a line burned into the floor, and you stand behind it, and you boast. I've tried standing behind it. My knees went."
+> **LISTEN:** "It's had every boast in the territory go right over the top of it. It doesn't look impressed."
 
 **THE WINDOW, PAINTED OVER**
-> **LOOK:** "Painted over from the inside. What happens in the Assay is public and the window is not. I don't follow the reasoning either."
-> **LISTEN:** "Wind on glass, dulled by paint. The outside, filed away."
+> **LOOK:** "They've painted it over. Anybody can come in and watch, and nobody's allowed to look in. I asked about it, and I got an amendment."
+> **LISTEN:** "There's a bit of wind out there. It could be in another town."
 
 ---
 

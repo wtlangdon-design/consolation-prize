@@ -26,8 +26,8 @@ Nothing here touches a load-bearing line. Where a line that exists today is said
 ### O-1 · The chalk
 
 **THE CHALK** · *the Nugget's back room*
-- PICK UP, *the first time* — "Only the judges may touch it. Nobody has ever said who may take it. I have left the tin, so that nobody need be alarmed." → A STUB OF CHALK
-- PICK UP, *again* — "The tin is empty and has its lid on. It will be a whole duel before anyone knows."
+- PICK UP, *the first time* — "Only the judges may touch it. They don't say who may take it! I've left them the tin, so that they won't worry." → A STUB OF CHALK
+- PICK UP, *again* — "The tin's empty, and I've put the lid back on. They won't know till somebody wins."
 
 **A STUB OF CHALK** *(item)*
 **LOOK** 1 "The judges' chalk, worn to the shape of a thumb. Every lie in Consolation has been scored with it." · 2 "It writes white on anything. It has no other character, and I rather envy it." · 3 "I have stolen the one honest instrument in the Nugget. It kept the score."

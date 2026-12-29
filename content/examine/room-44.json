@@ -12,108 +12,108 @@
     {
       "name": "THE LANE ITSELF",
       "LOOK_AT": [
-        "The Lane: the street the town keeps for the businesses it doesn't put on the main one.",
-        "Wide enough for two men to pass, provided they have agreed on something first.",
-        "Puddles all the way down, each one holding a lamp. It is the best-lit the Lane will ever be."
+        "This is the Lane. It's where the town keeps the shops it'd rather you heard about from a friend.",
+        "There's a coffin, and a fortune-teller, and a barber who does teeth. You could get everything over with in one evening.",
+        "There's a star in every puddle. I've been walking round the sky."
       ],
       "LISTEN_TO": [
-        "Main Street at one end, Lower Street at the other, and in between a hush you could rent.",
-        "A shutter knocking, then thinking better of it.",
-        "The tent's canvas, breathing, two doors down. The Lane has a pulse and it's hers."
+        "You've got Main Street at one end, and you've got Lower Street at the other, and in between they've turned the whole night down.",
+        "There's a shutter knocking. It's stopped. I think it was only asking.",
+        "That's the tent, breathing. Everything else on the Lane's holding its breath."
       ]
     },
     {
       "name": "THE COFFIN BY THE DOOR",
       "LOOK_AT": [
-        "A pine coffin standing on end by the undertaker's door, like a man waiting to be let in.",
-        "Plain pine, nicely planed. Somebody is going to be very comfortable in that.",
-        "Standard length. A tall man would have to be very patient in it."
+        "There's a coffin, standing up by the door, like a man who's too polite to knock.",
+        "That's pine, and it's been planed lovely and smooth. Somebody's going to be very comfortable in that, and he won't be able to tell a soul.",
+        "It's about my size. I've stood back, so that nobody gets ideas."
       ],
       "LISTEN_TO": [
-        "Hollow. A good coffin rings like a cello, and this one rings like a cheap cello.",
-        "Nothing inside. I checked by knocking, and then felt I ought to apologize.",
-        "The wind across the open end, making the only sound a coffin is allowed."
+        "I knocked on it. It's got a lovely deep voice! You'd get a good cello out of that, if you caught it in time.",
+        "I knocked again, and nobody answered, and I said sorry all the same.",
+        "It creaked. That's only the night, cooling it down. I've decided that's what it was."
       ],
       "overrides": {
-        "PICK_UP": "It's stock. Taking it would be stealing from the one merchant whose customers never complain.",
-        "OPEN": "Empty, and planed smooth inside. I closed it gently. You do."
+        "PICK_UP": "It's stock. You can't steal from an undertaker. He'll always see you again.",
+        "OPEN": "I looked. It's empty, and it's smooth inside, and I shut it again very gently. You do."
       }
     },
     {
       "name": "THE PHOTOGRAPHER'S WINDOW",
       "LOOK_AT": [
-        "The photographer's window. In the middle of it, a portrait of a distinguished gentleman in a very good collar, lit like a saint.",
-        "The gentleman in the portrait has a face you would trust with your money, which in this town is a professional qualification.",
-        "Portraits by appointment. I can't afford the appointment, but I could stand here and be photographed by accident."
+        "There's a gentleman in the window, in a very good collar, all lit up like a saint.",
+        "You'd trust that face with your money. I've been trying to do it back at him, in the glass.",
+        "I've stood up next to him, so that I could see the both of us. He's got the better collar. I've got the better hair."
       ],
       "LISTEN_TO": [
-        "Nothing. The gentleman in the window has been holding very still for a long time.",
-        "A clock inside, very slow, as if it were sitting for its portrait.",
-        "Glass plates clinking in the back, being careful with each other."
+        "Nothing. He's been holding very still for a long time.",
+        "There's glass clinking, in the back. It's being very careful with itself.",
+        "Somebody in there said, 'Don't move.' I haven't."
       ],
       "overrides": {
-        "TALK_TO": "I asked the gentleman in the portrait for directions. He kept his counsel, and his collar."
+        "TALK_TO": "I asked him the way. He looked as if he knew, and he wouldn't say."
       }
     },
     {
       "name": "OZYMANDIA'S TENT",
       "LOOK_AT": [
-        "Madame Ozymandia's tent, painted with more stars than the sky can spare.",
-        "The flap is tied back and candlelight comes out. It is the most inviting door in Consolation, which is why I keep a hand on my pocket.",
-        "The stars on the canvas don't quite line up with the ones above it. Neither, I suspect, do the predictions."
+        "There's a tent, with stars all over it! It's got more than the sky has, and they're better spaced.",
+        "The flaps are tied back, and there's a candle lit. It's the friendliest door on the Lane. I've got one hand on my pocket.",
+        "I've checked those stars against the real ones, and they don't agree. I expect she'll say it's the sky."
       ],
       "LISTEN_TO": [
-        "Humming, low and long, from inside. Either a lady concentrating or a lady charging.",
-        "A brass rod, set down carefully on a table.",
-        "The canvas moving with the wind. It sounds like the tent is thinking about me."
+        "There's humming, low down, and it goes on and on. She's either concentrating or she's charging.",
+        "That's a brass rod, being put down very carefully. I'd know brass anywhere.",
+        "The canvas goes in and out, like breathing. I've got the feeling it knows my name."
       ],
       "overrides": {
-        "PUSH": "You don't push a fortune-teller's tent. She'll have seen it coming, and she'll charge."
+        "PUSH": "You don't push a fortune-teller's tent. She'd have seen you coming, and there'd be a charge for it."
       }
     },
     {
       "name": "THE BARBER'S POLE",
       "LOOK_AT": [
-        "A barber's pole, painted to look as though it turns. It doesn't. That is the first lie a barber tells you.",
-        "There's a light under the door. A barber-surgeon in a mining camp keeps a doctor's hours.",
-        "I could do with a shave. I could do with the price of a shave more."
+        "It's painted so you'd think it was going round, and it isn't. I stood here for quite some time before I was sure.",
+        "There's no light on, and the door isn't locked. He must be able to find a chin in the dark.",
+        "I could do with a shave. I could do with the price of one first."
       ],
       "LISTEN_TO": [
-        "The pole creaking in its bracket. It would turn if it could.",
-        "A strop swaying on its hook inside, slapping the chair once.",
-        "Nothing. A barber's shop is never quiet by day; at night it makes up for it."
+        "It creaks in the wind. It'd turn if it could. You can hear it trying.",
+        "There's a strop in there, slapping the wall. Slap. I've stepped away from the door.",
+        "It's very quiet in there. You'd think a barber would have somebody to talk to."
       ],
       "overrides": {
-        "TALK_TO": "I asked for a trim. The pole said nothing, which is more than most barbers manage."
+        "TALK_TO": "I asked it for a trim. It didn't try to sell me anything else, so that's one up on most barbers."
       }
     },
     {
       "name": "THE EMPTY STOREFRONT",
       "LOOK_AT": [
-        "An empty storefront, boarded, its sign painted out. Somebody's whole idea, closed for good.",
-        "Through a gap in the boards: dark, and a smell of old sawdust. Whatever was sold here, it sold out.",
-        "If I strike it rich, I'll buy this and sell something. I don't yet know what. In Consolation that has never stopped anybody."
+        "It's boarded up, and they've painted out the name. That was somebody's whole idea, that was.",
+        "I looked in through the gap. It's dark, and it smells of sawdust, and there's a counter in there, still standing to attention.",
+        "When I've made my fortune, I'm going to buy that, and I'm going to sell something. I'll think of what. It's never stopped anybody else out here."
       ],
       "LISTEN_TO": [
-        "Mice, running the business now.",
-        "A loose board, lifting and settling with the wind.",
-        "Nothing. The quiet of a shop with nothing to sell and nobody to sell it."
+        "There are mice in there. They've taken on the lease.",
+        "There's a loose board, going up and down in the wind. 'Open,' it says. 'Shut. Open.'",
+        "It's the sort of quiet that used to have a bell on the door."
       ],
       "overrides": {
-        "OPEN": "Boarded with long nails, by somebody who meant it."
+        "OPEN": "They've nailed up the window, with long nails, and whoever did it meant it. There's a door right beside it."
       }
     },
     {
       "name": "THE SÉANCE SIGN",
       "LOOK_AT": [
-        "Chalked on a board at Madame Ozymandia's: SÉANCE TONIGHT · OBADIAH MOTT, IF AVAILABLE · $2.",
-        "'If available.' She has covered herself, which is more than Mott ever did.",
-        "The two dollars is written larger than Mott's name."
+        "SÉANCE TONIGHT. OBADIAH MOTT, IF AVAILABLE. $2. Well, it's only polite to check.",
+        "I like 'if available.' She isn't promising anything. She's only charging for it.",
+        "She's written the two dollars bigger than Mott. It's the two dollars that's sure to turn up."
       ],
       "LISTEN_TO": [
-        "The board knocks against the tent pole, as if something wanted in.",
-        "Chalk squeaking. She has gone back to underline the price.",
-        "Nothing. Signs in this town have learned to wait."
+        "It's knocking on the tent pole. I said, 'Come in,' and then I wished I hadn't.",
+        "It tapped once, and it stopped. I'm not counting that as a yes.",
+        "It's only a board, in the wind. I was nearly sure of that."
       ]
     }
   ]

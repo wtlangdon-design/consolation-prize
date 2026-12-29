@@ -9090,3 +9090,14 @@ A hundred and five lines, approved as drafted (project, `claude/room-lines-bakeh
 - The schoolhouse's age is still not said (doc 07).
 
 Lesson: `tests/room-41.test.ts`, "a stove that has never been lit gives off no steam and no smoke", which fails on main.
+
+## 398 · The Lane, Lower Street and the Nugget's back room in Thad's voice (Tyler, 2026-12-28 and 29: "Next", then "Approve")
+
+Two hundred and thirty-two lines, ways out included, approved as drafted (project, `claude/room-lines-lane-lower-street-back-room-draft.md`), changed where they stood in docs 05, 09, 49, 54, 97, 106, 111, 118 and 133. The people of the three rooms, the duels and the boasts are unchanged.
+
+- **The judges' chalk** can be pocketed (errata 258), and he went on describing the stub. His lines are about its tin, true either way.
+- **The Lane, corrected to the plate:** the barber's is dark; the undertaker's has no front window; the tent is lit by a candle, and the red is its cloth; the storefront's window is boarded and its door is not; the street is wide.
+- **The back room:** three chairs behind the judges' table; the lamp's chain let out, not shortened; a barred window in the door, not a slot.
+- Doc 97's rules stand: nothing about whose face is in the photographer's window, and no note at the livery.
+
+Lesson: `tests/true-before-and-after.test.mjs`, which fails on main.

@@ -191,31 +191,31 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The Claims Registrar's window, lit! Behind the glare, a man at a desk who doesn't look up.",
+            "say": "There's a light on at the Claims Registrar's!",
             "repeat": [
-              "Lamplight through old glass, gone wavy with age. Even the window has been made to wait.",
-              "The lamp is always lit. I have never seen anyone trim it. I suspect it is filed."
+              "That's old glass, gone all wavy. The light does get out, but it takes its time about it.",
+              "The lamp's always lit, and I've never once seen anybody trim it. I think it's waiting on a form."
             ],
             "then": [
-              "I mean to make him."
+              "There's a man in there at a desk, and he hasn't looked up. I mean to make him."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A pen, scratching, then a long pause, then a stamp.",
+            "say": "There's a pen scratching, and then there's a long wait, and then there's a stamp.",
             "repeat": [
-              "A page turning, very slowly. Somewhere in there a claim is being read to the last comma.",
-              "The stamp again. It is the most decisive sound in Consolation."
+              "A page turned over. It took so long that I'd given up on it.",
+              "There's the stamp again. I do admire how sure it is."
             ],
             "then": [
-              "The rhythm of a form being found incomplete."
+              "That's somebody's form, and it wasn't filled in right."
             ]
           }
         ]
       },
       "overrides": {
-        "OPEN": "It doesn't open. The Registrar's business is done through the door, in the order received."
+        "OPEN": "It doesn't open. You go in at the door, and you wait, like a gentleman."
       },
       "walkTo": {
         "x": 443,
@@ -236,25 +236,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A water trough with a skin of dust on it and a square of night sky in the middle.",
+            "say": "There's a skin of dust on it, and there's a square of night sky in the middle.",
             "repeat": [
-              "Horses drink from it, dogs drink from it, and one man, I suspect, late on Saturdays.",
-              "Planks, pitch and iron bands. It holds water the way this town holds a grudge: completely."
+              "The horses drink out of it, and so do the dogs. I'd say one or two gentlemen have as well, of a Saturday.",
+              "That's good tight work, that is, and nobody's put his name on it. I'd have signed it."
+            ],
+            "then": [
+              "It's the prettiest thing on the street, and it's for horses."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A slow drip from the seam, keeping its own time.",
+            "say": "There's a drip, down at the corner. It's a better clock than the bell is.",
             "repeat": [
-              "Nothing. Still water, minding its business.",
-              "A moth on the surface, rowing for shore."
+              "There's a moth on the water, rowing for the side. I gave him a hand. He didn't stop to chat.",
+              "It's gone still. You'd only know it was there by the stars in it."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I washed my face in it. Now I'm dusty and wet, which out here passes for clean."
+        "USE": "I washed my face in it. Now I'm wet and I'm dusty, and out here I believe that counts as clean."
       },
       "walkTo": {
         "x": 1618,
@@ -275,29 +278,29 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A bell on a post by the church steps, with a dent where the mallet lands.",
+            "say": "There's a bell on a post, with a dent where he hits it.",
             "repeat": [
-              "Brass, gone green at the rim. Somebody polishes the dent and nothing else.",
-              "You can't tune a bell, not properly. I could still have a long talk with it."
+              "It's gone green round the edge, and the only bit they polish is the dent.",
+              "You can't tune a bell. Everybody knows that. I'd still like to sit down with it."
             ],
             "then": [
-              "It was cast to a note, and it has been coming down off it ever since."
+              "It was cast to a proper note, and it's been coming down off it ever since."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "It hums when the wind catches it. Even humming, it's low.",
+            "say": "It hums, when the wind gets hold of it. It's flat even when it hums.",
             "repeat": [
-              "I flicked it with a fingernail. Half a step flat, and comfortable there.",
-              "Nothing now. It's resting between insults to the scale."
+              "I gave it a flick. It's half a step under, and it's quite happy there.",
+              "It's stopped. I can still hear where it ought to have been."
             ]
           }
         ]
       },
       "overrides": {
-        "TALK_TO": "I told it it was flat. It took it better than most of the people I've told things to here.",
-        "USE": "Not without the mallet, and not without the man who owns the mallet, and ideally not at all."
+        "TALK_TO": "I told it that it was flat. It took it very well. I've said that to people who hit me.",
+        "USE": "I'd need the mallet, and he's got the mallet, and I don't want to be the reason."
       },
       "walkTo": {
         "x": 998,
@@ -318,22 +321,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The livery stable. The doors stand open on a lantern and a heap of hay.",
+            "say": "The doors are standing open, and there's a lantern lit, and there's a great heap of hay.",
             "repeat": [
-              "A hay loft over the doors, shut tight, as though the hay might make a run for it.",
-              "I could hire a horse, if I had the price of a horse's afternoon. I have about the price of its nap."
+              "They've shut the hayloft up tight. I expect some of it got out.",
+              "I'd like to hire a horse, one day. I'd like to ride it all the way up Main Street, nice and slow."
             ],
             "then": [
-              "The horses are further in, out of sight and, from the sound of them, out of patience."
+              "It's the warmest-looking place on the street."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Horses, shifting their weight and their opinions.",
+            "say": "They're shifting about in there. It's a heavy sort of a whisper.",
             "repeat": [
-              "A long, judgmental snort. I'm choosing to believe it was aimed at the street in general.",
-              "A bucket set down, and a horse investigating it."
+              "That was a snort, and it was aimed at somebody. I've had a look round, and it's only me.",
+              "Somebody's put a bucket down, and somebody else has put his whole head in it."
             ]
           }
         ]
@@ -357,28 +360,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The church, which on weekdays is the meeting hall and on most days is neither.",
+            "say": "It's a church, and it's the meeting hall as well. They've painted it white, and they've kept it white, and you can't say that for anything else out here.",
             "repeat": [
-              "The steps up to the doors. One has been replaced; the rest have been worn smooth by people arriving in a hurry and leaving slowly.",
-              "The belfry has a bell of its own, rung from inside on a rope. Out here the ringing is done by hand, from the post, at whatever hour the ringer feels it."
-            ],
-            "then": [
-              "The whitest thing in town, because it is the only thing anyone repaints."
+              "It's only a few steps up. I'd say everybody gets a little better on each one.",
+              "There's a bell up in the belfry, and there's a bell down here on a post. The one at the top hardly gets a turn."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing from inside. The pews are holding their breath for Sunday.",
+            "say": "It's empty. You can hear it being empty, right up into the roof.",
             "repeat": [
-              "The doors, ticking as the night cools them. Even the church settles.",
-              "Somewhere inside, a hymnal falling shut. Nobody there to have been reading it."
+              "The doors tick, as it cools down. Churches settle, the same as anybody.",
+              "That was a hymnbook, shutting. I hope there was somebody there to shut it."
             ]
           }
         ]
       },
       "overrides": {
-        "TALK_TO": "I said a short word. It was received the way the Registrar receives things: in silence, and filed."
+        "TALK_TO": "I said a few words. It's got a way of listening that makes you wish they'd been better ones."
       },
       "walkTo": {
         "x": 870,
@@ -399,25 +399,31 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Main Street's mud, continued. Out here it has stopped trying to impress anyone.",
+            "say": "It's the same mud as Main Street's, but it's stopped trying to impress anybody.",
             "repeat": [
-              "Wheel ruts, swinging wide around the corner. Every wagon in town takes it the long way, out of respect.",
-              "The far end of town. In Providence this is where the better houses would be. Here it is where the street gives up and becomes a road."
+              "You can see where the wagons swing round. They all go wide of the church. I expect they're late.",
+              "Back home, this is where the big houses would be. Here, it's where the street gives up and turns into a road."
+            ],
+            "then": [
+              "I find that restful."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Quieter than Main Street. The piano is a rumor from here.",
+            "say": "It's quieter down here.",
             "repeat": [
-              "Hooves in the livery, and the mud settling after them.",
-              "A dog, two streets over, objecting to something on principle."
+              "There's hooves, and then there's the mud, catching up.",
+              "There's a dog, a couple of streets over. He's against something. I don't think he's sure what."
+            ],
+            "then": [
+              "You can only just hear the Nugget's piano, and that's the kindest way to hear it."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "Lower Street's mud is Main Street's, only less looked at. I'll leave it its privacy."
+        "PICK_UP": "It's only Main Street's mud, and it's had a hard enough life. I left it where it was."
       }
     }
   ],
@@ -436,19 +442,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The road back up to Main Street, where the lamps are closer together and the mud is better dressed.",
+            "say": "That's the way back up to Main Street, where the lamps are closer together and everybody's shouting.",
             "repeat": [
-              "The lights get thicker that way. So does the queue.",
-              "Lower Street is where Main Street keeps the things it needs and doesn't like to look at: the law, the church, the horses, and me."
+              "Look at it, all lit up! You'd think it was a real town. I thought so, from the coach.",
+              "They've put everything you need down here, and everything you want up there. I do keep going the wrong way."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Main Street, a little way off. The Nugget, mostly.",
+            "say": "That's Main Street. It's mostly the Nugget, from here.",
             "repeat": [
-              "Boots on boardwalks up there, and nothing down here but mud being patient.",
-              "A door banging up on Main Street, and the whole street turning to look. I can hear it turning."
+              "There's boots up there, on the boards. It's all mud down here, and you can't hear a man coming.",
+              "A door banged, and they all stopped, and now they're all talking at once. I'm missing something!"
             ]
           }
         ]
@@ -476,19 +482,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The Claims Registrar's, with a light in the window every time I have walked past. The paperwork does not sleep.",
+            "say": "There's always a light on. I suppose paper doesn't sleep.",
             "repeat": [
-              "Two steps up to the door, worn hollow in the middle by four thousand men going in hopeful.",
-              "A plain door. It's the only plain thing about the business done behind it."
+              "They've worn the steps down, going in with a claim, and coming out with a form.",
+              "It's a very plain door. I think that's so you won't get your hopes up."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Through the door, a stamp, then a pen, then the stamp again.",
+            "say": "Stamp. Then the pen. Then the stamp. You could very nearly dance to it.",
             "repeat": [
-              "The bell on the door inside, settling after the last man out.",
-              "Nobody on the step. Whoever is waiting is inside, keeping warm."
+              "That's the bell on the inside of the door. It's still settling, after the last man.",
+              "There's nobody on the step. They're all in there, keeping their places and getting older."
             ]
           }
         ]
@@ -516,19 +522,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A gap between the Registrar's and the church, going round the back of everything.",
+            "say": "There's a way through, between the Registrar's and the church. It takes you round the back of everything.",
             "repeat": [
-              "Every town has a way round the back of itself. This one goes past the barrels to the watchman's door.",
-              "It's narrow enough that two men meeting in it would have to agree on something."
+              "It goes past some barrels, and it comes out at the watchman's door. Every town's got a back, and I'd sooner know where it is.",
+              "It's very narrow. If I met a man in there, we'd have to be introduced."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The alley, breathing cold air out between the buildings.",
+            "say": "It's breathing. It's only the wind. I've told myself twice.",
             "repeat": [
-              "A cat in there somewhere, saying something definite.",
-              "Barrels, knocking hollow when the wind gets behind them."
+              "There's a cat in there, and he's made up his mind about something.",
+              "Those are barrels, knocking together. They always sound worse than they are."
             ]
           }
         ]
@@ -556,19 +562,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Double doors up the steps, and a bell hung on a post beside them, at a height for ringing by hand.",
+            "say": "It's a pair of doors, and they open right in the middle, as if they were expecting a crowd.",
             "repeat": [
-              "The paint is fresher than anything else on Lower Street. There's a collection box for it, and for the doors, and for the steps.",
-              "The bell on its post is half a step flat. I've told nobody. It isn't the kind of thing a church wants to hear."
+              "It's the freshest paint on the street. Somebody in there's very particular.",
+              "The bell out here's half a step flat. I haven't told them. I don't think it's what a church wants to hear."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Inside, a hymnal's pages turning, or the draft turning them for nobody.",
+            "say": "There are pages turning over in there. It's only the draft. It reads very fast.",
             "repeat": [
-              "The bell on its post humming very faintly when the wind catches it. Flat, even humming.",
-              "The doors creaking in their frame, the way church doors do, as though they had been asked a question."
+              "I can hear that bell, humming on its post. I've moved round to the other side, and I can still hear it.",
+              "The doors creaked, and I hadn't touched them. I stood up straight, though."
             ]
           }
         ]
@@ -596,19 +602,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A passage through to the Lane, where the undertaker and the medium keep each other in business.",
+            "say": "That's the way through to the Lane. There's an undertaker down there, and there's a fortune-teller. They must send each other business.",
             "repeat": [
-              "Dark, short and mostly mud. The Lane at the other end is lit better than you'd expect, for what's in it.",
-              "Narrow enough to make a man walk sideways if anyone is coming the other way, and on the Lane someone generally is."
+              "It's dark, and it's short, and it's mostly mud. It's better lit at the other end, which surprised me.",
+              "I went through sideways, and there was a man coming the other way, sideways. We were both very nice about it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Small bells, from the far end: the tent flap, letting somebody out.",
+            "say": "There are little bells, right down at the far end. That's the tent, letting somebody out.",
             "repeat": [
-              "A plane on wood, faint and patient. The undertaker, getting ahead.",
-              "The draft through the gap, carrying the Lane's quiet out into the street."
+              "That's a plane, on wood, very faint. The undertaker's getting ahead.",
+              "There's a bit of a draft, and it's brought some quiet along with it."
             ]
           }
         ]
@@ -636,19 +642,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The livery's doors, open a man's width, with a lamp inside and straw spilling out to meet the mud.",
+            "say": "There's a lamp on, and there's straw all the way out to the mud. They've left it open for anybody.",
             "repeat": [
-              "A trough beside them for anyone who arrives on four legs, and nothing for anyone on two, which seems about right for a livery.",
-              "Somewhere in there is a mule with opinions. From out here the stable looks very peaceful about it."
+              "There's a trough by the door, for anybody who's got four legs. I've only brought the two.",
+              "There's a mule in there who's got views. He keeps them well back from the door."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Hooves shifting on straw, and a mule saying something short.",
+            "say": "Somebody said something short. It was the mule.",
             "repeat": [
-              "The lamp inside, hissing, and a mule breathing near it.",
-              "The trough dripping at one corner. It has dripped there a long time; the mud under it is a different color."
+              "There's the lamp, hissing, and there's a mule, breathing. I think they've got an understanding.",
+              "There's a drip off the corner of the trough. It's been going so long that it's made itself a hole."
             ]
           }
         ]
@@ -676,19 +682,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The road out of town, to the claims. Every man in Consolation walks it in the morning and back at night, and only the mornings are hopeful.",
+            "say": "That's the road out to the claims. They all go up it in the morning, and they all come back at night, and it's only in the mornings that they sing.",
             "repeat": [
-              "A fence runs beside it a little way and then gives up, which is where the town ends and the diggings begin.",
-              "By day it's the miners' road. At night it belongs to whoever is still walking it."
+              "There's a fence, and it keeps going for a bit, and then it gives up. That's the end of the town. It's all hope after that.",
+              "That's the last lamp. I always want to thank a last lamp."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The wind coming down from the diggings, with a loose board knocking somewhere along the way.",
+            "say": "That's the wind, coming down off the diggings. There's a board knocking, out there somewhere.",
             "repeat": [
-              "The lamp on the post by the fence, hissing to itself.",
-              "Far off, a dog at a claim. Even the dogs have boundaries out there."
+              "The lamp's hissing to itself. It's got all that dark to look after.",
+              "There's a dog, a long way off, sitting on a claim. Even the dogs have got boundaries out there."
             ]
           }
         ]
