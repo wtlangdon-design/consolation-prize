@@ -209,24 +209,24 @@ Twelve rooms, fully written. These include every load-bearing room and every spe
 *Twelve hotspots. Every one of them is a warm, generous lie.*
 
 **THE PORTRAIT**
-> **LOOK:** "Colonel Fanshawe, painted at approximately twice life size and one-third his actual age."
-> **LISTEN:** "Nothing. Which is the first honest thing about it."
+> **LOOK:** "The Colonel, at twice his size and a third of his age. I'd like one of those done of me, the other way round."
+> **LISTEN:** "Nothing. It's the first time I've known him let a silence alone."
 
 **THE SABRE**
-> **LOOK:** "A cavalry sabre, mounted and beautifully kept! I've always wanted a sabre. I've no idea what I'd do with it."
-> **LISTEN:** "Nothing. It has never left this wall and it has never been sharpened."
+> **LOOK:** "A real cavalry sabre! I've always wanted a sabre. I've no idea what I'd do with it. Point, probably."
+> **LISTEN:** "It's never been off that wall. It's never been sharpened, either. I listened for it."
 
 **THE CHAIRS**
-> **LOOK:** "Eleven chairs, in a room that receives visitors one at a time."
-> **LISTEN:** "Leather, settling. They're extremely comfortable, and I don't wish to sit in one."
+> **LOOK:** "All these chairs, and he only ever sees one person at a time! I suppose the rest are for the people he's already seen."
+> **LISTEN:** "Leather, settling. They look wonderfully comfortable, and I'd rather stand. I can't explain it."
 
 **THE MAP WALL**
-> **LOOK:** "Every claim in the district, pinned. Two of them have red pins. One is Claim One. The other is mine."
-> **LISTEN:** "Nothing."
+> **LOOK:** "Every claim in the district, each with its own pin! There are only two red ones. One of them's Claim One. The other one's me."
+> **LISTEN:** "Paper, and cork, and somebody else's plans."
 
 **THE DECANTER**
-> **LOOK:** "Good whisky, offered freely to everyone, always."
-> **LISTEN:** "Full. It's always full. He doesn't drink it."
+> **LOOK:** "Good whisky, and he offers it to everybody. Nobody's turned away! I thought that was the nicest thing about him."
+> **LISTEN:** "That's full. It's always full. I've never once heard it half empty."
 
 **THE SUBMISSION LOG** · **THE SAFE** · **THE WINDOW** · **THE STOCK PORTRAIT DRAWER** · **THE HANDKERCHIEF** · **THE LEDGERS** · **THE DOOR** — *(working script)*
 
@@ -1097,24 +1097,24 @@ The only prose line in the entire room, on the correct spot:
 *Five hotspots. The whole town visible, looking small and painted.*
 
 **THE VIEW**
-> **LOOK:** "All of Consolation at once: two streets, a steeple, the diggings' brown lace. From here it is exactly what it is — a stage set, assembled in a valley, waiting for its play."
-> **LISTEN:** "Everything, faint and mixed. The bell, the picks, a dog. The town's whole voice fits in a pocket up here."
+> **LOOK:** "That's all of Consolation, in one go! Two streets, and a steeple, and the diggings. It looks like a stage set, with all the lamps lit, waiting for somebody to come on."
+> **LISTEN:** "All of it at once, and ever so small. The bell, and the picks, and a dog. You could put it in your pocket."
 
 **THE WIND**
-> **LOOK:** "You cannot look at it, but up here you stand in it the way you stand in a river. It has been traveling for a week and stops for nobody's hat."
-> **LISTEN:** "It says the one long thing it always says."
+> **LOOK:** "You can't see it, but you can stand in it, like a river. It's been on the road for a week, and it isn't stopping for my hat."
+> **LISTEN:** "It's only got the one thing to say, and it's a long one."
 
 **THE CAIRN**
-> **LOOK:** "A cairn of ridge stones, added to by everyone who ever climbed up here and felt something. It is taller than I expected."
-> **LISTEN:** "Stone on stone, holding. The wind takes the top note off it."
+> **LOOK:** "It's a heap of stones, and everybody who's ever come up here and felt something has put one on. It's taller than I am!"
+> **LISTEN:** "Stone on stone. The wind's getting a note out of the top of it."
 
 **THE SURVEY MARK**
-> **LOOK:** "A brass pin in the rock, set by the territorial survey. The one fixed point in the district. Everything below is measured, ultimately, from this."
-> **LISTEN:** "Nothing. Fixed points have nothing to add."
+> **LOOK:** "A brass pin, set in the rock. The territory measures everything from here! It's the one thing in the whole district that's never moved."
+> **LISTEN:** "It's a very still sort of thing, a fixed point."
 
 **THE ROCK SEAT**
-> **LOOK:** "A shelf of rock polished by a generation of sitting. Whatever people come up here to decide, this is where they sit to decide it."
-> **LISTEN:** "The wind, divided around the rock. Behind it, a pocket of true quiet — the only one for miles."
+> **LOOK:** "A shelf of rock, worn as smooth as a pew. When people have got something to decide, they come up here and sit on this."
+> **LISTEN:** "The rock splits the wind in two. There's a little bit of quiet left over behind it, and it's just big enough for one."
 
 ---
 
@@ -1234,44 +1234,44 @@ The only prose line in the entire room, on the correct spot:
 *Act IV. Ten hotspots.*
 
 **THE VAULT DOOR**
-> **LOOK:** "A door from a city bank, freighted here whole. It cost more than everything it protects, which the Colonel would call an investment in impressions."
-> **LISTEN:** "The mechanism, oiled and huge. It breathes better than most residents."
+> **LOOK:** "It's off a bank, a proper city one, and they hauled it all the way out here. It cost more than what's in here! He'd call that an investment in impressions."
+> **LISTEN:** "It's huge, and it's oiled, and it breathes. I keep looking round."
 
 **THE LEDGER SHELF**
-> **LOOK:** "The Company's books, bound in green, immaculate. Every year of the search, entered twice: once as it happened, once as it pays."
-> **LISTEN:** "Nothing. Double entries keep each other quiet."
+> **LOOK:** "The Company's books, and they're perfect. Every year of the search is in here twice: how it went, and what it made."
+> **LISTEN:** "Two sets of books, not looking at each other."
 
 **THE DEED BOXES**
-> **LOOK:** "Tin boxes of deeds, labeled by street. The Company owns the fronts, the backs, the lots between, and the mortgage on most of what it doesn't. Consolation, in a filing system."
-> **LISTEN:** "Tin, ticking with the temperature. The town, expanding and contracting."
+> **LOOK:** "Tin boxes, one for every street. He's got the fronts, and the backs, and the bits between, and he's got the mortgage on the rest. That's not a filing system. That's Consolation."
+> **LISTEN:** "The tin ticks when it gets cold. That's the whole town, shrinking."
 
 **THE SEARCH FUND**
-> **LOOK:** "The subscription book for the Mott Search Fund, twelve years of donations from three territories. The search is the Company's best property and it is very well maintained."
-> **LISTEN:** "Banknotes settle differently than paper. Softer. Better fed."
+> **LOOK:** "The Mott Search Fund. Twelve years of people sending him money, from three territories, to look for a man he wasn't looking for."
+> **LISTEN:** "Banknotes make a softer sound than paper does. They've been held more."
 
 **THE MAP, PRIVATE**
-> **LOOK:** "Another map of the district — but this one has the Company's true holdings, and pins where the search is to be steered next. Away, always, from anything owned. It is a map of where gold must never be found."
-> **LISTEN:** "Pins in cork. The quietest rigging imaginable."
+> **LOOK:** "It's the district again, only this one's true. The pins are where he's going to send them looking next, and it's always somewhere there isn't any. It's a map of where nobody must ever find gold."
+> **LISTEN:** "Pins, in cork. You'd never guess it was holding all that up."
 
 **THE STRONGBOX**
-> **LOOK:** "The actual money, in the actual box. Less than the town believes. The Company's fortune is mostly the town's belief, held at interest."
-> **LISTEN:** "Coin, but thinly. An echo with good posture."
+> **LOOK:** "So that's the money! That's all of it. There's a lot less than they all think. He's been running a whole town on what they all think."
+> **LISTEN:** "There's an echo in there. You oughtn't to get an echo out of a full box."
 
 **FANSHAWE'S PRIVATE DRAWER**
-> **LOOK:** "A drawer with its own lock, its own key, and its own smell of good tobacco. Whatever the Colonel keeps from the Company, he keeps here."
-> **LISTEN:** "One paper, sliding when the drawer is tried. A single secret, loosely filed."
+> **LOOK:** "This one's got its own lock, and its own key, and it smells of good tobacco. Whatever he's hiding from the Company, he's hiding it in there."
+> **LISTEN:** "I tried it, and something slid. It's one sheet of paper."
 
 **THE CHAMPAGNE**
-> **LOOK:** "One bottle, dusty, laid down with a label in Fanshawe's hand: FOR THE DAY. He's never said which day. I begin to suspect the bottle is the point."
-> **LISTEN:** "Nothing. Corked hope."
+> **LOOK:** "One bottle, and it's got a label in his own handwriting: FOR THE DAY. He's never told anybody which day. I don't think he's told himself."
+> **LISTEN:** "All that fizz, and it's had to sit there and keep it to itself."
 
 **THE GAS LAMP, FIXED**
-> **LOOK:** "A fixed lamp, plumbed for gas that does not exist within a thousand miles. Installed for how it looks unlit. The whole Company, in one fitting."
-> **LISTEN:** "A hollow pipe. It hums when the vault door moves, an organ note for an empty church."
+> **LOOK:** "A gas lamp! There isn't any gas. There's no gas within a thousand miles. He put it in for how it looks when it's off."
+> **LISTEN:** "It's a hollow pipe, and it hums when the door moves. It could've been part of an organ. It's had a waste of a life."
 
 **THE VISITOR'S CHAIR**
-> **LOOK:** "One chair, inside a vault, facing the boxes. Someone sits in here, with the money and the maps, and thinks. The upholstery says: often, and at length."
-> **LISTEN:** "Nothing. What gets thought in here doesn't leak."
+> **LOOK:** "There's only the one chair, and it's facing the boxes. It's worn right through on the arms. He comes in here by himself, and sits."
+> **LISTEN:** "If he ever said any of it out loud, he said it in here."
 
 ---
 

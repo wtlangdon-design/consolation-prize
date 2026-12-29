@@ -78,8 +78,8 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 *Fanshawe's office, the dinner, from his chair.*
 
 **MY GLASS**
-**LOOK** 1 "My glass! Crystal. I've never drunk from crystal, and I'm trying to look as though I do it every Tuesday. It was full when I sat down and it has been full ever since, whatever I do to it." · 2 "The wine comes up to the same line each time, like a tide with a patron." · 3 "I have never seen him pour. I have only seen the bottle put down."
-**LISTEN** 1 "A small note, when the bottle touches the rim. He plays it very well." · 2 "Wine, arriving. It does not glug. He would not allow it to glug." · 3 "Nothing. It is full, and full things are quiet."
+**LOOK** 1 "My glass! Real crystal! I'm trying to hold it as if I did this every Tuesday. It was full when I sat down, and it's been full ever since, and I've been drinking it." · 2 "The wine's always at the same line. It's like a tide that likes me." · 3 "I haven't seen him pour once. I've only seen him put the bottle down."
+**LISTEN** 1 "One small, clear note, when the bottle touches the rim. That's an E. He plays it beautifully." · 2 "Wine, going in. It doesn't glug. I don't think he'd have it in the house if it glugged." · 3 "A full glass doesn't ring. He'll never let me hear this one."
 
 **THE GLASS, TRIED**
 - USE — "It was full again before I had set it down." "One glass, by my count. By the glass's count, none." *(second)* "Two. I am keeping the tally on my fingers, under the table, where he cannot refill them." "I have stopped counting. The glass never started."
@@ -87,8 +87,8 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 - PUSH — "I moved it away. He moved it back, with the air of a man returning my hat."
 
 **THE BOTTLE**
-**LOOK** 1 "A dark bottle with a label in French. I can't read French. I'm nodding at it knowledgeably anyway. It has been at this table longer than I have and knows the form." · 2 "It is never emptier. I am beginning to think there is a second one, and that they take turns." · 3 "The label has a château on it. The château has more windows than Consolation."
-**LISTEN** 1 "Nothing, while it stands. It is biding his time for him." · 2 "A cork somewhere under the table, being managed." · 3 "The glass, ringing a little, the way a thing does when it knows what is coming."
+**LOOK** 1 "The label's in French. I can't read French, so I'm nodding at it. I think it's gone well so far." · 2 "It never gets any emptier. I'm beginning to think there are two of them, taking turns." · 3 "There's a château on the label. It's got more windows than the whole of Consolation."
+**LISTEN** 1 "It's just standing there, waiting for him to need it." · 2 "A cork, somewhere down under the table, being dealt with." · 3 "The glass, starting to ring a little. It knows what's coming."
 
 **THE BOTTLE, TRIED**
 - PICK UP — "He has it before I do. He has had it since before I thought of it."
@@ -96,8 +96,8 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 - CLOSE — "It has no cork that I can find. I do not believe he has ever needed one."
 
 **THE COVERED DISH**
-**LOOK** 1 "A silver cover the size of a saddle. Whatever is under it has been kept warm for me." · 2 "I can see the whole table in it, bent, and the Colonel at the middle of the bend." · 3 "Everything else has been pressed on me twice. This he has not mentioned once."
-**LISTEN** 1 "Nothing. A cover keeps the sound in with the heat." · 2 "A very small tick, as the silver cools. It is in no hurry and neither is he." · 3 "Nothing. It is the only quiet thing on the table, and I do not find that restful."
+**LOOK** 1 "There's a silver cover on it the size of a saddle! Whatever's under there, somebody's been keeping it warm for me." · 2 "I can see the whole table in it, all bent, with the Colonel where it bends most. I'm down at the edge, waving." · 3 "He's offered me everything on this table twice. He hasn't said one word about that."
+**LISTEN** 1 "Whatever it is, it isn't sizzling." · 2 "A tick, as the silver cools. It's in no hurry. He isn't, either." · 3 "It's the only quiet thing on the table. I don't trust it."
 
 **THE DISH, TRIED**
 - OPEN — "Under the cover, on a warmed plate, with a sprig of parsley: a contract." **FANSHAWE:** "Ah! You've found the fish. Take your time with it, Mr. Grubb. I never hurry a man at his fish." → `T_CONTRACT_SERVED`
@@ -106,8 +106,8 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 - CLOSE — "It's closed. That's the difficulty with it."
 
 **THE CONTRACT**
-**LOOK** 1 "'The undersigned, being of sound mind and well dined.' My name is in it already, spelled correctly, which in this town amounts to a warning." · 2 "It is very warm, and very short, and the parsley is fresh. He has gone to more trouble over this than over the soup." · 3 "There is a line at the bottom with nothing on it. The whole dinner has been walking me toward that line, and I've been enjoying the walk."
-**LISTEN** 1 "Paper, settling on hot china. It sounds comfortable there." · 2 "Nothing. It has said everything it means to, in small type." · 3 "The Colonel, not mentioning it. He is doing that quite loudly."
+**LOOK** 1 "'The undersigned, being of sound mind and well dined.' And there's my name, and it's spelled right! In this town, that ought to worry me." · 2 "It's very short, and it's very warm, and that's fresh parsley. He went to less trouble over the soup." · 3 "There's a line at the bottom with nothing on it. I think the whole dinner's been walking me toward that line. It's been a lovely walk."
+**LISTEN** 1 "Paper, settling down on hot china. It sounds very comfortable there." · 2 "It's said all it wants to say, in very small type." · 3 "The Colonel's not mentioning it. He's doing it so loudly that I can't taste the soup."
 
 **THE CONTRACT, TRIED**
 - USE — "He has not asked me to sign. He has only made it extremely convenient."

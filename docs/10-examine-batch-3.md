@@ -81,19 +81,19 @@
 *Five hotspots. The whole town, from above, looking small and painted.*
 
 **CONSOLATION, BELOW**
-> **LOOK:** "The town, from above. From here you can see that every building on Main Street is a front with nothing behind it, and that people are moving between them anyway, briskly, all day."
-> **LISTEN:** "Faintly, all of it at once. It sounds exactly like a real town."
+> **LOOK:** "You can see round the back of everything from up here. There's hardly anything behind Main Street at all. And there they all are, hurrying in and out of it, just the same."
+> **LISTEN:** "If you'd never been down there, you'd swear that was a proper town. I have been, and I'd still swear it."
 
 **THE FOUNDATIONS**
-> **LOOK:** "From up here you can see the order they were built in. The saloon first. The assay office second. The schoolhouse third — before the church, before the bank, before anybody's house. They built a school for children who had not arrived yet, and no teacher ever came."
-> **LISTEN:** "Nothing."
+> **LOOK:** "You can see what order they built it in. The saloon first. Then the assay office. And then the schoolhouse! Before the church, before the bank, before anybody's house. They built a school for children who hadn't come yet, and then no teacher came."
+> **LISTEN:** "You can't hear them at it, from up here. You'd think it had just grown."
 
 **THE CLAIMS**
-> **LOOK:** "Four hundred claims, laid out below like a badly ruled page. Somewhere in the middle is forty feet that belongs to me."
-> **LISTEN:** "Nothing. Four hundred holes and not a sound out of any of them."
+> **LOOK:** "Four hundred claims, all laid out like a badly ruled page! Every one of them was somebody's fortune, for a week or two."
+> **LISTEN:** "Four hundred holes, and I can't hear one of them."
 
 **THE ROAD EAST** · **THE WIND**
-> *(The road east — **LOOK:** "Three thousand miles that way. From up here you can see about nine of them." **LISTEN:** "Nothing coming." — *the same line as the opening screen, and the player has heard it before.*)*
+> *(The road east — **LOOK:** "It's three thousand miles that way. From up here you can see about nine of them." **LISTEN:** "Nothing coming." — *the same line as the opening screen, and the player has heard it before.*)*
 
 ---
 
@@ -161,23 +161,23 @@
 *Ten hotspots. Everything Fanshawe has been protecting, and none of it is gold.*
 
 **THE ORIGINAL SUBSCRIPTION**
-> **LOOK:** "The subscription for the Mott expedition, Boston, 1846. Eleven names. The fourth is A. Fanshawe. He was not a colonel then either."
+> **LOOK:** "Boston, 1846. It's the list of who paid for Mott's expedition, all framed up. There are eleven names, and the fourth one's A. Fanshawe. He's not a colonel. He's just a man with some money in."
 > **LISTEN:** "Nothing."
 
 **THE MAPS**
-> **LOOK:** "The originals of all eleven maps to Mott's strike. Same hand. Same paper. Same ink. They were drawn in an afternoon."
+> **LOOK:** "All eleven maps to Mott's strike! It's the same hand, and the same paper, and the same ink. He did the lot in an afternoon."
 > **LISTEN:** "Nothing."
 
 **THE STOCK PORTRAIT BOXES**
-> **LOOK:** "Four gross of portraits of a man in a good collar, purchased at wholesale in 1851. The Clarion has been printing him as Obadiah Mott for seven years." *(Errata 10 dates, applied at source 2026-10-31.)*
+> **LOOK:** "Four gross of pictures of a man in a good collar. He bought them wholesale, in 1851! The Clarion's been printing him as Obadiah Mott for seven years." *(Errata 10 dates, applied at source 2026-10-31.)*
 > **LISTEN:** "Nothing."
 
 **THE REAL LEDGERS**
-> **LOOK:** "The Company's actual accounts. It has never once traded in gold. It trades in maps, permits, tools, filings, lots, lumber and hope, and it has been extraordinarily profitable."
-> **LISTEN:** "Nothing."
+> **LOOK:** "These are the real accounts. They've never dealt in gold at all. It's maps, and permits, and tools, and lots, and lumber. He's sold everything there is, except a hole with something in it."
+> **LISTEN:** "All those numbers, and I can't hear one of them being ashamed."
 
 **THE UNSOLD DEEDS**
-> **LOOK:** "Two hundred claims, unsold, held quietly. All of them adjoining Claim One. Every piece of ground a man might dig near the strike belongs to the Company, and has for years."
+> **LOOK:** "Two hundred claims, and he never sold one of them. They're all round Claim One. You couldn't have dug near it if you'd wanted to. He owned everywhere you'd have stood."
 > **LISTEN:** "Nothing."
 
 **THE STRONGBOX**
@@ -185,7 +185,7 @@
 > **LISTEN:** "Nothing at all."
 
 **THE CORRESPONDENCE FILE** · **THE SHARE CERTIFICATES** · **THE LAMP** · **THE DOOR**
-> *(The correspondence file — **LOOK:** "Letters to Boston. Nine years of them, copied out in his own hand, all saying the same thing in different words: that the search continues, that hopes are high, and that further funds would be timely.")*
+> *(The correspondence file — **LOOK:** "His letters to Boston, nine years of them. He's kept copies. They all say the same thing: the search goes on, hopes are high, and could they send a little more?")*
 
 ---
 

@@ -369,7 +369,7 @@
      "T_FUNERAL_DAY": true
     },
     "lines": [
-     "The spine is cracked in one place only, where it is opened most. Whatever is in it is consulted daily."
+     "The spine's only cracked in the one place. So it's always opened at the same page, and it's opened a lot."
     ]
    },
    {
@@ -379,7 +379,7 @@
      "T_FUNERAL_DAY": true
     },
     "lines": [
-     "I have the distinct sense of the book listening back."
+     "I had my ear right up to it, and I got the oddest feeling that it was listening to me."
     ]
    }
   ],
@@ -523,6 +523,21 @@
      "If I stand on my toes I can just see my claim! One ridge over, not much to look at, and mine. Nobody's bothered to dig there twice.",
      "You couldn't pick it out from here if you didn't know. I know, though.",
      "That's my marker, if I squint. It's leaning. I'd know that lean anywhere."
+    ],
+    "doc": "docs/134-lines-approved-in-december.md"
+   }
+  ],
+  "high_ridge": [
+   {
+    "target": "claims",
+    "verb": "LOOK_AT",
+    "when": {
+     "T_SWINDLED": true
+    },
+    "lines": [
+     "Four hundred claims, all laid out like a badly ruled page, and one of them's mine! It doesn't look like much. I don't suppose I do, from there.",
+     "You can see which ones have been given up on. Nobody ever gave up on mine. They'd have had to start.",
+     "Mine's right beside the famous one. From up here they look exactly the same size. That's because they are."
     ],
     "doc": "docs/134-lines-approved-in-december.md"
    }

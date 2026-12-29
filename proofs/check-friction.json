@@ -1423,6 +1423,12 @@
    "date": "2026-12-28",
    "kind": "loosened",
    "why": "Not loosened: the view of Prosperity's lines for after the claim is bought are written in doc 134 (errata 390), so the test reads that document too. Every line must still be written in one."
+  },
+  {
+   "check": "tests/room-29.test.ts",
+   "date": "2026-12-28",
+   "kind": "loosened",
+   "why": "Not loosened: the claims' lines for after one is bought are written in doc 134 (errata 391), so the test reads that document too. Every line must still be written in one."
   }
  ]
 }

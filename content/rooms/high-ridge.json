@@ -24,25 +24,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A brass pin in the rock, set by the territorial survey. The one fixed point in the district. Everything below is measured, ultimately, from this.",
+            "say": "A brass pin, set in the rock. The territory measures everything from here!",
             "repeat": [
-              "Stamped with a number, a year, and a small arrow pointing at nothing in particular with great conviction.",
-              "Every deed in the valley, mine included, is a distance from this pin. It is the most important object in the district, and a goat could stand on it."
+              "It's got a number on it, and a year, and a little arrow. The arrow's pointing at nothing at all. I've never seen an arrow so sure.",
+              "Every deed in the valley's just a distance from this pin. It's the most important thing for miles, and a goat could stand on it."
+            ],
+            "then": [
+              "It's the one thing in the whole district that's never moved."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Fixed points have nothing to add.",
+            "say": "It's a very still sort of thing, a fixed point.",
             "repeat": [
-              "Nothing. Brass in rock, holding still for everybody.",
-              "Nothing. It does not hum in the wind. It is the only thing up here that doesn't."
+              "Brass, in rock, holding still on behalf of the whole valley.",
+              "Everything else up here hums in the wind, and this doesn't. I suppose somebody's got to keep a level head."
             ]
           }
         ]
       },
       "overrides": {
-        "PULL": "The one fixed point in the district. Prying at it felt like arguing with north."
+        "PULL": "You can't go pulling at that. The whole valley might slide."
       },
       "walkTo": {
         "x": 1125,
@@ -63,19 +66,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "From up here you can see the order they were built in. The saloon first. The assay office second. The schoolhouse third — before the church, before the bank, before anybody's house. They built a school for children who had not arrived yet, and no teacher ever came.",
+            "say": "You can see what order they built it in. The saloon first. Then the assay office. And then the schoolhouse! Before the church, before the bank, before anybody's house. They built a school for children who hadn't come yet, and then no teacher came.",
             "repeat": [
-              "The schoolhouse roof has fallen in. Nobody has mended it, because nobody has had a reason to.",
-              "The church is fourth. The town found time to be good after it had found time to be drunk, assayed and educated."
+              "The schoolhouse roof's fallen in. Nobody's mended it. I don't think they could bear to.",
+              "The church came fourth. First they got drunk, and then they got it weighed, and then they got ideas, and then they were sorry."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing.",
+            "say": "You can't hear them at it, from up here. You'd think it had just grown.",
             "repeat": [
-              "Nothing. Twelve years of building make no sound from this high.",
-              "Nothing. A schoolhouse with no children in it is quiet even from close up."
+              "Twelve years of hammering, and I can't make out one nail.",
+              "I listened for the school bell. They never got one."
             ]
           }
         ]
@@ -99,31 +102,31 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A shelf of rock polished by a generation of sitting.",
+            "say": "A shelf of rock, worn as smooth as a pew.",
             "repeat": [
-              "Below it the ledge is worn into two heel marks, where people have sat with their knees up and thought.",
-              "I sat. The town fit between my boots. It did not make the decision any smaller."
+              "There are two dips in the ledge below it, where they've all put their heels. Mine fit.",
+              "I sat down, and the whole town went in between my boots! I'd hoped my troubles would look smaller too. They'd come up with me."
             ],
             "then": [
-              "Whatever people come up here to decide, this is where they sit to decide it."
+              "When people have got something to decide, they come up here and sit on this."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The wind, divided around the rock.",
+            "say": "The rock splits the wind in two.",
             "repeat": [
-              "The pocket of quiet behind the rock. You could hear a thought in it.",
-              "My own breathing, for once louder than the town."
+              "It's so quiet in here that you could hear yourself think. I gave it a minute. I think I heard something.",
+              "That's me, breathing. I'm louder than the whole town."
             ],
             "then": [
-              "Behind it, a pocket of true quiet — the only one for miles."
+              "There's a little bit of quiet left over behind it, and it's just big enough for one."
             ]
           }
         ]
       },
       "overrides": {
-        "TALK_TO": "I asked it what the others decided, all the ones before me. The quiet behind the rock kept every confidence. Good stone."
+        "TALK_TO": "I asked it what all the others had decided. It wouldn't say. That's a good, trustworthy rock."
       },
       "walkTo": {
         "x": 1613,
@@ -144,10 +147,10 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Three thousand miles that way. From up here you can see about nine of them.",
+            "say": "It's three thousand miles that way. From up here you can see about nine of them.",
             "repeat": [
-              "The coach road, a pale thread going over the edge of the world. I came in on it. When I go out on it, I'll be somebody.",
-              "From up here it looks almost walkable. That is the view's one lie."
+              "That's the coach road, going over the edge of the world. I came in on that. When I go out on it, I'm going to be somebody!",
+              "It almost looks as if you could walk it. It's the only fib you can see from up here."
             ]
           }
         ],
@@ -180,25 +183,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A cairn of ridge stones, added to by everyone who ever climbed up here and felt something. It is taller than I expected.",
+            "say": "It's a heap of stones, and everybody who's ever come up here and felt something has put one on. It's taller than I am!",
             "repeat": [
-              "Some of the stones have names scratched on them, some have dates. One has a single word, SORRY, and nobody has put a stone on that one.",
-              "I've added a stone. I didn't feel anything in particular. I added it anyway, in case."
+              "Some of them have got names scratched on, and some have dates. There's one that just says SORRY. They've left a gap round that one.",
+              "I put a stone on. I hadn't got a reason yet. I thought I'd leave it there, and come up with one."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Stone on stone, holding. The wind takes the top note off it.",
+            "say": "Stone on stone. The wind's getting a note out of the top of it.",
             "repeat": [
-              "A stone settling, very slightly, under the weight of all the others.",
-              "The wind takes its note off the top, as before, and the cairn hums it back lower."
+              "One of them settled, just a hair. There are a lot of people leaning on it.",
+              "The wind gives it a note, and it hums it back a bit lower. They could go on like that all night."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "You add. You do not subtract. I added."
+        "PICK_UP": "You put them on. You don't take them off. I may not know much about the West, but I know that."
       },
       "walkTo": {
         "x": 306,
@@ -219,22 +222,36 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Four hundred claims, laid out below like a badly ruled page.",
+            "when": {
+              "T_SWINDLED": true
+            },
+            "sceneLine": true,
+            "say": "Four hundred claims, all laid out like a badly ruled page, and one of them's mine!",
+            "then": [
+              "It doesn't look like much. I don't suppose I do, from there."
+            ],
             "repeat": [
-              "From here you can see which ones are worked and which have been left. More have been left.",
-              "Mine is near the edge, beside the famous one. From up here they are exactly the same size, because they are."
+              "You can see which ones have been given up on. Nobody ever gave up on mine. They'd have had to start.",
+              "Mine's right beside the famous one. From up here they look exactly the same size. That's because they are."
+            ]
+          },
+          {
+            "say": "Four hundred claims, all laid out like a badly ruled page!",
+            "repeat": [
+              "You can see which ones they're working, and which ones they've left. They've left a lot.",
+              "You can't miss the famous one. The one right beside it's exactly the same size, and nobody'd look at it twice."
             ],
             "then": [
-              "Somewhere in the middle is forty feet that belongs to me."
+              "Every one of them was somebody's fortune, for a week or two."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Four hundred holes and not a sound out of any of them.",
+            "say": "Four hundred holes, and I can't hear one of them.",
             "repeat": [
-              "Nothing, and then, very faint, one pick somewhere. One man who has not given up.",
-              "Nothing. From up here the whole rush is a silent picture."
+              "There's one pick, very faint. There's always one. I hope he's near the good bit.",
+              "It's all going on down there without a sound, like a picture of itself."
             ]
           }
         ]
@@ -258,22 +275,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "You cannot look at it, but up here you stand in it the way you stand in a river.",
+            "say": "You can't see it, but you can stand in it, like a river.",
             "repeat": [
-              "It leans on me with the full weight of the territory, and the territory is not light.",
-              "My coat has been trying to leave since I arrived. Up here it very nearly manages."
+              "It's leaning on me. I leaned back. We held each other up for a while.",
+              "My coat's been wanting to go home from the first night. It very nearly made it, just then."
             ],
             "then": [
-              "It has been traveling for a week and stops for nobody's hat."
+              "It's been on the road for a week, and it isn't stopping for my hat."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "It says the one long thing it always says.",
+            "say": "It's only got the one thing to say, and it's a long one.",
             "repeat": [
-              "The same long thing. It has never needed a second subject.",
-              "A gust, a low whistle across the cairn, and then the long thing again."
+              "That same long thing. It's never felt the need for a second verse.",
+              "A gust, a whistle over the top of the cairn, and back to what it was saying."
             ]
           }
         ]
@@ -297,28 +314,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "All of Consolation at once: two streets, a steeple, the diggings' brown lace. From here it is exactly what it is — a stage set, assembled in a valley, waiting for its play.",
+            "say": "That's all of Consolation, in one go! Two streets, and a steeple, and the diggings. It looks like a stage set, with all the lamps lit, waiting for somebody to come on.",
             "repeat": [
-              "The town, from above. From here you can see that every building on Main Street is a front with nothing behind it, and that people are moving between them anyway, briskly, all day.",
-              "I can cover the whole of Main Street with one thumb. The Colonel has a portrait that does the same to the East."
+              "You can see round the back of everything from up here. There's hardly anything behind Main Street at all. And there they all are, hurrying in and out of it, just the same.",
+              "I can cover the whole of Main Street with one thumb. I took it off again. I didn't like not being able to see them."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Everything, faint and mixed. The bell, the picks, a dog.",
+            "say": "All of it at once, and ever so small. The bell, and the picks, and a dog.",
             "repeat": [
-              "Faintly, all of it at once. It sounds exactly like a real town.",
-              "The bell, a beat late, as if the sound had to climb."
+              "If you'd never been down there, you'd swear that was a proper town. I have been, and I'd still swear it.",
+              "The bell's a beat late. It's had to climb."
             ],
             "then": [
-              "The town's whole voice fits in a pocket up here."
+              "You could put it in your pocket."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I used it the way everyone uses it: I stood in the wind until my problems reached their correct size, and then I climbed back down to them."
+        "USE": "I stood here until all my troubles were the right size, and then I had to go back down to where they weren't."
       },
       "walkTo": {
         "x": 960,
@@ -342,19 +359,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The path down past the cairn, to the laundry. It's steep, and the worst of it has been stepped with flat stones.",
+            "say": "That's the way back down, past the cairn, to the laundry. It's steep, but somebody's put flat stones in the worst of it.",
             "repeat": [
-              "Every stone of the cairn was carried up this path by somebody. I'm going down it carrying nothing, which feels like cheating.",
-              "The town on one side, the diggings on the other, and this path between them, owned by nobody."
+              "Somebody carried every one of those cairn stones up this path. I'm going down it with my hands in my pockets. I feel I ought to be bringing something.",
+              "The town's on one side, and the diggings are on the other, and this is in between. Nobody's claimed it! I checked for stakes."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The wind up here, with nothing to stop it for miles.",
+            "say": "The wind. There's nothing up here to stop it, so it doesn't.",
             "repeat": [
-              "Loose stones going down the path ahead of me, one at a time.",
-              "Far below, very faint, a copper on the boil."
+              "Loose stones, going down ahead of me, one at a time, to say I'm coming.",
+              "A long way down, very faint, a copper on the boil. That's a good sound to walk toward."
             ]
           }
         ]

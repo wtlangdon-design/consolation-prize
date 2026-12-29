@@ -8997,3 +8997,17 @@ The next three of the room descriptions (errata 386, 388, 389), approved as draf
 The headlines, the lines gated on the obituary and on Act IV, and the livery man's own are untouched. Grievance's four days on the board of names are still there to be read.
 
 Lesson: `tests/one-nothing.test.mjs` holds the three rooms; `tests/first-night.test.ts` holds Prosperity's view to what is true before the swindle.
+
+## 391 · Fanshawe's office, the high ridge and the Company vault in Thad's voice (Tyler, 2026-12-28: "Approve")
+
+The next three of the room descriptions (errata 386, 388 to 390), approved as drafted (project, `claude/room-lines-fanshawe-ridge-vault-draft.md`) and in the game word for word. In the office he is dazzled; on the ridge he thinks; in the vault he reads the paperwork and is hurt.
+
+**Old lines that were wrong, corrected in the approved words:**
+- **The claims, from the ridge,** called one his before he had bought it; the ridge is open before the swindle. They have a look for each state now (doc 134; `reference/act-line-gates.json`).
+- The office counted eleven chairs and the plate draws about half that: they are not counted now. The vault's books were green and are drawn red and blue: no colour is named.
+
+**"Nothing coming." is untouched** on the ridge's road east (doc 17, note 3: "Do not vary them"). What is said and found on the day of the funeral, the Colonel's own lines and the dinner's touched things are untouched.
+
+Doc 09's one hymnal on the lectern, dropped by errata 68 H, joins `proofs/written-not-built.json` with that reason: words it shared with a vault line had hidden it from the check.
+
+Lesson: `tests/first-night.test.ts` catches a claim of his own said the ridge's three ways; `tests/one-nothing.test.mjs` holds the three rooms.

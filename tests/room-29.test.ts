@@ -21,7 +21,7 @@ import { MemoryStorage } from '../engine/core/SaveManager.ts';
 
 const ROOT = resolve(fileURLToPath(new URL('.', import.meta.url)), '..');
 const fsReader: JsonReader = async (path) => JSON.parse(await readFile(resolve(ROOT, path), 'utf8'));
-const docs = (await Promise.all(['docs/05-examine-layer.md', 'docs/10-examine-batch-3.md', 'docs/54-batch-c.md']
+const docs = (await Promise.all(['docs/05-examine-layer.md', 'docs/10-examine-batch-3.md', 'docs/54-batch-c.md', 'docs/134-lines-approved-in-december.md' /* errata 391 */]
   .map((path) => readFile(resolve(ROOT, path), 'utf8')))).join('\n');
 const FIXTURE = JSON.parse(await readFile(resolve(ROOT, 'content/fixtures/room-29.json'), 'utf8')) as { fixtures: { id: string; room: string }[] };
 const ROOM = FIXTURE.fixtures[0]!.room;
