@@ -59,28 +59,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The seal that makes paper true. A pound of brass with the weight of scripture.",
+            "say": "That's the county seal! It's a pound of brass, and whatever it's pressed on turns true.",
             "repeat": [
-              "The handle is wrapped in chamois so it will not mark. Even the seal is handled with care.",
-              "Around the rim, CONSOLATION COUNTY; in the middle, a pickaxe crossed with a quill. That is the whole economy, and it is accurate."
+              "He's wrapped the handle in chamois, so it won't get marked. I've known babies handled with less care.",
+              "It says CONSOLATION COUNTY round the edge, and in the middle there's a pickaxe crossed with a pen. I'd have put the pen on top. It's always on top."
             ],
             "then": [
-              "Sump cleans it more often than it needs."
+              "Mr. Sump keeps it cleaner than it needs. I would, too."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. It speaks only when pressed.",
+            "say": "Brass. It only speaks when it's pressed.",
             "repeat": [
-              "Nothing. It's resting between truths.",
-              "A faint ring when I set it down. Brass, agreeing with itself."
+              "It's resting. It must be tiring, being right.",
+              "It rang when I set it down. It's a clean note. It would be."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I lifted it an inch. The weight of it is a legal argument. I set it down persuaded."
+        "USE": "I lifted it an inch. You wouldn't believe the weight! I put it down again before I made anything official."
       },
       "walkTo": {
         "x": 543,
@@ -101,22 +101,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A record of every man who has entered this room. Nineteen names.",
+            "say": "Everybody who's ever been let in here has had to sign. There are nineteen names.",
             "repeat": [
-              "The ink of the last entry before mine is years old. Nobody's been dead enough to come in here for a long time.",
-              "I signed it. Under occupation I wrote 'deceased', because it seemed the honest thing."
+              "The one before me's from years ago. It's a very exclusive room. Nobody's been dead enough.",
+              "I signed it. Where it said 'occupation,' I put 'deceased.' I didn't like to lie, in a book like that."
             ],
             "then": [
-              "I am the twentieth, and I am dead."
+              "I'm the twentieth, and I'm dead."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A dry tick from the binding as the shelf settles. Every name in it opened it once.",
+            "say": "The binding ticked. Every one of them opened it just the once.",
             "repeat": [
-              "Nothing. A book of visitors, none of whom is visiting.",
-              "The page settling as I close it. Twenty names now, and one of them still breathing."
+              "A visitors' book. They've all gone home.",
+              "The page, settling. That's twenty names, and one of them's still breathing."
             ]
           }
         ]
@@ -140,13 +140,13 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The watch rota for the year of the strike, kept for no reason anyone remembers.",
+            "say": "It's who was on watch, the year of the strike. Names, and nights, and initials.",
             "repeat": [
-              "The watchman's hours, signed weekly. Twelve years of them, in a stack.",
-              "Bundled with string and labeled by year. The archive keeps everything, including what nobody asked it to keep."
+              "The watchman's hours. He's signed for them every week. That's twelve years of weeks, in a pile.",
+              "It's all tied up with string, with the years on. They keep everything in here, even the things nobody asked them to."
             ],
             "then": [
-              "Names, nights, initials."
+              "I don't think anybody knows why they've kept it."
             ]
           }
         ],
@@ -179,22 +179,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The most famous claim in the territory.",
+            "say": "That's Claim One's box! The most famous claim in the territory, and it's the same size as all the others. I'd expected a bigger box.",
             "repeat": [
-              "It has a brass corner piece, which none of the others has. Somebody felt the most famous box deserved a little armor.",
-              "The label is in Sump's hand, and has been relabeled once, in Sump's hand, more neatly."
-            ],
-            "then": [
-              "The box is the same size as all the others, which I find unreasonable."
+              "It's got brass corners, and none of the others have. Somebody thought it ought to have a bit of armor.",
+              "The label's in Mr. Sump's writing, and then it's been done again, in Mr. Sump's writing, neater."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing.",
+            "say": "A box.",
             "repeat": [
-              "Nothing. A box holding one sheet makes the same sound as an empty one.",
-              "Nothing. Famous, and quiet about it."
+              "There's one sheet in there. It sounds just the same as none.",
+              "It's very famous, and it's very quiet about it."
             ]
           }
         ]
@@ -218,19 +215,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "No open flame in the archive; the lamp lives in a bracket by the door, and the deep stacks stay dark. What the archive knows, it knows in the dark.",
+            "say": "That's the only light they'll let in here, and it isn't let past the door.",
             "repeat": [
-              "The wall above it is scorched in a neat oval, the shape of a lamp held at that height for a long time.",
-              "It is the only light allowed in here, and it is allowed only as far as the door."
+              "The wall's scorched above it, in a neat oval. It's been burning in that same spot a long time.",
+              "They're right to be careful. It's all paper in here. I've stopped breathing out so hard."
+            ],
+            "then": [
+              "So all the really old papers are sitting back there in the dark."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The bracket rocks a little. Someone takes the lamp down more than Sump admits.",
+            "say": "The bracket rocks a bit. Somebody takes that lamp down more than Mr. Sump lets on.",
             "repeat": [
-              "The bracket creaking as the door swings.",
-              "Nothing. The lamp is down, and the bracket is waiting for it."
+              "A creak, when the door moves.",
+              "A small, steady flame, minding what it's near."
             ]
           }
         ]
@@ -254,19 +254,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "One chair. Facing the shelves. Somebody sits in here.",
+            "say": "There's one chair, and it's facing the shelves. So somebody sits in here.",
             "repeat": [
-              "A plain chair with a cushion worn flat in the shape of one particular person.",
-              "I didn't sit in it. It felt like someone else's."
+              "The seat's worn down flat, in the shape of one particular person.",
+              "I didn't sit in it. It felt like somebody else's."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. It has been sat in a great deal and it is not saying by whom.",
+            "say": "It's been sat in a great deal, and it isn't saying who by.",
             "repeat": [
-              "A creak as the cushion lets go of the last shape it held.",
-              "Nothing. It's waiting for whoever it waits for."
+              "A creak. It's still getting over the last time.",
+              "It's waiting for whoever it waits for."
             ]
           }
         ]
@@ -290,19 +290,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Undisturbed everywhere except one shelf, at chest height, where somebody has been reaching for years.",
+            "say": "It's all over everything, and nobody's touched it, except along that one shelf.",
             "repeat": [
-              "It lies on everything else like a sheet over the furniture in a closed house.",
-              "My own prints are in it now. It will remember me longer than the town does."
+              "It's lying on everything else like the sheets in a shut-up house.",
+              "I've left my handprint in it. That's the first mark I've made on this county, and I'd better not tell Mr. Sump."
+            ],
+            "then": [
+              "That's about chest high. Somebody's been reaching in there for years."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A faint hiss where my sleeve brushes the shelf. The dust, putting itself back.",
+            "say": "A hiss, where my sleeve went by. That's the dust, putting itself back.",
             "repeat": [
-              "Nothing. Dust is very good at being undisturbed.",
-              "Nothing. I sneezed once. It's the loudest thing this room has heard in a year, and I apologized to it."
+              "Dust. It isn't one for conversation.",
+              "I sneezed. I think that's the loudest thing that's happened in here all year. I said sorry to the shelves."
             ]
           }
         ]
@@ -326,28 +329,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A pigeonhole of letters addressed to men the territory has misplaced.",
+            "say": "These are all letters for men the territory's mislaid. Some have been here for years.",
             "repeat": [
-              "One is addressed to Ezra Pike. Six years waiting. I carried its twin three thousand miles.",
-              "Some envelopes have been readdressed three times, each to a camp further west. The last is addressed to nowhere at all, and was delivered here."
+              "There's one here for Ezra Pike! It's been waiting six years. I've got one for him, too. They'd have a lot to talk about.",
+              "This one's been sent on three times, always to a camp a bit further west. Somebody kept trying. I hope he knows that."
             ],
             "then": [
-              "Some have waited years. The postage is a small museum."
+              "You could start a museum with the stamps."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Envelopes. Patience, in paper form.",
+            "say": "Envelopes.",
             "repeat": [
-              "A soft slither as one envelope leans into another.",
-              "Nothing. Letters keep very quiet when nobody is coming for them."
+              "One slid over and leaned on its neighbor. I'd have done the same.",
+              "A letter's a very quiet thing, when nobody's coming for it."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "Other men's letters. I've got one of my own, addressed to a dead man. I know how they feel about being held."
+        "PICK_UP": "They're other people's. I've got one of my own, and it's for a dead man. I know just how they feel."
       },
       "walkTo": {
         "x": 525,
@@ -368,19 +371,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Barred, on the inside. Whoever built this wasn't worried about people getting in.",
+            "say": "It's barred, and the bars are on the inside.",
             "repeat": [
-              "The bars are set in mortar on the inside of the frame. Somebody built a room to keep paper from escaping.",
-              "Through the bars, a slice of Main Street: one hitching rail, one horse, one man looking at neither."
+              "They've set them right into the mortar. That's a lot of trouble to go to, so that paper can't get out.",
+              "There's a slice of the town through there, with its lamps lit. It looks like a nice place. I ought to go there sometime."
+            ],
+            "then": [
+              "Whoever built this wasn't worried about anybody getting in."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Main Street, muffled. From in here it sounds like somebody else's town.",
+            "say": "Main Street, with a pillow over it.",
             "repeat": [
-              "A wagon passing, reduced to a rumor.",
-              "Somebody laughing outside. In here it sounds like a story about someone else."
+              "A wagon. By the time it's got through the bars, it's only a rumor.",
+              "Somebody laughed out there. It sounded like a story about somebody I used to know."
+            ],
+            "then": [
+              "From in here it sounds like somebody else's town."
             ]
           }
         ]
@@ -415,25 +424,25 @@
             "sceneLine": "docs/57-puzzle-completion.md::## E9 · The archive — Hob is Mott · with `T_HOB_HANDWRITING`"
           },
           {
-            "say": "The famous filing. The original declaration of the strike, under glass now, because people kept touching it. The signature is confident. The rest is brief.",
+            "say": "That's the famous filing! They had to put glass over it, because people would keep touching it. The signature's very sure of itself. There's hardly anything else.",
             "repeat": [
-              "One sheet. A date, a name, an assertion, and a signature. There is no location on it. There has never been a location on it. Ten thousand men have dug for twelve years on the strength of a sheet of paper that does not say where.",
-              "It's shorter than my letter to my mother. It's done considerably more."
+              "It's one sheet. There's a date, and a name, and it says he found it, and he's signed. It doesn't say where. It's never said where! Ten thousand men have been out there digging for twelve years, and it doesn't say where.",
+              "I wrote my mother a longer letter than that, and all it did was worry her."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. It has said what it has to say for twelve years.",
+            "say": "It's said the same thing for twelve years, and they've all taken its word for it.",
             "repeat": [
-              "Nothing at all.",
-              "Nothing. Twelve years under glass, and still nothing to add."
+              "Glass.",
+              "Twelve years in there, and it hasn't thought of anything to add."
             ]
           }
         ]
       },
       "overrides": {
-        "OPEN": "Under glass, and the glass is under Sump, and Sump is under statute. It is the best-defended document in the territory."
+        "OPEN": "It's under glass, and the glass is under Mr. Sump, and Mr. Sump's under statute. I don't think there's a better guarded bit of paper in the West."
       },
       "walkTo": {
         "x": 1080,
@@ -454,28 +463,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A ladder on a rail, for reaching the years nobody asks about.",
+            "say": "A ladder on a rail, for getting at the years that nobody asks about.",
             "repeat": [
-              "The rungs are worn smooth in the middle, the way rungs are.",
-              "From the top rung you can touch the ceiling and the oldest box in the district at once."
+              "The rungs are all worn down in the middle, and I don't suppose Mr. Sump weighs much.",
+              "From the top you can put one hand on the ceiling, and the other one on the oldest box in the district. I did. I felt very well read."
             ],
             "then": [
-              "The wheels are rusted at 1846 and shine at the present."
+              "The rail's gone rusty most of the way along. It hasn't at 1846."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The rail, ticking as the building cools.",
+            "say": "The rail, ticking, now that the building's cooling off.",
             "repeat": [
-              "A wheel squeaking a quarter turn as I lean on it.",
-              "Nothing. It has been put back exactly where it was, which is to say, used."
+              "A wheel squeaked when I leaned on it. Only a quarter turn.",
+              "It's right back where it belongs. Somebody puts it away after."
             ]
           }
         ]
       },
       "overrides": {
-        "PUSH": "It rolls to 1846 and stops of its own accord, like a horse that knows the route."
+        "PUSH": "It rolled along to 1846, and stopped there all by itself, like a horse that knows the way."
       },
       "walkTo": {
         "x": 805,
@@ -496,19 +505,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Sump's desk in the archive, angled so he can see the door and the door cannot see what he is reading.",
+            "say": "Mr. Sump's other desk.",
             "repeat": [
-              "A blotter, a pen and a stamp pad, all squared to the edge. Sump's archive desk is Sump in furniture.",
-              "One drawer has a brass label: PENDING. It is empty. Nothing in Sump's charge is pending for long."
+              "A blotter, and a pen, and a stamp pad, all squared up to the edge. If you made a man out of furniture, you'd get Mr. Sump.",
+              "There's a brass label on that drawer, and it says PENDING. It's empty! I'd like to shake his hand."
+            ],
+            "then": [
+              "He's put it so that he can see the door, and the door can't see what he's reading."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A drawer that does not quite shut. It holds something read often.",
+            "say": "That drawer doesn't quite shut. There's something in it that gets read a lot.",
             "repeat": [
-              "The drawer that will not quite shut, ticking when the floor moves.",
-              "Sump's desk is quiet even when he isn't at it."
+              "That's the drawer again, ticking when the floor moves.",
+              "It's a very quiet desk. It's learned it from him."
             ]
           }
         ]
@@ -532,22 +544,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The roof lets go here in the wet months, and the records of 1851 have paid for it.",
+            "say": "The roof lets go here, in the wet months, and it's 1851 that's paid for it.",
             "repeat": [
-              "A bucket under the worst of it, half full, and a second bucket under the first bucket's overflow.",
-              "Whatever was filed in 1851 is legible only as a color now: a soft brown peace."
+              "There's a bucket for the drip, and then there's a bucket for the bucket. I admire that. That's planning.",
+              "You can't read any of it. It's only a color now. It's rather a nice brown. I hope 1851 was a nice year."
             ],
             "then": [
-              "The town's third year is a soft gray brick."
+              "That's a whole year of this town, and it's turned into a sort of gray brick."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A drip, in season. Today it is only thinking about it.",
+            "say": "It's thinking about dripping.",
             "repeat": [
-              "A single drop, at last, into the bucket. It had been thinking about it for some time.",
-              "Nothing. The roof is saving up."
+              "There it goes! One drop. It'd been working up to that.",
+              "It's saving up for another."
             ]
           }
         ]
@@ -571,25 +583,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Shelves to the ceiling, every claim and quarrel in the district folded into brown paper. The town's entire memory, filed under mostly the wrong letters.",
+            "say": "Shelves right up to the ceiling, and every claim and every quarrel in the district, done up in brown paper. The whole town's memory's in here. I think most of it's under the wrong letter.",
             "repeat": [
-              "Every claim ever filed in this district, in boxes, in order. It is the most organized thing in Consolation and no one is permitted to look at it.",
-              "The boxes for the first year are the thinnest. It took the town a year to start lying in quantity."
+              "It's every claim that was ever filed, in boxes, in order. It's the tidiest thing in Consolation, and nobody's allowed to look at it.",
+              "The first year's boxes are the thinnest. It must've taken them a while to get the hang of lying."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Settling. An archive breathes about once an hour.",
+            "say": "It's settling. I'd say it breathes about once an hour.",
             "repeat": [
-              "Nothing. Paper doesn't keep secrets so much as decline to volunteer.",
-              "A box settling on a high shelf. The archive, turning over in its sleep."
+              "Paper. It'd tell you, if you asked it the right way.",
+              "A box, high up, moving over a bit. I think it's dreaming."
             ]
           }
         ]
       },
       "overrides": {
-        "PULL": "One folder is never one folder. The stacks are an ecosystem and I am not licensed to hunt in it."
+        "PULL": "I know how that goes. You pull out one, and there's another one behind it, and they find you in the spring."
       },
       "walkTo": {
         "x": 1005,
@@ -613,19 +625,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The door back to the counter. From this side it has an ordinary handle, which after everything feels like a confession.",
+            "say": "That's the door back to the counter, and it's got a plain ordinary handle on this side. After all that trouble to get in! You could just walk out.",
             "repeat": [
-              "A lamp on the wall beside it, trimmed low. Somebody comes in here often enough to keep it filled.",
-              "On the other side are Mr Sump, the queue and the rest of the territory. On this side is every page any of them ever signed."
+              "Somebody keeps that lamp beside it filled. It's not a room you'd think anybody came into.",
+              "Mr. Sump's on the other side of that, and so's the queue, and so's the rest of the territory. I've got all their signatures in here with me."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Through the door, faintly, a stamp coming down, and then another at exactly the same interval.",
+            "say": "A stamp, coming down. And then another. You could dance to that man.",
             "repeat": [
-              "The clock out there, eleven minutes ahead of me even in here.",
-              "Nothing from the counter. Mr Sump is the quietest busy man I know."
+              "I can hear that clock out there, being eleven minutes ahead of me.",
+              "Not a sound from the counter. He's the quietest busy man I ever met."
             ]
           }
         ]

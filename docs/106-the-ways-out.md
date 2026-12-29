@@ -30,7 +30,7 @@
 
 ## ROOM 8 · THE REGISTRAR'S ARCHIVE
 
-> **THE REGISTRAR'S** — LOOK 1 "The door back to the counter. From this side it has an ordinary handle, which after everything feels like a confession." · 2 "A lamp on the wall beside it, trimmed low. Somebody comes in here often enough to keep it filled." · 3 "On the other side are Mr Sump, the queue and the rest of the territory. On this side is every page any of them ever signed." | LISTEN 1 "Through the door, faintly, a stamp coming down, and then another at exactly the same interval." · 2 "The clock out there, eleven minutes ahead of me even in here." · 3 "Nothing from the counter. Mr Sump is the quietest busy man I know."
+> **THE REGISTRAR'S** — LOOK 1 "That's the door back to the counter, and it's got a plain ordinary handle on this side. After all that trouble to get in! You could just walk out." · 2 "Somebody keeps that lamp beside it filled. It's not a room you'd think anybody came into." · 3 "Mr. Sump's on the other side of that, and so's the queue, and so's the rest of the territory. I've got all their signatures in here with me." | LISTEN 1 "A stamp, coming down. And then another. You could dance to that man." · 2 "I can hear that clock out there, being eleven minutes ahead of me." · 3 "Not a sound from the counter. He's the quietest busy man I ever met."
 
 ## ROOM 9 · THE CLARION OFFICE
 
@@ -60,7 +60,7 @@
 
 ## ROOM 21 · THE WATCHMAN'S SHACK
 
-> **THE DOOR** — LOOK 1 "A plank door with a brace across it, hung true. It's the best-hung door in Consolation, on the smallest house." · 2 "There's no lock. A man who watches the whole town every night doesn't need one on his own door." · 3 "A strip of the alley shows at the hinge side. He can see out without opening it." | LISTEN 1 "The alley outside: barrels, the cat, nothing that needs watching." · 2 "The wind trying the door, and the door not interested." · 3 "The stove behind me, and past the door, the town, a long way off."
+> **THE DOOR** — LOOK 1 "It's a plank door, with a brace across it, and it hangs dead true. It's the smallest house in Consolation, and it's got the best door." · 2 "There's no lock on it. I suppose if you watch everybody else's all night, you don't think about your own." · 3 "There's a bit of the alley showing, down the hinge side. He can look out, and he doesn't have to open it." | LISTEN 1 "The alley. Barrels, and a cat, and nothing that wants watching." · 2 "The wind's trying the door. The door isn't interested." · 3 "It's very quiet behind me, and the town's a long way off."
 
 ## ROOM 22 · THE ROAD TO THE CLAIMS
 

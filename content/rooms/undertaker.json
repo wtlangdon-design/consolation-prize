@@ -24,28 +24,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A jar of teeth. I asked whose. He said, and I am quoting, 'various.'",
+            "say": "That's a jar of teeth! I asked him whose. He said, 'Various.'",
             "repeat": [
-              "A jar of teeth. He sells them on to the barber, who fits them to the living. Nothing in this establishment is wasted.",
-              "Still there. I've decided to think of it as inventory.",
-              "There are more than there were last time I looked. I'm not going to develop this thought."
+              "He sells them to the barber, and the barber puts them back in people. Nothing gets wasted here. I've shut my mouth.",
+              "They're still there. I've decided to think of them as stock.",
+              "There are more of them than there were. I'm going to go and look at the flowers."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "They shift when the floor does. I wish they wouldn't.",
+            "say": "They shift about when the floor does. I wish they wouldn't.",
             "repeat": [
-              "Nothing. Obviously nothing. I checked, and I regret it.",
-              "A faint click from the jar when the floor shifts. I am choosing to believe it's the lid.",
-              "Nothing. I've satisfied myself, and I'd like that to be the end of it."
+              "I put my ear to it. I don't know what I thought they'd say.",
+              "There was a click. That was the lid. I've decided that was the lid.",
+              "Not a sound. I'm perfectly satisfied, and I'd like to stop now."
             ]
           }
         ]
       },
       "overrides": {
         "PICK_UP": "No.",
-        "USE": "I have teeth. They're among my few unencumbered assets."
+        "USE": "I've got teeth. They're one of the few things I own outright."
       },
       "walkTo": {
         "x": 1405,
@@ -76,22 +76,22 @@
             "say": "Wax lilies, dusted. They were at my funeral. They'll be at the next one. They don't play favorites."
           },
           {
-            "say": "Wax lilies, used at every service and dusted between them.",
+            "say": "Wax lilies. They do every service, and he dusts them in between.",
             "repeat": [
-              "Dusted so often the wax has worn thin at the tips. Even the permanent arrangements are wearing out.",
-              "Somebody has painted a dewdrop on one petal. It is the only tear the arrangement has ever shed, and it is paint."
+              "He's dusted them so often that the tips have worn thin. Even the everlasting ones don't.",
+              "Somebody's painted a dewdrop on that one. It's very good. It's been about to fall for years."
             ],
             "then": [
-              "Real flowers die, which is considered to be in poor taste here."
+              "Real ones die, and he thinks that's bad manners at a funeral."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. They are beyond all that.",
+            "say": "Wax. They've got past all that.",
             "repeat": [
-              "A faint click when the vase is touched. Wax petals, settling against each other.",
-              "Nothing. No bee has been fooled, and no bee has tried."
+              "One petal, clicking on another, when I touched the vase. I said sorry.",
+              "No bees. I don't think a bee's ever fallen for it."
             ]
           }
         ]
@@ -123,30 +123,27 @@
             "sceneLine": true
           },
           {
-            "say": "Prices, chalked: the suit, the plate, the words said over you at three grades of sincerity.",
+            "say": "It's all here in chalk: the suit, and the plate, and what gets said over you, in three grades of sincerity. The top one's very reasonable!",
             "repeat": [
-              "Plain, Respectable, and Handsome. The Handsome is four times the Plain and the difference is a handle.",
-              "There is a fourth line, scratched out, that began with the word Gratis.",
-              "Nobody's ever asked me which I'd want, and I've decided that's a courtesy."
-            ],
-            "then": [
-              "The top grade is surprisingly reasonable."
+              "Plain, Respectable, or Handsome. Handsome's four times as much as Plain, and what you get's a handle.",
+              "There's a fourth one, scratched out. It started with 'Gratis.' I think he had a good week once, and thought better of it.",
+              "He hasn't asked which one I'd like. I'm taking that as a compliment."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Chalk dust. Commerce, at its most certain.",
+            "say": "Chalk, coming off in crumbs. It's the one business that's never short of customers.",
             "repeat": [
-              "The board, knocking on a loose nail. Commerce, rattling to be let in.",
-              "A crumb of chalk dropping from the bottom figure. The total gets lighter by the hour, and never light enough.",
-              "Nothing it has not already said in chalk."
+              "It's knocking on its nail. There's no rush. It knows we'll all be in.",
+              "A bit of chalk just dropped off the bottom figure. It could drop a bit more.",
+              "It's said what it's got to say. It's all in dollars."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "It is nailed up, and I would rather not be seen taking it."
+        "PICK_UP": "It's nailed up. And you don't want to be seen walking off with one of those."
       },
       "walkTo": {
         "x": 555,
@@ -167,19 +164,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Black harness on a peg, kept supple. The undertaker has no horse of his own; he borrows Grievance, who wears black well and knows the route.",
+            "say": "Black harness, kept beautifully soft. He hasn't got a horse, so he borrows a mule from the livery. She's called Grievance. He says she looks well in black.",
             "repeat": [
-              "The brass fittings are blacked over. Even the buckles are in mourning.",
-              "It is cut for Grievance and nobody else. She knows the road to Boot Hill, he says, and does not stop at the gate unless asked."
+              "He's blacked all the brass. Even the buckles are in mourning.",
+              "It's cut to fit Grievance, and nobody else. She knows her own way up to Boot Hill. I hope I never do."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Leather, easing on the peg. Working clothes between shifts.",
+            "say": "Leather, easing on its peg. It's off duty.",
             "repeat": [
-              "A buckle ticking against the wall, patient as a mule.",
-              "Nothing. It is not a working day, and the harness can tell."
+              "There's a buckle tapping on the wall, very patiently. That'll be the mule in it.",
+              "It isn't a working day, and I think the harness knows."
             ]
           }
         ]
@@ -203,28 +200,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A saw, a plane, a brace, and a mallet, hung level and clean.",
+            "say": "Chisels, all hung dead level, and all of them clean. It's a proper carpenter's shop.",
             "repeat": [
-              "The plane has been used this morning. There are shavings and they are pale.",
-              "He makes them himself. I'd assumed they came from somewhere."
+              "There's a curl of wood on that one, and it's still pale. He's been at it today. I'd rather not know who's ordered.",
+              "He makes them all himself! I'd thought they came from somewhere."
             ],
             "then": [
-              "This is a carpenter's shop that has specialized."
+              "He's only got the one line."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The saw, ringing faintly on its hook when the floor takes a step.",
+            "say": "One of them rang, just barely, when I stepped on that board. It's got a lovely edge on it.",
             "repeat": [
-              "The plane's blade ticking against the wall. Sharp things settle louder.",
-              "Nothing. He isn't working while I'm standing here."
+              "Steel, on wood. It's a very tidy sound.",
+              "He doesn't work while I'm standing here. I think it's tact."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "They're hung level. I'm not the man who unhangs them."
+        "PICK_UP": "He's got them all level, and I haven't got the eye to put one back."
       }
     },
     {
@@ -240,27 +237,33 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "One good suit, in three sizes, rented for viewings and returned after. Half the men in Boot Hill were photographed in it. It has more friends than I do. Give me a month.",
+            "say": "One good suit, in three sizes. You hire it for the viewing, and then he has it back.",
             "repeat": [
-              "Three sizes, on one hanger, and all three have been let out at the waist.",
-              "It hangs better than most of the men who wore it. The suit, at least, has kept its shape."
+              "All three have been let out at the waist. They fed them up well out here, once.",
+              "Half the men on Boot Hill had their picture taken in that suit. It's met more people than I have! Give me a month."
+            ],
+            "then": [
+              "I'd wondered how it stayed so new."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wool, on a hanger, at rest. It has heard every eulogy in town and improved none of them.",
+            "say": "Good wool, on a hanger.",
             "repeat": [
-              "The hanger turning a quarter-inch on its peg, as if the suit had heard its name.",
-              "Moths, perhaps. Or the wool, sighing at the prospect of another viewing.",
-              "It has heard every word said in this room and repeats none of them. A professional."
+              "The hanger turned a bit, all by itself. I think it's heard there's work.",
+              "It could be moths. It could be a sigh. I'd sigh.",
+              "It's heard everything that's ever been said in here, and it won't tell me any of it. That's a gentleman's suit."
+            ],
+            "then": [
+              "It's sat through every eulogy in town, and it's never once laughed."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "It's rented, and I'm not the size.",
-        "USE": "Renting it while alive is, I'm told, 'irregular but not unprecedented.' I did not ask about the precedent."
+        "PICK_UP": "It's for hire, and I'm not the size. I'm not the condition, either.",
+        "USE": "You can hire it when you're alive. He says it's 'irregular but not unprecedented.' I didn't ask who."
       },
       "walkTo": {
         "x": 578,
@@ -281,21 +284,24 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Burials on credit. The undertaker is owed by more of Boot Hill than the bank is, and he collects with more patience.",
+            "say": "Funerals, on credit!",
             "repeat": [
-              "Every burial in Consolation. Eleven pages. Two thousand people have lived here for twelve years and it is eleven pages, which means most of them left.",
-              "One hand, start to finish. The same pen, and the same price for the box.",
-              "Eleven pages, and room at the back. He's ruled the next one already."
+              "It's everybody who's ever been buried here, and it's only eleven pages. There've been two thousand people through this town in twelve years. So most of them just left. I find that very cheering.",
+              "It's one hand all the way through, and one pen, and he's never once put the price of the box up.",
+              "There's room at the back. He's ruled the next page already. He's got a very straight hand."
+            ],
+            "then": [
+              "Boot Hill owes him more than the town owes the bank, and he's a lot nicer about it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A page lifts and lies back down. Somebody's balance.",
+            "say": "A page lifted up, and lay down again. That's somebody's balance.",
             "repeat": [
-              "The ribbon marker slipping a page further on. More of Boot Hill, owing.",
-              "The cover creaking under its own weight. It is heaviest at the back, where the debts are.",
-              "A long, slow book of patience. You can almost hear him not asking."
+              "The pages, settling. They're all in there together, owing.",
+              "It creaks at the back, where the debts are.",
+              "I can almost hear him not asking for it."
             ]
           }
         ]
@@ -319,18 +325,21 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "North light, and a blind half down. He works by it and he does not want watching.",
+            "say": "It gives him good, even light to work by.",
             "repeat": [
-              "The glass is clean. Everything in here is clean.",
-              "Boot Hill is that way, up the rise. You can see the markers from this window and he has left the blind so you can."
+              "That glass is spotless. Everything's spotless in here. It's making me feel I ought to have washed.",
+              "Boot Hill's that way, up behind the roofs. He can keep an eye on them from here. I think he does."
+            ],
+            "then": [
+              "It gives everybody else a good look at him working, so they mostly cross over."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. The street, a long way off, and not much of it.",
+            "say": "The street, a long way off, and not very much of it.",
             "repeat": [
-              "Nothing.",
+              "Somebody whistling. He stopped when he got level with us.",
               "Nothing at all."
             ]
           }
@@ -355,25 +364,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A bench by the door, for those come to arrange things. It has a cushion.",
+            "say": "It's a bench by the door, for people who've come to arrange things.",
             "repeat": [
-              "Somebody put a cushion on a bench in an undertaker's. I'd like to know who, and I'm not going to ask.",
-              "It is worn in the middle, which is the opposite of the Registrar's."
+              "The arms are worn, and the seat isn't. They don't sit back. They hold on.",
+              "It's a better bench than the Registrar's. They make you wait there, too, but you've got a chance of coming out with something."
+            ],
+            "then": [
+              "It's right by the door. That's very understanding."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The cushion, sighing out the last of somebody's waiting.",
+            "say": "It creaked, and I hadn't sat down. I suppose it's used to people making up their minds.",
             "repeat": [
-              "A slat, ticking. It has been sat on by people who did not want to be here, and it has learned patience from them.",
-              "Nothing. It is the quietest bench in the territory and it has earned it."
+              "One slat, ticking. It's heard a lot of people not knowing what to say.",
+              "It's the quietest bench in the territory. I think it's being kind."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I've sat down. It's a very good cushion, and that's somehow the worst part."
+        "USE": "I sat down, just to be polite. I got up again quite soon."
       },
       "walkTo": {
         "x": 405,
@@ -394,19 +406,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Heights penciled on the door frame, like a family kitchen, except for what the measurements are for. I am between two men I never met.",
+            "say": "There are heights penciled up the door frame, the way you'd do with children in a kitchen.",
             "repeat": [
-              "Each mark has a name and a date beside it. The dates are all endings.",
-              "The tallest mark is a foot above my head and reads BIG SWEDE. He stooped through that door for years, and then he did not have to."
+              "They've each got a name and a date. I thought the dates were birthdays. They're not birthdays.",
+              "The top one's a foot over my head, and it says BIG SWEDE. He must've ducked through that door for years, and then he didn't have to."
+            ],
+            "then": [
+              "It isn't that. I come in between two men I never met."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. The wall takes your measure and keeps it.",
+            "say": "It's got your measure, and it doesn't say a word about it.",
             "repeat": [
-              "Nothing. Pencil does not carry.",
-              "Nothing. It learns one thing about each man, and it is in no hurry to learn mine."
+              "Pencil. It doesn't carry.",
+              "It only wants to know one thing about you, and it can wait."
             ]
           }
         ],
@@ -431,7 +446,7 @@
         ]
       },
       "overrides": {
-        "TALK_TO": "I congratulated the wall on its discretion. It has the measure of everyone and repeats nothing."
+        "TALK_TO": "I told it I admired its discretion. It's got everybody's measure, and it's never told a soul. I suppose they're the only ones it could tell."
       },
       "walkTo": {
         "x": 785,
@@ -452,23 +467,20 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Scrubbed oak, scrubbed often.",
+            "say": "That's oak, and it's been scrubbed and scrubbed. It's the cleanest table I've seen since I got off the coach. I'm not going to eat off it.",
             "repeat": [
-              "Scrubbed to the grain, and scrubbed again since.",
-              "There is a block at one end for the head. It is padded. Somebody thought of that, and I am grateful to him on behalf of strangers."
-            ],
-            "then": [
-              "The cleanest surface in the territory, for the least demanding clients."
+              "He's scrubbed it down to the grain, and then he's gone on.",
+              "The corners have all been rounded off, by hand. I can't think who'd bump into them. He thought of it, though."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing at all. Not even the wind bothers.",
+            "say": "There isn't a sound out of it. I'm not complaining.",
             "repeat": [
-              "The oak, ticking dry after its last scrubbing.",
-              "A drop of water somewhere underneath, finding the floor at its leisure.",
-              "The legs, creaking as I lean near. It takes weight seriously."
+              "It's ticking as it dries. He's only just done it.",
+              "A drip, somewhere underneath, taking its time.",
+              "The legs creaked when I leaned on it. I stopped leaning on it."
             ]
           }
         ]
@@ -492,30 +504,27 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Three on trestles: pine, pine with handles, and pine with handles and a name plate.",
+            "say": "They're all lined up along the wall, big to small, like a family having its picture taken. I took my hat off. I didn't know who to.",
             "repeat": [
-              "Coffins, stacked by size. There are a great many in the smallest size, which I have decided to attribute to storage efficiency.",
-              "Six months of work, standing ready. He is not expecting a quiet year."
-            ],
-            "then": [
-              "The tiers of Consolation, laid out plainly for once."
+              "They go down a long way in size. I've decided the little ones are for practice. I'd be obliged if nobody told me different.",
+              "That's half a year's work, all finished and waiting. He isn't expecting it to be quiet."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Empty wood. A patient sound.",
+            "say": "Empty wood. It's a very patient sound.",
             "repeat": [
-              "Nothing. Naturally nothing. I don't know what I expected.",
-              "A trestle shifting under the pine. The coffins are steadier than the furniture.",
-              "Nothing. Naturally nothing."
+              "I knocked on one. I don't know what I'd have done if I'd been answered.",
+              "A board, easing in the big one. It's only the board.",
+              "Still empty. I'm glad we've cleared that up."
             ]
           }
         ]
       },
       "overrides": {
         "USE": "Not yet.",
-        "OPEN": "There's nothing in it. I've checked, which I regret."
+        "OPEN": "There's nobody in it. I checked, and I'd give a lot not to have."
       },
       "walkTo": {
         "x": 1115,
@@ -539,19 +548,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The door out. There is no bell, and I understand the decision.",
+            "say": "The way out. There's no bell on it. I think that was the right decision.",
             "repeat": [
-              "It opens onto a lane rather than the street. He is not on Main Street and he is not hiding either.",
-              "The step is scrubbed. Of course the step is scrubbed."
+              "It gives on the lane, not the street. He isn't on Main Street, and he isn't hiding, either. You'll find him when you want him.",
+              "Even the step's been scrubbed. I came in on tiptoe, and I hadn't noticed till now."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The town, at a distance.",
+            "say": "The town, over the way, being alive.",
             "repeat": [
-              "A wagon, passing the door without slowing. Nobody slows for this door.",
-              "The latch lifting a little in the wind, and thinking better of it."
+              "That was a wagon, and it didn't slow down. They never do, for this door.",
+              "The latch, lifting a bit in the wind, and changing its mind."
             ]
           }
         ]

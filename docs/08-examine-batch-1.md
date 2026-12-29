@@ -11,35 +11,35 @@
 *Entered once, in Act III, as one's own executor. Nine hotspots. Contains the timesheet.*
 
 **THE SHELVES**
-> **LOOK:** "Every claim ever filed in this district, in boxes, in order. It is the most organized thing in Consolation and no one is permitted to look at it."
-> **LISTEN:** "Nothing. Paper doesn't keep secrets so much as decline to volunteer."
+> **LOOK:** "It's every claim that was ever filed, in boxes, in order. It's the tidiest thing in Consolation, and nobody's allowed to look at it."
+> **LISTEN:** "Paper. It'd tell you, if you asked it the right way."
 
 **CLAIM ONE'S BOX**
-> **LOOK:** "The most famous claim in the territory. The box is the same size as all the others, which I find unreasonable."
-> **LISTEN:** "Nothing."
+> **LOOK:** "That's Claim One's box! The most famous claim in the territory, and it's the same size as all the others. I'd expected a bigger box."
+> **LISTEN:** "A box."
 
 **THE FILING ITSELF**
-> **LOOK:** "One sheet. A date, a name, an assertion, and a signature. There is no location on it. There has never been a location on it. Ten thousand men have dug for twelve years on the strength of a sheet of paper that does not say where."
-> **LISTEN:** "Nothing at all."
+> **LOOK:** "It's one sheet. There's a date, and a name, and it says he found it, and he's signed. It doesn't say where. It's never said where! Ten thousand men have been out there digging for twelve years, and it doesn't say where."
+> **LISTEN:** "Glass."
 
 **THE TIMESHEET** — ***load-bearing***
-> **LOOK:** "The watchman's hours, signed weekly. Twelve years of them, in a stack."
+> **LOOK:** "The watchman's hours. He's signed for them every week. That's twelve years of weeks, in a pile."
 > **LISTEN:** "Paper. Same hand as the filing."
 
 **THE EXECUTORS' LEDGER**
-> **LOOK:** "A record of every man who has entered this room. Nineteen names. I am the twentieth, and I am dead."
+> **LOOK:** "Everybody who's ever been let in here has had to sign. There are nineteen names. I'm the twentieth, and I'm dead."
 > **LISTEN:** "Nothing."
 
 **THE BARRED WINDOW**
-> **LOOK:** "Barred, on the inside. Whoever built this wasn't worried about people getting in."
-> **LISTEN:** "Main Street, muffled. From in here it sounds like somebody else's town."
+> **LOOK:** "It's barred, and the bars are on the inside. Whoever built this wasn't worried about anybody getting in."
+> **LISTEN:** "Main Street, with a pillow over it. From in here it sounds like somebody else's town."
 
 **THE DUST**
-> **LOOK:** "Undisturbed everywhere except one shelf, at chest height, where somebody has been reaching for years."
+> **LOOK:** "It's all over everything, and nobody's touched it, except along that one shelf. That's about chest high. Somebody's been reaching in there for years."
 > **LISTEN:** "Nothing."
 
 **THE LAMP** · **THE CHAIR**
-> *(Chair — **LOOK:** "One chair. Facing the shelves. Somebody sits in here." **LISTEN:** "Nothing. It has been sat in a great deal and it is not saying by whom.")*
+> *(Chair — **LOOK:** "There's one chair, and it's facing the shelves. So somebody sits in here." **LISTEN:** "It's been sat in a great deal, and it isn't saying who by.")*
 
 ---
 
