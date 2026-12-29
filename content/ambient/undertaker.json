@@ -2,55 +2,56 @@
  "schema": 1,
  "id": "undertaker",
  "name": "THE UNDERTAKER",
- "posture": "behind-counter",
+ "posture": "standing",
  "faces": "front",
  "room": "undertaker",
- "x": 1542,
- "y": 509,
+ "x": 1440,
+ "y": 712,
+ "clipPlane": 1,
  "zone": 2,
  "approachRadius": 40,
  "walkTo": {
-  "x": 1330,
+  "x": 1240,
   "y": 790,
   "facing": "right"
  },
  "walkToNote": "WHERE THAD STANDS TO TALK TO HIM: on the floor before the table's middle, clear of him at its right end (errata 86 C).",
  "tree": "UNDERTAKER",
- "note": "THE UNDERTAKER, never named (doc 27 note 2), at the viewing table -- the room's one working surface (doc 26) -- planing pine. Doc 27's examine layer is his only description: 'A man in his fifties in a clean apron, doing something careful with a plane' (errata 86 B). Drawn first in room-13's composition master beside Thad, then alone on magenta in five poses against a side-by-side with Thad (room-13 operation 3), keyed by tools/art/room13-undertaker.py. BEHIND THE TABLE: the sheet stops at the table top, so `y` is the cut row, not his feet. Present in every act.",
+ "note": "THE UNDERTAKER, never named (doc 27 note 2), at the viewing table -- the room's one working surface (doc 26) -- planing pine. Doc 27's examine layer is his only description: 'A man in his fifties in a clean apron, doing something careful with a plane' (errata 86 B). Drawn first in room-13's composition master beside Thad, then alone on magenta in five poses against a side-by-side with Thad (room-13 operation 3), keyed by tools/art/room13-undertaker.py. STANDING BEHIND THE TABLE, whole (errata 401): `y` is his feet, seen under it. Present in every act.",
  "barks": {},
  "barksNote": "Doc 07 writes no barks for the undertaker.",
  "sprite": {
-  "sheet": "art/actors/room-13-undertaker-master.png",
+  "sheet": "art/actors/room-13-undertaker-standing.png",
   "frames": [
    [
     2,
     2,
-    166,
-    192
+    168,
+    456
    ],
    [
-    170,
+    172,
     2,
-    166,
-    192
+    168,
+    456
    ],
    [
-    338,
+    342,
     2,
-    166,
-    192
+    168,
+    456
    ],
    [
-    506,
+    512,
     2,
-    166,
-    192
+    168,
+    456
    ],
    [
-    674,
+    682,
     2,
-    166,
-    192
+    168,
+    456
    ]
   ],
   "rate": 0.9,
@@ -59,9 +60,6 @@
   "frameNote": "0 turning the plane in his hands, looking at it · 1 breath (derived) · 2 sighting along its sole · 3 running a thumb along the blade · 4 looking up, the plane at his chest. Breathing on 0 and 1; every `breakEvery` seconds one break (errata 77).",
   "provenance": "reference/cast-unify-15.spec.json",
   "redrawn": "Errata 111 (Tyler, 2026-11-06): drawn from the locked cast master, cast-unify operation 17 (reference/cast-unify-15.txt). Doc 27: 'doing something careful with a plane' -- he holds it in every pose, at his chest. Drawn planing on the bench (operations 15, 16), the plane overhung the bench's front edge, which slants as steeply as its back, at any size near his; so nothing of him touches the bench. Cut with its own pixels and a clean edge, registered on the head and the waist row, head matched to the drawing it replaces. Its own file: tools/art/room13-undertaker.py writes the old path.",
-  "waistOn": 505,
-  "hands": "folded",
-  "waistOnNote": "The plate row the figure's waist ends on at his x: the bench's back edge, y 505. The edge SLANTS (y 496 to 514 across his width), so he is placed with his waist on its lowest row and matted column by column along it (tools/art/waist-matte.py): the bench is in front of him all the way along. Held by tests/counter-surface.test.mjs against the plate.",
   "plays": [
    0,
    3,
@@ -81,6 +79,7 @@
    0
   ],
   "idleIsNotBreath": "At work, at the pace of the work, not breathing (errata 387).",
-  "playsNote": "Errata 387 (Tyler, 2026-12-28: 'do the rest'): what he did now and then he now goes on doing, frame after frame, from the poses already drawn. While he is talked to he stands and breathes, as before."
+  "playsNote": "Errata 387 (Tyler, 2026-12-28: 'do the rest'): what he did now and then he now goes on doing, frame after frame, from the poses already drawn. While he is talked to he stands and breathes, as before.",
+  "stands": "Errata 401 (Tyler, 2026-12-29: 'The undertaker here has no legs and looks small and super ghostly'): tools/art/undertaker-stands.py gives him his own trousers and shoes, the apron carried down and the room's lamp. He is drawn whole; the room's plane 1 draws the table in front of him, and his legs show under it."
  }
 }

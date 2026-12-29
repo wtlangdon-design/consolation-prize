@@ -9123,3 +9123,15 @@ Three hundred and fifty-eight lines across the ten screens, approved as drafted 
 - **Corrected to the plates:** a pot on the cook fire, not a kettle; neither cabin has a window; GROG is not the camp's only painted word; the climb has two props.
 
 Lesson: `tests/gulch-true-throughout.test.mjs`, whose first half fails on main.
+
+## 401 · The undertaker stands behind his table, legs and all (Tyler, 2026-12-29: "The undertaker here has no legs and looks small and super ghostly")
+
+He was cut at the waist behind a table that is open underneath, so there was nobody below it; and he was paler than the lamp he works under.
+
+- **Drawn whole**, at the height of the room's man, from his own drawings: the bust he had, his trousers and shoes from the funeral, the apron carried down between them. No image operation (`tools/art/undertaker-stands.py`).
+- **The table is in front of him** by a plane of the room (`art/masks/room-13-plane-1.png`), its top and front rail only, so his legs show under it.
+- **The lamp's light and a dark outline** on him, and the blue taken out of his gray hair.
+- He stands at the open middle of the table and Thad a step farther left, so neither covers the other. His lines and what he does are unchanged.
+- The seven others drawn from the waist up were looked at in the game: each is behind something closed to the floor.
+
+Lesson: `tests/legs-under-the-table.test.mjs`, which fails on main.

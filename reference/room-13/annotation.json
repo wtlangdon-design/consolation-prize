@@ -183,13 +183,19 @@
  },
  "defaultVerbsNote": "Errata 28b. Every object here is looked at on a bare click.",
  "occlusion": {
-  "note": "NO PLANE MASKS THAT CAN REACH HIM: the walk band is in front of every piece of furniture; the undertaker is cut at the table top by his own posture.",
+  "note": "THE TABLE STANDS IN FRONT OF THE UNDERTAKER (errata 401): plane 1 is its top and front rail behind his place, read off the plate by tools/art/undertaker-stands.py, assigned to him by his record's clipPlane. The walk band is in front of every piece of furniture, so no walk box names it.",
   "clipPlane": {
    "mud_far": 0,
    "mud_mid": 0,
    "mud_near": 0
   },
-  "planes": []
+  "planes": [
+   {
+    "level": 1,
+    "mask": "art/masks/room-13-plane-1.png",
+    "note": "The viewing table's top and front rail where he stands behind it, and nothing under the rail: his legs show there. Only the undertaker is drawn through it."
+   }
+  ]
  },
  "overrideFrom": {
   "coffins": {
