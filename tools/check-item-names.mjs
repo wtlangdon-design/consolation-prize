@@ -140,7 +140,7 @@ export function check() {
   if (!agreesWithEngine(report)) return report;
 
   // THE REAL REGION. The sentence line is drawn by `Renderer.drawPanel` with
-  // `this.panelFont` at `panel.sentence` -- x 36, y 886 -- which is inside the
+  // `this.panelFont` at `panel.sentence` -- x 36, y 894 -- which is inside the
   // 216-row verb panel, not in the play area. Since errata 407 the inventory's
   // tray stands beside it, from its own x down the whole panel, so the width a
   // sentence has is what lies between its inset and the tray's edge. One too long for it at the panel's scale is

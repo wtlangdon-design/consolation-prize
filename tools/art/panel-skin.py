@@ -122,18 +122,17 @@ base = wood((66, 42, 27))
 rail(base)
 plain = wood((40, 26, 18))
 rail(plain)
-for row in verbs['rows'][:3]:
-    for col in verbs['cols']:
-        x0, y0, x1, y1 = cells((col, row, verbs['width'], verbs['height']))
-        let_in(base, x0, y0, x1, y1, FILL, LIP, DARK)
-        grained(base, x0, y0, x1, y1, 0.06)
+# ONE PANEL FOR ALL OF THEM, as the tray is one tray (Tyler, 2026-12-29, errata 408)
+vx, vy = verbs['cols'][0], verbs['rows'][0] - 4
+x0, y0, x1, y1 = cells((vx, vy, verbs['cols'][-1] + verbs['width'] - vx, verbs['rows'][-1] + verbs['height'] + 4 - vy))
+let_in(base, x0, y0, x1, y1, FILL, LIP, DARK)
+grained(base, x0, y0, x1, y1, 0.06)
 cw, ch = inv['cell']
-for i in range(inv['cols'] * inv['rows']):
-    x, y = inv['x'] + (i % inv['cols']) * cw, inv['y'] + (i // inv['cols']) * ch
-    x0, y0, x1, y1 = cells((x, y, cw, ch))
-    let_in(base, x0 + 1, y0 + 1, x1 - 1, y1 - 1, WELL, WELL_LIP, DARK)
-    rect(base, x0 + 1, y0 + 1, x1 - 1, y0 + 3, (14, 9, 7))                         # the shade of its own edge
-    rect(base, x0 + 1, y0 + 1, x0 + 2, y1 - 1, (14, 9, 7))
+# ONE OPEN TRAY, not a box for each thing (Tyler, 2026-12-29, errata 408)
+x0, y0, x1, y1 = cells((inv['x'], inv['y'], inv['cols'] * cw, inv['rows'] * ch))
+let_in(base, x0, y0, x1, y1, WELL, WELL_LIP, DARK)
+rect(base, x0, y0, x1, y0 + 2, (14, 9, 7))                                         # the shade of its own edge
+rect(base, x0, y0, x0 + 1, y1, (14, 9, 7))
 for r in (inv['arrows']['up'], inv['arrows']['down'], panel['fullscreenButton']['rect']):
     x0, y0, x1, y1 = cells(r)
     let_in(base, x0, y0, x1, y1, FILL, LIP, DARK)
