@@ -120,19 +120,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A stub of chalk on the scoreboard's ledge, worn to the shape of a thumb.",
+            "say": "That little tin's where the judges' chalk lives. It's got its own lid.",
             "repeat": [
-              "It lives in a little tin with a lid. Chalk has been stolen before, I'm told, by a man who meant to change history.",
-              "Only the judges may touch it. The most powerful object in the territory, and it's the size of a bean."
+              "They keep the lid on because somebody stole it once. He was hoping to change history.",
+              "Only the judges may touch it. It's the most powerful thing in the territory, and it's about as big as a bean."
+            ],
+            "then": [
+              "I haven't got my own lid."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Silent. Chalk at rest has nothing to add.",
+            "say": "There isn't a peep out of that tin.",
             "repeat": [
-              "The tin lid, ticking as the room warms.",
-              "It speaks once a duel, on slate, and then it's done."
+              "The lid ticked. It's only the lamp, warming it up.",
+              "It squeaks once a duel, and then it's history. I'd like it to squeak for me."
+            ],
+            "then": [
+              "It's very discreet, for something that writes on walls."
             ]
           }
         ],
@@ -141,7 +147,7 @@
             "when": {
               "T_CHALK_TAKEN": false
             },
-            "say": "Only the judges may touch it. Nobody has ever said who may take it. I have left the tin, so that nobody need be alarmed.",
+            "say": "Only the judges may touch it. They don't say who may take it! I've left them the tin, so that they won't worry.",
             "set": {
               "T_CHALK_TAKEN": true
             },
@@ -154,7 +160,7 @@
             "when": {
               "T_CHALK_TAKEN": true
             },
-            "say": "The tin is empty and has its lid on. It will be a whole duel before anyone knows.",
+            "say": "The tin's empty, and I've put the lid back on. They won't know till somebody wins.",
             "sceneLine": "docs/118-objects-the-lines.md::### O-1 · The chalk · **THE CHALK** · *the Nugget's back room* - PICK UP, *again*"
           }
         ]
@@ -178,28 +184,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The pencil the judges score with, chained to the table like something precious.",
+            "say": "That's the pencil they score with, and it's on a chain.",
             "repeat": [
-              "It's been sharpened so often there's hardly any pencil left between the points. Justice, worn to a stub.",
-              "There are tooth marks on it, at both ends. The judges deliberate in the usual way."
+              "They've sharpened it so often that there's hardly any middle. It's all points. I suppose that's the idea.",
+              "It's been chewed, at both ends. So that's how they decide."
             ],
             "then": [
-              "It's sharpened at both ends, and nobody will explain why."
+              "It's sharp at both ends, and nobody'll tell me why."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. It's written every verdict in town and holds no opinion.",
+            "say": "It doesn't give a thing away. You'd want that, in a pencil.",
             "repeat": [
-              "Graphite, settling against the wood. It is sharpened for a verdict and waiting for one.",
-              "The chain clinking against the table leg when the door opens."
+              "It rolled over. That's all the chain'll let it do.",
+              "The chain clinked on the table. I was nowhere near it!"
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "Chained, and the chain is newer than the pencil. There's a story there, and nobody will tell it to a newcomer. I'm working on not being a newcomer."
+        "PICK_UP": "It's chained, and the chain's newer than the pencil. There's a story in that, and they don't tell it to newcomers. I'm working on not being one."
       },
       "walkTo": {
         "x": 813,
@@ -220,22 +226,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A longer copy of the rules, in a binder, with amendments. There are fourteen amendments.",
+            "say": "It's the long version of the rules.",
             "repeat": [
-              "Amendment Nine: no man may boast of his own mother. Amendment Ten: or anybody else's.",
-              "The binder's spine is held together with string, and the string has an amendment of its own."
+              "Amendment Nine says that no man may boast of his own mother. Amendment Ten says, or anybody else's. That must've been quite a night.",
+              "It's all tied up with string. The string's got an amendment of its own."
             ],
             "then": [
-              "Eleven of them concern seating."
+              "There are fourteen amendments, and eleven of them are about where you sit."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing.",
+            "say": "Nothing. It's said it all, in writing.",
             "repeat": [
-              "A page turning back on its own, to the seating rules.",
-              "Nothing. Fourteen amendments, at rest."
+              "A page went over, all by itself. It was the seating again.",
+              "I've read it, and I'm still not sure if I'm allowed to listen to it."
             ]
           }
         ]
@@ -259,28 +265,31 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A line scored in the floorboards. You stand behind it to boast.",
+            "say": "There's a line burned into the floor, and you stand behind it, and you boast.",
             "repeat": [
-              "Some men stand a long way behind it. Some stand on it. Nobody stands in front of it, twice.",
-              "Someone's gone over it with a hot iron to keep it from wearing away. The best-kept thing in the Nugget, after the bar."
+              "There's one of you on each side of it. There was a man who stepped over. That's all they'll tell me.",
+              "They go over it with a hot iron, so that it won't wear off. It's the one thing in the Nugget that anybody's kept up."
             ],
             "then": [
-              "The floor in front of it is stained with the history of emphasis."
+              "I've tried standing behind it. My knees went."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. The line has heard it all twice.",
+            "say": "It's had every boast in the territory go right over the top of it.",
             "repeat": [
-              "It's a line. It doesn't need to say anything.",
-              "Nothing. The boasts it has heard have all gone into the floor."
+              "It's a line. It doesn't have to say anything. Everybody knows.",
+              "I said my name, just to hear how it'd sound from here. It sounded taller."
+            ],
+            "then": [
+              "It doesn't look impressed."
             ]
           }
         ]
       },
       "overrides": {
-        "PUSH": "I can't move the line. Men have tried. The line is load-bearing, socially."
+        "PUSH": "It won't move. I'm told that men have tried. I'm told it moved some of the men."
       }
     },
     {
@@ -296,22 +305,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Hung low, so the light lands on the liars and leaves the judges dark.",
+            "say": "They've hung it low, so that it's all on the liars, and the judges are in the dark.",
             "repeat": [
-              "The chain it hangs from has been shortened twice, a link at a time. The liars have been getting closer to the light.",
-              "Its shade is painted green inside, which makes everyone under it look slightly unwell and entirely sincere."
+              "They've let the chain out, twice. The closer it gets, the better they lie.",
+              "It's green inside, so everybody under it looks ill, and honest. It does wonders for me."
             ],
             "then": [
-              "Somebody thought about this."
+              "I don't think that's an accident."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The flame leans when the door opens. It attends every duel.",
+            "say": "It leans over when the door opens. It doesn't like to miss anything.",
             "repeat": [
-              "The flame, leaning toward the door and settling back.",
-              "A low hiss. The lamp is the only one here that never exaggerates."
+              "That was the flame, sitting back down.",
+              "There's a low hiss. I thought it was the judges."
             ]
           }
         ]
@@ -335,28 +344,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Two chairs, worn in different places.",
+            "say": "There's one for each of you. The challenger's is worn right at the front, and the champion's is worn at the back.",
             "repeat": [
-              "The challenger's chair has a short leg. Nobody's fixed it. Nobody thinks the challenger should be comfortable.",
-              "The champion's chair has a cushion. It was won, I'm told, in a duel about the cushion."
-            ],
-            "then": [
-              "The challenger's is worn at the edge of the seat; the champion's, at the back."
+              "The challenger's has got a short leg. They've all noticed, and nobody's said anything. I'm saying something.",
+              "The champion gets a cushion! I'm told he won it, in a duel about the cushion."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A creak waiting to happen.",
+            "say": "It hasn't creaked yet. It's letting me wonder.",
             "repeat": [
-              "The short leg, rocking once as I touch it.",
-              "Two chairs, facing, not speaking. Like an old married couple. Or the judges."
+              "It rocked. That's the short leg. You'd be beaten before you'd sat down properly.",
+              "They're facing each other, and they're not speaking. They've been doing this for years."
             ]
           }
         ]
       },
       "overrides": {
-        "TALK_TO": "'One day,' I told the champion's chair. It creaked. Not unkindly."
+        "TALK_TO": "'One day,' I told the champion's chair. It creaked. I thought that was rather kind."
       },
       "walkTo": {
         "x": 1410,
@@ -377,22 +383,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Painted over from the inside. What happens in the Assay is public and the window is not.",
+            "say": "They've painted it over. Anybody can come in and watch, and nobody's allowed to look in. I asked about it, and I got an amendment.",
             "repeat": [
-              "Someone's scratched a hole in the paint at the corner, at eye height, the size of an eye. I've used it. Everyone has.",
-              "The paint is the same green as the lamp shade. Somebody had a theory about green."
-            ],
-            "then": [
-              "I don't follow the reasoning either."
+              "It's the same green as the lamp. I think they just had some left.",
+              "I had a go at seeing round the edge. You can't. I could tell I wasn't the first."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind on glass, dulled by paint. The outside, filed away.",
+            "say": "There's a bit of wind out there. It could be in another town.",
             "repeat": [
-              "The wind, filed under 'outside', and a cart going by in the margin.",
-              "Nothing. The window is keeping the room's confidence."
+              "There's a cart going by. He's got no idea what he's missing.",
+              "It doesn't let a thing out. They'll all know it in the bar by supper, just the same."
             ]
           }
         ]
@@ -416,28 +419,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A slate of past Assays. My name isn't on it. There's room.",
+            "say": "It's got all the winners, and it's got all the losers.",
             "repeat": [
-              "Duels won, by name, in chalk, going back years. Deke Vessel has forty-one. Nickel Pratt has nine, which surprises me. Colonel Fanshawe has none — because Colonel Fanshawe has never entered.",
-              "The chalk on the oldest names has been gone over and over, so it won't fade. Losing is kept up as carefully as winning."
+              "Deke Vessel's won forty-one! Nickel Pratt's won nine, and I'd never have guessed it. Colonel Fanshawe hasn't won any. He's never been in for it.",
+              "They go over the old names, so that they won't fade. They do the losers just as nicely. I thought that was decent of them."
             ],
             "then": [
-              "The same three names win and the same eleven lose, and all fourteen keep playing."
+              "And there's a bit of room at the bottom, just about as long as 'Grubb.'"
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Chalk dust, settling. The sound of standings.",
+            "say": "That's chalk dust, coming down. It's very quiet, for glory.",
             "repeat": [
-              "The slate, knocking on its nail. It hangs a little crooked, and so, I would guess, do the standings.",
-              "Nothing, then a crumb of chalk dropping from the ledge. History, settling."
+              "It's knocking on its nail. It hangs a bit crooked. So do one or two of the scores, I'd think.",
+              "A crumb of chalk fell off. I hope that wasn't anybody."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "Amending the slate is how the last man lost his chalk privileges, and the story is told as a tragedy."
+        "USE": "You can't go adding to it yourself. The last man who did lost his chalk for life. They still lower their voices."
       },
       "walkTo": {
         "x": 603,
@@ -458,22 +461,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "One table, two chairs facing, and a great deal of floor for standing around it.",
+            "say": "There are three chairs behind it, and there aren't any on this side.",
             "repeat": [
-              "A table, three chairs, and a great deal of authority for a room behind a saloon.",
-              "The top is scored with knife marks in tallies of five, older than the scoreboard. Somebody kept count before there was a slate to keep it on."
+              "It's a very big table, for a room behind a saloon. I think it helps them feel legal.",
+              "There are knife marks in it, all in fives. They were keeping score before anybody'd thought of chalk."
             ],
             "then": [
-              "The architecture of an argument."
+              "So I know where I stand. It's here."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The wood is still. Between duels it keeps its own counsel.",
+            "say": "It's good thick wood. You could bang on that all night, and I'm told they do.",
             "repeat": [
-              "Nothing. It's waiting to be sat at, which is most of what furniture does here.",
-              "A knuckle rapping it, somewhere in memory. The table remembers every point of order."
+              "It's only a table, until somebody says, 'Gentlemen.'",
+              "I gave it a knock, the way they do. I felt terribly important."
             ]
           }
         ]
@@ -497,22 +500,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Chairs, in a ring, close in.",
+            "say": "They've put the chairs all round, close in.",
             "repeat": [
-              "The chairs nearest the table are worn at the front edge. Everybody leans in.",
-              "There are more chairs than there are men in town who come to duels. Somebody is optimistic about attendance."
+              "The seats are all worn at the front. That's from leaning in. I'd like to be leaned in for.",
+              "There are more chairs than there are people who come. That's what I call faith."
             ],
             "then": [
-              "Whatever happens in here happens with everyone's knees nearly touching."
+              "When you're boasting, you can feel everybody's knees."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing yet.",
+            "say": "They're very quiet. I'm told it doesn't last.",
             "repeat": [
-              "One chair creaking as the floor shifts. An audience of one, getting comfortable.",
-              "The ring is waiting for the next fool. I notice I'm standing in the middle of it."
+              "One of them creaked. That's my whole audience, getting comfortable.",
+              "It's waiting for the next fool. I've just noticed where I'm standing."
             ]
           }
         ]
@@ -539,19 +542,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The noise of the Nugget comes through it in outline. Bets travel the other way.",
+            "say": "It's a good thick door, and all the noise of the Nugget's leaning on the other side.",
             "repeat": [
-              "There is a slot at eye height, with a shutter, so the bar can be told the result without the bar being let in.",
-              "The paint is worn around the handle by men coming in confident and going out otherwise."
+              "There's a little window in it, with bars, so that they can shout the score through.",
+              "It's all worn, round the handle. They do come in very sure of themselves."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Money, changing its mind.",
+            "say": "That's money, changing its mind.",
             "repeat": [
-              "The bar, muffled. Somebody out there is still telling the bear story. The bear is enormous now.",
-              "A cheer, through the boards, for something that has nothing to do with in here."
+              "There's a man out there still telling the one about the bear. It's an enormous bear now.",
+              "They've all cheered. It wasn't about anything in here. I'd nearly bowed."
             ]
           }
         ]

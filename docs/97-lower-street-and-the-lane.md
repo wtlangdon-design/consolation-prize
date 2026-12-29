@@ -14,28 +14,28 @@
 *Six subjects. The doors and the ways out are exits.*
 
 **THE STREET**
-> **LOOK:** "Main Street's mud, continued. Out here it has stopped trying to impress anyone."
-> **LISTEN:** "Quieter than Main Street. The piano is a rumor from here."
+> **LOOK:** "It's the same mud as Main Street's, but it's stopped trying to impress anybody. I find that restful."
+> **LISTEN:** "It's quieter down here. You can only just hear the Nugget's piano, and that's the kindest way to hear it."
 
 **SUMP'S WINDOW**
-> **LOOK:** "The Claims Registrar's window, lit! Behind the glare, a man at a desk who doesn't look up. I mean to make him."
-> **LISTEN:** "A pen, scratching, then a long pause, then a stamp. The rhythm of a form being found incomplete."
+> **LOOK:** "There's a light on at the Claims Registrar's! There's a man in there at a desk, and he hasn't looked up. I mean to make him."
+> **LISTEN:** "There's a pen scratching, and then there's a long wait, and then there's a stamp. That's somebody's form, and it wasn't filled in right."
 
 **THE CHURCH**
-> **LOOK:** "The church, which on weekdays is the meeting hall and on most days is neither. The whitest thing in town, because it is the only thing anyone repaints."
-> **LISTEN:** "Nothing from inside. The pews are holding their breath for Sunday."
+> **LOOK:** "It's a church, and it's the meeting hall as well. They've painted it white, and they've kept it white, and you can't say that for anything else out here."
+> **LISTEN:** "It's empty. You can hear it being empty, right up into the roof."
 
 **THE BELL**
-> **LOOK:** "A bell on a post by the church steps, with a dent where the mallet lands. It was cast to a note, and it has been coming down off it ever since."
-> **LISTEN:** "It hums when the wind catches it. Even humming, it's low."
+> **LOOK:** "There's a bell on a post, with a dent where he hits it. It was cast to a proper note, and it's been coming down off it ever since."
+> **LISTEN:** "It hums, when the wind gets hold of it. It's flat even when it hums."
 
 **THE LIVERY**
-> **LOOK:** "The livery stable. The doors stand open on a lantern and a heap of hay. The horses are further in, out of sight and, from the sound of them, out of patience."
-> **LISTEN:** "Horses, shifting their weight and their opinions."
+> **LOOK:** "The doors are standing open, and there's a lantern lit, and there's a great heap of hay. It's the warmest-looking place on the street."
+> **LISTEN:** "They're shifting about in there. It's a heavy sort of a whisper."
 
 **THE TROUGH**
-> **LOOK:** "A water trough with a skin of dust on it and a square of night sky in the middle."
-> **LISTEN:** "A slow drip from the seam, keeping its own time."
+> **LOOK:** "There's a skin of dust on it, and there's a square of night sky in the middle. It's the prettiest thing on the street, and it's for horses."
+> **LISTEN:** "There's a drip, down at the corner. It's a better clock than the bell is."
 
 ---
 
@@ -43,28 +43,28 @@
 *Six subjects. The doors and the ways out are exits.*
 
 **THE LANE ITSELF**
-> **LOOK:** "The Lane: the street the town keeps for the businesses it doesn't put on the main one."
-> **LISTEN:** "Main Street at one end, Lower Street at the other, and in between a hush you could rent."
+> **LOOK:** "This is the Lane. It's where the town keeps the shops it'd rather you heard about from a friend."
+> **LISTEN:** "You've got Main Street at one end, and you've got Lower Street at the other, and in between they've turned the whole night down."
 
 **THE COFFIN BY THE DOOR**
-> **LOOK:** "A pine coffin standing on end by the undertaker's door, like a man waiting to be let in."
-> **LISTEN:** "Hollow. A good coffin rings like a cello, and this one rings like a cheap cello."
+> **LOOK:** "There's a coffin, standing up by the door, like a man who's too polite to knock."
+> **LISTEN:** "I knocked on it. It's got a lovely deep voice! You'd get a good cello out of that, if you caught it in time."
 
 **THE PHOTOGRAPHER'S WINDOW**
-> **LOOK:** "The photographer's window. In the middle of it, a portrait of a distinguished gentleman in a very good collar, lit like a saint."
-> **LISTEN:** "Nothing. The gentleman in the window has been holding very still for a long time."
+> **LOOK:** "There's a gentleman in the window, in a very good collar, all lit up like a saint."
+> **LISTEN:** "Nothing. He's been holding very still for a long time."
 
 **OZYMANDIA'S TENT**
-> **LOOK:** "Madame Ozymandia's tent, painted with more stars than the sky can spare."
-> **LISTEN:** "Humming, low and long, from inside. Either a lady concentrating or a lady charging."
+> **LOOK:** "There's a tent, with stars all over it! It's got more than the sky has, and they're better spaced."
+> **LISTEN:** "There's humming, low down, and it goes on and on. She's either concentrating or she's charging."
 
 **THE BARBER'S POLE**
-> **LOOK:** "A barber's pole, painted to look as though it turns. It doesn't. That is the first lie a barber tells you."
-> **LISTEN:** "The pole creaking in its bracket. It would turn if it could."
+> **LOOK:** "It's painted so you'd think it was going round, and it isn't. I stood here for quite some time before I was sure."
+> **LISTEN:** "It creaks in the wind. It'd turn if it could. You can hear it trying."
 
 **THE EMPTY STOREFRONT**
-> **LOOK:** "An empty storefront, boarded, its sign painted out. Somebody's whole idea, closed for good."
-> **LISTEN:** "Mice, running the business now."
+> **LOOK:** "It's boarded up, and they've painted out the name. That was somebody's whole idea, that was."
+> **LISTEN:** "There are mice in there. They've taken on the lease."
 
 ---
 
@@ -72,17 +72,17 @@
 
 ## Repeats
 
-**THE STREET** — LOOK 2 "Wheel ruts, swinging wide around the corner. Every wagon in town takes it the long way, out of respect." · 3 "The far end of town. In Providence this is where the better houses would be. Here it is where the street gives up and becomes a road." | LISTEN 2 "Hooves in the livery, and the mud settling after them." · 3 "A dog, two streets over, objecting to something on principle."
+**THE STREET** — LOOK 2 "You can see where the wagons swing round. They all go wide of the church. I expect they're late." · 3 "Back home, this is where the big houses would be. Here, it's where the street gives up and turns into a road." | LISTEN 2 "There's hooves, and then there's the mud, catching up." · 3 "There's a dog, a couple of streets over. He's against something. I don't think he's sure what."
 
-**SUMP'S WINDOW** — LOOK 2 "Lamplight through old glass, gone wavy with age. Even the window has been made to wait." · 3 "The lamp is always lit. I have never seen anyone trim it. I suspect it is filed." | LISTEN 2 "A page turning, very slowly. Somewhere in there a claim is being read to the last comma." · 3 "The stamp again. It is the most decisive sound in Consolation."
+**SUMP'S WINDOW** — LOOK 2 "That's old glass, gone all wavy. The light does get out, but it takes its time about it." · 3 "The lamp's always lit, and I've never once seen anybody trim it. I think it's waiting on a form." | LISTEN 2 "A page turned over. It took so long that I'd given up on it." · 3 "There's the stamp again. I do admire how sure it is."
 
-**THE CHURCH** — LOOK 2 "The steps up to the doors. One has been replaced; the rest have been worn smooth by people arriving in a hurry and leaving slowly." · 3 "The belfry has a bell of its own, rung from inside on a rope. Out here the ringing is done by hand, from the post, at whatever hour the ringer feels it." | LISTEN 2 "The doors, ticking as the night cools them. Even the church settles." · 3 "Somewhere inside, a hymnal falling shut. Nobody there to have been reading it."
+**THE CHURCH** — LOOK 2 "It's only a few steps up. I'd say everybody gets a little better on each one." · 3 "There's a bell up in the belfry, and there's a bell down here on a post. The one at the top hardly gets a turn." | LISTEN 2 "The doors tick, as it cools down. Churches settle, the same as anybody." · 3 "That was a hymnbook, shutting. I hope there was somebody there to shut it."
 
-**THE BELL** — LOOK 2 "Brass, gone green at the rim. Somebody polishes the dent and nothing else." · 3 "You can't tune a bell, not properly. I could still have a long talk with it." | LISTEN 2 "I flicked it with a fingernail. Half a step flat, and comfortable there." · 3 "Nothing now. It's resting between insults to the scale."
+**THE BELL** — LOOK 2 "It's gone green round the edge, and the only bit they polish is the dent." · 3 "You can't tune a bell. Everybody knows that. I'd still like to sit down with it." | LISTEN 2 "I gave it a flick. It's half a step under, and it's quite happy there." · 3 "It's stopped. I can still hear where it ought to have been."
 
-**THE LIVERY** — LOOK 2 "A hay loft over the doors, shut tight, as though the hay might make a run for it." · 3 "I could hire a horse, if I had the price of a horse's afternoon. I have about the price of its nap." | LISTEN 2 "A long, judgmental snort. I'm choosing to believe it was aimed at the street in general." · 3 "A bucket set down, and a horse investigating it."
+**THE LIVERY** — LOOK 2 "They've shut the hayloft up tight. I expect some of it got out." · 3 "I'd like to hire a horse, one day. I'd like to ride it all the way up Main Street, nice and slow." | LISTEN 2 "That was a snort, and it was aimed at somebody. I've had a look round, and it's only me." · 3 "Somebody's put a bucket down, and somebody else has put his whole head in it."
 
-**THE TROUGH** — LOOK 2 "Horses drink from it, dogs drink from it, and one man, I suspect, late on Saturdays." · 3 "Planks, pitch and iron bands. It holds water the way this town holds a grudge: completely." | LISTEN 2 "Nothing. Still water, minding its business." · 3 "A moth on the surface, rowing for shore."
+**THE TROUGH** — LOOK 2 "The horses drink out of it, and so do the dogs. I'd say one or two gentlemen have as well, of a Saturday." · 3 "That's good tight work, that is, and nobody's put his name on it. I'd have signed it." | LISTEN 2 "There's a moth on the water, rowing for the side. I gave him a hand. He didn't stop to chat." · 3 "It's gone still. You'd only know it was there by the stars in it."
 
 ## Overrides
 
@@ -98,14 +98,14 @@
 
 ## Repeats
 
-**THE LANE ITSELF** — LOOK 2 "Wide enough for two men to pass, provided they have agreed on something first." · 3 "Puddles all the way down, each one holding a lamp. It is the best-lit the Lane will ever be." | LISTEN 2 "A shutter knocking, then thinking better of it." · 3 "The tent's canvas, breathing, two doors down. The Lane has a pulse and it's hers."
+**THE LANE ITSELF** — LOOK 2 "There's a coffin, and a fortune-teller, and a barber who does teeth. You could get everything over with in one evening." · 3 "There's a star in every puddle. I've been walking round the sky." | LISTEN 2 "There's a shutter knocking. It's stopped. I think it was only asking." · 3 "That's the tent, breathing. Everything else on the Lane's holding its breath."
 
-**THE COFFIN BY THE DOOR** — LOOK 2 "Plain pine, nicely planed. Somebody is going to be very comfortable in that." · 3 "Standard length. A tall man would have to be very patient in it." | LISTEN 2 "Nothing inside. I checked by knocking, and then felt I ought to apologize." · 3 "The wind across the open end, making the only sound a coffin is allowed."
+**THE COFFIN BY THE DOOR** — LOOK 2 "That's pine, and it's been planed lovely and smooth. Somebody's going to be very comfortable in that, and he won't be able to tell a soul." · 3 "It's about my size. I've stood back, so that nobody gets ideas." | LISTEN 2 "I knocked again, and nobody answered, and I said sorry all the same." · 3 "It creaked. That's only the night, cooling it down. I've decided that's what it was."
 
-**THE PHOTOGRAPHER'S WINDOW** — LOOK 2 "The gentleman in the portrait has a face you would trust with your money, which in this town is a professional qualification." · 3 "Portraits by appointment. I can't afford the appointment, but I could stand here and be photographed by accident." | LISTEN 2 "A clock inside, very slow, as if it were sitting for its portrait." · 3 "Glass plates clinking in the back, being careful with each other."
+**THE PHOTOGRAPHER'S WINDOW** — LOOK 2 "You'd trust that face with your money. I've been trying to do it back at him, in the glass." · 3 "I've stood up next to him, so that I could see the both of us. He's got the better collar. I've got the better hair." | LISTEN 2 "There's glass clinking, in the back. It's being very careful with itself." · 3 "Somebody in there said, 'Don't move.' I haven't."
 
-**OZYMANDIA'S TENT** — LOOK 2 "The flap is tied back and candlelight comes out. It is the most inviting door in Consolation, which is why I keep a hand on my pocket." · 3 "The stars on the canvas don't quite line up with the ones above it. Neither, I suspect, do the predictions." | LISTEN 2 "A brass rod, set down carefully on a table." · 3 "The canvas moving with the wind. It sounds like the tent is thinking about me."
+**OZYMANDIA'S TENT** — LOOK 2 "The flaps are tied back, and there's a candle lit. It's the friendliest door on the Lane. I've got one hand on my pocket." · 3 "I've checked those stars against the real ones, and they don't agree. I expect she'll say it's the sky." | LISTEN 2 "That's a brass rod, being put down very carefully. I'd know brass anywhere." · 3 "The canvas goes in and out, like breathing. I've got the feeling it knows my name."
 
-**THE BARBER'S POLE** — LOOK 2 "There's a light under the door. A barber-surgeon in a mining camp keeps a doctor's hours." · 3 "I could do with a shave. I could do with the price of a shave more." | LISTEN 2 "A strop swaying on its hook inside, slapping the chair once." · 3 "Nothing. A barber's shop is never quiet by day; at night it makes up for it."
+**THE BARBER'S POLE** — LOOK 2 "There's no light on, and the door isn't locked. He must be able to find a chin in the dark." · 3 "I could do with a shave. I could do with the price of one first." | LISTEN 2 "There's a strop in there, slapping the wall. Slap. I've stepped away from the door." · 3 "It's very quiet in there. You'd think a barber would have somebody to talk to."
 
-**THE EMPTY STOREFRONT** — LOOK 2 "Through a gap in the boards: dark, and a smell of old sawdust. Whatever was sold here, it sold out." · 3 "If I strike it rich, I'll buy this and sell something. I don't yet know what. In Consolation that has never stopped anybody." | LISTEN 2 "A loose board, lifting and settling with the wind." · 3 "Nothing. The quiet of a shop with nothing to sell and nobody to sell it."
+**THE EMPTY STOREFRONT** — LOOK 2 "I looked in through the gap. It's dark, and it smells of sawdust, and there's a counter in there, still standing to attention." · 3 "When I've made my fortune, I'm going to buy that, and I'm going to sell something. I'll think of what. It's never stopped anybody else out here." | LISTEN 2 "There's a loose board, going up and down in the wind. 'Open,' it says. 'Shut. Open.'" · 3 "It's the sort of quiet that used to have a bell on the door."

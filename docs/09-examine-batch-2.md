@@ -9,29 +9,29 @@
 *Where the Liar's Assay is held. Eight hotspots.*
 
 **THE JUDGES' TABLE**
-> **LOOK:** "A table, three chairs, and a great deal of authority for a room behind a saloon."
-> **LISTEN:** "Nothing. It's waiting to be sat at, which is most of what furniture does here."
+> **LOOK:** "It's a very big table, for a room behind a saloon. I think it helps them feel legal."
+> **LISTEN:** "It's only a table, until somebody says, 'Gentlemen.'"
 
 **THE PENCIL**
 > **LOOK:** "A pencil, on a string, nailed to the table. Every dispute in this district for eleven years has been settled with this pencil."
 > **LISTEN:** "Nothing."
 
 **THE TALLY BOARD** — ***the plant***
-> **LOOK:** "Duels won, by name, in chalk, going back years. Deke Vessel has forty-one. Nickel Pratt has nine, which surprises me. Colonel Fanshawe has none — because Colonel Fanshawe has never entered."
+> **LOOK:** "Deke Vessel's won forty-one! Nickel Pratt's won nine, and I'd never have guessed it. Colonel Fanshawe hasn't won any. He's never been in for it."
 > **LISTEN:** "Nothing."
 
 *Fanshawe has never taken part in the institution he presides over. Duel Four is the first of his life, which is why he mistakes it for a formality.*
 
 **THE SECOND RULEBOOK**
-> **LOOK:** "A longer copy of the rules, in a binder, with amendments. There are fourteen amendments. Eleven of them concern seating."
-> **LISTEN:** "Nothing."
+> **LOOK:** "It's the long version of the rules. There are fourteen amendments, and eleven of them are about where you sit."
+> **LISTEN:** "Nothing. It's said it all, in writing."
 
 **THE RING OF CHAIRS**
-> **LOOK:** "Chairs, in a ring, close in. Whatever happens in here happens with everyone's knees nearly touching."
-> **LISTEN:** "Nothing yet."
+> **LOOK:** "They've put the chairs all round, close in. When you're boasting, you can feel everybody's knees."
+> **LISTEN:** "They're very quiet. I'm told it doesn't last."
 
 **THE CHALK** · **THE LAMP** · **THE DOOR TO THE BAR**
-> *(The door — **LISTEN:** "The bar, muffled. Somebody out there is still telling the bear story. The bear is enormous now.")*
+> *(The door — **LISTEN:** "There's a man out there still telling the one about the bear. It's an enormous bear now.")*
 
 ---
 

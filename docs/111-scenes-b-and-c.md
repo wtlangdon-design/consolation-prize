@@ -129,8 +129,8 @@ To be written:
 #### B · In the Lane
 
 **THE SÉANCE SIGN** · *the Lane, the evening after E0b*
-**LOOK** 1 "Chalked on a board at Madame Ozymandia's: SÉANCE TONIGHT · OBADIAH MOTT, IF AVAILABLE · $2." · 2 "'If available.' She has covered herself, which is more than Mott ever did." · 3 "The two dollars is written larger than Mott's name."
-**LISTEN** 1 "The board knocks against the tent pole, as if something wanted in." · 2 "Chalk squeaking. She has gone back to underline the price." · 3 "Nothing. Signs in this town have learned to wait."
+**LOOK** 1 "SÉANCE TONIGHT. OBADIAH MOTT, IF AVAILABLE. $2. Well, it's only polite to check." · 2 "I like 'if available.' She isn't promising anything. She's only charging for it." · 3 "She's written the two dollars bigger than Mott. It's the two dollars that's sure to turn up."
+**LISTEN** 1 "It's knocking on the tent pole. I said, 'Come in,' and then I wished I hadn't." · 2 "It tapped once, and it stopped. I'm not counting that as a yes." · 3 "It's only a board, in the wind. I was nearly sure of that."
 
 #### B · In Ozymandia's tent
 

@@ -11,95 +11,95 @@
     {
       "name": "THE STREET",
       "LOOK_AT": [
-        "Main Street's mud, continued. Out here it has stopped trying to impress anyone.",
-        "Wheel ruts, swinging wide around the corner. Every wagon in town takes it the long way, out of respect.",
-        "The far end of town. In Providence this is where the better houses would be. Here it is where the street gives up and becomes a road."
+        "It's the same mud as Main Street's, but it's stopped trying to impress anybody. I find that restful.",
+        "You can see where the wagons swing round. They all go wide of the church. I expect they're late.",
+        "Back home, this is where the big houses would be. Here, it's where the street gives up and turns into a road."
       ],
       "LISTEN_TO": [
-        "Quieter than Main Street. The piano is a rumor from here.",
-        "Hooves in the livery, and the mud settling after them.",
-        "A dog, two streets over, objecting to something on principle."
+        "It's quieter down here. You can only just hear the Nugget's piano, and that's the kindest way to hear it.",
+        "There's hooves, and then there's the mud, catching up.",
+        "There's a dog, a couple of streets over. He's against something. I don't think he's sure what."
       ],
       "overrides": {
-        "PICK_UP": "Lower Street's mud is Main Street's, only less looked at. I'll leave it its privacy."
+        "PICK_UP": "It's only Main Street's mud, and it's had a hard enough life. I left it where it was."
       }
     },
     {
       "name": "SUMP'S WINDOW",
       "LOOK_AT": [
-        "The Claims Registrar's window, lit! Behind the glare, a man at a desk who doesn't look up. I mean to make him.",
-        "Lamplight through old glass, gone wavy with age. Even the window has been made to wait.",
-        "The lamp is always lit. I have never seen anyone trim it. I suspect it is filed."
+        "There's a light on at the Claims Registrar's! There's a man in there at a desk, and he hasn't looked up. I mean to make him.",
+        "That's old glass, gone all wavy. The light does get out, but it takes its time about it.",
+        "The lamp's always lit, and I've never once seen anybody trim it. I think it's waiting on a form."
       ],
       "LISTEN_TO": [
-        "A pen, scratching, then a long pause, then a stamp. The rhythm of a form being found incomplete.",
-        "A page turning, very slowly. Somewhere in there a claim is being read to the last comma.",
-        "The stamp again. It is the most decisive sound in Consolation."
+        "There's a pen scratching, and then there's a long wait, and then there's a stamp. That's somebody's form, and it wasn't filled in right.",
+        "A page turned over. It took so long that I'd given up on it.",
+        "There's the stamp again. I do admire how sure it is."
       ],
       "overrides": {
-        "OPEN": "It doesn't open. The Registrar's business is done through the door, in the order received."
+        "OPEN": "It doesn't open. You go in at the door, and you wait, like a gentleman."
       }
     },
     {
       "name": "THE CHURCH",
       "LOOK_AT": [
-        "The church, which on weekdays is the meeting hall and on most days is neither. The whitest thing in town, because it is the only thing anyone repaints.",
-        "The steps up to the doors. One has been replaced; the rest have been worn smooth by people arriving in a hurry and leaving slowly.",
-        "The belfry has a bell of its own, rung from inside on a rope. Out here the ringing is done by hand, from the post, at whatever hour the ringer feels it."
+        "It's a church, and it's the meeting hall as well. They've painted it white, and they've kept it white, and you can't say that for anything else out here.",
+        "It's only a few steps up. I'd say everybody gets a little better on each one.",
+        "There's a bell up in the belfry, and there's a bell down here on a post. The one at the top hardly gets a turn."
       ],
       "LISTEN_TO": [
-        "Nothing from inside. The pews are holding their breath for Sunday.",
-        "The doors, ticking as the night cools them. Even the church settles.",
-        "Somewhere inside, a hymnal falling shut. Nobody there to have been reading it."
+        "It's empty. You can hear it being empty, right up into the roof.",
+        "The doors tick, as it cools down. Churches settle, the same as anybody.",
+        "That was a hymnbook, shutting. I hope there was somebody there to shut it."
       ],
       "overrides": {
-        "TALK_TO": "I said a short word. It was received the way the Registrar receives things: in silence, and filed."
+        "TALK_TO": "I said a few words. It's got a way of listening that makes you wish they'd been better ones."
       }
     },
     {
       "name": "THE BELL",
       "LOOK_AT": [
-        "A bell on a post by the church steps, with a dent where the mallet lands. It was cast to a note, and it has been coming down off it ever since.",
-        "Brass, gone green at the rim. Somebody polishes the dent and nothing else.",
-        "You can't tune a bell, not properly. I could still have a long talk with it."
+        "There's a bell on a post, with a dent where he hits it. It was cast to a proper note, and it's been coming down off it ever since.",
+        "It's gone green round the edge, and the only bit they polish is the dent.",
+        "You can't tune a bell. Everybody knows that. I'd still like to sit down with it."
       ],
       "LISTEN_TO": [
-        "It hums when the wind catches it. Even humming, it's low.",
-        "I flicked it with a fingernail. Half a step flat, and comfortable there.",
-        "Nothing now. It's resting between insults to the scale."
+        "It hums, when the wind gets hold of it. It's flat even when it hums.",
+        "I gave it a flick. It's half a step under, and it's quite happy there.",
+        "It's stopped. I can still hear where it ought to have been."
       ],
       "overrides": {
-        "TALK_TO": "I told it it was flat. It took it better than most of the people I've told things to here.",
-        "USE": "Not without the mallet, and not without the man who owns the mallet, and ideally not at all."
+        "TALK_TO": "I told it that it was flat. It took it very well. I've said that to people who hit me.",
+        "USE": "I'd need the mallet, and he's got the mallet, and I don't want to be the reason."
       }
     },
     {
       "name": "THE LIVERY",
       "LOOK_AT": [
-        "The livery stable. The doors stand open on a lantern and a heap of hay. The horses are further in, out of sight and, from the sound of them, out of patience.",
-        "A hay loft over the doors, shut tight, as though the hay might make a run for it.",
-        "I could hire a horse, if I had the price of a horse's afternoon. I have about the price of its nap."
+        "The doors are standing open, and there's a lantern lit, and there's a great heap of hay. It's the warmest-looking place on the street.",
+        "They've shut the hayloft up tight. I expect some of it got out.",
+        "I'd like to hire a horse, one day. I'd like to ride it all the way up Main Street, nice and slow."
       ],
       "LISTEN_TO": [
-        "Horses, shifting their weight and their opinions.",
-        "A long, judgmental snort. I'm choosing to believe it was aimed at the street in general.",
-        "A bucket set down, and a horse investigating it."
+        "They're shifting about in there. It's a heavy sort of a whisper.",
+        "That was a snort, and it was aimed at somebody. I've had a look round, and it's only me.",
+        "Somebody's put a bucket down, and somebody else has put his whole head in it."
       ]
     },
     {
       "name": "THE TROUGH",
       "LOOK_AT": [
-        "A water trough with a skin of dust on it and a square of night sky in the middle.",
-        "Horses drink from it, dogs drink from it, and one man, I suspect, late on Saturdays.",
-        "Planks, pitch and iron bands. It holds water the way this town holds a grudge: completely."
+        "There's a skin of dust on it, and there's a square of night sky in the middle. It's the prettiest thing on the street, and it's for horses.",
+        "The horses drink out of it, and so do the dogs. I'd say one or two gentlemen have as well, of a Saturday.",
+        "That's good tight work, that is, and nobody's put his name on it. I'd have signed it."
       ],
       "LISTEN_TO": [
-        "A slow drip from the seam, keeping its own time.",
-        "Nothing. Still water, minding its business.",
-        "A moth on the surface, rowing for shore."
+        "There's a drip, down at the corner. It's a better clock than the bell is.",
+        "There's a moth on the water, rowing for the side. I gave him a hand. He didn't stop to chat.",
+        "It's gone still. You'd only know it was there by the stars in it."
       ],
       "overrides": {
-        "USE": "I washed my face in it. Now I'm dusty and wet, which out here passes for clean."
+        "USE": "I washed my face in it. Now I'm wet and I'm dusty, and out here I believe that counts as clean."
       }
     }
   ],

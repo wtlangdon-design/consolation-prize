@@ -135,10 +135,10 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 4 — NUGGET BACK ROOM
 
-**THE JUDGES' PENCIL** · PICK_UP — "Chained, and the chain is newer than the pencil. There's a story there, and nobody will tell it to a newcomer. I'm working on not being a newcomer."
-**THE SPIT LINE** · PUSH — "I can't move the line. Men have tried. The line is load-bearing, socially."
-**THE SCOREBOARD** · USE — "Amending the slate is how the last man lost his chalk privileges, and the story is told as a tragedy."
-**THE CHAIRS** · TALK_TO — "'One day,' I told the champion's chair. It creaked. Not unkindly."
+**THE JUDGES' PENCIL** · PICK_UP — "It's chained, and the chain's newer than the pencil. There's a story in that, and they don't tell it to newcomers. I'm working on not being one."
+**THE SPIT LINE** · PUSH — "It won't move. I'm told that men have tried. I'm told it moved some of the men."
+**THE SCOREBOARD** · USE — "You can't go adding to it yourself. The last man who did lost his chalk for life. They still lower their voices."
+**THE CHAIRS** · TALK_TO — "'One day,' I told the champion's chair. It creaked. I thought that was rather kind."
 
 ## ROOM 6 — ASSAY RECORDS ROOM
 
@@ -249,22 +249,22 @@ where the two conflicted, the better line won and is noted in doc 13.
 ## ROOM 43 — LOWER STREET
 
 *New lines, errata 161 (Tyler, 2026-11-07: "Lower Street and the Lane"), written with doc 97.*
-**THE BELL** · TALK_TO — "I told it it was flat. It took it better than most of the people I've told things to here."
-**THE BELL** · USE — "Not without the mallet, and not without the man who owns the mallet, and ideally not at all."
-**THE CHURCH** · TALK_TO — "I said a short word. It was received the way the Registrar receives things: in silence, and filed."
-**SUMP'S WINDOW** · OPEN — "It doesn't open. The Registrar's business is done through the door, in the order received."
-**THE TROUGH** · USE — "I washed my face in it. Now I'm dusty and wet, which out here passes for clean."
-**THE STREET** · PICK_UP — "Lower Street's mud is Main Street's, only less looked at. I'll leave it its privacy."
+**THE BELL** · TALK_TO — "I told it that it was flat. It took it very well. I've said that to people who hit me."
+**THE BELL** · USE — "I'd need the mallet, and he's got the mallet, and I don't want to be the reason."
+**THE CHURCH** · TALK_TO — "I said a few words. It's got a way of listening that makes you wish they'd been better ones."
+**SUMP'S WINDOW** · OPEN — "It doesn't open. You go in at the door, and you wait, like a gentleman."
+**THE TROUGH** · USE — "I washed my face in it. Now I'm wet and I'm dusty, and out here I believe that counts as clean."
+**THE STREET** · PICK_UP — "It's only Main Street's mud, and it's had a hard enough life. I left it where it was."
 
 ## ROOM 44 — THE LANE
 
 *New lines, errata 161, written with doc 97.*
-**THE COFFIN BY THE DOOR** · PICK_UP — "It's stock. Taking it would be stealing from the one merchant whose customers never complain."
-**THE COFFIN BY THE DOOR** · OPEN — "Empty, and planed smooth inside. I closed it gently. You do."
-**THE BARBER'S POLE** · TALK_TO — "I asked for a trim. The pole said nothing, which is more than most barbers manage."
-**THE EMPTY STOREFRONT** · OPEN — "Boarded with long nails, by somebody who meant it."
-**OZYMANDIA'S TENT** · PUSH — "You don't push a fortune-teller's tent. She'll have seen it coming, and she'll charge."
-**THE PHOTOGRAPHER'S WINDOW** · TALK_TO — "I asked the gentleman in the portrait for directions. He kept his counsel, and his collar."
+**THE COFFIN BY THE DOOR** · PICK_UP — "It's stock. You can't steal from an undertaker. He'll always see you again."
+**THE COFFIN BY THE DOOR** · OPEN — "I looked. It's empty, and it's smooth inside, and I shut it again very gently. You do."
+**THE BARBER'S POLE** · TALK_TO — "I asked it for a trim. It didn't try to sell me anything else, so that's one up on most barbers."
+**THE EMPTY STOREFRONT** · OPEN — "They've nailed up the window, with long nails, and whoever did it meant it. There's a door right beside it."
+**OZYMANDIA'S TENT** · PUSH — "You don't push a fortune-teller's tent. She'd have seen you coming, and there'd be a charge for it."
+**THE PHOTOGRAPHER'S WINDOW** · TALK_TO — "I asked him the way. He looked as if he knew, and he wouldn't say."
 
 ## ROOM 22 — THE ROAD TO THE CLAIMS
 

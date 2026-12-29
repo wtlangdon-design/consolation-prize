@@ -1346,29 +1346,29 @@
 
 ## Repeats
 
-**THE LONG TABLE** — LOOK 3 "The top is scored with knife marks in tallies of five, older than the scoreboard. Somebody kept count before there was a slate to keep it on." | LISTEN 3 "A knuckle rapping it, somewhere in memory. The table remembers every point of order."
+**THE LONG TABLE** — LOOK 3 "There are knife marks in it, all in fives. They were keeping score before anybody'd thought of chalk." | LISTEN 3 "I gave it a knock, the way they do. I felt terribly important."
 
-**THE JUDGES' PENCIL** — LOOK 2 "It's been sharpened so often there's hardly any pencil left between the points. Justice, worn to a stub." · 3 "There are tooth marks on it, at both ends. The judges deliberate in the usual way." | LISTEN 3 "The chain clinking against the table leg when the door opens."
+**THE JUDGES' PENCIL** — LOOK 2 "They've sharpened it so often that there's hardly any middle. It's all points. I suppose that's the idea." · 3 "It's been chewed, at both ends. So that's how they decide." | LISTEN 3 "The chain clinked on the table. I was nowhere near it!"
 
-**THE SCOREBOARD** — LOOK 3 "The chalk on the oldest names has been gone over and over, so it won't fade. Losing is kept up as carefully as winning." | LISTEN 3 "Nothing, then a crumb of chalk dropping from the ledge. History, settling."
+**THE SCOREBOARD** — LOOK 3 "They go over the old names, so that they won't fade. They do the losers just as nicely. I thought that was decent of them." | LISTEN 3 "A crumb of chalk fell off. I hope that wasn't anybody."
 
-**THE LAMP OVER THE TABLE** — LOOK 2 "The chain it hangs from has been shortened twice, a link at a time. The liars have been getting closer to the light." · 3 "Its shade is painted green inside, which makes everyone under it look slightly unwell and entirely sincere." | LISTEN 2 "The flame, leaning toward the door and settling back." · 3 "A low hiss. The lamp is the only one here that never exaggerates."
+**THE LAMP OVER THE TABLE** — LOOK 2 "They've let the chain out, twice. The closer it gets, the better they lie." · 3 "It's green inside, so everybody under it looks ill, and honest. It does wonders for me." | LISTEN 2 "That was the flame, sitting back down." · 3 "There's a low hiss. I thought it was the judges."
 
-**THE CHAIRS** — LOOK 2 "The challenger's chair has a short leg. Nobody's fixed it. Nobody thinks the challenger should be comfortable." · 3 "The champion's chair has a cushion. It was won, I'm told, in a duel about the cushion." | LISTEN 2 "The short leg, rocking once as I touch it." · 3 "Two chairs, facing, not speaking. Like an old married couple. Or the judges."
+**THE CHAIRS** — LOOK 2 "The challenger's has got a short leg. They've all noticed, and nobody's said anything. I'm saying something." · 3 "The champion gets a cushion! I'm told he won it, in a duel about the cushion." | LISTEN 2 "It rocked. That's the short leg. You'd be beaten before you'd sat down properly." · 3 "They're facing each other, and they're not speaking. They've been doing this for years."
 
-**THE DOOR TO THE BAR** — LOOK 2 "There is a slot at eye height, with a shutter, so the bar can be told the result without the bar being let in." · 3 "The paint is worn around the handle by men coming in confident and going out otherwise." | LISTEN 3 "A cheer, through the boards, for something that has nothing to do with in here."
+**THE DOOR TO THE BAR** — LOOK 2 "There's a little window in it, with bars, so that they can shout the score through." · 3 "It's all worn, round the handle. They do come in very sure of themselves." | LISTEN 3 "They've all cheered. It wasn't about anything in here. I'd nearly bowed."
 
-**THE SPIT LINE** — LOOK 2 "Some men stand a long way behind it. Some stand on it. Nobody stands in front of it, twice." · 3 "Someone's gone over it with a hot iron to keep it from wearing away. The best-kept thing in the Nugget, after the bar." | LISTEN 2 "It's a line. It doesn't need to say anything." · 3 "Nothing. The boasts it has heard have all gone into the floor."
+**THE SPIT LINE** — LOOK 2 "There's one of you on each side of it. There was a man who stepped over. That's all they'll tell me." · 3 "They go over it with a hot iron, so that it won't wear off. It's the one thing in the Nugget that anybody's kept up." | LISTEN 2 "It's a line. It doesn't have to say anything. Everybody knows." · 3 "I said my name, just to hear how it'd sound from here. It sounded taller."
 
-**THE WINDOW, PAINTED OVER** — LOOK 2 "Someone's scratched a hole in the paint at the corner, at eye height, the size of an eye. I've used it. Everyone has." · 3 "The paint is the same green as the lamp shade. Somebody had a theory about green." | LISTEN 2 "The wind, filed under 'outside', and a cart going by in the margin." · 3 "Nothing. The window is keeping the room's confidence."
+**THE WINDOW, PAINTED OVER** — LOOK 2 "It's the same green as the lamp. I think they just had some left." · 3 "I had a go at seeing round the edge. You can't. I could tell I wasn't the first." | LISTEN 2 "There's a cart going by. He's got no idea what he's missing." · 3 "It doesn't let a thing out. They'll all know it in the bar by supper, just the same."
 
-**THE SECOND RULEBOOK** — LOOK 2 "Amendment Nine: no man may boast of his own mother. Amendment Ten: or anybody else's." · 3 "The binder's spine is held together with string, and the string has an amendment of its own." | LISTEN 2 "A page turning back on its own, to the seating rules." · 3 "Nothing. Fourteen amendments, at rest."
+**THE SECOND RULEBOOK** — LOOK 2 "Amendment Nine says that no man may boast of his own mother. Amendment Ten says, or anybody else's. That must've been quite a night." · 3 "It's all tied up with string. The string's got an amendment of its own." | LISTEN 2 "A page went over, all by itself. It was the seating again." · 3 "I've read it, and I'm still not sure if I'm allowed to listen to it."
 
-**THE RING OF CHAIRS** — LOOK 2 "The chairs nearest the table are worn at the front edge. Everybody leans in." · 3 "There are more chairs than there are men in town who come to duels. Somebody is optimistic about attendance." | LISTEN 2 "One chair creaking as the floor shifts. An audience of one, getting comfortable." · 3 "The ring is waiting for the next fool. I notice I'm standing in the middle of it."
+**THE RING OF CHAIRS** — LOOK 2 "The seats are all worn at the front. That's from leaning in. I'd like to be leaned in for." · 3 "There are more chairs than there are people who come. That's what I call faith." | LISTEN 2 "One of them creaked. That's my whole audience, getting comfortable." · 3 "It's waiting for the next fool. I've just noticed where I'm standing."
 
 ### THE CHALK
-**LOOK** 1 "A stub of chalk on the scoreboard's ledge, worn to the shape of a thumb." · 2 "It lives in a little tin with a lid. Chalk has been stolen before, I'm told, by a man who meant to change history." · 3 "Only the judges may touch it. The most powerful object in the territory, and it's the size of a bean."
-**LISTEN** 1 "Silent. Chalk at rest has nothing to add." · 2 "The tin lid, ticking as the room warms." · 3 "It speaks once a duel, on slate, and then it's done."
+**LOOK** 1 "That little tin's where the judges' chalk lives. It's got its own lid. I haven't got my own lid." · 2 "They keep the lid on because somebody stole it once. He was hoping to change history." · 3 "Only the judges may touch it. It's the most powerful thing in the territory, and it's about as big as a bean."
+**LISTEN** 1 "There isn't a peep out of that tin. It's very discreet, for something that writes on walls." · 2 "The lid ticked. It's only the lamp, warming it up." · 3 "It squeaks once a duel, and then it's history. I'd like it to squeak for me."
 
 ## Overrides
 
