@@ -87,28 +87,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A brass bell on the counter, the kind you strike with the flat of your hand.",
+            "say": "It's a counter bell, the sort you hit with your hand.",
             "repeat": [
-              "The dome is polished bright on top and dull everywhere else. Everybody hits it in the same place.",
-              "It sits beside the chained pen. Between them they are the office's whole idea of service."
+              "It's bright on the top, and it's dull all round the sides. Everybody hits it in just the same place. I'd have liked to be different.",
+              "It's right next to the pen, and the pen's on a chain. I think that's the whole of the service."
             ],
             "then": [
-              "It is the only thing in this office that answers at once."
+              "I should think it's the one bit of this office that gives you an answer straight off."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. A bell that isn't being rung is a bell at its best.",
+            "say": "It isn't ringing. That's when a bell's at its best.",
             "repeat": [
-              "Nothing, but I can tell what it would say. A counter bell is always a little sharp, and always sure of itself.",
-              "Nothing. I have not rung it. I'd like that noted somewhere, and this is the office for it."
+              "I can tell what it'd be, just from looking. It'd be a bit sharp, and it'd be very sure of itself.",
+              "I haven't rung it. I'd like that written down, and I'm in the right place."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "Sump appears before the ring finishes. I suspect he lives in the counter."
+        "USE": "Mr. Sump was there before it had finished ringing. I think he lives in the counter."
       }
     },
     {
@@ -124,19 +124,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The territorial statutes, bound in black, thick as a family Bible and consulted more often.",
+            "say": "That's the law, all of it, in black, and it's as thick as a family Bible.",
             "repeat": [
-              "It isn't chained to anything. Mr Sump trusts the law to stay where it's put, which is more than he trusts a pen.",
-              "The spine has been broken in exactly one place. I suspect it's the page about the height of the counter."
+              "They haven't chained it up. They've chained up the pen. I suppose the law's harder to get into a pocket.",
+              "It's only been bent open in the one place. I'll bet that's the page about how high the counter's got to be."
+            ],
+            "then": [
+              "It looks as if it's had a lot more use."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. A closed book of statutes is the quietest thing a government makes.",
+            "say": "You don't often hear the law this quiet.",
             "repeat": [
-              "The cover creaking, a little, when I lean on the counter beside it.",
-              "Nothing. Everything in it has already been said, in triplicate."
+              "It creaked when I put my elbow down next to it. I took my elbow off.",
+              "It's said it all already. It's said it in triplicate."
             ]
           }
         ],
@@ -158,7 +161,7 @@
         ]
       },
       "overrides": {
-        "OPEN": "It opens to the page about who may open it."
+        "OPEN": "It opened at the page about who's allowed to open it."
       }
     },
     {
@@ -184,23 +187,23 @@
           {
             "say": "The claims ledger. Every filing in the district, in one book, in one hand.",
             "repeat": [
-              "Claim One is on the first page and it is one line long.",
-              "Six thousand entries after it, and all six thousand are looking for the first one."
+              "There's Claim One! It's right there on the first page, and it's one line long.",
+              "There are six thousand more after that one. Every single one of them came out here looking for the first."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The ribbon marker, stirring in the draft from the street. It keeps today's page, and every page was today once.",
+            "say": "The ribbon's stirring in the draft. It's keeping today's page for them.",
             "repeat": [
-              "A page, if I lean close. Not a word.",
-              "Nothing. It has the whole town in it and no opinion about any of it."
+              "If you lean right in, you can hear a page. You can't hear what it says.",
+              "Everybody in town's in there, and it won't say a word about any of them."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "That's the district. I'd need a bigger coat."
+        "PICK_UP": "That's the whole district, that is. I'd need a bigger coat."
       }
     },
     {
@@ -216,28 +219,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A stack of Form 12-C, squared to the edge of the counter.",
+            "say": "That's Form 12-C. You fill in one of those, and you've got a claim!",
             "repeat": [
-              "Each one is numbered in the corner, and the numbers run on without a gap. Nobody has ever taken two.",
-              "The top sheet has gone soft from being read by men in the queue. Nobody has ever filled it in."
+              "They're all numbered, and there isn't a number missing. So not one man's ever taken two. I'm impressed, and I'm a little worried.",
+              "The one on the top's gone soft, from people reading it while they waited. Not one of them's filled it in."
             ],
             "then": [
-              "It is the form a claim is made of, and the stack has never once run low."
+              "It's all squared up, and I don't think it's ever once run low."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Paper this well squared doesn't make a sound.",
+            "say": "It's too tidy to rustle.",
             "repeat": [
-              "The top sheet lifting at one corner when the street door goes, and lying down again.",
-              "Nothing. It is waiting to be counted tonight."
+              "The top one lifts up a bit when the door goes, and then it lies down again. It's got very nice manners.",
+              "It's waiting to be counted. I think it looks forward to it."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "One per applicant. Sump counted the stack this morning. Sump will count it tonight."
+        "PICK_UP": "It's one each. Mr. Sump counts them in the morning, and then he counts them at night, and I don't want to be the difference."
       }
     },
     {
@@ -254,26 +257,29 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A pen, chained to the counter. The chain is longer than the counter requires.",
+            "say": "It's a pen, on a chain. It's quite a long chain.",
             "repeat": [
-              "It has been chained since before the chain was needed, or since somebody proved it was.",
-              "It writes. I've used it. It's a perfectly good pen on a chain, and it knows it."
+              "Either they chained it before anybody'd thought of taking it, or somebody'd thought of it. I'd like to have met him.",
+              "I've used it. It writes beautifully. You can't tell, from the writing, that it's not free to go."
+            ],
+            "then": [
+              "You could write to anybody you liked, as long as they lived at this end of the counter."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A nib, drying. It has the patient tick of a thing that will outlast everyone who signs with it.",
+            "say": "The nib's drying, with a tick. It's going to outlast every one of us, and I think it's been told.",
             "repeat": [
-              "The chain, if I touch it.",
-              "Nothing. It's chained, and quiet about it."
+              "That's only the chain, if I touch it.",
+              "It's not one to complain."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "It's chained. That's the entire design.",
-        "PULL": "The chain is rated for stronger feelings than mine."
+        "PICK_UP": "It's chained. I think that's the whole idea.",
+        "PULL": "I gave it a tug. They've had stronger feelings than mine on the end of that."
       }
     },
     {
@@ -300,25 +306,25 @@
             "say": "A spindle of numbered tickets. I was ninety-one. The dead don't queue, but I've kept my ticket."
           },
           {
-            "say": "A spindle of numbered tickets. I'm ninety-one! It's the first thing in Consolation anybody's given me for nothing. There's one other man in the room, and he's forty.",
+            "say": "You take a ticket, and I'm ninety-one! That's the first thing in Consolation that anybody's given me for nothing. There's one other man waiting, and he's forty.",
             "repeat": [
-              "Ninety-one. The other man is still forty.",
-              "I've taken ninety-two, to see. Nobody stopped me. I'm now two people in the queue."
+              "I'm still ninety-one. He's still forty.",
+              "I took ninety-two as well, just to see. Nobody stopped me. So I'm two people now, and we're neither of us any further on."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. It waits extremely well.",
+            "say": "Not a peep. It's got ninety-three all ready, and it's too polite to say so.",
             "repeat": [
-              "Still nothing. It's very patient.",
-              "Nothing. It waits extremely well."
+              "It's still waiting. I'm learning a lot from it.",
+              "It waits extremely well."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "I've got my ticket. Taking the spindle would be a different sort of crime."
+        "PICK_UP": "I've got my ticket. If I took the whole thing, I'd only have to call myself."
       },
       "walkTo": {
         "x": 935,
@@ -340,25 +346,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The office clock. It is authoritative and it is wrong.",
+            "say": "That's a very commanding sort of a clock. It's wrong.",
             "repeat": [
-              "Eleven minutes fast, and authoritative about it.",
-              "It's the only clock in Consolation that anybody obeys."
+              "It's eleven minutes fast, and it's not sorry.",
+              "It's the only clock in Consolation that anybody does what it says."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Running eleven minutes fast. I know because the church bell disagrees with it, and the church bell is half a step flat.",
+            "say": "It's running eleven minutes fast. I know, because the church bell doesn't agree with it, and the church bell's half a step flat.",
             "repeat": [
-              "Ticking. Fast.",
-              "Ticking. I've stopped hearing it. It took a while."
+              "It's ticking. It's ticking a bit ahead.",
+              "I'd stopped hearing it. It took a while. Now I've gone and listened, and I've got to start again."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I'm not adjusting the Registrar's clock. I want to. I'm not."
+        "USE": "I'm not going to touch the Registrar's clock. I want to. My hands want to. I'm not going to."
       }
     },
     {
@@ -392,19 +398,19 @@
             "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: THE NEXT THING IS SAID · **THE SEALED ARCHIVE DOOR** - LOOK, *once I have been through it*"
           },
           {
-            "say": "A door, locked, with a statute posted beside it explaining precisely who may pass through. I am not among them.",
+            "say": "It's locked, and there's a bit of the law pinned up next to it, saying exactly who's allowed in. I read it right through, in case I was.",
             "repeat": [
-              "The statute beside it lists three persons who may pass. I'm none of them, and neither is Mr Sump.",
-              "Still locked. It's very consistently locked."
+              "It lists three persons who may pass. I'm not any of them, and I don't think Mr. Sump is, either.",
+              "It's still locked. You've got to admire it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. It is very thick and there is nothing behind it that moves.",
+            "say": "It's a very thick door, and there's nothing moving behind it.",
             "repeat": [
-              "Nothing through the door.",
-              "Nothing at all. Whatever's in there isn't moving."
+              "I put my ear on it. It was cold.",
+              "Whatever's in there, it's keeping still."
             ]
           }
         ],
@@ -468,8 +474,8 @@
         ]
       },
       "overrides": {
-        "OPEN": "Locked. It's the only locked door in Consolation.",
-        "PULL": "Locked, and it doesn't give at all. I gave it every chance."
+        "OPEN": "It's locked. There are other locked doors in Consolation, but this one means it.",
+        "PULL": "It didn't budge. I gave it every chance."
       }
     },
     {
@@ -494,28 +500,25 @@
             "sceneLine": true
           },
           {
-            "say": "Forms in triplicate, and a sign explaining that the third copy is for the applicant.",
+            "say": "It's all forms, in triplicate, and there's a sign. It says you're to keep the third copy yourself. There isn't a third copy of anything.",
             "repeat": [
-              "Twelve slots. The third-copy slot is empty in all twelve.",
-              "I've taken one of each. It seemed prudent. It wasn't."
-            ],
-            "then": [
-              "There is no third copy in any of the slots."
+              "I've been along every slot, looking for a third copy. I've started to think it's a sort of a test.",
+              "I took one of each. I thought it'd save time. I've got a pocket full of forms now, and I'm no further on."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Paper, settling. It is a sound like a very slow argument.",
+            "say": "It's paper, settling. It's like listening to a very slow argument.",
             "repeat": [
-              "Paper, settling.",
-              "Nothing. Even the paper's waiting."
+              "It's settled a bit more. I don't know who's winning.",
+              "Even the paper's waiting."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "I've already taken one of each. It didn't help."
+        "PICK_UP": "I've already got one of each. It didn't help."
       },
       "walkTo": {
         "x": 698,
@@ -537,28 +540,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Every claim in the district, pinned and numbered.",
+            "say": "There's every claim in the district, all pinned and numbered!",
             "repeat": [
-              "There's no cross on it. I'd hoped for a cross. A big one, in red.",
-              "Somebody has put a pin in it and taken the pin out again. There is a hole."
+              "They haven't put a cross on it. I'd really hoped for a cross. A big one, in red.",
+              "Somebody's stuck a pin in it, once, and then he's pulled it out again. You can see the hole."
             ],
             "then": [
-              "Claim One is a rectangle like all the others."
+              "I went straight to Claim One. It's just a box, the same as all the others."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "One pin, loose in its hole, rattling faintly. Somebody's claim, coming unstuck.",
+            "say": "There's one pin working its way out, and it's rattling. That's somebody's claim, that is.",
             "repeat": [
-              "Paper, flat to the wall.",
-              "Nothing. The pins aren't talking."
+              "It's a good flat map. It isn't trying to tell me anything.",
+              "The pins aren't talking. I expect they've been told not to."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "It's pinned to the wall, and it's the only accurate map in town. I'm not going to be the man who changes that."
+        "PICK_UP": "It's pinned to the wall, and it's the only map in town that's right. They'd better hang on to it."
       },
       "walkTo": {
         "x": 748,
@@ -580,25 +583,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A bench along the wall for those waiting. It seats nine.",
+            "say": "It's a bench for waiting on, and it'll take nine. That's not a good sign.",
             "repeat": [
-              "The seat is worn at one end only. Everybody sits nearest the window.",
-              "I've sat on it. It's a bench, and it's doing what it can."
+              "It's only worn down at the one end. They all want to sit by the window. I suppose you can see people going past who aren't waiting.",
+              "I've sat on it. It's a bench. It's doing its best."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The bench creaking under nobody. It seats nine, and it remembers every one of them.",
+            "say": "It creaked, and there's nobody on it. I think it was just going over old times.",
             "repeat": [
-              "A slat, ticking now and then. Waiting, done in wood.",
-              "Nothing. There's nobody on it."
+              "There's a slat that ticks. If you could hear waiting, that's what it'd be.",
+              "It's very quiet, for something that's heard so much sighing."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I sit. The bench seats nine and was built expecting all of them. That's a lot of expectation for one man."
+        "USE": "I sat down. It'll take nine, and it was ready for all of us. I felt I'd let it down."
       },
       "walkTo": {
         "x": 420,
@@ -630,10 +633,13 @@
             "say": "Somewhere behind that partition is a certificate asserting my death, filed correctly, in perfect order. It is the best-organized thing that has ever happened to me."
           },
           {
-            "say": "A counter built a little too high to lean on comfortably. I've tested this. Repeatedly.",
+            "say": "They've built it just a bit too high to lean on. I know, because I've tried it.",
             "repeat": [
-              "Worn in a band where four thousand men have rested their forearms and been told to wait.",
-              "There's a brass rail along the front. Somebody once expected a crowd."
+              "There's a dip all along the edge, where they've put their arms. That's four thousand men, and they were all told to wait.",
+              "There's a brass rail along the front. Somebody was expecting a crowd, once. I'd like to have heard him say so."
+            ],
+            "then": [
+              "I've tried it four different ways."
             ]
           }
         ],
@@ -649,16 +655,16 @@
             "say": "Sump, stamping. Every third document is somebody becoming official. I know the weight of it now."
           },
           {
-            "say": "Wood, worn hollow where a great many elbows have waited, giving back a little of the room.",
+            "say": "It's worn hollow with elbows, so it gives you back a bit of the room. It's got quite a nice tone.",
             "repeat": [
-              "The clock, over my shoulder, and nothing from the counter.",
-              "Wood, being leaned on. By me. Against advice."
+              "That's the clock, behind me. The counter's got no comment.",
+              "That's me, leaning on it. I know. I know."
             ]
           }
         ]
       },
       "overrides": {
-        "TALK_TO": "I clear my throat at the counter. The counter refers me to the appropriate line."
+        "TALK_TO": "I cleared my throat at the counter. I believe it told me I was in the wrong line."
       },
       "walkTo": {
         "x": 875,
@@ -690,28 +696,28 @@
             "say": "Two roped lines, FILING and INQUIRIES, and no line for the deceased. I'd make a fuss, but who'd write it down?"
           },
           {
-            "say": "Two roped lines, two signs. FILING and INQUIRIES.",
+            "say": "There are two lines, with ropes. One's for FILING, and one's for INQUIRIES.",
             "repeat": [
-              "The ropes have been up long enough to have worn the paint off the posts.",
-              "I've stood in both, to be sure. It made no difference to anything."
+              "The ropes have been up for so long that they've worn the shine off the posts. That's a lot of nobody.",
+              "I've stood in both of them, to be fair. I didn't get anywhere in either, but I did it twice as fast."
             ],
             "then": [
-              "There is nobody in either of them and the ropes are up regardless."
+              "There's nobody in either of them, and they've still got the ropes up."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Two empty queues are quieter than one.",
+            "say": "You'd think two empty lines would sound the same as one. They're quieter.",
             "repeat": [
-              "Nothing.",
-              "Nothing at all. There is a clock, and there is a man, and that is the whole of it."
+              "A rope creaked. I think somebody's just not turned up.",
+              "There's a clock, and there's a man, and that's everybody."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I stand in INQUIRIES, then in FILING. I am the entire queue in both, and I'm still not at the front."
+        "USE": "I stood in INQUIRIES, and then I stood in FILING. I'm the whole line, in both of them, and I'm still not at the front."
       }
     },
     {
@@ -727,28 +733,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A wooden partition from the counter to the ceiling, posts and rails, with the clerk's side behind it. It is built like a bank's, to guard a room full of paper.",
+            "say": "It goes from the counter right up to the ceiling, with rails, like at a bank. They've got a whole room full of paper back there, and they're not taking any chances.",
             "repeat": [
-              "You can see through it to the office, and you can't get to the office. That is the whole of this room, in one piece of joinery.",
-              "There is no gate in it that I can see. Mr Sump is on the far side every time I come in, and I have never once seen him get there."
+              "You can see right through to the office, and you can't get to it. If I had to draw you a picture of this place, I'd just draw that.",
+              "There isn't a gate in it. I've looked. He's on the other side of it every time I come in, and I've never once seen him get there."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The office on the far side, a little quieter than the office on this side.",
+            "say": "It's a bit quieter on that side than it is on this one. It's the same air.",
             "repeat": [
-              "A draft through the rails, too low to whistle. It tries for a note and is refused.",
-              "Nothing. A partition has no need to raise its voice."
+              "There's a draft in the rails, and it's trying for a note. It hasn't filled in the form.",
+              "It's a partition. It doesn't have to raise its voice."
             ],
             "then": [
-              "It is the same air. It has been told which side it's on."
+              "I think it's been told."
             ]
           }
         ]
       },
       "overrides": {
-        "PUSH": "The public side is this side. The partition exists so that fact needs no discussing."
+        "PUSH": "This is my side. I pushed it, to see, and it's still my side."
       },
       "walkTo": {
         "x": 915,
@@ -774,19 +780,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The door out. It has a bell on a spring that announces everyone.",
+            "say": "That's the way out. It's got a bell over it, so everybody gets announced.",
             "repeat": [
-              "The bell announces everybody the same. The Colonel, me, a strong wind.",
-              "Mr Sump hasn't looked up at that bell in years, I'd guess."
+              "It rings just the same for everybody. It's the same for the Colonel, and it's the same for me, and it's the same for a good stiff wind. I like that bell.",
+              "Mr. Sump doesn't look up when it goes. I don't think he's looked up since they put it in."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The street.",
+            "say": "That's the street.",
             "repeat": [
-              "The street.",
-              "The bell, faintly, still settling."
+              "It's still out there, going on without me.",
+              "The bell's still settling. I must've come in harder than I thought."
             ]
           }
         ]

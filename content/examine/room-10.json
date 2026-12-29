@@ -13,14 +13,14 @@
     {
       "name": "THE CHAIRS",
       "LOOK_AT": [
-        "Six chairs, each more comfortable than anything else in the territory. A man could wait here all day, and that is the design.",
-        "The cushions are plumped after every visitor. I have watched the clerk do it, tenderly.",
-        "Each one faces the inner door. You wait looking at the thing you are waiting for."
+        "Look at those! I've slept on worse than that, and paid for it. You could wait in one of those all day. I think you do.",
+        "He plumps up the cushions after everybody. I've watched him do it. It's the only time he looks happy.",
+        "They're all facing that inner door. So you sit there, and you look at what you're waiting for, and it's shut."
       ],
       "LISTEN_TO": [
-        "Upholstery, accepting someone's shape. It approves of everyone.",
-        "Leather, settling. That is the sound of somebody deciding to stay a bit longer.",
-        "A long, comfortable exhale of horsehair. It is the sound of an afternoon going missing."
+        "It gave a sort of a sigh, and it took my shape. I've never been so welcome.",
+        "Leather. That's somebody deciding that he'll stay a bit longer.",
+        "That was a long, comfortable breath. I think it was my afternoon."
       ],
       "acts": [
         {
@@ -32,7 +32,7 @@
         }
       ],
       "overrides": {
-        "USE": "I sat, and time evaporated. These chairs are how the Company buys time — literally, in bulk, from visitors."
+        "USE": "I sat down for a minute. I don't know what time it is now. I don't think that clock's going to help me."
       }
     },
     {
@@ -41,47 +41,47 @@
         "THE RUG"
       ],
       "LOOK_AT": [
-        "An actual carpet, red as a promise, freighted a thousand miles so that boots could apologize for themselves at the door.",
-        "Turkish, or claiming to be. The only floor covering in Consolation, and it goes right up to the mud at the threshold.",
-        "A path is worn in it from the street door to the inner door, and nowhere else. Nobody wanders in here."
+        "It's a carpet! It's a real one, and it's red, and it came a thousand miles. I went back outside and wiped my boots. Then I'd got mud on them from outside.",
+        "It's Turkish, or it's been told to say so. It goes right up to the door, and then there's the mud. They're not speaking.",
+        "There's a path worn in it, straight from the street to that inner door. You can see that they don't wander about in here."
       ],
       "LISTEN_TO": [
-        "Nothing. It swallows footsteps whole. You could be robbed here politely and not hear it coming.",
-        "Nothing. It takes my footsteps and keeps them.",
-        "A faint grit underfoot by the door, where the territory got in."
+        "You can't hear your own feet. A thing like that could make a man feel very important, or not there at all.",
+        "It's had my footsteps, and it hasn't given them back.",
+        "There's a bit of grit, just by the door. That's the territory. It got one boot in."
       ],
       "overrides": {
-        "PULL": "It runs under the desk, under the door, and — for all I know — under the town."
+        "PULL": "It goes in under the desk, and then it goes in under the door. For all I know, we're all of us standing on it."
       }
     },
     {
       "name": "THE PORTRAIT OF FANSHAWE",
       "LOOK_AT": [
-        "The Colonel, in oils, one hand on a globe! Now there's a man who became somebody. The globe is turned so his thumb covers the East.",
-        "The painter has given him a kindly eye and a firm jaw and charged, I imagine, for both.",
-        "A brass plate below it: COL. A. FANSHAWE, FOUNDER. The rank is engraved deeper than the name."
+        "That's the Colonel, in oils, with one hand on the world! Now, there's a man who's become somebody. He's got his thumb over the East. I'm trying not to take it personally.",
+        "They've given him kind eyes and a strong jaw. I wonder if you pay for those separately.",
+        "There's a brass plate. COL. A. FANSHAWE, FOUNDER. They've cut the COL. in deeper than all the rest."
       ],
       "LISTEN_TO": [
-        "Canvas. Even the painting says nothing without an appointment.",
-        "The frame ticks against the wall when the inner door opens. He knows when somebody is going in.",
-        "Nothing. An oil portrait at rest is the most patient listener in the building."
+        "Canvas. I don't think it speaks without an appointment, either.",
+        "The frame ticks on the wall, whenever that inner door opens. He always knows when somebody's getting in.",
+        "He's a wonderful listener. I'd told him quite a lot before I remembered he was paint."
       ],
       "overrides": {
-        "PUSH": "Straightened it. It was straight. It is now very slightly crooked and I feel I have accomplished something.",
-        "USE": "I spun it. His thumb-mark is worn into it over the East. I stopped spinning it."
+        "PUSH": "I straightened it. It'd been straight. It's a bit crooked now, and I've got to live with that.",
+        "USE": "I tried to give the globe a spin, to see what he's got his thumb on. It's a painting. I did know that."
       }
     },
     {
       "name": "THE PROSPECTUS RACK",
       "LOOK_AT": [
-        "Pamphlets: CONSOLATION — TERRITORY OF TOMORROW. The artist has drawn the town with a river it does not have, running gold it has not got.",
-        "On the back of each pamphlet, a small form: I WISH TO INVEST $___ IN TOMORROW. Several have been filled in and not mailed.",
-        "The river in the drawing has a steamboat on it now. Each edition, the town gets more water."
+        "CONSOLATION: TERRITORY OF TOMORROW! There's a drawing of the town, and it's got a river. I've been all over this town. I'd have noticed a river.",
+        "There's a form on the back. I WISH TO INVEST $___ IN TOMORROW. A few people have filled one in, and then put it back in the rack. I know how they feel.",
+        "The river's got a steamboat on it in this one. It gets a bit wetter every time they print it."
       ],
       "LISTEN_TO": [
-        "Paper, riffling in the door's draft. Optimism, ventilated.",
-        "A pamphlet slipping down in its slot, settling into a better position.",
-        "Nothing. Tomorrow keeps very quiet in print."
+        "They riffle when the door opens. It's a hopeful little noise.",
+        "One of them's slid down in its slot. It's making itself comfortable. Everything does, in here.",
+        "You don't hear much out of tomorrow. It's very well printed, though."
       ],
       "acts": [
         {
@@ -101,17 +101,17 @@
     {
       "name": "THE CLOCK",
       "LOOK_AT": [
-        "A fine clock, eleven minutes slow. In this building, your appointment is always slightly sooner than you think, and you are always slightly late.",
-        "It's been wound with great care, and it's still eleven minutes slow. Somebody here likes it that way.",
-        "Brass pendulum, walnut case. It is the best-made lie in the room, and it has competition."
+        "It's a lovely clock, and it's eleven minutes slow. So whenever you've got an appointment in here, you're late for it, and they're very nice about it.",
+        "Somebody winds it every day. You can see they take trouble. And it's still eleven minutes slow! I think somebody likes it there.",
+        "That's a brass pendulum, and that's a walnut case. I've never seen anything so handsome be so wrong. I find it encouraging."
       ],
       "LISTEN_TO": [
-        "It ticks with authority. Wrong, but with authority.",
-        "Tick. Tick. Wrong, wrong, with conviction.",
-        "The chime, gathering itself. It will strike eleven minutes after the town has gone to lunch."
+        "What a tick! You'd believe anything it told you.",
+        "Tick, it says. It's wrong every time, and it never gets any less sure.",
+        "It's getting ready to strike. The rest of the town'll have had its lunch by now."
       ],
       "overrides": {
-        "USE": "Setting it right would be an act of vandalism against a working system."
+        "USE": "I could put it right. I've got a feeling that it'd break something."
       }
     },
     {
@@ -120,31 +120,31 @@
         "THE CLERK'S DESK"
       ],
       "LOOK_AT": [
-        "High enough that you address the clerk's collar. Papers pass over it in one direction only.",
-        "A brass bell on the desk, polished, with no sign it has ever been rung. The clerk sees you coming.",
-        "The clerk's book is open at today. My name is in it already, with the time I arrived: eleven minutes early."
+        "It comes up to about here on me, so I've been talking to his collar. The papers all go across it one way. I haven't seen any come back.",
+        "He's got a bell, and it's never been rung. It doesn't need it. He's already seen you, and he's already busy.",
+        "His book's open at today, and I'm in it! It says what time I got here. It says I'm eleven minutes early."
       ],
       "LISTEN_TO": [
-        "A pen nib, somewhere behind the panelling, writing without pause.",
-        "The pen nib again, behind the panelling, steady as rain.",
-        "The clerk, breathing through his nose with the patience of a professional."
+        "There's another pen going, somewhere in behind the panels. It doesn't stop to think.",
+        "That pen's still at it. It's as steady as rain. I'd love to know what it's saying.",
+        "He's breathing through his nose. He's had training."
       ]
     },
     {
       "name": "THE CLERK",
       "LOOK_AT": [
-        "The clerk: young, pomaded, parted exactly down the middle, as though he had been filed. He has not looked up since I came in.",
-        "Sleeve garters, and a collar so stiff he turns his whole body to read the next line. He has not had to turn it toward me.",
-        "He keeps his ledger the way other men keep a vow. I hope whatever it promised him, he gets."
+        "That's the straightest parting I ever saw. I think he had it surveyed. He hasn't looked up since I came in, so I've had a good long time to admire it.",
+        "That collar's so stiff that he's got to turn all of him round to read the next line. He hasn't turned any of him round for me.",
+        "He keeps that ledger the way you'd keep a promise. I hope it's keeping one for him."
       ],
       "LISTEN_TO": [
-        "The scratch of his nib. He writes the way the clock ticks: steadily, and with no interest in me.",
-        "His blotter: pressed, lifted, pressed. He blots like a man who has never once smudged.",
-        "Nothing from him at all. A man can be silent politely, and he is doing it at me."
+        "That's his pen, scratching away. He's got a beautiful even hand, and none of it's about me.",
+        "He blots it, and he lifts it, and he blots it. I don't believe that man's ever had a smudge.",
+        "He isn't saying anything, and he's doing it at me."
       ],
       "overrides": {
-        "PICK_UP": "He is fixed to that stool by a sense of duty. I would need a crowbar, and a better reason.",
-        "USE": "I leaned on his desk, in a familiar way. He waited until I stopped."
+        "PICK_UP": "He's stuck to that stool by a sense of duty. I'd need a crowbar, and I'd need an appointment.",
+        "USE": "I leaned on his desk, in a friendly sort of way. He waited until it was over."
       }
     },
     {
@@ -153,14 +153,14 @@
         "THE INNER DOOR"
       ],
       "LOOK_AT": [
-        "Panelled, brass-handled, and it opens for you exactly when the Colonel finds it useful. I have watched men age in front of it.",
-        "The handle is polished on the inside of the curve, where the Colonel's hand goes, and dull where a visitor would reach.",
-        "A pane of frosted glass at head height, through which nothing can be seen and everything is suggested."
+        "That's the Colonel's door. It's got brass on it, and panels, and it opens when it suits him. I'll bet there are men who've had birthdays out here.",
+        "The handle's worn bright round on the far side, where he takes hold of it. On our side it's hardly been touched.",
+        "There's a pane of frosted glass in it, up about as high as my head. You can't see a thing through it. You're allowed to wonder, though."
       ],
       "LISTEN_TO": [
-        "Voices, shaped like laughter, sized like arithmetic.",
-        "A laugh behind it, generous and long. Somebody is being given something.",
-        "Nothing. Then the latch, and the door opens exactly as I look away from it."
+        "That's voices. It sounds like laughing, and it adds up like arithmetic.",
+        "Somebody had a good long laugh in there. I think he's being given something.",
+        "I listened for a whole minute, and then I looked away, and it opened. It's shut again now."
       ]
     },
     {
@@ -169,14 +169,14 @@
         "THE WINDOW"
       ],
       "LOOK_AT": [
-        "Half-drawn, always, at the same angle. The Company sees the street; the street sees slats.",
-        "The slats are dusted. The window behind them is not.",
-        "Through the slats, the street in strips: a horse's head, a wheel, a man's boots, and nothing whole."
+        "They're half down, and they're always half down. You can see out, and nobody can see in. I waved at a man, and he didn't know.",
+        "They've dusted the slats. They haven't dusted the window. I suppose they only do the side you're meant to look at.",
+        "You get the street in strips. There's a horse's head, and there's a wheel, and there's somebody's boots. I'm trying to work out if they go together."
       ],
       "LISTEN_TO": [
-        "A tap when the wind moves them. The building's one nervous habit.",
-        "A slat ticking in the draft from the door.",
-        "The street, cut into slices and served politely."
+        "They tap in the draft. Nothing else in here ever fidgets.",
+        "One slat, ticking away. I put my finger on it, and it stopped, and I felt I'd been rude.",
+        "That's the street, only they've sliced it up for you."
       ],
       "acts": [
         {
@@ -191,40 +191,40 @@
     {
       "name": "THE SPITTOON, POLISHED",
       "LOOK_AT": [
-        "A spittoon polished to a shine that forbids its purpose. Nobody has ever dared.",
-        "My face is in it, warped and improved. It is a very flattering spittoon.",
-        "There is a small brass plaque on it, which says PRESENTED, and nothing else."
+        "That's the cleanest spittoon in the West! You can tell nobody's ever dared.",
+        "I can see my face in it, and it's done wonders for the chin. That's a very kind spittoon.",
+        "There's a little plaque on it, and it says PRESENTED. It doesn't say who by, and it doesn't say what they'd done."
       ],
       "LISTEN_TO": [
-        "A ring, faint, like a bell that regrets being one.",
-        "A hum when the door closes, tuned more or less to F.",
-        "Nothing. It's never been used, and it's never looked better."
+        "There's a ring in there, very faint. I think it wanted to be a bell.",
+        "It hums when the door shuts. That's an F, near enough to shake hands with.",
+        "Not a drop. It's never been used, and it's never looked better. I'll try to live like that."
       ]
     },
     {
       "name": "THE MAP OF HOLDINGS",
       "LOOK_AT": [
-        "The district again, but coloured: what the Company owns is green, and the map is mostly green. The white bits are what's left for the rest of us, and they look apologetic about it.",
-        "The green is hand-tinted, and someone has gone over the edges twice, so there is no doubt where the Company ends. It does not, much.",
-        "The legend has two entries: COMPANY and OTHER. OTHER is in very small type."
+        "Everything the Company's got is green, and it's nearly all green. There are a few white bits, for the rest of us. They look as if they're sorry to be a nuisance.",
+        "Somebody's gone round the edges twice, so you'd know just where the Company stops. You've got to look quite hard to find it stopping.",
+        "There's a key, down in the corner. It says COMPANY, and then it says OTHER. They've written OTHER very small."
       ],
       "LISTEN_TO": [
-        "Nothing. The green does not need to say anything.",
-        "Nothing. Paper with this much green on it is very composed.",
-        "The frame tapping the wall as the inner door shuts."
+        "It's got no call to say anything. It's got everything else.",
+        "That's the sort of quiet you get with a lot of property.",
+        "It knocked on the wall when that inner door shut. I nearly said 'come in.'"
       ]
     },
     {
       "name": "THE MODEL",
       "LOOK_AT": [
-        "A scale model of Consolation as it will be. A bank, an opera house, a second church, a park. It is beautifully made. By the dust, it has been beautifully made for years.",
-        "The opera house has tiny painted posters on it for an opera that hasn't been written. I'd tune its piano for nothing.",
-        "The model's Main Street is paved. The real one is three yards away and is not."
+        "It's Consolation, only finished! There's a bank, and an opera house, and another church, and a park. It's beautiful work. From the dust, it's been beautiful for some time.",
+        "There are tiny posters on the opera house, for an opera that nobody's written. I'd tune the piano for nothing. I'd need very small hands.",
+        "They've paved Main Street! I went to the door and checked. They've only done the little one."
       ],
       "LISTEN_TO": [
-        "Nothing.",
-        "Nothing. A town in miniature is even quieter than the real one.",
-        "A tiny bell in the model church, ringing when I knock the table. It is in tune, which is how I know it is a model."
+        "Nothing. It must be a Sunday in there.",
+        "You'd think with an opera house you'd get something.",
+        "I bumped the table, and the little church rang its little bell! It was in tune. That's how you know it's a model."
       ],
       "acts": [
         {
@@ -239,53 +239,53 @@
     {
       "name": "THE MAP WALL",
       "LOOK_AT": [
-        "Maps to Mott's strike, framed, for sale. Eleven different maps, all of them authoritative, all of them different.",
-        "Each one is priced. The more certain the map, the higher the price, and the most certain is very expensive indeed.",
-        "I've stood in front of them for a while now. The strike has been in eleven places, and I haven't moved."
+        "They'll sell you a map to Mott's strike! They'll sell you eleven. They're all quite sure where it is, and it's in eleven places.",
+        "The surer the map is, the more it costs. That one's certain. I can't even afford to stand near it.",
+        "I've been standing here for a while now, and that strike's been all over the district. I haven't moved."
       ],
       "LISTEN_TO": [
         "Nothing.",
-        "Nothing. Eleven confident maps, not arguing with each other in public.",
-        "The glass of one frame humming faintly when a wagon passes."
+        "They don't argue. I think that's very well managed, with eleven of them.",
+        "The glass hums when a wagon goes by. It's the big one. It would be."
       ]
     },
     {
       "name": "THE TESTIMONIALS",
       "LOOK_AT": [
-        "Framed letters of thanks from satisfied claimholders. Four of them. I've read the dates. They're all from the first two years.",
-        "One thanks the Company 'for everything'. It does not go into detail.",
-        "There's room on the wall for forty. Somebody planned for more gratitude than arrived. I'd be delighted to be the fifth."
+        "Letters of thanks, in frames! There are four of them, and every one's from a man who struck something. I had a look at the dates. It was all quite early on.",
+        "This one says thank you 'for everything.' He doesn't go into it.",
+        "They've left room up there for about forty. I'd be delighted to be the fifth! I've started thinking what I'd say."
       ],
       "LISTEN_TO": [
         "Nothing.",
-        "Nothing. Thanks, framed, goes very quiet after two years.",
-        "A frame settling on its wire. Even the gratitude is sagging."
+        "It's gone very quiet, for gratitude.",
+        "One of them's slipped a bit on its wire. I straightened it. You've got to look after the ones you've got."
       ]
     },
     {
       "name": "THE SUBSCRIPTION BOOK",
       "LOOK_AT": [
-        "Shares in the Company, at a dollar. A long list of names, and beside each a small number, and the numbers were larger nearer the top of the page.",
-        "There is a pen beside it, inked and ready. It is the only pen in town that is always inked.",
-        "The last name on the page has subscribed for one share. It is spelled carefully, as if it mattered."
+        "You can buy shares in the Company, at a dollar each. It's all names, and how many they took. The numbers were a lot bigger up at the top.",
+        "There's a pen, and it's been dipped, and it's ready. Everywhere else in this town, you've got to ask for the ink.",
+        "The last one's only bought one share. He's written his name so carefully. I hope it's doing well for him."
       ],
       "LISTEN_TO": [
         "Nothing.",
-        "The page lifting in the warm air off the stove.",
-        "Nothing. It's waiting for the next small number."
+        "The page lifts up a little, in the warm air off the stove. That's a nice touch.",
+        "It's waiting for the next small number."
       ]
     },
     {
       "name": "THE STOVE",
       "LOOK_AT": [
-        "A stove, lit, in a lobby, in July. Nobody who comes in here is ever cold.",
-        "There are scraps of paper in the ash pan, half burned. The Company heats its lobby with what it no longer needs.",
-        "It's very warm in here. You don't want to leave, and you don't want to take your coat off, so you sit. I sat."
+        "They've got the stove lit, and it's July! You'd never be cold in here. You'd never be let.",
+        "There's some paper in the ash pan that's only half burned. That's a funny thing to keep warm with.",
+        "It's lovely and warm. You don't want to go, and you don't like to take your coat off, so you sit down. I've only just noticed that I sat down."
       ],
       "LISTEN_TO": [
-        "Burning. Paper, I think, rather than wood.",
-        "A soft collapse in the firebox as something settles.",
-        "Burning, steadily. It is never allowed to go out, which is the most expensive thing in the room."
+        "It's burning. I'd say that was paper, and not wood. It's in more of a hurry.",
+        "Something in there's just given way, very softly.",
+        "It never goes out. I'd hate to see what that costs. I don't think I'm meant to wonder."
       ]
     }
   ]

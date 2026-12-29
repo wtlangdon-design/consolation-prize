@@ -182,24 +182,24 @@ Twelve rooms, fully written. These include every load-bearing room and every spe
 *Ten hotspots. The anachronism pillar's showcase room.*
 
 **THE NUMBER SPINDLE**
-> **LOOK:** "A spindle of numbered tickets. I'm ninety-one! It's the first thing in Consolation anybody's given me for nothing. There's one other man in the room, and he's forty."
-> **LISTEN:** "Nothing. It waits extremely well."
+> **LOOK:** "You take a ticket, and I'm ninety-one! That's the first thing in Consolation that anybody's given me for nothing. There's one other man waiting, and he's forty."
+> **LISTEN:** "Not a peep. It's got ninety-three all ready, and it's too polite to say so."
 
 **THE TWO LINES**
 > **LOOK:** "Two lines, two signs. FILING and INQUIRIES. Everyone in the FILING line is inquiring and everyone in the INQUIRIES line is filing. Nobody has raised it."
 > **LISTEN:** "Shuffling. Patient. These are people who have made their peace."
 
 **THE FORMS RACK**
-> **LOOK:** "Forms in triplicate, and a sign explaining that the third copy is for the applicant. There is no third copy in any of the slots."
-> **LISTEN:** "Paper, settling. It is a sound like a very slow argument."
+> **LOOK:** "It's all forms, in triplicate, and there's a sign. It says you're to keep the third copy yourself. There isn't a third copy of anything."
+> **LISTEN:** "It's paper, settling. It's like listening to a very slow argument."
 
 **SUMP'S CLOCK**
-> **LOOK:** "The office clock. It is authoritative and it is wrong."
-> **LISTEN:** "Running eleven minutes fast. I know because the church bell disagrees with it, and the church bell is half a step flat."
+> **LOOK:** "That's a very commanding sort of a clock. It's wrong."
+> **LISTEN:** "It's running eleven minutes fast. I know, because the church bell doesn't agree with it, and the church bell's half a step flat."
 
 **THE SEALED ARCHIVE DOOR**
-> **LOOK:** "A door, locked, with a statute posted beside it explaining precisely who may pass through. I am not among them."
-> **LISTEN:** "Nothing. It is very thick and there is nothing behind it that moves."
+> **LOOK:** "It's locked, and there's a bit of the law pinned up next to it, saying exactly who's allowed in. I read it right through, in case I was."
+> **LISTEN:** "It's a very thick door, and there's nothing moving behind it."
 
 **THE LEDGER** · **THE COUNTER** · **THE BENCH** · **THE MAP OF CLAIMS** · **SUMP'S PEN** — *(working script)*
 
@@ -644,48 +644,48 @@ The only prose line in the entire room, on the correct spot:
 *Ten hotspots. Every chair is comfortable.*
 
 **THE CHAIRS**
-> **LOOK:** "Six chairs, each more comfortable than anything else in the territory. A man could wait here all day, and that is the design."
-> **LISTEN:** "Upholstery, accepting someone's shape. It approves of everyone."
+> **LOOK:** "Look at those! I've slept on worse than that, and paid for it. You could wait in one of those all day. I think you do."
+> **LISTEN:** "It gave a sort of a sigh, and it took my shape. I've never been so welcome."
 
 **THE CARPET**
-> **LOOK:** "An actual carpet, red as a promise, freighted a thousand miles so that boots could apologize for themselves at the door."
-> **LISTEN:** "Nothing. It swallows footsteps whole. You could be robbed here politely and not hear it coming."
+> **LOOK:** "It's a carpet! It's a real one, and it's red, and it came a thousand miles. I went back outside and wiped my boots. Then I'd got mud on them from outside."
+> **LISTEN:** "You can't hear your own feet. A thing like that could make a man feel very important, or not there at all."
 
 **THE PORTRAIT OF FANSHAWE**
-> **LOOK:** "The Colonel, in oils, one hand on a globe! Now there's a man who became somebody. The globe is turned so his thumb covers the East."
-> **LISTEN:** "Canvas. Even the painting says nothing without an appointment."
+> **LOOK:** "That's the Colonel, in oils, with one hand on the world! Now, there's a man who's become somebody. He's got his thumb over the East. I'm trying not to take it personally."
+> **LISTEN:** "Canvas. I don't think it speaks without an appointment, either."
 
 **THE PROSPECTUS RACK**
-> **LOOK:** "Pamphlets: CONSOLATION — TERRITORY OF TOMORROW. The artist has drawn the town with a river it does not have, running gold it has not got."
-> **LISTEN:** "Paper, riffling in the door's draft. Optimism, ventilated."
+> **LOOK:** "CONSOLATION: TERRITORY OF TOMORROW! There's a drawing of the town, and it's got a river. I've been all over this town. I'd have noticed a river."
+> **LISTEN:** "They riffle when the door opens. It's a hopeful little noise."
 
 **THE CLOCK**
-> **LOOK:** "A fine clock, eleven minutes slow. In this building, your appointment is always slightly sooner than you think, and you are always slightly late."
-> **LISTEN:** "It ticks with authority. Wrong, but with authority."
+> **LOOK:** "It's a lovely clock, and it's eleven minutes slow. So whenever you've got an appointment in here, you're late for it, and they're very nice about it."
+> **LISTEN:** "What a tick! You'd believe anything it told you."
 
 **THE RECEPTION DESK**
-> **LOOK:** "High enough that you address the clerk's collar. Papers pass over it in one direction only."
-> **LISTEN:** "A pen nib, somewhere behind the panelling, writing without pause."
+> **LOOK:** "It comes up to about here on me, so I've been talking to his collar. The papers all go across it one way. I haven't seen any come back."
+> **LISTEN:** "There's another pen going, somewhere in behind the panels. It doesn't stop to think."
 
 **THE CLERK**
-> **LOOK:** "The clerk: young, pomaded, parted exactly down the middle, as though he had been filed. He has not looked up since I came in."
-> **LISTEN:** "The scratch of his nib. He writes the way the clock ticks: steadily, and with no interest in me."
+> **LOOK:** "That's the straightest parting I ever saw. I think he had it surveyed. He hasn't looked up since I came in, so I've had a good long time to admire it."
+> **LISTEN:** "That's his pen, scratching away. He's got a beautiful even hand, and none of it's about me."
 
 **THE DOOR TO THE OFFICE**
-> **LOOK:** "Panelled, brass-handled, and it opens for you exactly when the Colonel finds it useful. I have watched men age in front of it."
-> **LISTEN:** "Voices, shaped like laughter, sized like arithmetic."
+> **LOOK:** "That's the Colonel's door. It's got brass on it, and panels, and it opens when it suits him. I'll bet there are men who've had birthdays out here."
+> **LISTEN:** "That's voices. It sounds like laughing, and it adds up like arithmetic."
 
 **THE WINDOW BLINDS**
-> **LOOK:** "Half-drawn, always, at the same angle. The Company sees the street; the street sees slats."
-> **LISTEN:** "A tap when the wind moves them. The building's one nervous habit."
+> **LOOK:** "They're half down, and they're always half down. You can see out, and nobody can see in. I waved at a man, and he didn't know."
+> **LISTEN:** "They tap in the draft. Nothing else in here ever fidgets."
 
 **THE SPITTOON, POLISHED**
-> **LOOK:** "A spittoon polished to a shine that forbids its purpose. Nobody has ever dared."
-> **LISTEN:** "A ring, faint, like a bell that regrets being one."
+> **LOOK:** "That's the cleanest spittoon in the West! You can tell nobody's ever dared."
+> **LISTEN:** "There's a ring in there, very faint. I think it wanted to be a bell."
 
 **THE MAP OF HOLDINGS**
-> **LOOK:** "The district again, but coloured: what the Company owns is green, and the map is mostly green. The white bits are what's left for the rest of us, and they look apologetic about it."
-> **LISTEN:** "Nothing. The green does not need to say anything."
+> **LOOK:** "Everything the Company's got is green, and it's nearly all green. There are a few white bits, for the rest of us. They look as if they're sorry to be a nuisance."
+> **LISTEN:** "It's got no call to say anything. It's got everything else."
 
 ---
 
@@ -870,28 +870,28 @@ The only prose line in the entire room, on the correct spot:
 *Six hotspots.*
 
 **THE ALLEY ITSELF**
-> **LOOK:** "The space behind Main Street, where the false fronts stop pretending. Bare boards, bare posts, and the backs of promises."
-> **LISTEN:** "The street, through two walls. All of the noise and none of the words."
+> **LOOK:** "This is what's behind it all! It's bare boards, and props, and mud. I've always liked it backstage."
+> **LISTEN:** "That's the street, through two walls. You get all of the noise, and none of the words."
 
 **THE CRATES**
-> **LOOK:** "Empty crates stacked into a geography. Stenciled from cities that would not recognize where they ended up."
-> **LISTEN:** "Hollow wood. A knock would echo, if anyone were knocking."
+> **LOOK:** "They're all empty, and they've come from everywhere! There's Baltimore, and Liverpool, and somewhere I can't pronounce. I don't suppose this is what any of them had in mind."
+> **LISTEN:** "I knocked. It sounded very hollow. I said I was sorry to have troubled it."
 
 **THE RAIN BARREL**
-> **LOOK:** "A barrel under a downspout, holding last month's weather. Something has drunk from it recently; something else lives in it."
-> **LISTEN:** "A drip above, a ripple below. A small economy."
+> **LOOK:** "That's last month's rain. Something's been drinking out of it, and something's living in it. I hope they've been introduced."
+> **LISTEN:** "It's got a drip going in at the top. I haven't found out what's going on underneath."
 
 **THE BACK DOORS**
-> **LOOK:** "Every establishment's second mouth. Deliveries, debts, and departures use these. The fronts are for arriving."
-> **LISTEN:** "Bolts, in their brackets. The town, latched."
+> **LOOK:** "They've all got a back door. That's where the deliveries come in, and the customers go out. It's a good deal more honest than the other side."
+> **LISTEN:** "Bolts, settling down for the night."
 
 **THE WASH LINE**
-> **LOOK:** "A line strung wall to wall, flying one shirt and a set of long underwear at half mast. Somebody's whole wardrobe, publicly drying."
-> **LISTEN:** "Cloth, snapping small. The underwear applauds the wind."
+> **LOOK:** "There's one shirt, and there's one set of long underwear, all by themselves up there. That's somebody's whole wardrobe! I hope he's got a blanket."
+> **LISTEN:** "That's the shirt, snapping. And that's the underwear. I think it's clapping."
 
 **THE CAT**
-> **LOOK:** "A cat on a crate, in the one square of lamplight. It has arranged the alley around itself."
-> **LISTEN:** "Purring, at the frequency of ownership."
+> **LOOK:** "There's a cat, and she's got the one good crate, in the one good patch of light. I think the alley was put up round her."
+> **LISTEN:** "She's purring. It's not about me. I think she's just counting what's hers."
 
 ---
 

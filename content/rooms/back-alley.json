@@ -59,29 +59,29 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A cat on a crate, in the one square of lamplight.",
+            "say": "There's a cat, and she's got the one good crate, in the one good patch of light.",
             "repeat": [
-              "A cat, in an alley, entirely uninterested in the gold rush.",
-              "She has moved six inches to the left, for reasons of her own. It is the only progress anyone has made in this alley tonight."
+              "There's a gold rush on, and she couldn't care less. I tried to see it her way, and it was very restful.",
+              "She's moved six inches to the left. She had her reasons. It's more than I've got done tonight."
             ],
             "then": [
-              "It has arranged the alley around itself."
+              "I think the alley was put up round her."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Purring, at the frequency of ownership.",
+            "say": "She's purring. It's not about me. I think she's just counting what's hers.",
             "repeat": [
-              "Nothing. She has heard everything that has ever been said back here and has drawn no conclusions.",
-              "Purring, briefly, then silence. She's decided I'm furniture."
+              "She's heard everything that's ever been said back here, and she hasn't let any of it bother her.",
+              "She purred at me, and then she stopped. I think I've been put down as furniture."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "The cat has a firm policy, administered through claws.",
-        "TALK_TO": "I explained my circumstances. The cat found them ordinary. It was, strange to say, the most comforting response I have collected."
+        "PICK_UP": "She's got a firm policy about that. It's got claws in it.",
+        "TALK_TO": "I told her how things stood with me, from the beginning. She'd heard worse. I can't tell you how much better I felt."
       },
       "walkTo": {
         "x": 463,
@@ -102,28 +102,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A barrel under a downspout, holding last month's weather.",
+            "say": "That's last month's rain. Something's been drinking out of it, and something's living in it. I hope they've been introduced.",
             "repeat": [
-              "A skin of dust on the water and a single leaf on the dust. Last month's weather, with a bookmark.",
-              "Something is looking up at me from the bottom. I'm choosing to believe it's my reflection."
-            ],
-            "then": [
-              "Something has drunk from it recently; something else lives in it."
+              "There's dust on the water, and there's one leaf on the dust. I think it's keeping its place.",
+              "Something's looking up at me, from right down at the bottom. It's got my hat on. That's a relief."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A drip above, a ripple below. A small economy.",
+            "say": "It's got a drip going in at the top. I haven't found out what's going on underneath.",
             "repeat": [
-              "The drip, slower now. The economy is contracting.",
-              "A small plop from below. Whatever lives in there has made its position known."
+              "That drip's slowing down. It's nearly out of last month.",
+              "Plop. All right! I was only looking."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "Whatever lives in it surfaced to watch me reconsider."
+        "USE": "I put my hand out, and something came up to see what I'd do. I didn't do it."
       },
       "walkTo": {
         "x": 943,
@@ -144,22 +141,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Ash, swept out of the Company's back door. A good deal of it, for one stove.",
+            "say": "That's all come out of the Company's back door. It's a lot of ash, for one stove!",
             "repeat": [
-              "Most of it is ordinary ash. The paper in it was good paper, the heavy kind, with a watermark.",
-              "I've left the corner that says BOSTON where it lies. It isn't mine, and in this town that isn't a small distinction."
+              "It's mostly only ash. It was good paper, though, the heavy kind, with a watermark. You don't often see anybody burn the good paper.",
+              "I left the bit that says BOSTON where it was. It's not mine. I don't know if that counts for much round here, but I'd like it to."
             ],
             "then": [
-              "Some of it is paper that did not entirely burn. One corner reads BOSTON."
+              "Some of it was paper, and it hasn't all burned. There's a corner there that says BOSTON."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A soft collapse deep in the heap. It sits a little lower every time I look at it.",
+            "say": "It sank a bit, right down in the middle. It's lower every time I come by.",
             "repeat": [
-              "Nothing. Ash has finished saying things.",
-              "A dry whisper when the wind lifts the scraps."
+              "Ash. It's said all it's going to.",
+              "The wind got under the scraps, and they whispered. I bent down. I couldn't make it out."
             ]
           }
         ]
@@ -183,28 +180,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Empty crates stacked into a geography.",
+            "say": "They're all empty, and they've come from everywhere! There's Baltimore, and Liverpool, and somewhere I can't pronounce. I don't suppose this is what any of them had in mind.",
             "repeat": [
-              "One reads FRAGILE in three languages. The crate under it has been crushed flat.",
-              "Somebody has carved a checkerboard into the top one. The game on it has been in progress for some time."
-            ],
-            "then": [
-              "Stenciled from cities that would not recognize where they ended up."
+              "That one says FRAGILE, in three languages. The one underneath's been squashed flat. It only had the one.",
+              "Somebody's cut a checkerboard into the lid, and there's a game on! It's been going for a while. I could see a very good move, and I kept my hands behind my back."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Hollow wood. A knock would echo, if anyone were knocking.",
+            "say": "I knocked. It sounded very hollow. I said I was sorry to have troubled it.",
             "repeat": [
-              "A scrabbling in the lowest crate, then a silence that is trying very hard.",
-              "Nothing. The crates have given up on being shipped anywhere."
+              "There's something scrabbling in the bottom one. And now there's something not scrabbling, as hard as it can.",
+              "They've stopped expecting to go anywhere. They're very peaceful."
             ]
           }
         ]
       },
       "overrides": {
-        "PUSH": "The stack is load-bearing for at least one wall and possibly one business."
+        "PUSH": "I gave it a bit of a shove, and the wall moved. I've put it back."
       },
       "walkTo": {
         "x": 493,
@@ -225,10 +219,10 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A door in the back of the Improvement Company that does not appear on the front of it.",
+            "say": "The Improvement Company's got a back door! There isn't one word about it on the front.",
             "repeat": [
-              "No handle on this side. A keyhole, oiled.",
-              "Somebody uses this door. The step is worn, and Main Street does not know it exists."
+              "It could do with some paint. The keyhole's been oiled, though.",
+              "That step's been worn right down. So somebody's in and out of here a good deal, and I'll bet they don't know it on Main Street."
             ]
           }
         ],
@@ -236,8 +230,8 @@
           {
             "say": "Nothing.",
             "repeat": [
-              "Nothing. It is a very well-fitted door, for a back alley.",
-              "Nothing. If anyone is behind it, they're better at waiting than I am."
+              "It's a very good fit, for a door in an alley. You can't hear a thing through it.",
+              "If there's anybody in there, he's better at waiting than I am."
             ]
           }
         ]
@@ -271,28 +265,28 @@
             "say": "The same shirt and the same long underwear, still at half mast. I've decided to take it personally."
           },
           {
-            "say": "A line strung wall to wall, flying one shirt and a set of long underwear at half mast.",
+            "say": "There's one shirt, and there's one set of long underwear, all by themselves up there.",
             "repeat": [
-              "The shirt has been mended at both elbows by someone who cared, and at the collar by someone who did not.",
-              "It has been dry for a day and nobody has taken it in. It is waiting for its owner, like most things in this alley."
+              "It's been mended at the elbows by somebody who loved him, and at the collar by somebody else.",
+              "They've been dry since yesterday, and he hasn't come for them. I don't like to think what he's doing instead."
             ],
             "then": [
-              "Somebody's whole wardrobe, publicly drying."
+              "That's somebody's whole wardrobe! I hope he's got a blanket."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Cloth, snapping small. The underwear applauds the wind.",
+            "say": "That's the shirt, snapping. And that's the underwear. I think it's clapping.",
             "repeat": [
-              "A clothes-peg creaking, holding on.",
-              "The underwear again, flapping. It has found its audience."
+              "There's a peg creaking. It's holding on for all it's worth.",
+              "There goes the underwear again. It's found its audience."
             ]
           }
         ]
       },
       "overrides": {
-        "PULL": "The long underwear waved. I waved back before I could stop myself."
+        "PULL": "The long underwear waved at me. I'd waved back before I'd thought about it."
       },
       "walkTo": {
         "x": 520,
@@ -313,25 +307,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Empty barrels, stenciled for flour, stacked behind a company that does not sell flour.",
+            "say": "These are flour barrels, and they're empty, and they're behind a company that doesn't sell any flour. I'm only saying what I see.",
             "repeat": [
-              "Stacked in a pyramid, true and square. Whoever did it took pride in a pile of nothing.",
-              "I've stopped asking what things are for in this town. I haven't stopped noticing."
+              "They're in a pyramid, and it's dead true. Somebody's taken a lot of pride in nine empty barrels.",
+              "I've stopped asking what things are for, in this town. I still wonder. I just do it quietly."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Empty. All of them. Somebody has stacked forty empty barrels very carefully.",
+            "say": "They're all empty. I tried every one that I could reach.",
             "repeat": [
-              "I knocked on one. Empty, and it said so at length.",
-              "Nothing. Forty empty barrels and not one rattle."
+              "I knocked, and it said it was empty, and it went on saying it for some time.",
+              "There are nine of them, and there isn't a rattle in the lot."
             ]
           }
         ]
       },
       "overrides": {
-        "PUSH": "Forty empty barrels, stacked very carefully. I will not be the man who un-stacks them."
+        "PUSH": "Somebody stacked those up so carefully. If I pushed one, I'd have to meet the other eight."
       },
       "walkTo": {
         "x": 1635,
@@ -352,28 +346,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Every establishment's second mouth. Deliveries, debts, and departures use these.",
+            "say": "They've all got a back door. That's where the deliveries come in, and the customers go out. It's a good deal more honest than the other side.",
             "repeat": [
-              "Each one has a different lock and the same scuff at boot height. Everybody leaves the same way.",
-              "The Nugget's back door is propped open with a brick. It is the only frank door in the row."
-            ],
-            "then": [
-              "The fronts are for arriving."
+              "They've each got a different lock, and they've all got the same scuff, down by the bottom. I think everybody leaves about the same way.",
+              "The Nugget's is propped open with a brick. They must've got tired of picking people up."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Bolts, in their brackets. The town, latched.",
+            "say": "Bolts, settling down for the night.",
             "repeat": [
-              "A bolt shot home somewhere along the row. Someone has decided against visitors.",
-              "Nothing. Every door in the row is listening for the same thing I am."
+              "A bolt went home, further along. I hadn't even knocked!",
+              "I listened at one, and I think there was somebody on the other side, listening back."
             ]
           }
         ]
       },
       "overrides": {
-        "OPEN": "Bolted, every one. The town keeps its second mouth shut."
+        "OPEN": "They're all bolted, except for the Nugget's, and that one's only open in the one direction."
       },
       "walkTo": {
         "x": 450,
@@ -403,19 +394,19 @@
             "say": "Alley mud. Hob's boots have been through it every night for twelve years, and I never once looked down."
           },
           {
-            "say": "Alley mud, which is Main Street's mud without the audience.",
+            "say": "It's the very same mud as Main Street's. It just hasn't got anybody watching it.",
             "repeat": [
-              "Footprints both ways, mostly to and from the Nugget's back door, and the ones coming back are less straight.",
-              "It is the same mud as the street. I find that reassuring, which tells you how my week has gone."
+              "There are boot tracks going both ways, to the Nugget and back. The ones coming back have got a bit of a wander to them.",
+              "I was glad to see it, and I noticed that I was glad to see it. That's mud I'm talking about. I must be settling in."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wet, and in no hurry.",
+            "say": "It's wet, and it's got all night.",
             "repeat": [
-              "Drips from the eaves, landing in it one at a time.",
-              "Nothing. Even the mud keeps its voice down back here."
+              "That's the drips, off the roof, going in one at a time.",
+              "Even the mud keeps its voice down, back here."
             ]
           }
         ]
@@ -434,19 +425,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "One story. From Main Street it's three. I've walked around it twice to be sure.",
+            "say": "It's one story high! It's three, from the street.",
             "repeat": [
-              "From here you can see the bracing that holds up the two stories that are not there. It is very good bracing. Somebody spent real money on the part nobody sees.",
-              "No windows on this side at all. A building that faces only one way."
+              "You can see what's holding up the other two. It's only planks. It's lovely work, though. They've spent real money on the bit that you're not supposed to see.",
+              "There isn't one window on this side. It only wants to be looked at from the front. I knew a baritone like that."
+            ],
+            "then": [
+              "I've been round it twice, and it keeps on happening."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. It is the quietest building in Consolation from every side.",
+            "say": "It's a very quiet building. It's quiet from here, too.",
             "repeat": [
-              "Nothing. Whatever goes on inside, the walls were built thick enough to keep it there.",
-              "Nothing still. I've stood here long enough to be noticed, and nobody's noticed."
+              "They've made those walls good and thick. I expect that's for the winter.",
+              "I've been standing here long enough for somebody to come and ask me what I'm doing. I'd worked out what I was going to say."
             ]
           }
         ]
@@ -479,22 +473,22 @@
             "say": "The space behind Main Street, where the false fronts stop pretending. I used to come here for the honesty. Now I bring my own."
           },
           {
-            "say": "The space behind Main Street, where the false fronts stop pretending.",
+            "say": "This is what's behind it all! It's bare boards, and props, and mud.",
             "repeat": [
-              "From back here you can see which buildings are brick and which are paint. They are all paint.",
-              "Somebody has swept a path down the middle. The rest has been left to its own devices, and its devices are mostly mud."
+              "You can tell from round here which ones are really brick and which ones are only painted. They're all painted.",
+              "Somebody's swept a path right down the middle. The rest of it's been left to please itself, and it's mostly gone to mud."
             ],
             "then": [
-              "Bare boards, bare posts, and the backs of promises."
+              "I've always liked it backstage."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The street, through two walls. All of the noise and none of the words.",
+            "say": "That's the street, through two walls. You get all of the noise, and none of the words.",
             "repeat": [
-              "A door somewhere, opened and shut quickly. The alley is where the town comes to do what it would rather not do on the street.",
-              "The street noise, cut into slices by the gaps between the buildings."
+              "A door opened, and then it shut again, quick. I don't think that was meant for me.",
+              "You get the street in slices, back here, through the gaps."
             ]
           }
         ]
@@ -521,19 +515,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A gap between two buildings with a lantern hung in it, and Lower Street at the end. It's the alley's one concession to being found.",
+            "say": "There's a gap there, with a lantern in it, and that's Lower Street down at the end. It's as near as this alley gets to a welcome.",
             "repeat": [
-              "The lantern lights the gap and none of the alley. Whoever hung it wanted people to leave.",
-              "Mud all the way through, and wide enough for one man, or two who agree about something."
+              "That lantern lights up the way out, and it doesn't light up anything else. It's not a subtle lantern.",
+              "It's mud all the way along, and it's just wide enough for one. Or for two, if they're fond of each other."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Lower Street, funneled down the gap: a door, a horse, somebody's opinion.",
+            "say": "It all comes down that gap at once. There's a door, and there's a horse, and there's somebody's opinion.",
             "repeat": [
-              "The lantern's flame fluttering in the draft the gap makes.",
-              "A dog somewhere on Lower Street, answered by a dog somewhere else."
+              "The lantern's fluttering. There's always a draft in a gap.",
+              "A dog said something, down on Lower Street, and another dog said something back. I think they've had this one before."
             ]
           }
         ]
@@ -562,19 +556,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Past the barrels the alley goes on, to a shack at the very end of it.",
+            "say": "The alley goes on, past the barrels, and there's a little shack, right down at the very end.",
             "repeat": [
-              "Somebody keeps the way to it swept, which in this alley is practically a sign.",
-              "It has the look of a place lived in by one man, very regularly."
+              "Somebody keeps the way to it swept. Back here, that's as good as a sign.",
+              "It's got a very settled look. I'd say that's one man, and I'd say he's got his ways."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing from the shack. Whoever lives there is out, or isn't the kind to make a noise about it.",
+            "say": "There's not a sound from the shack. He's out, or else he's not the kind who'd let you know.",
             "repeat": [
-              "The barrels creaking as the night cools them, and past them, nothing.",
-              "My own boots, and then the quiet the shack keeps around itself."
+              "The barrels creak a bit in the cool. And then, past the barrels, it stops.",
+              "My boots. And then I stopped, and it was very quiet, and I found I was standing up straight."
             ]
           }
         ]
