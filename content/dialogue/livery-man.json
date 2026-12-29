@@ -124,7 +124,7 @@
           "when": {
             "T_RACCOON_TRIED": true
           },
-          "echo": "Could I borrow a blanket? There's a warm draught I'd like to stop."
+          "echo": "Could I borrow a blanket? I've got a guest who won't leave."
         },
         {
           "id": "livery_man6",

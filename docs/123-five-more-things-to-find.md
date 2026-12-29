@@ -23,8 +23,8 @@ One voice, to doc 59. Each is a verb the room has never answered, on a thing tha
 ### F-1 · The dog: the lines
 
 **A DOG** · *Main Street*
-- PICK UP, *the first time* — "I've scratched him behind the ear instead. He allowed it graciously, the way he allows the whole town." → `T_DOG_SCRATCHED`
-- PICK UP, *again* — "Once was an introduction. He's gone back to his waiting, and I'd never interrupt a professional."
+- PICK UP, *the first time* — "I gave him a scratch behind the ear. He let me. It's the best thing that's happened to me since the coach." → `T_DOG_SCRATCHED`
+- PICK UP, *again* — "I had another go at the ear. He's got two, and I'm being fair."
 
 ### F-2 · The chair: the lines
 

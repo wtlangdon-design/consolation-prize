@@ -472,27 +472,27 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The Bountiful Nugget! Batwing doors, which swing both ways. I suspect that's the whole philosophy of the place, and I can't wait to find out.",
+            "say": "The Bountiful Nugget! It's got the swinging doors and everything! I've read about these!",
             "repeat": [
-              "Somebody spent good money on those doors and nothing else. I've looked. They're very fine doors.",
-              "The Nugget. It's bountiful the way a promise is bountiful."
+              "A man's just come out of there backward. He looked as if he'd had a lovely time.",
+              "They go in, and they go out, and they don't mind who. I've been practicing how I'll do it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Talk, glasses, and a piano that's flat in one place. I could put it right in a few minutes, and nobody's asked me.",
+            "say": "There's a piano in there, and there's one note that's flat, and I'm the only man in the street who's holding his head.",
             "repeat": [
-              "Still flat. C-sharp. It's going to be C-sharp for the rest of my life.",
-              "Somebody in there is telling a story about a bear. The bear is bigger than it was."
+              "That's C-sharp. That's C-sharp. That's C-sharp again.",
+              "Somebody's telling a story about a bear. It's got bigger since I've been standing here."
             ]
           }
         ]
       },
       "overrides": {
-        "CLOSE": "They swing. Closing them is a temporary opinion.",
-        "TALK_TO": "I'd have to go in, and going in costs money. Still, a man of business has to speculate.",
-        "PULL": "They swing outward, inward, and for some time afterwards."
+        "CLOSE": "I shut them. They opened. I shut them. We could go on like that, but there's a man waiting.",
+        "TALK_TO": "I said, 'Make way!' and they did. I'm going to do that everywhere.",
+        "PULL": "I pulled one, and the other one hit me. I'd only had my eye on the one."
       },
       "defaultVerb": "OPEN",
       "walkTo": {
@@ -515,27 +515,27 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "CONSOLATION IMPROVEMENT COMPANY. The door is a great deal heavier than the building needs.",
+            "say": "That's a very heavy door. You'd need to have had some success just to get it open.",
             "repeat": [
-              "Everyone who goes in comes out pleased! I'd very much like to be next.",
-              "Three stories from here. From the side, it's one."
+              "They all come out of there smiling, with a map. I'd like to come out of somewhere smiling.",
+              "It's got a brass handle, and it's been polished today. I've got a button that wants doing, now I look at it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Not a sound. The quietest doorway on the street, and it's never still.",
+            "say": "You can't hear a thing. There must be carpet in there. There's carpet, in this!",
             "repeat": [
-              "Not a sound, and somebody is always going in.",
-              "Nothing at all. I've never once heard a raised voice through that door."
+              "There are always people going in, and you never hear them again. I'm sure it's only the carpet.",
+              "I had my ear against it, and it opened. I've told him I was admiring the wood."
             ]
           }
         ]
       },
       "overrides": {
-        "PUSH": "It opens inward, which is a decision somebody made.",
-        "TALK_TO": "Talking to the door won't get me in. The men who go in come out holding maps.",
-        "CLOSE": "It closes on its own, slowly, and without a sound. Somebody paid for that too."
+        "PUSH": "It opened without a sound. I nearly fell in. I'd like another go at that.",
+        "TALK_TO": "I practiced it on the door. 'Colonel,' I said, 'I'm a man of business.' The door didn't laugh, so that's a start.",
+        "CLOSE": "It shuts by itself, ever so gently, as if you'd fallen asleep."
       },
       "defaultVerb": "OPEN",
       "walkTo": {
@@ -558,26 +558,26 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The Consolation Clarion. One press, one man, and a front page in the window about a hole nobody can find.",
+            "say": "That's the newspaper! It's one man and one press, and he's got the front page up in the window. It's about a hole.",
             "repeat": [
-              "The door's open. The door's always open. He's desperate for somebody to say something quotable, and as it happens, I'm extremely quotable. Wait till Providence reads about me.",
-              "There's a bill in the window advertising the Clarion, printed by the Clarion, on the Clarion's press."
+              "His door's always open. He's hoping that something'll happen, and that it'll come in.",
+              "When I'm rich I'm going to be in that, and I'm going to send five of them home. I'll send six. My aunt'll want one."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The press. It knocks on the return stroke. It knocks like it's done it for years.",
+            "say": "That's the press. It goes clank, and then it goes clunk, and it shouldn't go clunk.",
             "repeat": [
-              "Knocking. Still knocking.",
-              "He's talking to himself in there. Both sides of an interview. He's winning."
+              "There's the clunk again. I know a man for that. It's me.",
+              "He's talking to himself. He's doing both the voices, and he's got a better one for the other fellow."
             ]
           }
         ]
       },
       "overrides": {
-        "TALK_TO": "If I say anything within forty feet of that door, it'll be in print by evening. I'd like to choose the words first.",
-        "CLOSE": "He'd only open it again, and then write about it."
+        "TALK_TO": "I coughed, and I heard a pencil start. I've stopped.",
+        "CLOSE": "He'd only open it, and then I'd be 'STRANGER SHUTS DOOR.'"
       },
       "defaultVerb": "OPEN",
       "walkTo": {
@@ -600,28 +600,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The road out to the diggings. Worn a foot deep by boots — which is more dirt than anybody out there has shifted on purpose.",
+            "say": "That's the road out to the claims! They've walked it so hard, it's a foot lower than the rest of the street.",
             "repeat": [
-              "Two miles. It looks further in the morning and considerably further at night, but every fortune in the territory is at the far end of it.",
-              "Somewhere down there is forty feet of mud for any man fool enough to buy it."
+              "It's about a mile. It goes off into the dark, and there's gold at the other end. I don't know why anybody's standing here.",
+              "Somebody out there's got some ground, and he's tired of it. I'd like to meet him."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Boots. A great many of them, going out. The most cheerful sound in Consolation, and it happens first thing in the morning.",
+            "say": "That's boots, going out. They all sound very sure.",
             "repeat": [
-              "Nothing at the moment. They're all out there.",
-              "Nothing coming back yet. They come back quiet."
+              "There's nobody about just now. They're all out there, getting rich.",
+              "That's somebody coming back. He doesn't sound the same as when he went."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "It's a road, and it's two miles long. No. But I like that I considered it.",
-        "PULL": "It's a road. It's been pulled about enough.",
-        "TALK_TO": "There's nobody on it.",
-        "CLOSE": "I've considered it. Several of us have."
+        "PICK_UP": "It's a mile long. I did look for the end.",
+        "PULL": "I pulled my foot out of it. I think that's all it's offering.",
+        "TALK_TO": "I called out, and it went a long way, and it didn't come back.",
+        "CLOSE": "You can't shut a road. I think one or two of them would like to."
       },
       "defaultVerb": "WALK_TO",
       "walkTo": {
@@ -646,19 +646,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The assay office. A door, a step, and one window. The only front on this street that isn't selling itself.",
+            "say": "That's the assay office. It's a door, and a step, and a window. It isn't trying to sell you anything. I don't know where to look.",
             "repeat": [
-              "One small sign, and all it says is what the place is. Everybody knows where it is and nobody needs telling twice.",
-              "The step is worn pale in the middle and nowhere else. They come, they stand, they go."
+              "The sign says what it is, and then it stops. I read it again, in case there was a joke.",
+              "The step's worn hollow in the middle. That's everybody who ever stood there with a rock and a good feeling."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Hardly a sound. Somebody in there is working, and doing it quietly.",
+            "say": "There's a pen going, very neat and small. You can tell when somebody dots their i's.",
             "repeat": [
-              "Nothing. A pen, possibly. I may be inventing the pen.",
-              "Whatever's decided in there is decided without discussion."
+              "Something went tink. That's a scale. That was somebody's whole year.",
+              "It's very quiet. I found I'd taken my hat off, and I hadn't been wearing one."
             ]
           }
         ]
@@ -676,9 +676,9 @@
         }
       },
       "overrides": {
-        "PUSH": "It opens inward, and easily. Somebody oils it.",
-        "CLOSE": "It closes itself, slowly, and latches. Somebody sees to that.",
-        "TALK_TO": "I've tried talking to it. The building isn't the problem."
+        "PUSH": "It opens ever so easily. Somebody's oiled it. I trust her already.",
+        "CLOSE": "It closed itself, and it clicked. That's a good click.",
+        "TALK_TO": "I asked it how I'd do. It's a very honest-looking building. I didn't wait to hear."
       },
       "walkTo": {
         "x": 3180,

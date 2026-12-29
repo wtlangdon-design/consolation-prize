@@ -143,7 +143,30 @@ function givenOnce(tree) {
   }
   return tree;
 }
+// A WAY OUT SAYS WHAT IS STILL TRUE (errata 404): `states` in reference/act-line-gates.json, for an exit, laid ahead of
+// its chain. The room compiler does this for the things in a room; it carries a room's exits as it finds them, and
+// they are written here. Laid on whenever a room is written, over any laid before, so running it twice is the same.
+function exitStates(room) {
+  for (const exit of room.exits ?? []) {
+    const entries = (JSON.parse(read('reference/act-line-gates.json')).states[room.id] ?? []).filter((one) => one.target === exit.id);
+    for (const verb of new Set(entries.map((one) => one.verb))) {
+      const laid = entries.filter((one) => one.verb === verb);
+      const chain = (exit.responses?.[verb] ?? []).filter((rule) => !laid.some((one) => rule.sceneLine === one.doc && JSON.stringify(rule.when) === JSON.stringify(one.when)));
+      if (!chain.length) throw new Error(`act-line-gates states: ${room.id} ${exit.id} does not answer ${verb}`);
+      for (const one of laid) {
+        for (const line of one.lines) {
+          if (!read(one.doc).includes(`"${line}"`) && !chain.some((rule) => [rule.say, ...(rule.repeat ?? [])].includes(line))) throw new Error(`act-line-gates states: "${line}" is no line of ${exit.id}, nor in ${one.doc}`);
+        }
+      }
+      // The same answer with a line changed is one answer in two halves (ResponseRule.otherHalf), and may share lines.
+      const shares = (one, n) => one.lines.some((line) => chain.some((rule) => [rule.say, ...(rule.repeat ?? [])].includes(line)) || laid.slice(0, n).some((other) => other.lines.includes(line)));
+      exit.responses[verb] = [...laid.map((one, n) => ({ when: one.when, sceneLine: one.doc, ...(shares(one, n) ? { otherHalf: Object.keys(one.when)[0] } : {}), say: one.lines[0], ...(one.lines.length > 1 ? { repeat: one.lines.slice(1) } : {}) })), ...chain];
+    }
+  }
+  return room;
+}
 function write(relative, data, indent = 2) {
+  if (relative.startsWith('content/rooms/') && data?.exits) data = exitStates(data);
   if (relative.startsWith('content/dialogue/') && data && typeof data === 'object' && data.nodes) data = givenOnce(assayOnceKnown(menuFirstSentence(asMonkeyIslandRan(assayAtOnce(greetOnce(quietExits(performDirections(data))))))));
   if (relative.startsWith('content/items/') && data?.id && data.responses && openLines().has(data.id)) {
     const before = itemOpensUntil.get(data.id);

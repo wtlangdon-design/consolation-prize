@@ -8,7 +8,7 @@
       "room": "hotel_lobby",
       "target": "parlor_piano",
       "puzzle": "A2",
-      "say": "There. It is the most honest work done in this building in some time.",
+      "say": "There! That's the most honest work anybody's done in here in ages, and it was me.",
       "targetPending": "Doc 02 A2. Room 18 is not built.",
       "rules": [
         {
@@ -26,7 +26,7 @@
           "say": "Thad sounds the fork at the keyboard and leans in over the hotel piano's pins, one after another.",
           "direction": true,
           "then": [
-            "There. It is the most honest work done in this building in some time.",
+            "There! That's the most honest work anybody's done in here in ages, and it was me.",
             {
               "speaker": "hotel_clerk",
               "line": "Top of the stairs, second door. The key sticks. You have to want it."
@@ -94,7 +94,7 @@
       "room": "nugget",
       "target": "piano",
       "puzzle": "A8",
-      "say": "C-sharp has come home, and nobody in this room has looked up.",
+      "say": "C-sharp's come home! Nobody's looked up.",
       "rules": [
         {
           "case": "already tuned this visit",
@@ -150,8 +150,8 @@
           "say": "Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.",
           "direction": true,
           "then": [
-            "C-sharp has come home, and nobody in this room has looked up.",
-            "Except the barman. He has."
+            "C-sharp's come home! Nobody's looked up.",
+            "The barman has."
           ]
         },
         {

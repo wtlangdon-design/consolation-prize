@@ -322,20 +322,20 @@ Doc 17 v1 had the coach depart on a timer at beat 5. Doc 17 v2 has it stand ther
 **Room 1, canonical:**
 
 **THE COACH — state A, present, driver unloading**
-> LOOK 1 "A stagecoach, halted, with my case coming down off the back. It's come four hundred miles, and it looks it. So do I." · 2 "The near wheel's been mended twice, with two different woods. I rode the whole way on that wheel." · 3 "A great deal of dust on it, and none of it from here. I'm wearing the rest."
-> LISTEN 1 "The team, shifting. The near axle's dry — it's been dry a long time." · 2 "Still dry. That axle is going to be heard from." · 3 "Somebody up top is rearranging the load and swearing at it. Mostly at my case."
+> LOOK 1 "That's the coach that brought me. It's come four hundred miles, and it looks terrible. We both do." · 2 "That wheel's been mended twice, in two different woods. I wish I'd noticed that at the other end." · 3 "It's got dust on it from everywhere but here. I've got the rest."
+> LISTEN 1 "The horses are fidgeting, and there's an axle that wants oil. It's been asking since Sacramento." · 2 "It's still asking." · 3 "There's somebody up there, swearing at the luggage. Mine's the only luggage."
 
 **THE COACH — state B, departed** *(hotspot becomes THE ROAD WEST OUT)*
-> LOOK 1 "Gone. It made very good time on the way out. Better than on the way in." · 2 "The next coach out is days away. I've asked twice. The answer didn't improve." · 3 "The ruts are still filling in. That's my whole connection to the rest of the world, filling in. Good. Onward."
-> LISTEN 1 "The near axle, squealing away east. It'll fail on somebody else's stretch now. I wish them well. Mostly." · 2 "Faint now." · 3 "Nothing. It's a long way off, and getting longer."
+> LOOK 1 "It's gone. It went a lot faster going than it did coming." · 2 "There won't be another one for days. I asked him twice, in case it changed." · 3 "The ruts are filling in already. Well, that's that. Onward!"
+> LISTEN 1 "That's the axle, squealing off into the dark. It's going to break down on somebody else. I do wish them well." · 2 "It's very faint now. It's still asking for oil." · 3 "It's gone. It's very quiet, out here, when you've just been left in it."
 
 **THE TEAM — state A only** *(new hotspot; see the wheel-pair art)*
-> LOOK 1 "Two horses I can see, and I'm told four more I can't. Heads down. They've earned it." · 2 "Nobody's unhitched them. Nobody's stopping long, except me. I'm stopping until I'm somebody." · 3 "The near one has looked at me twice, which is twice more than the driver has."
-> LISTEN 1 "Breathing, and harness. The most contented sound on this road, and none of it is mine." · 2 "Shifting. One of them is bored." · 3 "Quiet. They've gone to sleep standing up. I didn't know that was allowed. I'm going to try it later."
+> LOOK 1 "I can see two horses, and I'm told there are four more. They've all got their heads down. I know how they feel, and I was sitting." · 2 "Nobody's unhitched them. Nobody ever stops here for long. I'm going to be the exception." · 3 "The near one's looked at me twice! That's two more than the driver."
+> LISTEN 1 "That's breathing, and that's harness. It's the most contented sound on the whole road." · 2 "One of them sighed. I said, 'I know.'" · 3 "They've gone to sleep standing up. I didn't know you were allowed."
 
 **THE WATCHMAN'S LAMP — does not exist before beat 8.** Not a hotspot until Hob enters frame.
-> **Crossing:** LOOK 1 "A lamp, crossing the road, with a man behind it. He hasn't looked at me. I'm the newest thing on this road, and he hasn't looked." · 2 "Still crossing. He's in no hurry, and he isn't lost. I'm one of those, but only for tonight." · 3 "The only lit thing on this road, and it's going the other way. Never mind. I'm going this way."
-> LISTEN 1 "Footsteps. Even ones. He is counting them." · 2 "Still even. You could set a watch by him." · 3 "He hasn't broken stride once. Not once, the whole length of the road. I broke stride getting off the coach."
+> **Crossing:** LOOK 1 "There's a man with a lamp, crossing the road. I'm the newest thing on it, and he hasn't even looked!" · 2 "He's kept going. He isn't in a hurry, and he isn't lost. I'd like to be one of those." · 3 "That's the only light out here, and it's leaving. I've waved. It didn't."
+> LISTEN 1 "Footsteps, all the same length. I think he's counting them." · 2 "You could dance to that. You'd have to be very sad." · 3 "He hasn't missed a step. I missed one getting off the coach, and it was the only one there was."
 > **Gone:** LOOK 1 "The lamp, away up the street. It has not once looked back at me." · 2 "Small now." · 3 "Gone round the corner and taken the only light with it."
 > LISTEN 1 "Nothing. He has taken the sound with him too." · 2 "Nothing." · 3 "Nothing at all."
 
@@ -9153,3 +9153,15 @@ Act I was played as someone who had never seen it (project, `claude/first-time-p
 - **Left alone:** "It's warmer than the day" at the hole. It is one of invariant 3's three.
 
 Lesson: `tests/first-time-player.test.mjs`, which fails on main in all four parts.
+
+## 404 · The opening in Thad's voice: Stage Road, Main Street and the Nugget (Tyler, 2026-12-29: "Go", then "approve")
+
+The first-time player met the stiffest writing first: these three rooms were rewritten in November, before he loosened up. Three hundred and twenty lines, approved as drafted (project, `claude/room-lines-opening-draft.md`), changed where they stood in docs 05, 13, 14, 16, 17, 49, 106 and 123 and in this file's own sections on the coach, the team and the lamp. They supersede the words of errata 289 and 290 in these rooms, not their rules. **Every room the player looks round is now in one voice.**
+
+- **Untouched:** "Nothing coming.", the rules on the handbill, every conversation, and what he says of these rooms in Parts Two to Four.
+- **Corrected to the plates:** the case stands up in the mud; the chandelier and the stove are lit; the claims are a mile off, as the milepost says; the false fronts are not counted.
+- **True when said** (doc 134): the road to the claims before he buys one, once he has, and once he has seen it; the Mercantile once the four dollars are gone; the hotel's bench once he has a room. A way out can now change its lines with the story, as a thing can (`act-line-gates.json`, `states`).
+- **Six small ones:** the Colonel points at the covered dish, at the end of the talk and at the door; the blanket is asked for without the draft; the pie is a nickel he hasn't got; both pianos' lines, once tuned.
+- **Fifty-odd phrases** were changed by a word or two after approval, because he already says them in four other places (`tools/check-narration-templates.mjs`) or began one "Nothing." too many. No joke changed but its wording. Seven old allowances came off the list.
+
+Lesson: `tests/act-one-story.test.mjs`, the road's three states, and `tests/true-before-and-after.test.mjs`, what the plates show lit and the milepost says; both fail on main. The three rooms are on `tests/data/voice-passed-rooms.json`, so every check of the voice holds them.

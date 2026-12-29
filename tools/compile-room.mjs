@@ -2856,6 +2856,8 @@ if (staleGeometry.length) {
 {
   const table = JSON.parse(read('reference/act-line-gates.json'));
   for (const entry of table.states?.[built.id] ?? []) {
+    // A way out's are laid on by tools/extract-content.mjs, which writes its lines (errata 404).
+    if (built.exits?.some((one) => one.id === entry.target)) continue;
     const rules = entry.person ? (((built.peopleResponses ??= {})[entry.person] ??= {})[entry.verb] ??= [])
       : built.hotspots.find((one) => one.id === entry.target)?.responses?.[entry.verb];
     if (!rules) fail(`act-line-gates states: ${built.id} ${entry.target} does not answer ${entry.verb}`);

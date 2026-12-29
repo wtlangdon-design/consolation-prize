@@ -1604,19 +1604,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "My case, face down in the mud. Not the start I'd planned, but it's a start.",
+            "say": "That's my case, standing in the mud. It got here before I did. I'm choosing to be proud of it.",
             "repeat": [
-              "Everything I own. It isn't heavy, and that's the whole difficulty.",
-              "My father packed it. He put the tuning fork in first, which tells you what he thought of the rest."
+              "It's everything I own. I can lift it with one hand, and I do try not to think about that.",
+              "My father packed it. He put the tuning fork in first, and then he had a think about shirts."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing.",
+            "say": "Nothing. It's sulking.",
             "repeat": [
-              "The tuning fork, against the clasp. A. Four hundred and forty, and the only thing for a hundred miles that's in tune.",
-              "Nothing. I've stopped shaking it to hear that. It's a low thing to be caught doing, and I was nearly caught."
+              "That's the tuning fork, tapping on the clasp. It's an A, and it's the only thing for a hundred miles that is.",
+              "I've stopped shaking it. I was nearly seen."
             ]
           }
         ],
@@ -1636,7 +1636,7 @@
         ]
       },
       "overrides": {
-        "OPEN": "A shirt, a razor, three letters, and a tuning fork. I've checked it four times since Sacramento. The contents have been admirably consistent."
+        "OPEN": "There's a shirt, and a razor, and three letters, and a tuning fork. I keep checking. I keep hoping there'll be more."
       },
       "note": "Doc 17, state B: in the mud, from beat 6",
       "state": "there",
@@ -1670,10 +1670,10 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A lamp, crossing the road, with a man behind it. He hasn't looked at me. I'm the newest thing on this road, and he hasn't looked.",
+            "say": "There's a man with a lamp, crossing the road. I'm the newest thing on it, and he hasn't even looked!",
             "repeat": [
-              "Still crossing. He's in no hurry, and he isn't lost. I'm one of those, but only for tonight.",
-              "The only lit thing on this road, and it's going the other way. Never mind. I'm going this way."
+              "He's kept going. He isn't in a hurry, and he isn't lost. I'd like to be one of those.",
+              "That's the only light out here, and it's leaving. I've waved. It didn't."
             ],
             "set": {
               "T_HOB_SPOKEN": true
@@ -1682,10 +1682,10 @@
         ],
         "LISTEN_TO": [
           {
-            "say": "Footsteps. Even ones. He is counting them.",
+            "say": "Footsteps, all the same length. I think he's counting them.",
             "repeat": [
-              "Still even. You could set a watch by him.",
-              "He hasn't broken stride once. Not once, the whole length of the road. I broke stride getting off the coach."
+              "You could dance to that. You'd have to be very sad.",
+              "He hasn't missed a step. I missed one getting off the coach, and it was the only one there was."
             ],
             "set": {
               "T_HOB_SPOKEN": true
@@ -1724,26 +1724,26 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A stagecoach, halted, with my case coming down off the back. It's come four hundred miles, and it looks it. So do I.",
+            "say": "That's the coach that brought me. It's come four hundred miles, and it looks terrible. We both do.",
             "repeat": [
-              "The near wheel's been mended twice, with two different woods. I rode the whole way on that wheel.",
-              "A great deal of dust on it, and none of it from here. I'm wearing the rest."
+              "That wheel's been mended twice, in two different woods. I wish I'd noticed that at the other end.",
+              "It's got dust on it from everywhere but here. I've got the rest."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The team, shifting. The near axle's dry — it's been dry a long time.",
+            "say": "The horses are fidgeting, and there's an axle that wants oil. It's been asking since Sacramento.",
             "repeat": [
-              "Still dry. That axle is going to be heard from.",
-              "Somebody up top is rearranging the load and swearing at it. Mostly at my case."
+              "It's still asking.",
+              "There's somebody up there, swearing at the luggage. Mine's the only luggage."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "It's going. It's going with real enthusiasm.",
-        "PULL": "I've considered running after it. I'd like that on the record, and nowhere else."
+        "USE": "It's leaving, and I've never seen a coach so happy.",
+        "PULL": "I did think about running after it. I'd like that kept between us."
       },
       "defaultVerb": "LOOK_AT",
       "state": "halted",
@@ -1774,19 +1774,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Two horses I can see, and I'm told four more I can't. Heads down. They've earned it.",
+            "say": "I can see two horses, and I'm told there are four more. They've all got their heads down. I know how they feel, and I was sitting.",
             "repeat": [
-              "Nobody's unhitched them. Nobody's stopping long, except me. I'm stopping until I'm somebody.",
-              "The near one has looked at me twice, which is twice more than the driver has."
+              "Nobody's unhitched them. Nobody ever stops here for long. I'm going to be the exception.",
+              "The near one's looked at me twice! That's two more than the driver."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Breathing, and harness. The most contented sound on this road, and none of it is mine.",
+            "say": "That's breathing, and that's harness. It's the most contented sound on the whole road.",
             "repeat": [
-              "Shifting. One of them is bored.",
-              "Quiet. They've gone to sleep standing up. I didn't know that was allowed. I'm going to try it later."
+              "One of them sighed. I said, 'I know.'",
+              "They've gone to sleep standing up. I didn't know you were allowed."
             ]
           }
         ]
@@ -1811,19 +1811,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Gone. It made very good time on the way out. Better than on the way in.",
+            "say": "It's gone. It went a lot faster going than it did coming.",
             "repeat": [
-              "The next coach out is days away. I've asked twice. The answer didn't improve.",
-              "The ruts are still filling in. That's my whole connection to the rest of the world, filling in. Good. Onward."
+              "There won't be another one for days. I asked him twice, in case it changed.",
+              "The ruts are filling in already. Well, that's that. Onward!"
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The near axle, squealing away east. It'll fail on somebody else's stretch now. I wish them well. Mostly.",
+            "say": "That's the axle, squealing off into the dark. It's going to break down on somebody else. I do wish them well.",
             "repeat": [
-              "Faint now.",
-              "Nothing. It's a long way off, and getting longer."
+              "It's very faint now. It's still asking for oil.",
+              "It's gone. It's very quiet, out here, when you've just been left in it."
             ]
           }
         ]
@@ -1843,27 +1843,27 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "CONSOLATION — POP. 2,000 AND CLIMBING. The 'and climbing' is in a different hand, and was added later.",
+            "say": "CONSOLATION. POP. 2,000 AND CLIMBING. Somebody came back later and put in the 'and climbing.' I like him already.",
             "repeat": [
-              "The number's been crossed out and written again four times. The old ones are all still there in a row. Each of them was true once.",
-              "The first one is two hundred, with a line through it. Somebody was very pleased with two hundred once. I'd be pleased with two hundred. Dollars."
+              "They've crossed the number out and written it in again, four times. They kept on having to make it bigger!",
+              "The first one says two hundred, with a line through it. Imagine thinking two hundred wasn't enough. I'd take two hundred. I'd take it in dollars."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "It creaks. It would like to be taken down.",
+            "say": "It creaks. I think it wants to sit down.",
             "repeat": [
-              "Still creaking. It isn't going to stop asking.",
-              "Silence. The wind's dropped, and the sign has stopped complaining. For now."
+              "It's still creaking. I've said I can't help it.",
+              "It's stopped. I feel a bit rude now."
             ]
           }
         ]
       },
       "overrides": {
-        "PULL": "It's nailed to a post, in the ground, at the edge of a town. I've only just got here and I'm already vandalizing the place.",
-        "TALK_TO": "Good evening! Thaddeus Grubb, lately of Providence. You may make it two thousand and one, and climbing.",
-        "PUSH": "It leans. It rights itself. The sign has survived worse than me."
+        "PULL": "It's nailed to a post, and I've only just got here. I'd like to be known for something nicer.",
+        "TALK_TO": "Good evening! Thaddeus Grubb, of Providence. You can make that two thousand and one.",
+        "PUSH": "I leaned on it, and it leaned back. That's the friendliest anybody's been so far."
       },
       "defaultVerb": "LOOK_AT",
       "state": "lettered",
@@ -1887,10 +1887,10 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Home is that way. It's three thousand miles that way, which robs the gesture of some of its force.",
+            "say": "That's the way home. It's three thousand miles, so I shan't be popping back.",
             "repeat": [
-              "Three thousand miles. I've just come along it, and it didn't feel optional at the time.",
-              "Home is that way, and I won't see it again until I've something to show them. That's three looks. That's enough looking."
+              "I've just come the whole length of that. I'm still the shape of the seat.",
+              "I'm not going back till I've something to show them. That's three looks. That's plenty."
             ]
           }
         ],
@@ -1905,9 +1905,9 @@
         ]
       },
       "overrides": {
-        "USE": "That would be a decision, and I've only just made one.",
-        "PICK_UP": "It's a road. I've got enough to carry.",
-        "TALK_TO": "Goodbye, road. Tell the East I said nothing."
+        "USE": "I'd have to go home and say so. I'd sooner walk into the dark.",
+        "PICK_UP": "It's a road, and I've got a case to carry.",
+        "TALK_TO": "Goodbye, road! If anybody asks, I looked very determined."
       },
       "defaultVerb": "LOOK_AT"
     },
@@ -1924,26 +1924,26 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Mud. I've been assured it improves.",
+            "say": "That's mud. I was told the streets were paved with something. I didn't ask what.",
             "repeat": [
-              "It's come over the tops of my boots. In the first minute. I didn't know mud could be so ambitious.",
-              "Mud. I've been in this territory ninety seconds, and I've formed a view."
+              "It's come in over the top of my boots! I've only just met it.",
+              "I've been here no time at all, and I'm already six inches into the community."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Mud's the only honest thing in the territory, and it has nothing to say.",
+            "say": "It isn't saying anything. It's just holding on.",
             "repeat": [
-              "A small wet sound when I shift my weight. That's the mud, winning.",
-              "Nothing. I'm going to stop asking it things. Neither of us is enjoying this."
+              "I moved my foot, and it made a noise. I'd rather not say what the noise was like.",
+              "I'm going to stop asking it things. I don't think it's good for either of us."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "I've got plenty on my boots. I'm already carrying a fair amount of this town.",
-        "USE": "I have already used the mud. The mud has already used me. We are even."
+        "PICK_UP": "I've got plenty. I'm taking most of it into town with me.",
+        "USE": "I'm standing in it. I think that's all it's for."
       },
       "defaultVerb": "WALK_TO",
       "defaultVerbNote": "RULED, AND IT MATCHES ROOM 2. Clicking the ground should walk. This rect is [0, 660, 1920, 204] -- EXACTLY the walkable band Q4 measured -- so with LOOK_AT as the default there was no bare ground left anywhere in the room and no way to move at all: WALK TO is not one of the nine panel verbs, so a click on the floor examined the mud and the player stood still. Measured before the change: a click at (960, 665) resolved to this hotspot and left the walk target where the actor already was. It was invisible before Q4 only because the old band overhung this rect by 84 rows and those rows were bare ground. The three written LOOK lines are untouched and are reached by selecting Look at first, which is how every other examinable thing in the game already works."
@@ -1967,28 +1967,28 @@
       "responses": {
         "WALK_TO": [
           {
-            "say": "Not without my case. Everything I own is in it. It isn't much, but it's all of it.",
+            "say": "Not without my case! Everything I own's in it. It isn't much, but it's all of it.",
             "repeat": [
               "It's still in the mud, and it's still everything I own.",
-              "I'd rather arrive poor than arrive poor and without luggage."
+              "I don't mind turning up poor. I'd just like to turn up poor with luggage."
             ]
           }
         ],
         "LOOK_AT": [
           {
-            "say": "Consolation. And behind me, my case, still in the mud.",
+            "say": "That's Consolation, down there! And that's my case, over here, in the mud.",
             "repeat": [
-              "The lamps won't wait up on my account. Not yet. Give them a week.",
-              "Two hundred yards. One errand first. A small, muddy errand."
+              "The lamps are still lit. They can't have been told I was coming.",
+              "It's only two hundred yards. I've just got to go and get my case. It's always something."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Not much from down there. A town, mostly gone in for the night.",
+            "say": "It's all hushed, down there. I expect they're getting ready.",
             "repeat": [
-              "A town at this hour is mostly lamps.",
-              "The wind. And, if I'm honest, my own delay."
+              "There's a door banging. That might be for me.",
+              "That's the wind. It's going round me."
             ]
           }
         ]
@@ -2022,19 +2022,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Consolation! There are lamps on in about a third of it. I'll take a third, to start with.",
+            "say": "Consolation! There are lamps down both sides! One of those is going to be mine.",
             "repeat": [
-              "Somebody's still awake down there, and somebody's playing a piano badly. Those are two separate facts, and only one of them is my business.",
-              "Two hundred yards. The shortest part of the journey, and the only part that counts."
+              "Somebody's still up, and he's playing the piano. He's playing it very badly, and I've never been so happy to hear anything.",
+              "It's only two hundred yards. I've done three thousand miles, and now my legs have gone."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A town at night, half of it asleep. A piano, flat, some distance off. I could fix that.",
+            "say": "There's a piano, a long way off, and it's flat. They need me!",
             "repeat": [
-              "Still flat. Whoever's playing it isn't the problem. The piano is the problem.",
-              "Somebody laughing. The first cheerful sound I've heard since Sacramento."
+              "It's still flat. It isn't him. I'd like to stick up for him. It's the piano.",
+              "Somebody's laughing! It isn't at me. I'm not close enough yet."
             ]
           }
         ]

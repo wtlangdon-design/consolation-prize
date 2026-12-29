@@ -255,7 +255,9 @@ is the whole of his character.
 >   → "And then the undertaker. Down the lane. Pike's still into me for three pies."
 > "You knew Pike was dead." → "I knew he'd stopped buying pie. Out here that's the same thing."
 > `[COMIC]` "Thaddeus Grubb. Pianos are my profession. You may have heard the name." → "I haven't." *(beat)* "Still a nickel."
-> `[COMIC]` "I'll take a pie." → "Course you will."
+> `[COMIC]` "I'll take a pie." → "Course you will. Nickel."
+>   *Thad:* "I'll owe you."
+>   → "No."
 > `[EXIT]` "I'll come back when I'm hungrier." → "Pie'll be here. So will you."
 
 

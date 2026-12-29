@@ -128,12 +128,11 @@ test('the letter is addressed to a dead man only once Thad knows he is one', asy
   assert.match(said(true), /dead man/, 'and after');
 });
 
-test('a chain said in two states differs only where the state does: the road to the claims', () => {
+test('the road to the claims, before he buys one, once he has, and once he has seen it (errata 404)', () => {
   const road = room('main-street').exits.find((one) => one.id === 'to_claims_road').responses.LOOK_AT;
-  const owned = road.find((rule) => rule.when?.T_SWINDLED === true);
-  const before = road.find((rule) => !rule.when);
-  assert.ok(owned && before);
-  assert.deepEqual([owned.say, ...owned.repeat.slice(0, -1)], [before.say, ...before.repeat.slice(0, -1)]);
-  assert.match(owned.repeat.at(-1), /I'm the man fool enough/);
-  assert.match(before.repeat.at(-1), /any man fool enough/);
+  const said = (flags) => { const rule = road.find((one) => Object.entries(one.when ?? {}).every(([flag, value]) => (flags[flag] ?? false) === value)); return [rule.say, ...rule.repeat].join(' '); };
+  assert.doesNotMatch(said({}), /I've got one|that's mine/);
+  assert.match(said({ T_SWINDLED: true }), /I've got one! .*I haven't seen it yet/);
+  assert.match(said({ T_SWINDLED: true, T_SEEN_PROSPERITY: true }), /I've got one!/);
+  assert.doesNotMatch(said({ T_SWINDLED: true, T_SEEN_PROSPERITY: true }), /haven't seen it/);
 });

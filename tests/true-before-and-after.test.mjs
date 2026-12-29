@@ -25,3 +25,13 @@ test('the door that opens is not boarded up', () => {
   assert.ok(door);
   for (const line of ungated(door, 'LOOK_AT')) assert.doesNotMatch(line, /door, boarded|boarded up with the rest/i, line);
 });
+
+test('what the Nugget shows lit is not called out, and the claims are as far as the milepost says (errata 404)', () => {
+  const nugget = room('nugget');
+  for (const id of ['chandelier', 'stove']) {
+    const thing = nugget.hotspots.find((one) => one.id === id);
+    for (const line of [...ungated(thing, 'LOOK_AT'), ...ungated(thing, 'LISTEN_TO')]) assert.doesNotMatch(line, /unlit|gone out|as it cools/i, line);
+  }
+  const road = room('main-street').exits.find((one) => one.id === 'to_claims_road');
+  for (const rule of road.responses.LOOK_AT) for (const line of [rule.say, ...(rule.repeat ?? [])]) assert.doesNotMatch(line, /two miles/i, line);
+});

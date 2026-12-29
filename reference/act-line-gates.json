@@ -569,6 +569,61 @@
     ],
     "doc": "docs/134-lines-approved-in-december.md"
    }
+  ],
+  "main_street": [
+   {
+    "target": "to_claims_road",
+    "verb": "LOOK_AT",
+    "when": {
+     "T_SWINDLED": true,
+     "T_SEEN_PROSPERITY": false
+    },
+    "lines": [
+     "That's the road out to the claims. I've got one! I'm allowed to look at it like that now.",
+     "It's about a mile. I'd run, but I'm a landowner.",
+     "There's forty feet of that that's mine. I haven't seen it yet. I expect it's one of the nicer bits."
+    ],
+    "doc": "docs/134-lines-approved-in-december.md"
+   },
+   {
+    "target": "to_claims_road",
+    "verb": "LOOK_AT",
+    "when": {
+     "T_SEEN_PROSPERITY": true
+    },
+    "lines": [
+     "That's the road out to the claims. I've got one! I'm allowed to look at it like that now.",
+     "It's about a mile. I'd run, but I'm a landowner.",
+     "There's forty feet of that that's mine."
+    ],
+    "doc": "docs/134-lines-approved-in-december.md"
+   },
+   {
+    "target": "to_mercantile",
+    "verb": "LOOK_AT",
+    "when": {
+     "T_SWINDLED": true
+    },
+    "lines": [
+     "It's the Mercantile! It's got everything a man could want, and I want all of it, and I haven't got a cent.",
+     "There are picks in the window, and pans, all laid out like a dinner. I don't know what half of it does. I'd look marvelous holding it.",
+     "They're still open. They'll be open as long as there's anybody out here who thinks he's only one shovel away."
+    ],
+    "doc": "docs/134-lines-approved-in-december.md"
+   },
+   {
+    "target": "to_hotel",
+    "verb": "LOOK_AT",
+    "when": {
+     "T_ROOM_GRANTED": true
+    },
+    "lines": [
+     "That's the hotel. It's got an upstairs, and it's a real one! They must've been saving up.",
+     "There's a bench out on the porch, and nobody's on it.",
+     "They've left a light on in the window. It's the sort of light that's got a price on it."
+    ],
+    "doc": "docs/134-lines-approved-in-december.md"
+   }
   ]
  }
 }

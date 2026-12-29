@@ -59,7 +59,7 @@ Built as doc 17 v3 and doc 27 have it: the stage driver sends Thad to the undert
 3. USE THE TUNING FORK on the piano.
 
 > **THE PARLOR PIANO** · USE THE TUNING FORK, *before `T_TUNES_PIANOS`* — "Tuning a hotel's piano without being asked is how a man ends up in the street, holding a fork and an explanation."
-> **THE PARLOR PIANO** · USE THE TUNING FORK, *after `T_TUNES_PIANOS`* — *(Thad sounds the fork at the keyboard and leans in over the hotel piano's pins, one after another.)* doc 24's line ("There. It is the most honest work done in this building in some time."), then **CLERK:** "Top of the stairs, second door. The key sticks. You have to want it." → **A2**. *(The room is the reward; there is no key item. Room 19 opens.)*
+> **THE PARLOR PIANO** · USE THE TUNING FORK, *after `T_TUNES_PIANOS`* — *(Thad sounds the fork at the keyboard and leans in over the hotel piano's pins, one after another.)* doc 24's line ("There! That's the most honest work anybody's done in here in ages, and it was me."), then **CLERK:** "Top of the stairs, second door. The key sticks. You have to want it." → **A2**. *(The room is the reward; there is no key item. Room 19 opens.)*
 > **THE PARLOR PIANO** · USE THE TUNING FORK, *after A2* — "In tune. I keep checking. It keeps being."
 > **THE STAIRS** · USE or walk up, *before A2* — **CLERK:** "The stairs come with a room, sir. They are not sold separately."
 
@@ -119,7 +119,7 @@ When option 6's exchange settles *(now written into doc 27's option 6, which is 
 > **THE PIANO** · USE THE TUNING FORK, *before the barman's offer* — "Not without asking whose it is. A man who tunes a stranger's piano unasked has adopted it."
 > **THE PIANO** · USE THE TUNING FORK, *still owed for the last* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* "In tune again. He still owes me for the last time, so this one is a gesture of good faith."
 > **THE PIANO** · USE THE TUNING FORK, *already holding THE FILING FEE* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* "I have tuned it again, for nothing. The barman did not pay and I did not ask. It is a matter of principle, and I am not sure whose."
-> **THE PIANO** · USE THE TUNING FORK, *first time* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* doc 24's line ("C-sharp has come home, and nobody in this room has looked up."), then "Except the barman. He has."
+> **THE PIANO** · USE THE TUNING FORK, *first time* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* doc 24's line ("C-sharp's come home! Nobody's looked up."), then "The barman has."
 > **THE PIANO** · USE THE TUNING FORK, *second time* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* "Flat again. A man at the bar says the right note was making him nervous. The barman has seen it done. We have a routine."
 > **THE PIANO** · USE THE TUNING FORK, *third time and after* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* "C-sharp, home again. The barman is already reaching under the bar. I am, by the narrowest definition, employed."
 
@@ -155,7 +155,7 @@ When option 6's exchange settles *(now written into doc 27's option 6, which is 
 
 > **THE DOOR TO THE OFFICE** · walk through, *before A2* — "Not yet. I'd like a bed in this town before I call on the man who owns most of it."
 
-- **Leaving the table** by the universal exit before option 6: **FANSHAWE:** "Already? Then come back when you're hungry. The table will keep." *(S1 starts again on the next entry.)*
+- **Leaving the table** by the universal exit before option 6: **FANSHAWE:** "Already? But you haven't looked under your cover! Come back when you're hungry. The table will keep." *(S1 starts again on the next entry.)*
 - **Beat 3, after option 6 settles:** *(Fanshawe refills the glass. Thad, reaching for it, knocks it; Fanshawe's handkerchief is in Thad's hand before the wine reaches the cloth.)* **FANSHAWE:** "Keep it. I have dozens." *(Thad pockets it, absently.)* → THE HANDKERCHIEF; `T_DINED`; Room 11's own handkerchief hotspot is not drawn from now on.
 - **Beat 4** plays at the office door as Thad leaves, Fanshawe already turned back to his wine — the doorway is the porch: "A very fine dinner." *(beat)* "I believe I own something." Then the act card, **PART TWO — THREE PIECES OF PAPER**, and `ACT` = 2.
 

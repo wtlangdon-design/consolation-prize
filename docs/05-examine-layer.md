@@ -51,11 +51,11 @@ Twelve rooms, fully written. These include every load-bearing room and every spe
 
 **THE TOWN SIGN** — *CONSOLATION · POP. 2,000 AND CLIMBING*
 > **LOOK:** "The number has been repainted four times. You can see the smaller ones underneath, each of them once true."
-> **LISTEN:** "It creaks. It would like to be taken down."
+> **LISTEN:** "It creaks. I think it wants to sit down."
 
 **THE MUD**
-> **LOOK:** "Mud. I've been assured it improves."
-> **LISTEN:** "Nothing. Mud's the only honest thing in the territory, and it has nothing to say."
+> **LOOK:** "That's mud. I was told the streets were paved with something. I didn't ask what."
+> **LISTEN:** "It isn't saying anything. It's just holding on."
 
 **THE COACH** *(before it departs)*
 > **LOOK:** "It is leaving. It has the confident manner of a thing that will not be coming back."
@@ -67,10 +67,10 @@ Twelve rooms, fully written. These include every load-bearing room and every spe
 
 **THE WATCHMAN'S LAMP** *(receding)*
 > **LOOK:** "A lamp, going away. It has not once looked back at me."
-> **LISTEN:** "Footsteps. Even ones. He is counting them."
+> **LISTEN:** "Footsteps, all the same length. I think he's counting them."
 
 **THE ROAD EAST**
-> **LOOK:** "Home is that way. It's three thousand miles that way, which robs the gesture of some of its force."
+> **LOOK:** "That's the way home. It's three thousand miles, so I shan't be popping back."
 > **LISTEN:** "Nothing coming."
 
 ---
@@ -79,44 +79,44 @@ Twelve rooms, fully written. These include every load-bearing room and every spe
 *The most-visited screen in the game. Nine hotspots. Lines must survive two hundred selections.*
 
 **THE FALSE FRONTS**
-> **LOOK:** "Half this street is two stories tall in front and one story deep. Consolation is a stage set people have moved into, and honestly, I think they've done wonders with it."
-> **LISTEN:** "Wind. There's a great deal of nothing behind half of these."
+> **LOOK:** "They're all two floors high at the front, and there's only a shed behind. It's a whole street standing on tiptoe!"
+> **LISTEN:** "There's wind behind them, and nothing else. They do creak very grandly."
 
 **THE IMPROVEMENT COMPANY SIGN**
-> **LOOK:** "CONSOLATION IMPROVEMENT COMPANY, in gilt! Now that's a sign with prospects. The only sign in town that's been painted twice."
-> **LISTEN:** "Nothing. It's the quietest building on the street, and it's always full."
+> **LOOK:** "CONSOLATION IMPROVEMENT COMPANY, all in gold! Now, there's a sign that's had breakfast."
+> **LISTEN:** "It doesn't creak. Every other sign on the street creaks. They must have paid extra."
 
 **THE WATER TROUGH**
-> **LOOK:** "A trough! Three inches of water and a great deal of ambition. I like it already. We have a lot in common."
-> **LISTEN:** "Something is living in it. I've decided not to pursue this."
+> **LOOK:** "It's a trough, with three inches of water in it and the whole sky. I think that's very good value."
+> **LISTEN:** "Something plopped. I'd been hoping it was empty."
 
 **THE BOARDWALK**
-> **LOOK:** "Six inches above the mud. In Consolation, that's the difference between a gentleman and a prospector, and I intend to be both."
-> **LISTEN:** "Loose board, third from the end. Everyone in town steps over it without thinking. Nobody has ever fixed it."
+> **LOOK:** "It's a boardwalk, and it keeps you up out of the mud. I've been walking up and down it, just for the pleasure."
+> **LISTEN:** "There's a loose board, third from the end, and they all step over it. They don't even look down."
 
 **POSTED NOTICES**
-> **LOOK:** "Opportunity, pinned up in rows! Claims for sale, claims disputed, a lost dog, and a man offering to write letters home for those who can't. Somewhere on this board is my fortune. I'm almost sure of it."
-> **LISTEN:** "Paper, in wind. A great deal of it."
+> **LOOK:** "Look at that, it's all fortunes! There are claims for sale, and there are claims being argued over, and somebody's lost a dog."
+> **LISTEN:** "It's flapping. That's everybody wanting something, all at once."
 
 **THE CHURCH STEEPLE** *(distant)*
-> **LOOK:** "The tallest thing in Consolation, and the only building that is as deep as it is tall."
-> **LISTEN:** "The bell is a half-step flat. Whoever rings it has stopped caring, by the sound."
+> **LOOK:** "That's the church, and it goes right up, and there's something behind it as well. You'd be surprised how rare that is on this street."
+> **LISTEN:** "That's the bell, and it's half a step under. I felt it in my teeth."
 
 **A DOG**
-> **LOOK:** "Now there's a dog! The settled look of an animal who's outlived several owners and holds no grudge against any of them."
-> **LISTEN:** "Breathing. Contented. He's the only solvent resident of Consolation."
+> **LOOK:** "There's a dog! He's lying in the middle of the street, and everybody walks round him. That's what I want."
+> **LISTEN:** "He's snoring, very low down. It's a G. It's the best-kept G in the street."
 
 **THE HORSES**
-> **LOOK:** "Three horses at the rail: a black with a blaze, a palomino with her face in the hay, and a paint wearing a better saddle than I own. Somebody here rode in, and means to ride out."
-> **LISTEN:** "Hay, chewed slowly, by the only creatures on this street with no opinion about gold."
+> **LOOK:** "There are three of them, all in a row: a black one, and a pale one, and one that looks as if somebody dropped the paint. I want the paint one."
+> **LISTEN:** "That's all chewing. It's very restful. I could stand here all night."
 
 **THE MUD** *(again)*
-> **LOOK:** "The same mud. I've started to recognize individual portions of it, and nod to them."
-> **LISTEN:** "Nothing new."
+> **LOOK:** "There's a hat out there in the middle, just the hat. I'm nearly sure it's just the hat."
+> **LISTEN:** "That was a boot, coming out. And that was a man, going back for it."
 
 **THE HILLS**
-> **LOOK:** "Gold country! Every man here has looked at these hills for years and seen a number. Give me a week and I'll see a bigger one."
-> **LISTEN:** "Nothing. They're extremely large, and they aren't doing anything."
+> **LOOK:** "That's gold country! It's all in there. It's only got the hill on top of it."
+> **LISTEN:** "They're very big, and they're not letting on."
 
 ---
 
@@ -126,25 +126,25 @@ Twelve rooms, fully written. These include every load-bearing room and every spe
 **THE HANDBILL** — ***critical, Act I, and nobody will read it***
 > **LOOK:** *(full text)*
 > "RULES OF THE ASSAY. Being the Liar's Assay, held in the back room: two men, the taller tale wins. One: a man may not be interrupted in his account. Two: a man's account may be doubted only by a better one. Three: truth is admissible but has never been raised. Four: the judges' decision is final and may be appealed to the same judges. Five: no firearms, no knives, no arithmetic."
-> **LISTEN:** "Paper. It's been on this wall so long it's stopped being read."
+> **LISTEN:** "It lifts up a bit when the door goes. I think it's hoping for a reader."
 
 **THE PIANO**
-> **LOOK:** "An upright, hauled four hundred miles by mule at ten times what it's worth. Nobody here can play it, and one man is proving it nightly. I could make it worth playing. I'd only need asking."
-> **LISTEN:** "C-sharp is a semitone flat, and nobody's noticed, which means it's been that way a long time. I've noticed. I've noticed several times."
+> **LOOK:** "That's a good piano, that is, underneath! It came four hundred miles on a mule, and you can hear every one of them."
+> **LISTEN:** "It's the C-sharp. It's a whole half step under, and they're all just sitting there! They're smiling!"
 
 **THE CHANDELIER**
-> **LOOK:** "A chandelier. Underneath it, a dirt floor. The two have never been introduced."
-> **LISTEN:** "It ticks as it cools. The most expensive object in the territory, and it's hanging over mud."
+> **LOOK:** "That's a real chandelier, all lit up, and the floor's made of dirt! They've started at the top, and they're working down."
+> **LISTEN:** "It tinkles, whenever anybody slams anything. So it's been tinkling."
 
 **THE BAR**
-> **LOOK:** "Mahogany! Genuine mahogany. Now that's a bar a man could do business at. Somebody spent real money on the one surface everybody leans on."
-> **LISTEN:** "Glasses. Talk. The story in the corner is on its fifth telling, and the bear has a name now."
+> **LOOK:** "That's mahogany! That's real mahogany, end to end! They've got a dirt floor, and they lean on that!"
+> **LISTEN:** "It's all glasses, and everybody's oldest story."
 
 **THE MIRROR**
-> **LOOK:** "I look like a man about to make his fortune. The mirror's seen a great many of those, and it's still here."
-> **LISTEN:** "Quiet. Mirrors never say anything. It's the only restraint they show."
+> **LOOK:** "There I am! I look exactly like a man who's about to make his fortune. There's a whole row of us."
+> **LISTEN:** "Mirrors don't say anything. It's very kind of them."
 
-**THE STAIRS** · **THE FADED PORTRAIT** · **THE SPITTOON** · **THE STOVE** · **THE WINDOW** · **THE PATRONS** — *(full lines in doc 16, which completes this room; the spittoon's LISTEN line is "Regrettably, yes.")*
+**THE STAIRS** · **THE FADED PORTRAIT** · **THE SPITTOON** · **THE STOVE** · **THE WINDOW** · **THE PATRONS** — *(full lines in doc 16, which completes this room; the spittoon's LISTEN line is "I'd rather not, thank you.")*
 
 > **NOTE, ADDED AFTER AN ERROR.** I wrote these six out here, not knowing doc 16 existed, and
 > produced worse duplicates of lines that were already finished — doc 16's stairs are "There

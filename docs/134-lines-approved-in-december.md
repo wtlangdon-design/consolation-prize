@@ -41,3 +41,15 @@
 - LISTEN — "A cart went by, and they all hummed, and they all agreed! I looked round to see who else had heard." · "That's an A. That's a real one. It's four hundred and forty, and it's mine." · "It's just standing there, being in tune. I could listen to that all night, and I've got a room to do it in."
 
 **THE SIDEBOARD DRAWER** · *what the drawer in Fanshawe's office is called until Thad has seen what is in it.*
+
+**THE ROAD TO THE CLAIMS** · *from Main Street, once he has bought a claim and before he has seen it (errata 404)*
+- LOOK — "That's the road out to the claims. I've got one! I'm allowed to look at it like that now." · "It's about a mile. I'd run, but I'm a landowner." · "There's forty feet of that that's mine. I haven't seen it yet. I expect it's one of the nicer bits."
+
+**THE MERCANTILE** · *from Main Street, once the four dollars are gone (errata 404)*
+- LOOK — "It's the Mercantile! It's got everything a man could want, and I want all of it, and I haven't got a cent."
+
+**THE ROAD TO THE CLAIMS** · *from Main Street, once he has seen his claim (errata 404: the same three, and he no longer says he hasn't seen it)*
+- LOOK, *third* — "There's forty feet of that that's mine."
+
+**THE HOTEL** · *from Main Street, once he has a room (errata 404: the bench, without the room he hasn't got)*
+- LOOK, *second* — "There's a bench out on the porch, and nobody's on it."
