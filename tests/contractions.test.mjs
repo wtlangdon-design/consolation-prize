@@ -25,7 +25,6 @@ export function share(room) {
   return said ? long / said : 0;
 }
 
-
 for (const file of Object.keys(read('./data/voice-passed-rooms.json'))) {
   test(`${file}: Thad talks, he does not recite`, () => {
     const part = share(read(`../content/rooms/${file}.json`));
