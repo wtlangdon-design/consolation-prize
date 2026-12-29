@@ -116,25 +116,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A boy with flour to the elbows, carrying a tray twice his width and not dropping anything. He has not looked up once.",
+            "say": "He's got flour up to his elbows, and a tray as wide as he is, and he hasn't looked up once. I've waved.",
             "repeat": [
-              "He works like a man paid by the loaf and proud of the rate.",
-              "Flour in his hair, flour in his eyebrows. In ten years he'll be gray, and nobody will notice the difference."
+              "He's about twelve, and he's the hardest-working man in Consolation.",
+              "There's flour in his hair. One day he'll go gray, and nobody'll think to tell him."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "He's humming, in time with the kneading. The tune is wrong. The time is perfect.",
+            "say": "He's humming. He's got the tune all wrong, and he's got the time exactly right.",
             "repeat": [
-              "Still humming. The same wrong tune, kept beautifully.",
-              "His breath, steady, keeping time with the dough. He'd make a good metronome."
+              "It's the same wrong tune. He's very loyal to it.",
+              "You could set a clock by him. In this town, somebody ought to."
+            ],
+            "then": [
+              "I'd hire him tomorrow."
             ]
           }
         ]
       },
       "overrides": {
-        "TALK_TO": "He's counting under his breath. If I speak, he'll lose count, and then we'll both be lost."
+        "TALK_TO": "He's counting, under his breath. If I say hello, that's the whole batch gone."
       },
       "walkTo": {
         "x": 1380,
@@ -155,28 +158,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A long table, floured and scraped, with the dough laid out in rows.",
+            "say": "It's all laid out in rows, and they're straight!",
             "repeat": [
-              "The wood's been scraped down so many times there's a dip in the middle. Bread made the dip.",
-              "Every loaf on it is the same size. Somebody weighs them. In this town that's practically a confession of honesty."
+              "There's a dozen on the table, and there's thirteen on the rack. I counted again, and then I thought, well, he's a baker.",
+              "They're all the same size, every one. Somebody's weighed them. That's the most honest table in town."
             ],
             "then": [
-              "The only rows in Consolation that come out even."
+              "It's the first thing I've seen out here that got into a line without an argument."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Dough rises without saying anything about it. I admire that.",
+            "say": "You can't hear dough rise. I've stood here trying. It's very restful.",
             "repeat": [
-              "Dough being slapped down at the far end, and folded, and slapped again.",
-              "Nothing for a moment, and then a knife through a crust."
+              "That one sighed. They do, if you leave them be.",
+              "Nothing. They're all asleep."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "Not the bread. Not the dough. Not even the flour. I can tell from the boy's back."
+        "PICK_UP": "I only leaned in to smell it. He never looked round, and I still felt I'd been caught."
       },
       "walkTo": {
         "x": 1308,
@@ -197,22 +200,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The back door, propped open with a brick to let the heat out.",
+            "say": "It's propped open with a brick, to let the heat out.",
             "repeat": [
-              "The brick that holds it open is the only brick in the building not doing something more important.",
-              "Outside, a cart with BREAD painted on the side, slightly wrong. The bread's right. The painting isn't."
+              "There's a cart in the yard, all loaded up. That's everybody's breakfast, sitting out there in the dark.",
+              "That brick's got the easiest job in the building. You should see what the others have to put up with."
             ],
             "then": [
-              "It is letting the heat out into the whole street."
+              "It's letting the smell out, too. I could've found this place blindfold."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The yard, and a cart being loaded. Bread leaving for everywhere at once.",
+            "say": "There's a horse out there somewhere, shifting his feet. He knows what time it is.",
             "repeat": [
-              "A horse in the yard, shifting, waiting for its load.",
-              "Somebody out back, counting loaves aloud. He gets to forty and starts again."
+              "Somebody's out there counting loaves. He got to forty, and he's started again.",
+              "It's only the night, coming in to get warm."
             ]
           }
         ]
@@ -236,28 +239,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A brick oven, built big and lit early.",
+            "say": "Look at the size of it!",
             "repeat": [
-              "The bricks round the door are scorched black, and the bricks round that are scorched brown. It has been working for years.",
-              "A long wooden paddle hangs beside it, worn pale at the handle. That paddle has fed the whole town."
+              "The bricks have gone black, all round the top. That's years and years of toast.",
+              "There's a paddle next to it that's as tall as I am. It's for keeping the baker away from the fire. I'd want two."
             ],
             "then": [
-              "Bread for a town of two thousand comes out of one door."
+              "That's every breakfast in town, coming out of one hole in the wall."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Warm. Working. Something in this town is working.",
+            "say": "It's warm, and it's working. Something in this town's working!",
             "repeat": [
-              "The fire roaring low in the back of it, steady as a mill.",
-              "A loaf, somewhere inside, crackling as it cools. Good bread talks."
+              "That's a good low roar, right at the back, and it doesn't waver. I know singers who can't do that.",
+              "There's a crackle, off the rack. That's a crust. It's the best sound in the world, and I say that as a musical man."
             ]
           }
         ]
       },
       "overrides": {
-        "OPEN": "Not with my hands, and not with my face. It's a professional oven."
+        "OPEN": "It's open. That's the trouble with it. I can feel my eyebrows from here."
       },
       "walkTo": {
         "x": 655,
@@ -278,22 +281,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Flour sacks stacked to the rafters, with the flour on everything else as well.",
+            "say": "They've stacked it right up to the rafters, and they've got it on everything else as well.",
             "repeat": [
-              "The sacks are stamped from Sacramento. Flour travels better than men do, and arrives in a better mood.",
-              "There are small white footprints across the floor from the sacks to the table, all day's worth of them."
+              "There's a picture of some wheat on every sack. I suppose that's in case it forgets.",
+              "You can see where he's been, all over the floor. He must've been to that table and back a thousand times."
             ],
             "then": [
-              "Including, now, me."
+              "They've got it on me."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A sack settling, very softly. Flour has a hush to it.",
+            "say": "One of the sacks settled. They do it very softly, for their size.",
             "repeat": [
-              "Nothing. A sack of flour is the most patient object in the world.",
-              "A sift of it falling from a shelf, like a little snow."
+              "There's a bit of it sifting down, off the top. It's snowing, indoors, in front of a fire.",
+              "It muffles everything. You could drop a piano in here, and I'd only be a little upset."
             ]
           }
         ]

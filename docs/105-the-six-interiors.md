@@ -114,24 +114,24 @@
 *Five subjects. On the map.*
 
 **THE OVEN**
-> **LOOK:** "A brick oven, built big and lit early. Bread for a town of two thousand comes out of one door."
-> **LISTEN:** "Warm. Working. Something in this town is *working*."
+> **LOOK:** "Look at the size of it! That's every breakfast in town, coming out of one hole in the wall."
+> **LISTEN:** "It's warm, and it's working. Something in this town's working!"
 
 **THE FLOUR**
-> **LOOK:** "Flour sacks stacked to the rafters, with the flour on everything else as well. Including, now, me."
-> **LISTEN:** "A sack settling, very softly. Flour has a hush to it."
+> **LOOK:** "They've stacked it right up to the rafters, and they've got it on everything else as well. They've got it on me."
+> **LISTEN:** "One of the sacks settled. They do it very softly, for their size."
 
 **THE TABLE**
-> **LOOK:** "A long table, floured and scraped, with the dough laid out in rows. The only rows in Consolation that come out even."
-> **LISTEN:** "Nothing. Dough rises without saying anything about it. I admire that."
+> **LOOK:** "It's all laid out in rows, and they're straight! It's the first thing I've seen out here that got into a line without an argument."
+> **LISTEN:** "You can't hear dough rise. I've stood here trying. It's very restful."
 
 **THE BOY**
-> **LOOK:** "A boy with flour to the elbows, carrying a tray twice his width and not dropping anything. He has not looked up once."
-> **LISTEN:** "He's humming, in time with the kneading. The tune is wrong. The time is perfect."
+> **LOOK:** "He's got flour up to his elbows, and a tray as wide as he is, and he hasn't looked up once. I've waved."
+> **LISTEN:** "He's humming. He's got the tune all wrong, and he's got the time exactly right. I'd hire him tomorrow."
 
 **THE BACK DOOR**
-> **LOOK:** "The back door, propped open with a brick to let the heat out. It is letting the heat out into the whole street."
-> **LISTEN:** "The yard, and a cart being loaded. Bread leaving for everywhere at once."
+> **LOOK:** "It's propped open with a brick, to let the heat out. It's letting the smell out, too. I could've found this place blindfold."
+> **LISTEN:** "There's a horse out there somewhere, shifting his feet. He knows what time it is."
 
 ---
 
@@ -139,24 +139,24 @@
 *Five subjects. On the map (errata 183: the Lane's boarded storefront is another one, shut for good).*
 
 **THE SIGN**
-> **LOOK:** "HARDWARE & SUNDRIES. The paint is good. It was done by a professional, recently, at expense."
+> **LOOK:** "HARDWARE & SUNDRIES. That's lovely work, and it's done in gold, and it's never been up. It's never even been rained on."
 > **LISTEN:** "Nothing."
 
 **THE SWEPT FLOOR**
-> **LOOK:** "Somebody swept up before they left. On the last day, they swept."
-> **LISTEN:** "Nothing."
+> **LOOK:** "Somebody swept up. It was their last day, and they'd lost everything, and they got the broom out. I hope I would."
+> **LISTEN:** "That's my boots. They're a lot louder than I'd like."
 
 **THE COUNTER**
-> **LOOK:** "A counter with nothing on it but a square of cleaner wood, where a cash box sat until the end."
-> **LISTEN:** "Nothing. I rapped on it, the way you would, and nobody came."
+> **LOOK:** "That's a good solid counter, without a thing on it. I stood at it for a bit, in case I got served."
+> **LISTEN:** "I knocked on it. You do. Nobody came."
 
 **THE WINDOW**
-> **LOOK:** "A shop window with the price tickets still stuck to the inside of the glass. The goods have gone. The prices stayed, out of loyalty."
-> **LISTEN:** "The street outside, going past. It has stopped looking in."
+> **LOOK:** "The boards are up outside, and there's still a price ticket on the glass. Nobody told the ticket."
+> **LISTEN:** "There are people going by out there. They've stopped looking in. There's nowhere left to look in through."
 
 **THE BACK ROOM**
-> **LOOK:** "The back room: empty shelves, and one crate, labelled NAILS, that is empty too. They took the nails."
-> **LISTEN:** "Nothing. A back room with nothing in it is the quietest place a man can stand."
+> **LOOK:** "There's a crate, and I looked, and it's empty. They even took the nails out of the lid."
+> **LISTEN:** "Nothing. There's such a lot of it, too."
 
 ---
 
@@ -164,28 +164,28 @@
 *Six subjects. On the map.*
 
 **THE DESKS**
-> **LOOK:** "Fourteen desks, made by hand, well made. Nobody has ever sat in them. I'd like to be here the day somebody does."
+> **LOOK:** "There are fourteen of them, and somebody's made them by hand, and made them well. I'd like to be here the day somebody sits down."
 > **LISTEN:** "Nothing."
 
 **THE BLACKBOARD**
-> **LOOK:** "Blank. It has been washed. Somebody washed a blackboard that has never been written on."
-> **LISTEN:** "Nothing."
+> **LOOK:** "It's blank, and somebody's washed it. There's never been a word on it, and they've washed it all the same."
+> **LISTEN:** "Nothing. Nobody's ever told it anything."
 
 **THE BELL ON THE DESK**
-> **LOOK:** "A brass handbell on the teacher's desk, for calling in a class that hasn't come."
-> **LISTEN:** "…It's in tune. Of all the things in this town."
+> **LOOK:** "That's the teacher's bell! It's brass, and it's a beauty, and there's nobody to ring it, and nobody to ring it at."
+> **LISTEN:** "…It's in tune! Of all the things in this town."
 
 **THE STOVE**
-> **LOOK:** "A school stove, blacked and cold, with the kindling laid ready in it. Ready for winter, and for children."
-> **LISTEN:** "Nothing. A cold stove sounds exactly like an empty room."
+> **LOOK:** "It's been blacked, and the kindling's laid, and there's never been a match put to it. It's all ready for the first cold morning."
+> **LISTEN:** "It ticked. It can't be cooling down. It's never been warm."
 
 **THE WINDOW**
-> **LOOK:** "Clean glass. Through it, the town, which is busy looking for gold and has never once glanced this way."
-> **LISTEN:** "The hammering from town, far off. Everybody is building something, and not this."
+> **LOOK:** "You can see the whole town from here, all lit up. I don't believe it's ever looked back."
+> **LISTEN:** "Somebody's hammering, right over in town. They're putting something up. They've already put this up."
 
 **THE DOOR**
-> **LOOK:** "The schoolhouse door, on new hinges that have never once been opened by a child."
-> **LISTEN:** "Nothing, which in a schoolhouse is the saddest sound there is."
+> **LOOK:** "That's a good door, on good hinges. It's never once been slammed. It doesn't know what it's missing."
+> **LISTEN:** "There's nobody coming. You do listen for it, though, in a school."
 
 *Doc 07: "The schoolhouse was the third building Consolation put up, before the assay office and before the church. Nothing in the game ever says this." Nothing here does either.*
 
@@ -277,21 +277,21 @@
 
 ## Repeats
 
-**THE OVEN** — LOOK 2 "The bricks round the door are scorched black, and the bricks round that are scorched brown. It has been working for years." · 3 "A long wooden paddle hangs beside it, worn pale at the handle. That paddle has fed the whole town." | LISTEN 2 "The fire roaring low in the back of it, steady as a mill." · 3 "A loaf, somewhere inside, crackling as it cools. Good bread talks."
+**THE OVEN** — LOOK 2 "The bricks have gone black, all round the top. That's years and years of toast." · 3 "There's a paddle next to it that's as tall as I am. It's for keeping the baker away from the fire. I'd want two." | LISTEN 2 "That's a good low roar, right at the back, and it doesn't waver. I know singers who can't do that." · 3 "There's a crackle, off the rack. That's a crust. It's the best sound in the world, and I say that as a musical man."
 
-**THE FLOUR** — LOOK 2 "The sacks are stamped from Sacramento. Flour travels better than men do, and arrives in a better mood." · 3 "There are small white footprints across the floor from the sacks to the table, all day's worth of them." | LISTEN 2 "Nothing. A sack of flour is the most patient object in the world." · 3 "A sift of it falling from a shelf, like a little snow."
+**THE FLOUR** — LOOK 2 "There's a picture of some wheat on every sack. I suppose that's in case it forgets." · 3 "You can see where he's been, all over the floor. He must've been to that table and back a thousand times." | LISTEN 2 "There's a bit of it sifting down, off the top. It's snowing, indoors, in front of a fire." · 3 "It muffles everything. You could drop a piano in here, and I'd only be a little upset."
 
-**THE TABLE** — LOOK 2 "The wood's been scraped down so many times there's a dip in the middle. Bread made the dip." · 3 "Every loaf on it is the same size. Somebody weighs them. In this town that's practically a confession of honesty." | LISTEN 2 "Dough being slapped down at the far end, and folded, and slapped again." · 3 "Nothing for a moment, and then a knife through a crust."
+**THE TABLE** — LOOK 2 "There's a dozen on the table, and there's thirteen on the rack. I counted again, and then I thought, well, he's a baker." · 3 "They're all the same size, every one. Somebody's weighed them. That's the most honest table in town." | LISTEN 2 "That one sighed. They do, if you leave them be." · 3 "Nothing. They're all asleep."
 
-**THE BOY** — LOOK 2 "He works like a man paid by the loaf and proud of the rate." · 3 "Flour in his hair, flour in his eyebrows. In ten years he'll be gray, and nobody will notice the difference." | LISTEN 2 "Still humming. The same wrong tune, kept beautifully." · 3 "His breath, steady, keeping time with the dough. He'd make a good metronome."
+**THE BOY** — LOOK 2 "He's about twelve, and he's the hardest-working man in Consolation." · 3 "There's flour in his hair. One day he'll go gray, and nobody'll think to tell him." | LISTEN 2 "It's the same wrong tune. He's very loyal to it." · 3 "You could set a clock by him. In this town, somebody ought to."
 
-**THE BACK DOOR** — LOOK 2 "The brick that holds it open is the only brick in the building not doing something more important." · 3 "Outside, a cart with BREAD painted on the side, slightly wrong. The bread's right. The painting isn't." | LISTEN 2 "A horse in the yard, shifting, waiting for its load." · 3 "Somebody out back, counting loaves aloud. He gets to forty and starts again."
+**THE BACK DOOR** — LOOK 2 "There's a cart in the yard, all loaded up. That's everybody's breakfast, sitting out there in the dark." · 3 "That brick's got the easiest job in the building. You should see what the others have to put up with." | LISTEN 2 "Somebody's out there counting loaves. He got to forty, and he's started again." · 3 "It's only the night, coming in to get warm."
 
 ## Overrides
 
-> **THE TABLE** · PICK UP — "Not the bread. Not the dough. Not even the flour. I can tell from the boy's back."
-> **THE OVEN** · OPEN — "Not with my hands, and not with my face. It's a professional oven."
-> **THE BOY** · TALK TO — "He's counting under his breath. If I speak, he'll lose count, and then we'll both be lost."
+> **THE TABLE** · PICK UP — "I only leaned in to smell it. He never looked round, and I still felt I'd been caught."
+> **THE OVEN** · OPEN — "It's open. That's the trouble with it. I can feel my eyebrows from here."
+> **THE BOY** · TALK TO — "He's counting, under his breath. If I say hello, that's the whole batch gone."
 
 ---
 
@@ -299,21 +299,21 @@
 
 ## Repeats
 
-**THE SIGN** — LOOK 2 "It's leaning on the wall instead of hanging over the door. They had it painted and then never put it up." · 3 "The letters are gold-edged. Somebody spent money on the sign before they spent it on anything else. That's a kind of hope." | LISTEN 2 "Nothing. A sign with nothing to say about the shop it's for." · 3 "The sign shifting a little against the wall when I walk past, then deciding against it."
+**THE SIGN** — LOOK 2 "They'd just had it painted, and then they never got as far as the ladder." · 3 "I'd like one of those. GRUBB, it'd say, in gold, just like that. I'd hang it the same day. I wouldn't wait." | LISTEN 2 "It shifted when I went by. I think it hoped I'd come about the ladder." · 3 "There's a draft along the top of it. It's trying for a note, and it can't get hold of one."
 
-**THE SWEPT FLOOR** — LOOK 2 "There's a pile of sweepings in the corner, neatly gathered, and nobody came back for the pan." · 3 "Swept to the corners, swept under the counter. It's the cleanest floor in town, and nobody walks on it." | LISTEN 2 "My own boots on it, louder than they ought to be." · 3 "Nothing. Even the dust has left."
+**THE SWEPT FLOOR** — LOOK 2 "There's the pile, over by the door, all neat. I suppose they looked round for the dustpan, and then they remembered they'd sold it." · 3 "You could eat off that. It's the cleanest floor in town, and it's got the fewest people on it." | LISTEN 2 "I stopped, and it stopped. It's only me." · 3 "There isn't even a crunch. They were very thorough."
 
-**THE COUNTER** — LOOK 2 "There's a notch cut in the edge, for measuring rope by the yard. Someone measured a lot of rope here." · 3 "A ledger shelf underneath. Empty. They took the books. Nobody leaves the books." | LISTEN 2 "Hollow, when I knock. A good counter rings like that." · 3 "Nothing. It's waiting for a customer, like every counter in this territory."
+**THE COUNTER** — LOOK 2 "It's worn smooth, all along the edge. That's elbows. They had customers, once." · 3 "There's a shelf underneath, for the books, and it's empty. They took the books. You would. You'd need to see where it went wrong." | LISTEN 2 "It's got a nice hollow ring to it. That's good wood, or else it's an empty shop." · 3 "It's so quiet that I nearly bought something."
 
-**THE WINDOW** — LOOK 2 "NAILS 5¢ LB. LAMP OIL 30¢. The last prices in this shop, kept clear in the window, like a memorial." · 3 "The glass is clean. They cleaned the window on the way out, so nobody would think badly of them." | LISTEN 2 "A wagon going by, and not slowing." · 3 "The glass humming faintly in the wind. It holds a note. The note is flat."
+**THE WINDOW** — LOOK 2 "NAILS 5¢ LB. LAMP OIL 30¢. That's very fair! I've only missed it by two years." · 3 "They washed the window, and then they boarded it up. Whoever brought them up would be proud." | LISTEN 2 "That's a wagon. It didn't slow down." · 3 "The wind's humming on the glass. It's got hold of a note, and the note's flat. I'd have told them, if I'd been here."
 
-**THE BACK ROOM** — LOOK 2 "Marks on the floor where heavy things stood for a long time and then didn't." · 3 "A calendar on a nail, turned to a month two years ago. That's when they stopped turning it." | LISTEN 2 "Nothing. Nothing at all, which is a great deal of nothing for one room." · 3 "A mouse, somewhere, also deciding there's nothing here."
+**THE BACK ROOM** — LOOK 2 "There's a calendar on the wall, and it stopped two years ago. Somebody looked at it one morning, and didn't bother." · 3 "It's dark, and it's bare, and I still can't help working out where I'd put the piano." | LISTEN 2 "There's a mouse. He's come to the same conclusion." · 3 "I called out, and it called back. It sounded very pleased to see me."
 
 ## Overrides
 
-> **THE SIGN** · PICK UP — "It's somebody's. They paid for it. They'll want it, when they come back, which they won't."
-> **THE COUNTER** · PUSH — "It's built in. Everything in the shop that could leave has left."
-> **THE BACK ROOM** · OPEN — "It's open. There's nothing in it to keep in."
+> **THE SIGN** · PICK UP — "It's theirs. They paid for it. I'd want mine left alone."
+> **THE COUNTER** · PUSH — "It's built in. That's the only reason it's still here."
+> **THE BACK ROOM** · OPEN — "It's open. There's nothing in there to keep in."
 
 ---
 
@@ -321,20 +321,20 @@
 
 ## Repeats
 
-**THE DESKS** — LOOK 2 "Each desk has an inkwell, filled. The ink has dried in every one, waiting." · 3 "The lids are carved: not by children, by the carpenter, with the date. Every desk is dated the same day." | LISTEN 2 "Nothing. Fourteen desks, and not a whisper among them." · 3 "A lid, settling, very quietly, as if it had nearly been opened."
+**THE DESKS** — LOOK 2 "There isn't one chair. I think everybody thought somebody else was bringing them." · 3 "There's a slate on every one, and an inkwell, and somebody filled them all. It's dried up, waiting." | LISTEN 2 "That's fourteen desks, and not one whisper. You'd think they were being good." · 3 "One of them creaked, at the back. There's always one at the back."
 
-**THE BLACKBOARD** — LOOK 2 "There's chalk on the ledge, a whole new box, unopened." · 3 "The board's been oiled, so the chalk would take. It's ready for the alphabet, and the alphabet hasn't come." | LISTEN 2 "Nothing. A blackboard is quiet until somebody makes it squeak." · 3 "Nothing. I'm not going to make it squeak. It deserves better for a first word."
+**THE BLACKBOARD** — LOOK 2 "There's a new box of chalk, and it hasn't been opened. I never had a new box. We had the bits." · 3 "It's all ready for the alphabet. It's the alphabet that's late." | LISTEN 2 "That's the sort of quiet you get just before you're asked a question." · 3 "It's still waiting. I've been going over my sevens, in case."
 
-**THE BELL ON THE DESK** — LOOK 2 "Polished. Somebody comes in to polish a bell that has never been rung for a class." · 3 "The handle is turned wood, and fits a hand exactly. A teacher's hand. It's waiting for one." | LISTEN 2 "Still in tune. I've come back to check twice." · 3 "Nothing. I'm not going to ring it. Not for nobody."
+**THE BELL ON THE DESK** — LOOK 2 "It's been polished. Somebody comes all the way in here, and polishes it, and goes home again." · 3 "It's got a turned handle, and it's just the right size for a hand. I haven't tried it. It isn't for my hand." | LISTEN 2 "It's still in tune. I came back over to make sure. I'm glad I did." · 3 "I know it isn't ringing. I only wanted to stand next to something that was right."
 
-**THE STOVE** — LOOK 2 "The coal scuttle's full, and the coal's never been touched. It's the best-stocked stove in town." · 3 "A kettle on top, clean, for a teacher's tea. There's a cup beside it, for one." | LISTEN 2 "Nothing. It's waiting for winter, and for someone to be cold in front of it." · 3 "A tick of iron, cooling further. It has never once been warm."
+**THE STOVE** — LOOK 2 "The coal's right up to the top. That's the only full bucket of coal in town that nobody's guarding." · 3 "There's a kettle, and there's one cup. So they're only expecting the one teacher. I hope people ask them to supper." | LISTEN 2 "There's a bit of wind in the pipe. That's all the practice it gets." · 3 "One match would do it. I've stepped back, so I won't be tempted."
 
-**THE WINDOW** — LOOK 2 "The glass is new and the putty's still pale. Built well, and built for children who'd want to look out." · 3 "A teacher at that desk would see the whole town at once, and know exactly who was late." | LISTEN 2 "Somebody hammering, very far off. Consolation builds at all hours, except in here." · 3 "Wind across the glass. It's the only lesson the room has ever had."
+**THE WINDOW** — LOOK 2 "That's good clean glass. There isn't a nose print on it. There ought to be nose prints, on a school." · 3 "If you stood at that desk, you'd see them all coming, and you'd know just who was late. I'd have been late." | LISTEN 2 "He hasn't stopped. I wish he'd come and do some chairs." · 3 "It's only the wind on the glass. It's a slow sort of a lesson."
 
-**THE DOOR** — LOOK 2 "A hook on the inside for each coat. Fourteen hooks. They counted." · 3 "There's a little step outside it, low, for short legs." | LISTEN 2 "The hinges, silent. They've been oiled, for nobody." · 3 "Nothing. It's been holding the door for a class for years."
+**THE DOOR** — LOOK 2 "There are hooks for the coats, and there are fourteen of those as well. Somebody sat down and counted children they hadn't got." · 3 "There's a low step outside it, for short legs. I tripped on it. I was very pleased to." | LISTEN 2 "The hinges don't squeak. Somebody's oiled them, and that's somebody who's still hoping." · 3 "It's quiet. It ought to be the noisiest door in town."
 
 ## Overrides
 
-> **THE BELL ON THE DESK** · USE — "No. The first time that bell rings, it should mean something."
-> **THE BLACKBOARD** · USE — "I'd write something, but the first thing on that board ought to be the alphabet, not me."
-> **THE DESKS** · PUSH — "They're in perfect rows. I'm not going to be the one who spoils that."
+> **THE BELL ON THE DESK** · USE — "No. The first time that bell rings, it ought to mean something."
+> **THE BLACKBOARD** · USE — "I'd love to. But the first thing up there ought to be the letter A, and it ought to be a child who gets it wrong."
+> **THE DESKS** · PUSH — "They're in perfect rows. Somebody got down on the floor to do that. I won't touch them."

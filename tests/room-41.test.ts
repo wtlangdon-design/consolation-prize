@@ -27,8 +27,8 @@ test('the schoolhouse is a built place on the map, and THE DOOR leads back to it
 
 test('the composer lays exactly the count doc 105 gives: fourteen desks and fourteen hooks', async () => {
   const doc = await readFile(resolve(ROOT, 'docs/105-the-six-interiors.md'), 'utf8');
-  assert.match(doc, /"Fourteen desks, made by hand/, 'doc 105 counts the desks');
-  assert.match(doc, /Fourteen hooks\. They counted\./, 'doc 105 counts the hooks');
+  assert.match(doc, /"There are fourteen of them, and somebody's made them by hand/, 'doc 105 counts the desks');
+  assert.match(doc, /There are hooks for the coats, and there are fourteen of those as well\./, 'doc 105 counts the hooks');
   const tool = await readFile(resolve(ROOT, 'tools/art/room41-compose.py'), 'utf8');
   const rows = /ROWS = \[(.+?)\]\n/.exec(tool)?.[1] ?? '';
   const perRow = Number(/for i in range\((\d+)\)/.exec(tool)?.[1]);
@@ -40,4 +40,11 @@ test('the composer lays exactly the count doc 105 gives: fourteen desks and four
 test('nobody is in the schoolhouse', async () => {
   const content = await loadContent(fsReader);
   assert.deepEqual([...content.ambient.values()].filter((one) => one.room === 'schoolhouse').map((one) => one.id), []);
+});
+
+test('a stove that has never been lit gives off no steam and no smoke (errata 397)', async () => {
+  const room = await json('content/rooms/schoolhouse.json');
+  const stove = room.hotspots.find((one: { id: string }) => one.id === 'stove');
+  assert.match(stove.responses.LISTEN_TO[0].say, /never been warm/);
+  assert.deepEqual((room.motion ?? []).filter((one: { kind: string }) => one.kind === 'smoke' || one.kind === 'fire'), []);
 });
