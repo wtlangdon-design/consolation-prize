@@ -51,7 +51,7 @@
         {
           "act": "3",
           "LOOK_AT": [
-            "A glass ball. In it: the tent, upside down, and me, small, and apparently deceased. I look well, considering."
+            "There's the tent, upside down, and there's me, very small. I'm supposed to be dead. I look very well on it."
           ],
           "LISTEN_TO": []
         }
@@ -471,9 +471,9 @@
   ],
   "exitsAndUnplaced": {
     "MADAME OZYMANDIA": {
-      "PICK_UP": "There would be a fee, and then a curse, and the fee would be larger.",
-      "PUSH": "She would sway, theatrically, and describe it afterward as a vision.",
-      "GIVE": "Anything I give her, she prices."
+      "PICK_UP": "There'd be a fee, and then there'd be a curse. I can't afford either.",
+      "PUSH": "She'd sway about, and she'd tell everybody it was a vision.",
+      "GIVE": "If I give her anything, she'll tell me what it's worth."
     }
   }
 }

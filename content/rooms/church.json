@@ -128,7 +128,7 @@
             "when": {
               "T_BUTTON_TAKEN": false
             },
-            "say": "It is bolted down, which I take to be doctrine informed by experience. The button in it is not. I have taken the button and left the doctrine.",
+            "say": "It's bolted down. The button isn't! I've taken the button. I expect the Reverend'll be glad to see the back of it.",
             "set": {
               "T_BUTTON_TAKEN": true
             },
@@ -141,13 +141,13 @@
             "when": {
               "T_BUTTON_TAKEN": true
             },
-            "say": "Bolted down, and empty now. We have each been relieved of something.",
+            "say": "It's still bolted down, and now there's nothing in it. I've had the only thing that wasn't fixed.",
             "sceneLine": "docs/121-the-not-done-list.md::### N-3 and N-4 · The objects: the lines · **THE COLLECTION PLATE** · *the church* - PICK UP, *again*"
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "It's bolted down, which I take to be doctrine informed by experience."
+        "PICK_UP": "It's bolted down. They've had people like us in before."
       },
       "walkTo": {
         "x": 288,
@@ -192,7 +192,7 @@
             "when": {
               "T_HYMNAL_TAKEN": false
             },
-            "say": "One copy per pew, and nobody opens them. I have taken mine, and somebody's pencil corrections with it.",
+            "say": "There's one in every pew, and they've hardly been touched. I've had mine, and it's got somebody's pencil in it.",
             "set": {
               "T_HYMNAL_TAKEN": true
             },
@@ -205,7 +205,7 @@
             "when": {
               "T_HYMNAL_TAKEN": true
             },
-            "say": "One hymnal is devotion. Two is a choir, and I have heard this town's.",
+            "say": "If I had two, somebody'd ask me to sing in the choir.",
             "sceneLine": "docs/118-objects-the-lines.md::### O-3 · The hymnal · **THE HYMNAL** · *in the church* - PICK UP, *again*"
           }
         ]
@@ -664,23 +664,23 @@
     "sowerby": {
       "PICK_UP": [
         {
-          "say": "There would be a charge. There is a charge for everything here, including, I suspect, the suggestion."
+          "say": "There'd be a charge. I think there's a charge for asking."
         }
       ],
       "PUSH": [
         {
-          "say": "He would bless me for it, at the standard rate."
+          "say": "He'd bless me, and I'd get a bill."
         }
       ],
       "USE": [
         {
-          "say": "He is available, by the word."
+          "say": "He's for hire, a word at a time."
         }
       ],
       "LOOK_AT": [
         {
           "sceneLine": true,
-          "say": "The Reverend! That is a voice built for a cathedral, and it's living in a shed.",
+          "say": "That's the Reverend! He's got a voice for a cathedral, and he's keeping it in a shed.",
           "repeat": [
             "He looks at everyone as if they might need burying. He's very hopeful about it.",
             "He's smiling at me. I think I've been priced."

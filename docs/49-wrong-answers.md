@@ -131,7 +131,7 @@ where the two conflicted, the better line won and is noted in doc 13.
 **THE MUD (DEEDED)** · USE — "I have used it! I filed it. That mud's been stamped more times than I have."
 **THE HOLE** · CLOSE — "You can't shut a hole. You can only fill it in, and I haven't got anything I can spare."
 **THE HOLE** · TALK_TO — "I called good morning down it, and it said good morning back. It sounded warmer than they do in town."
-**THE RACCOON'S FORMER RESIDENCE** · OPEN — "Vacant, per the eviction. The warm air keeps it aired. Best-ventilated address I own."
+**THE RACCOON'S FORMER RESIDENCE** · OPEN — "He's moved out, and it's lovely and aired. It's the nicest place I've got."
 
 ## ROOM 4 — NUGGET BACK ROOM
 
@@ -209,7 +209,7 @@ where the two conflicted, the better line won and is noted in doc 13.
 ## ROOM 17 — CHURCH & MEETING HALL
 
 **THE BELL ROPE** · PULL — "The whole town gets up by that bell, and it wasn't time to get up. The Reverend was there before it had finished. We've agreed that it was the wind."
-**THE COLLECTION PLATE** · PICK_UP — "It's bolted down, which I take to be doctrine informed by experience."
+**THE COLLECTION PLATE** · PICK_UP — "It's bolted down. They've had people like us in before."
 **THE PULPIT** · USE — "I stood up in it for a minute, while there was nobody here. You look out at all those empty seats, and you feel you ought to promise them something."
 **THE HYMNAL** · USE — "I corrected the corrections. The next time I looked, somebody'd corrected mine. I think we're becoming friends."
 **THE STOVE** · TALK_TO — "I asked it if it could do a bit more for the back pews. It ticked. I don't think it was a yes."
@@ -277,7 +277,7 @@ where the two conflicted, the better line won and is noted in doc 13.
 **THE BORDER STONES** · PUSH — "I nudged one a hand's width. When I next looked it was back, and freshly painted. Neither of us has said a word about it."
 **THE TOOL RACK** · PICK_UP — "Pratt would lend me anything on here. Then I'd have to bring it back cleaner than I got it, and I've seen how clean he keeps it."
 **THE SIGN: NO COLOR YET** · TALK_TO — "'Any day now,' I told it. The YET gleamed. I believe it was glad of the company."
-**THE CAMP CHAIR** · USE — "I sat in it. The trench looked back at me, all square corners. For a moment I understood him completely, and it was very restful."
+**THE CAMP CHAIR** · USE — "I sat in it, and I had a look at his trench. It's got lovely corners. I could see how you'd stay nine years."
 
 ## ROOM 26 — THE CREEK & SLUICE
 
@@ -299,7 +299,7 @@ where the two conflicted, the better line won and is noted in doc 13.
 **THE MANGLE** · USE — "He let me turn the crank once. It's the most useful thing I've done since I got here, and we both knew it."
 **THE COPPERS** · OPEN — "The steam took the shape of my hat for a moment. Sheng didn't look up. 'Collars are extra.'"
 **THE TICKET RAIL** · PULL — "It's the one honest ledger in the district, and it's hanging on a wire. I took my hand away very slowly."
-**THE COLLAR ADVERTISEMENT** · TALK_TO — "I asked the gentleman who he really was. He kept his jaw square and his counsel. He is the most consistent man in Consolation and he does not exist."
+**THE COLLAR ADVERTISEMENT** · TALK_TO — "I asked him who he really was. He kept his jaw square. You always know where you are with him, and there isn't one of him."
 **THE PAYMENT TIN** · OPEN — "It doesn't open for customers. Sheng's bank has one teller, and it's never been robbed. The Company ought to come and look."
 
 *New lines, errata 123 (Tyler, 2026-11-06, the permission of errata 113-114, for the rooms players click most):*

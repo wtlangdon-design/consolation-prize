@@ -28,14 +28,14 @@ The livery man's option 6 is asked from what the board says, and shown only once
 **2 · The hum.** LISTEN TO THE LIVERY MAN. New, three lines each way, as every LISTEN in the game has:
 
 *Before he has told the story:*
-> 1 "Breathing, and the chair. He is a man at rest, and he means to stay one."
-> 2 "Nothing. He is listening to me listen to him."
-> 3 "The chair creaks. He has tipped it back another degree, to make a point."
+> 1 "That's him breathing, and that's the chair. He's resting, and he means it."
+> 2 "He's gone quiet. I think he's listening to me listening."
+> 3 "That was the chair. He's gone back a bit further, just to show me."
 
 *After (the first writes `T_HUM_HEARD`, unmarked):*
-> 1 "He's humming. The same eight bars, under his breath, over and over. The fourth bar sags every time, like a step worn hollow."
-> 2 "The tune again. The fourth bar sags again. Twelve years of practice have made it very reliably wrong."
-> 3 "Still humming. It is the only wrong note in the building, and the building is mostly wrong notes."
+> 1 "He's humming, and it's the same eight bars, over and over. The fourth one sags every time, like a step that's been worn down."
+> 2 "There's that tune again, and there goes the fourth bar. He's had twelve years to practice, and he never misses getting it wrong."
+> 3 "He's still humming. I know that wrong note now. I'd miss it."
 
 Then "What's that tune?" is asked from what was heard (shown once `T_HUM_HEARD` is set), and his answer is unchanged: *"That's what the fella whistled. Twelve years I've been getting it wrong."*
 
@@ -53,8 +53,8 @@ Thad's option: 1. The direction: 1. LISTEN TO THE LIVERY MAN: 6. **Eight lines.*
 
 ### THE LIVERY MAN, BEFORE THE STORY
 
-**LISTEN** 1 "Breathing, and the chair. He is a man at rest, and he means to stay one." · 2 "Nothing. He is listening to me listen to him." · 3 "The chair creaks. He has tipped it back another degree, to make a point."
+**LISTEN** 1 "That's him breathing, and that's the chair. He's resting, and he means it." · 2 "He's gone quiet. I think he's listening to me listening." · 3 "That was the chair. He's gone back a bit further, just to show me."
 
 ### THE LIVERY MAN, AFTER THE STORY
 
-**LISTEN** 1 "He's humming. The same eight bars, under his breath, over and over. The fourth bar sags every time, like a step worn hollow." · 2 "The tune again. The fourth bar sags again. Twelve years of practice have made it very reliably wrong." · 3 "Still humming. It is the only wrong note in the building, and the building is mostly wrong notes."
+**LISTEN** 1 "He's humming, and it's the same eight bars, over and over. The fourth one sags every time, like a step that's been worn down." · 2 "There's that tune again, and there goes the fourth bar. He's had twelve years to practice, and he never misses getting it wrong." · 3 "He's still humming. I know that wrong note now. I'd miss it."

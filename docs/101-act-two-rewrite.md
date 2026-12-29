@@ -15,7 +15,7 @@ Act II's conversations were written later than Act I's (the W1 growth and Batch 
 
 1. **Act II opens on Main Street the next morning**, with Thad saying what he wants and where it starts (doc 57 A10; errata 101 B's mechanism, `T_ACT_II_OPENING`):
 
-   > "I have decided. The richest strike in the territory is next door to my mud, and gold doesn't stop at a fence. Mr. Sump has Claim One's filing, and I am going to read it."
+   > "I've made up my mind! The richest strike in the territory's right next door to my mud, and gold doesn't stop at a fence. Mr. Sump's got Claim One's filing, and I'm going to read it."
 
    It is true when said: A9 told him Prosperity abuts Claim One, the strike is the town's legend, and the sealed filing is Sump's. It is a reason, not a hint: it names the place every Act II trial starts from, which Sump then explains.
 

@@ -139,7 +139,7 @@
                 "atLeast": 4
               }
             },
-            "say": "It faces the Improvement Company, as it always has. Nobody is standing at it now.",
+            "say": "It looks straight at the Company. It always has. There's nobody standing at it now.",
             "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: THE LAST ACT, SAID WHERE IT IS PLAYED · **THE WINDOW** · *the watchman's shack, in Act IV* - LOOK"
           },
           {
@@ -390,17 +390,17 @@
     "hob": {
       "PICK_UP": [
         {
-          "say": "No. Some men you leave exactly where they have chosen to stand."
+          "say": "No. He's standing just where he wants to be."
         }
       ],
       "PUSH": [
         {
-          "say": "He has stood in one place for twelve years. I am not going to be the one who moves him."
+          "say": "He's stood in the one place for twelve years. It isn't going to be me who moves him."
         }
       ],
       "USE": [
         {
-          "say": "No. Everybody in this town has had some use of him, and none of them noticed. I will not make one more."
+          "say": "No. They've all had some use out of him, and not one of them ever noticed. I'm not going to be another."
         }
       ]
     }

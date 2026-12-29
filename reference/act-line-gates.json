@@ -9,13 +9,13 @@
     }
    },
    {
-    "says": "a certificate asserting my death",
+    "says": "There's a certificate back there that says I'm dead, and",
     "when": {
      "T_DECEASED": true
     }
    },
    {
-    "says": "somebody becoming official",
+    "says": "That's Mr. Sump, stamping. Every so often somebody goes",
     "when": {
      "T_DECEASED": true
     }
@@ -37,7 +37,7 @@
   ],
   "ozymandias_tent": [
    {
-    "says": "apparently deceased",
+    "says": "There's the tent, upside down, and there's me, very small.",
     "when": {
      "T_OBITUARY": true
     }
@@ -61,13 +61,13 @@
   ],
   "clarion": [
    {
-    "says": "the version of me that lived",
+    "says": "That's where the stories go when they don't get printed.",
     "when": {
      "T_OBITUARY": true
     }
    },
    {
-    "says": "reading aloud about the Piano Man",
+    "says": "There's somebody out there, reading about the Piano Man to",
     "when": {
      "T_OBITUARY": true
     }
@@ -89,7 +89,7 @@
     }
    },
    {
-    "says": "nobody waiting in any of them",
+    "says": "That's six chairs, and there's nobody waiting. I nearly sat",
     "when": {
      "T_FANSHAWE_BEATEN": true
     }
@@ -97,7 +97,7 @@
   ],
   "hotel_lobby": [
    {
-    "says": "My line is ruled through",
+    "says": "They've crossed me out, very respectfully. He used a ruler.",
     "when": {
      "T_OBITUARY": true
     }
@@ -109,7 +109,7 @@
     }
    },
    {
-    "says": "same as when I was alive",
+    "says": "It sighed at me, just the way it did when I was alive.",
     "when": {
      "T_OBITUARY": true
     }
@@ -131,7 +131,7 @@
     }
    },
    {
-    "says": "my whole official existence",
+    "says": "One of those is all there is of me, officially, and it's",
     "when": {
      "T_OBITUARY": true
     }
@@ -149,7 +149,7 @@
     }
    },
    {
-    "says": "For a man the whole town has buried",
+    "says": "There I am, in three inches of water. I look very well, for",
     "when": {
      "T_FUNERAL_DONE": true
     }
@@ -173,13 +173,13 @@
     }
    },
    {
-    "says": "as it did before I died",
+    "says": "Dear old mud. I died, and it hasn't treated me any",
     "when": {
      "T_OBITUARY": true
     }
    },
    {
-    "says": "The mud sent no flowers",
+    "says": "Not a squelch. I notice it didn't send flowers.",
     "when": {
      "T_OBITUARY": true
     }
@@ -205,7 +205,7 @@
   ],
   "mercantile": [
    {
-    "says": "marked DECEASED",
+    "says": "He's ruled a line under me, and he's written DECEASED. I",
     "when": {
      "T_OBITUARY": true
     }
@@ -223,7 +223,7 @@
     }
    },
    {
-    "says": "my name, said kindly",
+    "says": "That's the stove, ticking, and that's my name, and",
     "when": {
      "T_OBITUARY": true
     }
@@ -237,7 +237,7 @@
     }
    },
    {
-    "says": "recently been buried",
+    "says": "I look like a man who's just been buried, and doesn't want",
     "when": {
      "T_FUNERAL_DONE": true
     }
@@ -281,7 +281,7 @@
   ],
   "thads_room": [
    {
-    "says": "It has been in a grave",
+    "says": "That's my good coat. It's been in a grave. It's brushed up",
     "when": {
      "T_FUNERAL_DONE": true
     }
@@ -301,7 +301,7 @@
   ],
   "prosperity": [
    {
-    "says": "correct the entire time",
+    "says": "Prosperity! It was a joke when they sold it to me, and I",
     "when": {
      "T_STRIKE_FOUND": true
     }
@@ -309,13 +309,13 @@
   ],
   "motts_site": [
    {
-    "says": "the gold has an address now",
+    "says": "It's having a rest. Nobody comes to look at it any more.",
     "when": {
      "T_FANSHAWE_BEATEN": true
     }
    },
    {
-    "says": "no longer lying to anyone",
+    "says": "That's just the wind, same as always. It sounds nicer when",
     "when": {
      "T_FANSHAWE_BEATEN": true
     }
@@ -391,8 +391,8 @@
      "T_LETTER_DELIVERED": true
     },
     "lines": [
-     "Ezra Pike. The man who was going to give me my start.",
-     "A plain board, kept upright. The undertaker's work, and paid for, I would guess, by the undertaker."
+     "That's Ezra Pike. He was going to give me my start.",
+     "It's a plain board, and somebody's kept it straight. That's the undertaker. I don't expect he sent a bill."
     ]
    },
    {
@@ -411,7 +411,7 @@
     "person": "sowerby",
     "verb": "LOOK_AT",
     "lines": [
-     "The Reverend! That is a voice built for a cathedral, and it's living in a shed.",
+     "That's the Reverend! He's got a voice for a cathedral, and he's keeping it in a shed.",
      "He looks at everyone as if they might need burying. He's very hopeful about it.",
      "He's smiling at me. I think I've been priced."
     ],
@@ -423,7 +423,7 @@
     "person": "deke_vessel",
     "verb": "LOOK_AT",
     "lines": [
-     "Deke Vessel! Same hat, smaller room."
+     "It's Deke Vessel! He's got the same hat on. It's a smaller room."
     ],
     "doc": "docs/134-lines-approved-in-december.md"
    },
@@ -431,7 +431,7 @@
     "person": "deke_vessel",
     "verb": "LISTEN_TO",
     "lines": [
-     "He's humming. It stopped when I came in."
+     "He was humming. He stopped when he saw me."
     ],
     "doc": "docs/134-lines-approved-in-december.md"
    }

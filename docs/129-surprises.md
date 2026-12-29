@@ -72,7 +72,7 @@ Read from every room's objects: every line that is not LOOK or LISTEN, every ite
 | The Company lobby | Thin | |
 | The Company vault | Thin | The champagne, "FOR THE DAY" |
 | Fanshawe's office | Has one | The glass that is never empty; the covered dish, with a contract on a warmed plate and a sprig of parsley ("You've found the fish") |
-| Ozymandia's tent | Has one | The survey by séance: "The earth has spoken. The earth was brief." |
+| Ozymandia's tent | Has one | The survey by séance: "The earth's had its say. It didn't go on." |
 | Mott's site | Flat | |
 | The high ridge | Flat | |
 | The ledge | Thin | "I tested the rope. It held. I'd like that noted somewhere official." |

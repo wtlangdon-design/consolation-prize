@@ -348,7 +348,7 @@
                 "atMost": 4
               }
             },
-            "say": "Tuned, and staying tuned. The room plays it softer now, like it knows what it cost."
+            "say": "It's in tune, and it's stayed in tune! They play it a bit softer now. I think they've noticed."
           },
           {
             "say": "That's a good piano, that is, underneath!",
@@ -578,7 +578,7 @@
               },
               "T_OBITUARY": true
             },
-            "say": "Talk, all at the same volume. I came up once, between a mule and the price of flour."
+            "say": "They're all talking at once. I came up, between a mule and the price of flour."
           },
           {
             "say": "They're all talking, and nobody's listening. It's the happiest noise in the world.",
@@ -621,7 +621,7 @@
               },
               "T_FUNERAL_DONE": true
             },
-            "say": "I look like a man who has recently been buried and is being brave about it."
+            "say": "I look like a man who's just been buried, and doesn't want any fuss."
           },
           {
             "when": {
@@ -2045,37 +2045,37 @@
     "nugget_pianist": {
       "LOOK_AT": [
         {
-          "say": "The man at the piano plays with tremendous confidence. The piano plays back with none.",
+          "say": "He's so sure of himself! I wish the piano was.",
           "repeat": [
-            "A glass on the lid and a song in his head. Only the glass is going down well.",
-            "He hit a wrong note, looked at it, and hit it again, harder. I admire the conviction. I wince at the rest."
+            "He's got a drink on the lid, and he's got a song in his head. The drink's going down better.",
+            "He hit a wrong one, and he had a look at it, and he hit it again, harder. I couldn't do that."
           ]
         }
       ],
       "LISTEN_TO": [
         {
-          "say": "Every key, played with feeling. Several of the feelings are wrong.",
+          "say": "He plays every note with feeling. I think he's feeling for them.",
           "repeat": [
-            "He hums along, a shade off his own piano. Between the two of them they cover most of the notes.",
-            "A chord with an extra finger in it. Possibly two."
+            "He hums along, and he's a bit off the piano, and the piano's a bit off him. They've got most of the notes between them.",
+            "That chord had an extra finger in it. I don't know whose."
           ]
         }
       ],
       "PUSH": [
         {
-          "say": "Push a man mid-song? He'd only go on playing from the floor.",
+          "say": "He'd only carry on from the floor.",
           "sceneLine": "docs/133-playthrough-rulings.md::### THE PIANIST · **THE TRIES** - PUSH"
         }
       ],
       "PICK_UP": [
         {
-          "say": "He and that stool are held together by music. I wouldn't come between them.",
+          "say": "I don't think he comes off the stool. I think that's all one piece.",
           "sceneLine": "docs/133-playthrough-rulings.md::### THE PIANIST · **THE TRIES** - PICK UP"
         }
       ],
       "TALK_TO": [
         {
-          "say": "I said hello. He answered on the piano, at length, in a key I can't place.",
+          "say": "I said hello, and he answered on the piano. He went on for quite a while. I don't know what key it was. I don't think he did.",
           "sceneLine": "docs/133-playthrough-rulings.md::### THE PIANIST · **THE TRIES** - TALK TO"
         }
       ]
@@ -2083,16 +2083,16 @@
     "nugget_bar3": {
       "TALK_TO": [
         {
-          "say": "I said good evening to the row of them. One nodded. I'm counting it.",
+          "say": "I said good evening to all three of them, and one of them nodded! I'm counting that.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE MEN AT THE BAR** - TALK TO"
         }
       ],
       "LOOK_AT": [
         {
-          "say": "Men at a bar, facing the bottles. Whatever they came to forget, they're being thorough.",
+          "say": "They've come here to forget something, and they're doing it properly.",
           "repeat": [
-            "None of them has turned around. The bottles are better company, and they never ask what you've found.",
-            "Three backs and one opinion between them, which they are keeping to themselves."
+            "Nobody's turned round. A bottle never asks you if you've found anything.",
+            "That's three backs. I've been trying to work out which one's friendliest."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE MEN AT THE BAR** - LOOK"
         }
@@ -2101,16 +2101,16 @@
     "nugget_bar2": {
       "TALK_TO": [
         {
-          "say": "I said good evening to the row of them. One nodded. I'm counting it.",
+          "say": "I said good evening to all three of them, and one of them nodded! I'm counting that.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE MEN AT THE BAR** - TALK TO"
         }
       ],
       "LOOK_AT": [
         {
-          "say": "Men at a bar, facing the bottles. Whatever they came to forget, they're being thorough.",
+          "say": "They've come here to forget something, and they're doing it properly.",
           "repeat": [
-            "None of them has turned around. The bottles are better company, and they never ask what you've found.",
-            "Three backs and one opinion between them, which they are keeping to themselves."
+            "Nobody's turned round. A bottle never asks you if you've found anything.",
+            "That's three backs. I've been trying to work out which one's friendliest."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE MEN AT THE BAR** - LOOK"
         }
@@ -2119,16 +2119,16 @@
     "nugget_bar1": {
       "TALK_TO": [
         {
-          "say": "I said good evening to the row of them. One nodded. I'm counting it.",
+          "say": "I said good evening to all three of them, and one of them nodded! I'm counting that.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE MEN AT THE BAR** - TALK TO"
         }
       ],
       "LOOK_AT": [
         {
-          "say": "Men at a bar, facing the bottles. Whatever they came to forget, they're being thorough.",
+          "say": "They've come here to forget something, and they're doing it properly.",
           "repeat": [
-            "None of them has turned around. The bottles are better company, and they never ask what you've found.",
-            "Three backs and one opinion between them, which they are keeping to themselves."
+            "Nobody's turned round. A bottle never asks you if you've found anything.",
+            "That's three backs. I've been trying to work out which one's friendliest."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE MEN AT THE BAR** - LOOK"
         }
@@ -2137,10 +2137,10 @@
     "one_strike_man": {
       "LOOK_AT": [
         {
-          "say": "A man who was right once, loudly, and has been dining on it since.",
+          "say": "He was right about something once, and he's told everybody. I think he's still telling them.",
           "repeat": [
-            "He leans on the bar like he paid for it. Once, he very nearly could have.",
-            "The posture of a man who was right once, and the coat of a man who hasn't been since."
+            "He leans on that bar as if he'd paid for it. He very nearly could have, for about a week.",
+            "He stands like a rich man. It's only the coat that lets on."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE ONE-STRIKE MAN** - LOOK"
         }
@@ -2149,10 +2149,10 @@
     "fiddler": {
       "LOOK_AT": [
         {
-          "say": "A fiddler, keeping time with a piano that isn't keeping time with anything. I admire the loyalty.",
+          "say": "He's trying to keep time with that piano. It's like walking a dog that's seen something.",
           "repeat": [
-            "He nods along to his own playing, which is more than the room does.",
-            "Nobody is paying him that I can see. He plays like a man who stopped expecting it."
+            "He's nodding along to himself. Well, somebody ought to.",
+            "I can't see who's paying him. I don't think he's noticed."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE FIDDLER** - LOOK"
         }
@@ -2161,10 +2161,10 @@
     "card_sharp": {
       "LOOK_AT": [
         {
-          "say": "He holds his cards closer than his drink. His drink I could reach.",
+          "say": "He's holding his cards very close. I could get at his drink.",
           "repeat": [
-            "He hasn't looked at his own cards once. He looks at everybody else's.",
-            "He's smiling at nobody in particular. In a card player that isn't friendliness; it's inventory."
+            "He hasn't looked at his cards at all. He's been looking at everybody else's.",
+            "He's smiling, and it isn't at anybody. I've checked my pockets."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE CARD SHARP** - LOOK"
         }

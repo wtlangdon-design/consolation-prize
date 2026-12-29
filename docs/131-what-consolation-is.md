@@ -24,7 +24,7 @@ The lookout gives Guybrush a destination. The ordinary pirates in the Scumm Bar 
 > "Half the street is false fronts: two stories of painted board, with a shed behind."
 > "The other half is real. That's the half with the money."
 > "Two errands, then. Mr. Pike, and a bed."
-> "The hotel wants a dollar more than I have. I have a very good ear, which must be worth a dollar to somebody."
+> "The hotel wants a dollar more than I've got. But I've got a very good ear. That must be worth a dollar to somebody!"
 
 The ear is his trade and his tuning fork; the hotel is in front of him. It names the errand and the means, never the solution (invariant 4: no hint system).
 

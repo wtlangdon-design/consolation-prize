@@ -32,19 +32,19 @@ The audit found that the only line saying Winnie certifies deaths is an optional
 
 The audit found that every pointer to Sheng as the town's money is inside his own laundry. Gated on `T_PRATT_PAID` and not `T_SHENG_HOLDS_PAPER`.
 
-**THE CLAIM** · LOOK — "Forty feet, raked, and somebody pays him two dollars a week to jump mine. Money that regular gets written down, and Sheng writes everything down."
+**THE CLAIM** · LOOK — "That's forty feet, all raked, and somebody's giving him two dollars a week to stand on mine. That's regular money, so somebody's written it down. Mr. Sheng writes everything down."
 
 ### E3 · what a funeral costs (Room 13, once Thad must die, until it is booked)
 
 The audit found that the price is never stated before Sheng states it. The joke that Sheng knows the exact figure before Thad does is kept: the board gives no total. Gated on `T_NEED_TO_DIE` and not `T_FUNERAL_BOOKED`.
 
-**THE PRICE BOARD** · LOOK — "My funeral, priced in chalk, with the Reverend's words to come on top. I can't afford to die. I shall have to sell something, and only one man in this town has ever made me an offer."
+**THE PRICE BOARD** · LOOK — "That's what I'd cost, in chalk, and the Reverend's words are extra. I can't afford to die! I'll have to sell something. There's only one man in town who's ever made me an offer."
 
 ### E7 · the coffin, before the turnout (Room 31, until Hob's "Good turnout.")
 
 The audit found that the coffin's refusal before the turnout ("It's in use. By me. The paperwork's immaculate.") reads as a final no. Gated on not `T_GOOD_TURNOUT`. The new line says "not yet", and says where to stand first. Doc 49's line stays in the coffin's ordinary answers.
 
-**THE COFFIN** · USE — "Not yet. I should stand at my own graveside a moment first. A man only gets the one."
+**THE COFFIN** · USE — "Not yet. I want to stand here for a minute. You only get the one."
 
 ### The filing fee's own pool (doc 24)
 

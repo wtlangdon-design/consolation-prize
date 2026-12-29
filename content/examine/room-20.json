@@ -26,7 +26,7 @@
         {
           "act": "4",
           "LOOK_AT": [
-            "The space behind Main Street, where the false fronts stop pretending. I used to come here for the honesty. Now I bring my own."
+            "This is where the fronts stop pretending. I used to come round here for a bit of honesty. I've got my own now."
           ],
           "LISTEN_TO": []
         }
@@ -202,9 +202,9 @@
   ],
   "exitsAndUnplaced": {
     "HOB": {
-      "PICK_UP": "I am not going to pick up the night watchman. He has somewhere to be, and it is every door in this alley, in order.",
-      "PUSH": "I am not going to push a man carrying a lit lantern down an alley full of dry crates.",
-      "USE": "He is holding a lantern and a great deal of patience. I am not going to put either of them to work."
+      "PICK_UP": "I'm not picking up the watchman. He's got every door in this alley to see to, and they've got to be in order.",
+      "PUSH": "I'm not pushing a man who's holding a lit lantern. Look at all these crates!",
+      "USE": "He's got a lantern, and he's got plenty of patience, and he's using both of them."
     }
   }
 }

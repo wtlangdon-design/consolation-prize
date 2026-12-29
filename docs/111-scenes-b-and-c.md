@@ -168,7 +168,7 @@ To be written:
 | 4 | "Does the rod work on ghosts?" | `[COMIC · retain]` | "The rod works on everything, darling. That is its tragedy." *(second)* "On everything. Ask it about you, sometime. Two dollars." | |
 
 **THE SÉANCE TABLE** · USE
-- *while the lamp is lit* — "Not in this light. Five people would see a grown man go under a table, and one of them would print it."
+- *while the lamp is lit* — "I can't in this light. That's five people who'd see me going under a table, and one of them owns a newspaper."
 - *in the dark* — *(Thad goes down on his hands and knees and under the cloth.)* "Ten feet, and now twelve." → `T_UNDER_TABLE`, and the séance.
 
 **THE SÉANCE** · *heard from under the table; Thad sees only feet*
@@ -230,23 +230,23 @@ To be written:
 | 3 | "Why do you want him?" | `[COMIC · retain]` · after 1 | "Bit me." *(pause)* "Nobody's bit me in twenty years." *(pause)* "Respect it." *(second)* "Respect it." | |
 
 **THE RACCOON** · *in the hole, after `T_RACCOON_WANTED`*
-- PICK UP, *or* USE — "Not while he's in the hole. I have seen how that goes, and so has Mr. Pratt's thumb."
-- USE THE TUNING FORK — "He has heard a great deal of A in his time. None of it has moved him."
-- **THE HOLE** · USE, *before the hen* — "My coat over the hole would only make it warmer. He would write to thank me."
-- USE THE HEN, *on THE HOLE* — "The hen, at the mouth of the hole." *(beat)* "She considers the hole. The hole considers her." *(beat)* "Halfway. He is a careful animal." → `T_RACCOON_OUT`
-- PICK UP, *with the raccoon halfway out* — "With my hands? Mr. Pratt tried that, and now he has respect."
-- USE THE HEN, *with the raccoon halfway out* — "He looks at the hen. The hen looks at him. Neither of them will settle this without my coat."
-- USE, *with the raccoon halfway out* — "Coat off, and over him." *(beat)* "There was a great deal of coat, and then a great deal of raccoon." "I have him. I am not sure which of us is winning." → THE RACCOON, IN MY COAT
+- PICK UP, *or* USE — "Not while he's down there. I've seen Mr. Pratt's thumb."
+- USE THE TUNING FORK — "He's heard a lot of A. It hasn't moved him yet."
+- **THE HOLE** · USE, *before the hen* — "If I put my coat over that, he'd only be warmer. He'd ask if I had a scarf."
+- USE THE HEN, *on THE HOLE* — "There. One hen, right by the hole." *(beat)* "She's looking at the hole. Something in the hole's looking at her." *(beat)* "He's come halfway. He isn't stupid." → `T_RACCOON_OUT`
+- PICK UP, *with the raccoon halfway out* — "With my hands? Mr. Pratt tried that. He counts to nine and a half now."
+- USE THE HEN, *with the raccoon halfway out* — "He's looking at the hen, and the hen's looking at him. Nothing's going to happen till I get my coat."
+- USE, *with the raccoon halfway out* — "Coat off, and over him." *(beat)* "There was a lot of coat, and then there was a lot of raccoon." "I've got him! I think. He might've got me." → THE RACCOON, IN MY COAT
 
 **THE SALE** · USE THE RACCOON, IN MY COAT *on Pratt*
-> **PRATT:** *(He opens the coat a little and looks in.)* "Raccoon."
+> **PRATT:** *(He's opened the coat a bit, and he's had a look.)* "Raccoon."
 > *(He counts out the money, coin by coin.)*
 > **PRATT:** "Two dollars and sixty cents."
 > *(He holds out his other hand.)*
 > **PRATT:** "Hen."
 > *(Thad gives back the hen. Pratt gives back the coat, empty.)*
 > **PRATT:** "Keep the coat."
-> "He regards this as generous. Coming from Mr. Pratt, it is." → MR. PRATT'S TWO DOLLARS AND SIXTY CENTS; THE HEN and THE RACCOON, IN MY COAT leave inventory.
+> "He thinks that's generous. For Mr. Pratt, it is." → MR. PRATT'S TWO DOLLARS AND SIXTY CENTS; THE HEN and THE RACCOON, IN MY COAT leave inventory.
 
 **THE UNDERTAKER** · USE MR. PRATT'S TWO DOLLARS AND SIXTY CENTS — as Sheng's loan today, doc 57 E3.3: the undertaker's lines unchanged → `T_FUNERAL_BOOKED`, **E3**.
 

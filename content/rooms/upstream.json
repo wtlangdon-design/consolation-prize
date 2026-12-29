@@ -385,19 +385,19 @@
       ],
       "LOOK_AT": [
         {
-          "say": "A man upstream, alone, with a shovel, standing guard over gravel.",
+          "say": "There's a man all on his own up here, with a shovel, and he's guarding some gravel.",
           "repeat": [
-            "He hasn't dug since the argument started. He just stands on it.",
-            "His tent is pitched right on the claim line, so he can sleep on the dispute."
+            "I don't think he's dug anything since the argument. He just stands on it.",
+            "He's put his tent right on the line. So he can be cross in his sleep."
           ]
         }
       ],
       "LISTEN_TO": [
         {
-          "say": "Grumbling, to the river.",
+          "say": "He's having a grumble at the river. It's going straight past him.",
           "repeat": [
-            "A shovel blade tapping a stake, warningly.",
-            "A sigh. A rich man's sigh, very long."
+            "Tap, tap. That's his shovel on a stake. I think it's for me.",
+            "That was a sigh. It must be nice, to be able to afford one that long."
           ]
         }
       ]

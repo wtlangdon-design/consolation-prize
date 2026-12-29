@@ -149,9 +149,9 @@
               "T_STRIKE_FOUND": true,
               "T_FILED": false
             },
-            "say": "Section nineteen has a sub-section four. A neighbor holding a Certificate of Contiguity may file an amended location on behalf of an absent claimholder.",
+            "say": "There's a sub-section four, in section nineteen. If you're a neighbor, and you've got a Certificate of Contiguity, you can file an amended location for a claimholder who isn't here.",
             "then": [
-              "I hold a certificate that says I am a neighbor. I had taken it for a ticket to look at a page."
+              "I've got a certificate that says I'm a neighbor! I thought it only got me in to look at a page."
             ],
             "set": {
               "T_SUBSECTION_FOUR": true
@@ -181,14 +181,17 @@
             "when": {
               "T_BORDERS_MOTT": false
             },
-            "say": "The claims ledger. Every filing in the district, in one book, in one hand.",
+            "say": "That's the claims ledger.",
             "sceneLine": true
           },
           {
-            "say": "The claims ledger. Every filing in the district, in one book, in one hand.",
+            "say": "That's the claims ledger.",
             "repeat": [
               "There's Claim One! It's right there on the first page, and it's one line long.",
               "There are six thousand more after that one. Every single one of them came out here looking for the first."
+            ],
+            "then": [
+              "It's everybody's claim, in one book, and it's all in his writing."
             ]
           }
         ],
@@ -394,7 +397,7 @@
             "when": {
               "T_SAME_HAND": true
             },
-            "say": "The archive door, locked again behind me. I found what I went in for.",
+            "say": "It's locked again. I don't mind. I got what I went in for.",
             "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: THE NEXT THING IS SAID · **THE SEALED ARCHIVE DOOR** - LOOK, *once I have been through it*"
           },
           {
@@ -420,7 +423,7 @@
               "T_SECTION_NINETEEN": true,
               "T_DECEASED": false
             },
-            "say": "Locked. The statute lets in the executor of a dead claimholder. Nobody I know is dead, least of all me.",
+            "say": "It's locked. The book says it opens for a dead claimholder's executor. I don't know anybody dead who'd do. I'm certainly not.",
             "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: THE NEXT THING IS SAID · **THE SEALED ARCHIVE DOOR** - OPEN, *alive, once Sump has named section nineteen*"
           },
           {
@@ -428,7 +431,7 @@
               "T_DECEASED": true,
               "T_EXECUTOR_NAMED": false
             },
-            "say": "Locked. The statute lets in the executor of a dead man. I am the dead man. It is the other one I have not got.",
+            "say": "It's locked. It opens for a dead man's executor. Well, I'm the dead man. I haven't got the other one.",
             "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: THE NEXT THING IS SAID · **THE SEALED ARCHIVE DOOR** - OPEN, *dead on paper, with no executor*"
           },
           {
@@ -437,7 +440,7 @@
               "T_OBITUARY": false,
               "T_FUNERAL_DONE": false
             },
-            "say": "Locked. I have an executor and no obituary, and in this town nothing has happened until the Clarion has misspelled it.",
+            "say": "It's locked. I've got an executor, and I haven't got an obituary. Nothing's happened in this town till the Clarion's spelled it wrong.",
             "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: THE NEXT THING IS SAID · **THE SEALED ARCHIVE DOOR** - OPEN, *with an executor and no obituary*"
           },
           {
@@ -446,7 +449,7 @@
               "T_OBITUARY": true,
               "T_FUNERAL_DONE": false
             },
-            "say": "Locked. Dead on paper, dead in print, and not yet in the ground. Boot Hill is expecting me, and it would be rude to be late.",
+            "say": "It's locked. I'm dead on paper, and I'm dead in the paper, and I'm not in the ground yet. They're expecting me on Boot Hill. I'd hate to be late.",
             "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: THE NEXT THING IS SAID · **THE SEALED ARCHIVE DOOR** - OPEN, *with both, and no burial*"
           },
           {
@@ -630,7 +633,7 @@
               },
               "T_DECEASED": true
             },
-            "say": "Somewhere behind that partition is a certificate asserting my death, filed correctly, in perfect order. It is the best-organized thing that has ever happened to me."
+            "say": "There's a certificate back there that says I'm dead, and it's in exactly the right drawer. I've never been so well looked after."
           },
           {
             "say": "They've built it just a bit too high to lean on. I know, because I've tried it.",
@@ -652,7 +655,7 @@
               },
               "T_DECEASED": true
             },
-            "say": "Sump, stamping. Every third document is somebody becoming official. I know the weight of it now."
+            "say": "That's Mr. Sump, stamping. Every so often somebody goes official. I've been one of those."
           },
           {
             "say": "It's worn hollow with elbows, so it gives you back a bit of the room. It's got quite a nice tone.",
@@ -1027,7 +1030,7 @@
           },
           {
             "speaker": "thad",
-            "line": "It has been nowhere near ninety days."
+            "line": "It hasn't been anywhere near ninety days."
           },
           {
             "speaker": "sump",
@@ -1189,7 +1192,7 @@
       ],
       "LOOK_AT": [
         {
-          "say": "Winnie, at the end of Sump's counter, arms folded. She has come to sign something true, and she would like it done before anyone argues.",
+          "say": "There's Winnie, at the end of the counter, with her arms folded. She's come to sign something true, and she wants to do it before anybody argues.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **WINNIE LEDGER** · *at the filing* - LOOK"
         }
       ]
@@ -1197,7 +1200,7 @@
     "pratt_registrar": {
       "LOOK_AT": [
         {
-          "say": "Mr. Pratt, at the counter with his mallet, waiting his turn to swear. He has never met a queue he couldn't outstand.",
+          "say": "Mr. Pratt's in the queue, and he's brought his mallet. I'm sorry for the queue. He'll outlast it.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **NICKEL PRATT** · *at the Registrar's counter* - LOOK"
         }
       ]
@@ -1205,10 +1208,10 @@
     "sump": {
       "LOOK_AT": [
         {
-          "say": "A man behind a ledger, in spectacles. He hasn't looked up. I don't think the ledger has finished with him.",
+          "say": "There's a man back there, in spectacles, behind a very big book. He hasn't looked up. I don't think the book's finished with him.",
           "repeat": [
-            "He reads the ledger as other men read scripture: slowly, and hoping it says what he needs.",
-            "If I stood here long enough, I think he would file me."
+            "He's reading that ledger very slowly, as if it might turn out differently.",
+            "If I stand here much longer, he's going to file me."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **REGISTRAR SUMP** - LOOK"
         }

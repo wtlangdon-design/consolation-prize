@@ -58,7 +58,7 @@
         {
           "act": "3",
           "LOOK_AT": [
-            "My account is ruled off and marked DECEASED. Cleanest my finances have ever looked."
+            "He's ruled a line under me, and he's written DECEASED. I don't owe a thing! It's the best my money's ever looked."
           ],
           "LISTEN_TO": []
         }
@@ -103,7 +103,7 @@
       ],
       "overrides": {
         "PICK_UP": "One jar, on my account. I have an account now! I'm told that makes me a resident.",
-        "PICK_UP (again)": "One is an account. Two is a habit.",
+        "PICK_UP (again)": "If I have one jar, I've got an account. If I have two, I've got a problem.",
         "OPEN": "I had the lid off for a moment. The brine and I looked at each other, and I put it back."
       }
     },
@@ -120,8 +120,8 @@
         "It's stopped. I liked it better when it was fizzing."
       ],
       "overrides": {
-        "PICK_UP": "On account, with the eggs. It was wrapped for me as though it might go off, in either sense.",
-        "PICK_UP (again)": "One bottle of Dr. Purvis is a remedy. Two is a diagnosis."
+        "PICK_UP": "It's on my account, with the eggs. He wrapped it at arm's length.",
+        "PICK_UP (again)": "You can have one bottle of that, and you've got a cough. If you have two, people start being kind."
       }
     },
     {
@@ -141,7 +141,7 @@
       ],
       "overrides": {
         "PICK_UP": "The cheapest, on my account. Its head is loose, which is why I can afford it, and why it's the only one honest about itself.",
-        "PICK_UP (again)": "One pickaxe is equipment. Two is a statement, and I have nothing to say."
+        "PICK_UP (again)": "I've got a pickaxe. If I had two, people'd think I knew what I was doing."
       }
     },
     {
@@ -163,7 +163,7 @@
         {
           "act": "3-4",
           "LOOK_AT": [
-            "Still beside the stove. The town has survived twelve years of lies and one crate of dynamite, and I no longer know which is the greater miracle."
+            "It's still there, next to the stove. That's twelve years, and nobody's been blown up. I don't know how this town does it."
           ],
           "LISTEN_TO": []
         }
@@ -191,7 +191,7 @@
             "The stove where the town's opinions are formed. This week the opinion is me, and it's very generous, considering."
           ],
           "LISTEN_TO": [
-            "Iron ticking, and my name, said kindly."
+            "That's the stove, ticking, and that's my name, and somebody's being nice about it."
           ]
         }
       ],

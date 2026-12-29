@@ -322,7 +322,7 @@
             "when": {
               "T_DUEL_ONE_LOST": true
             },
-            "say": "The bar. I lost five times on it, in front of men standing in a river.",
+            "say": "That's where I lost. I did it five times, in front of men standing in a river.",
             "sceneLine": "docs/109-fiddlers-gulch-lines.md::## THE RIVER · *After Duel One:* **LOOK**"
           },
           {
@@ -493,19 +493,19 @@
       ],
       "LOOK_AT": [
         {
-          "say": "A man in the river to his knees, in a good coat, panning like he's angry at it.",
+          "say": "He's up to his knees in the river, in a very good coat, and he's panning as if it had insulted him.",
           "repeat": [
-            "His coat cost more than my claim. The sleeves are wet to the elbow.",
-            "Every few swirls he looks upstream, as if the gold might be going there instead."
+            "That coat cost more than my claim did. It's wet to the elbows.",
+            "He keeps looking upstream. I think he thinks the other man's getting his gold."
           ]
         }
       ],
       "LISTEN_TO": [
         {
-          "say": "Gravel swirling in his pan.",
+          "say": "That's gravel, going round.",
           "repeat": [
-            "His teeth chattering, expensively.",
-            "Muttering about upstream."
+            "That's his teeth. He could afford to get out.",
+            "He's muttering, and it's all about upstream."
           ]
         }
       ]

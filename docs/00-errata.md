@@ -9178,3 +9178,17 @@ Three hundred and sixty-two lines, approved as drafted (project, `claude/lines-t
 - **Still in the older voice:** his replies to particular things in Parts Two to Four.
 
 Lesson: `tests/true-before-and-after.test.mjs` (the distance) and `tests/contractions.test.mjs` (his pockets and his refusals); both fail on main.
+
+## 406 · What he says of people, and his replies in every act, in Thad's voice (Tyler, 2026-12-29: "next", then "approve")
+
+Four hundred and eighty-three lines, approved as drafted (project, `claude/lines-replies-and-people-draft.md`) and in the game word for word.
+
+- **Replies, and what changes as the story goes:** every act's answers to a verb, the things-on-things of Acts II to IV, the Clarion's headlines, the act openings and the arrival lines.
+- **People:** the LOOK, LISTEN and hands-on answers for everybody in the game.
+- **Corrected:** his room is number nineteen, as the hotel's rack has always said. The key in his pocket said three.
+- **Untouched:** every conversation, the Assay, the letters home and his mother's, the coffin, invariant 3's three LISTENs and the sounds underground.
+- Phrases he no longer leans on came off `content/checks/narration-allowlist.json`. Two tests that looked for old words look for the new ones; what they prove (the dollar he is short, the lamp before the digging) is unchanged.
+
+**This ends the voice pass:** no line of narration known to be in the old voice is left, but those named above.
+
+Lesson: `tests/contractions.test.mjs`, his replies and people in every room, and the room's one number; both fail on main.

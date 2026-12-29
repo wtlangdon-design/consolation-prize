@@ -38,7 +38,7 @@
 
 ### What the game already says
 
-- Grievance has moved for nobody in twelve years, except a man who whistled at her, and Thad's corrected whistle in Act II (B3: "She has heard it. She does not need to hear it twice.").
+- Grievance has moved for nobody in twelve years, except a man who whistled at her, and Thad's corrected whistle in Act II (B3: "She heard it. She doesn't want it again.").
 - The hearse harness "is cut for Grievance and nobody else. She knows the road to Boot Hill … and does not stop at the gate unless asked." (doc 09)
 - At the funeral: "She keeps her head turned a little toward the coffin. I do not think she is fooled." (Room 31, GRIEVANCE, IN BLACK)
 
@@ -95,9 +95,9 @@ Funeral day, after the séance. The procession has reached the foot of Boot Hill
 *Written by one voice under errata 225's pass and doc 59, for Tyler's "Go" (2026-11-09). Thad narrates. Each hotspot's LOOK and LISTEN rotate 1, 2, 3, then hold the last. In this state, the coffin is inside the hearse, behind its glass.*
 
 **ARRIVING** · *the first entry while the procession is stalled*
-> "The procession has stopped at the gate. Everyone is looking at the mule, and the mule is looking at my coffin."
+> "They've all stopped at the gate. Everybody's looking at the mule, and the mule's looking at my coffin."
 
-**THE WAY ON** · *walk through, while stalled* — "The funeral is waiting on the mule. So am I."
+**THE WAY ON** · *walk through, while stalled* — "They're all waiting for the mule. I'm waiting, too, and I'm in a hurry."
 
 **THE HEARSE**
 **LOOK** 1 "My coffin's inside, behind the glass. The curtains are drawn, out of respect for a man who isn't there." · 2 "Black lacquer, brass lamps, a plume! I've never traveled in such style. I'm not traveling now, either." · 3 "The back shuts on a latch. It's the kind of latch that assumes nobody inside will want out."
@@ -125,10 +125,10 @@ Funeral day, after the séance. The procession has reached the foot of Boot Hill
 > *(second)* **UNDERTAKER:** "Nine years, sir, and she has never once stopped at this gate."
 
 **TALK TO THE MOURNERS** · *while stalled*
-> "One of them tells me it is a shame about the piano man, and asks whether I knew him. I say not well."
-> *(second)* "Another tells me he was very quiet. I agree with her. I was."
+> "One of them says it's a shame about the piano man, and did I know him? I said, not well."
+> *(second)* "Another one says he was very quiet. I said yes, he was. He is."
 
-**TALK TO GRIEVANCE** · *while stalled* — "I tell her, very quietly, that I am not in there. She knows."
+**TALK TO GRIEVANCE** · *while stalled* — "I told her, very quietly, that I'm not in there. She knows."
 
 **TALK TO REVEREND SOWERBY** · *while stalled, before the prayer*
 > **THAD:** "Reverend. Can a hill be blessed?"
@@ -145,25 +145,25 @@ Funeral day, after the séance. The procession has reached the foot of Boot Hill
 4. "…and her mother before her, who was also a mule, and also of firm opinions…"
 5. "…the amen will be along shortly. I am paid to the foot."
 
-**TALK TO REVEREND SOWERBY** · *while the prayer runs* — "He is mid-prayer, with his eyes shut and the whole town's shut with him. I have never had a better chance at anything."
+**TALK TO REVEREND SOWERBY** · *while the prayer runs* — "He's halfway through a prayer, and his eyes are shut, and so are everybody else's. I could do anything! I'd better be quick."
 
 **THE HEARSE** · USE, *or* OPEN
-- *while stalled, before the prayer* — "Not with half the town watching. A man climbing into his own coffin draws a crowd, and I already have one."
-- *while the prayer runs* — **THAD:** "In the back, and into my own box." "Ahead of schedule." → `T_RODE_UP`, **E6b**, and the ride.
+- *while stalled, before the prayer* — "I can't, not with half the town looking. If you climb into your own coffin, you draw a crowd, and I've already got one."
+- *while the prayer runs* — **THAD:** "I got in the back, and I got in the box." "Ahead of schedule." → `T_RODE_UP`, **E6b**, and the ride.
 
 **THE RIDE** · *over black*
-1. "Grievance went through the gate before the amen."
-2. "Behind us, Reverend Sowerby asked the Lord to look kindly on this creature, and opened his eyes to find the creature gone."
-3. "It was a smoother ride than the stagecoach. I recommend it to anyone, at the end."
+1. "Grievance was through that gate before he'd got to amen."
+2. "The Reverend was asking the Lord to look kindly on this creature, and he opened his eyes, and there wasn't a creature."
+3. "It was a lovely ride. It beat the coach! I'd tell anybody to try it, when they've finished."
 
 **ARRIVING AT THE GRAVE** · *Room 31, the first entry after the ride*
-> "By the time the town caught us up, the coffin was on its trestles and I was at the back with my head down, as out of breath as anybody."
+> "When they'd all caught up, the coffin was on its trestles, and I was at the back with my head down, puffing like the rest of them."
 
 **THE WRONG TRIES** · *while stalled*
-- **GRIEVANCE, AT THE GATE** · USE THE TUNING FORK — the existing line: "She has heard it. She does not need to hear it twice."
+- **GRIEVANCE, AT THE GATE** · USE THE TUNING FORK — the existing line: "She heard it. She doesn't want it again."
 - **THE HEARSE** · PUSH — "The deceased doesn't push. It'd look keen."
 - **THE HEARSE** · PULL — "It's attached to the mule, and the mule's attached to the ground."
-- **GRIEVANCE, AT THE GATE** · PULL — "She thinks it over, says no, and goes back to looking at the coffin."
+- **GRIEVANCE, AT THE GATE** · PULL — "She thought about it, and it was no. She's gone back to looking at the coffin."
 - **GRIEVANCE, AT THE GATE** · PUSH — "From behind? At a funeral? I'd be the second thing they buried."
 - **GRIEVANCE, AT THE GATE** · PICK UP — "She's in harness, and in no mood."
 - **THE MOURNERS** · PICK UP — "They've come to carry me. If I start carrying them, we'll be here all night."

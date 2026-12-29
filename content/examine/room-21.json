@@ -92,9 +92,9 @@
   ],
   "exitsAndUnplaced": {
     "HOB": {
-      "PICK_UP": "No. Some men you leave exactly where they have chosen to stand.",
-      "PUSH": "He has stood in one place for twelve years. I am not going to be the one who moves him.",
-      "USE": "No. Everybody in this town has had some use of him, and none of them noticed. I will not make one more."
+      "PICK_UP": "No. He's standing just where he wants to be.",
+      "PUSH": "He's stood in the one place for twelve years. It isn't going to be me who moves him.",
+      "USE": "No. They've all had some use out of him, and not one of them ever noticed. I'm not going to be another."
     },
     "THE DOOR": {
       "CLOSE": "It doesn't latch from the outside. That's a watchman for you. He locks up everyone's door in town, and he never thought of his own."

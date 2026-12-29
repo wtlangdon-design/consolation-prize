@@ -215,9 +215,9 @@
               "T_FUNERAL_DAY": true,
               "T_QUEUE_PADDED": false
             },
-            "say": "He knows where this book lies to the inch. A bare patch of desk would be read before he had his gloves off.",
+            "say": "He knows just where this book goes. If I take it, there's a bare patch, and he'll see that before he's got his gloves off.",
             "repeat": [
-              "Not and leave a gap. Something has to lie there when he comes back, and it has to be green."
+              "I can't leave a gap. There's got to be something lying there when he gets back, and it's got to be green."
             ],
             "sceneLine": "docs/113-act-two-scenes.md::### A · The double · **THE SUBMISSION LOG** · *on the funeral day - PICK UP"
           },
@@ -235,7 +235,7 @@
               "T_FUNERAL_DAY": true,
               "T_QUEUE_PADDED": false
             },
-            "say": "Nine years, one day a month, in one hand. I could read it here until the hymns ran out, and Miss Ledger would still have only my word for it. She does not take words.",
+            "say": "It's nine years, a day every month, and it's all the same writing. I could stand here and read it till they've run out of hymns, and Miss Ledger'd still only have my word for it. She doesn't take words.",
             "sceneLine": "docs/113-act-two-scenes.md::### A · The double · **THE SUBMISSION LOG** · *on the funeral day - OPEN"
           },
           {
@@ -252,7 +252,7 @@
               "T_FUNERAL_DAY": true,
               "T_QUEUE_PADDED": false
             },
-            "say": "I moved it an inch, and then I moved it back, and now I am not certain it is the right inch.",
+            "say": "I moved it an inch, and I moved it back. Now I don't know if it's the same inch.",
             "sceneLine": "docs/113-act-two-scenes.md::### A · The double · **THE SUBMISSION LOG** · *on the funeral day - PUSH, *or* PULL"
           }
         ],
@@ -262,7 +262,7 @@
               "T_FUNERAL_DAY": true,
               "T_QUEUE_PADDED": false
             },
-            "say": "I moved it an inch, and then I moved it back, and now I am not certain it is the right inch.",
+            "say": "I moved it an inch, and I moved it back. Now I don't know if it's the same inch.",
             "sceneLine": "docs/113-act-two-scenes.md::### A · The double · **THE SUBMISSION LOG** · *on the funeral day - PUSH, *or* PULL"
           }
         ]
@@ -705,7 +705,7 @@
             "untilPuzzles": [
               "C4"
             ],
-            "say": "The drawer is full of the same gentleman. Dozens of him, stacked, all looking nobly at nothing. Every one of him is Obadiah Mott.",
+            "say": "It's full of the same man! There's dozens of him, all in a stack, looking noble. They're all Obadiah Mott.",
             "set": {
               "T_MOTT_FACE_UNKNOWN": true,
               "T_DRAWER_OPEN": true
@@ -732,7 +732,7 @@
             "untilPuzzles": [
               "C4"
             ],
-            "say": "The drawer is full of the same gentleman. Dozens of him, stacked, all looking nobly at nothing. Every one of him is Obadiah Mott.",
+            "say": "It's full of the same man! There's dozens of him, all in a stack, looking noble. They're all Obadiah Mott.",
             "set": {
               "T_MOTT_FACE_UNKNOWN": true,
               "T_DRAWER_OPEN": true
@@ -756,9 +756,9 @@
             "when": {
               "T_DRAWER_OPEN": true
             },
-            "say": "Home, with one finger. It shuts like a bank.",
+            "say": "I shut it with one finger. It closes like a bank.",
             "then": [
-              "Thirty-nine Obadiah Motts, back in the dark. He will not count them. Nobody counts a thing he keeps forty of."
+              "That's thirty-nine Obadiah Motts, back in the dark. He won't count them. You don't, when you've got forty."
             ],
             "set": {
               "T_DRAWER_OPEN": false
@@ -766,7 +766,7 @@
             "sceneLine": "docs/121-the-not-done-list.md::### N-1 · The drawer: the lines · **THE STOCK PORTRAIT DRAWER** · *open, on the funeral day* - CLOSE, *open*"
           },
           {
-            "say": "It is shut. It was built shut. That is what the joinery was for.",
+            "say": "It's shut. You can hardly see where it opens. Somebody was very careful about that.",
             "sceneLine": "docs/121-the-not-done-list.md::### N-1 · The drawer: the lines · **THE STOCK PORTRAIT DRAWER** · *open, on the funeral day* - CLOSE, *shut*"
           }
         ]
@@ -822,7 +822,7 @@
             "when": {
               "T_FUNERAL_DAY": true
             },
-            "say": "Income, outgoings, and a balance so reasonable it could run for office.",
+            "say": "There's money in, and there's money out, and it all comes out so sensibly that I'd vote for it.",
             "sceneLine": "docs/113-act-two-scenes.md::### A · The double · **THE LEDGERS** · *on the funeral day - OPEN"
           }
         ],
@@ -833,7 +833,7 @@
               "T_QUEUE_PADDED": false,
               "T_LEDGER_TAKEN": false
             },
-            "say": "Eighteen fifty-one. Green, gilt, and exactly as thick as every other year. The shelf closes over the gap without being asked.",
+            "say": "That's eighteen fifty-one. It's green, and it's gold, and it's as thick as all the rest. The others leaned over, and now there isn't a gap.",
             "set": {
               "T_LEDGER_TAKEN": true
             },
@@ -847,7 +847,7 @@
               "T_FUNERAL_DAY": true,
               "T_LEDGER_TAKEN": true
             },
-            "say": "One year is all I need. They are all the same year.",
+            "say": "I only want the one year. They're all the same year anyway.",
             "sceneLine": "docs/113-act-two-scenes.md::### A · The double · **THE LEDGERS** · *on the funeral day - PICK UP, *with the ledger taken*"
           }
         ]
@@ -1112,7 +1112,7 @@
           "when": {
             "T_DRAWER_OPEN": true
           },
-          "say": "Not with that drawer hanging out like a tongue. He knows this room to the inch, and that is nine of them.",
+          "say": "I can't go with that drawer hanging open. He knows this room to the inch, and that's about nine of them.",
           "stays": true,
           "sceneLine": "docs/121-the-not-done-list.md::### N-1 · The drawer: the lines · THE DOOR, THE DRAWER OPEN"
         },
@@ -1308,30 +1308,30 @@
     "fanshawe": {
       "PICK_UP": [
         {
-          "say": "He would allow it. He would find it delightful. That is the reason not to."
+          "say": "He'd let me. He'd love it. That's why I'm not going to."
         }
       ],
       "PUSH": [
         {
-          "say": "He would step aside before I touched him, and thank me, and I would be further in than I was."
+          "say": "He'd get out of the way, and he'd thank me, and I'd be further in than I was before."
         }
       ],
       "GIVE": [
         {
-          "say": "Whatever I give him, he gives back something nicer. I have stopped giving him things."
+          "say": "If I give him something, he gives me something nicer. I've got to stop. I can't afford it."
         }
       ],
       "USE": [
         {
-          "say": "He is the one who uses. It is not a position open to applicants."
+          "say": "I don't use him. He uses me. He's had more practice."
         }
       ],
       "LOOK_AT": [
         {
-          "say": "A silver gentleman with his hands on his waistcoat. He looks delighted to see me. He looked delighted before I came in.",
+          "say": "He's all silver, and he's got his hands on his waistcoat, and he's delighted to see me! He was delighted before I came in.",
           "repeat": [
-            "He smiles with everything but his eyes. Those are doing sums.",
-            "A waistcoat with more buttons than it needs. He has wanted for nothing all his life, and bought it anyway."
+            "He smiles with all of his face, except the eyes. The eyes are adding up.",
+            "He's got more buttons than he needs. I count four that don't do a thing."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **COLONEL FANSHAWE** - LOOK"
         }
@@ -1580,7 +1580,7 @@
       "T_FUNERAL_DAY": true
     },
     "say": [
-      "Empty. I have never seen this room without somebody being generous in it."
+      "There's nobody here! I've never been in this room without somebody being nice to me."
     ],
     "set": {
       "T_CONTRACT_SERVED": false

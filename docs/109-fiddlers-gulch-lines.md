@@ -110,11 +110,11 @@ Proposed for Tyler and left by him to the writer (doc 107, open question 2). G4 
 
 ### THE WATCH
 *G4. The first LOOK is the find. LISTEN never says whose it is.*
-**LOOK** 1 "A pocket watch on a nail in the ridgepole, so the whole camp can see the time." → **THE FIND**, below. · 2 "My father's watch, keeping time for a camp full of strangers. Eleven minutes fast, as ever." · 3 "Every man here is eleven minutes early to everything, and none of them knows why. I know why."
+**LOOK** 1 "There's a pocket watch, hung on a nail up there, so that everybody can see the time." → **THE FIND**, below. · 2 "My father's watch, keeping time for a camp full of strangers. Eleven minutes fast, as ever." · 3 "Every man here is eleven minutes early to everything, and none of them knows why. I know why."
 **LISTEN** 1 "Ticking, high up on the pole." · 2 "Ticking. It's the only thing in the camp in a hurry." · 3 "Ticking, steady, above all the talk."
 **PICK UP** — *before the find:* "It's on a nail above the keeper's head, and the keeper is watching me look at it." · *after:* "Vessel says it's the camp's now. The camp says it's Vessel's. Nobody says it's mine."
 
-**THE NAIL** *(after G9, when the watch has gone with Vessel)* — **LOOK** "An empty nail. Vessel took the watch with him. Tomorrow the camp will be on time, and won't know why." · **LISTEN** "No ticking. The tent sounds a little lost."
+**THE NAIL** *(after G9, when the watch has gone with Vessel)* — **LOOK** "An empty nail. Vessel took the watch with him. Tomorrow the camp will be on time, and won't know why." · **LISTEN** "There isn't any ticking. It sounds a bit lost in here."
 
 ### THE FIND
 *G4. LOOK AT THE WATCH, the first time.*
@@ -132,7 +132,7 @@ Proposed for Tyler and left by him to the writer (doc 107, open question 2). G4 
 *After G5:* **LOOK** "In tune. Nobody here can play it, but now they can't play it properly." · **LISTEN** "Quiet, and in tune. It's the best-kept thing in the camp now."
 
 **THE FIDDLE** · USE THE TUNING FORK — *(Thad strikes the fork on the plank, holds it to the fiddle's body, and turns the pegs one at a time. The rule-keeper puts his glass down.)*
-> **THAD:** "There. Four strings, on speaking terms again."
+> **THAD:** "There! They're all talking to each other again, all four of them."
 > **RULE-KEEPER:** "That fiddle hasn't been right since we struck." *(He tips a pinch of dust onto the plank in front of Thad.)* "That's your seat paid."
 > *(He takes the fiddle down and plays it, very badly and very happily.)* → **G5**, a seat at the plank.
 
@@ -149,7 +149,7 @@ Proposed for Tyler and left by him to the writer (doc 107, open question 2). G4 
 
 ### THE BAR
 **LOOK** 1 "There's a bit of dry gravel, out in the middle of the river. That's what they call the bar. I'd been expecting stools." · 2 "That's where they hold their Assay. You've got to get your feet wet before you can even lose." · 3 "There's a ring of stones, and there's a stump to stand on. If you half shut your eyes, it's a courtroom."
-*After Duel One:* **LOOK** "The bar. I lost five times on it, in front of men standing in a river."
+*After Duel One:* **LOOK** "That's where I lost. I did it five times, in front of men standing in a river."
 **LISTEN** 1 "The river goes by it on both sides. It's being very fair." · 2 "That's the gravel, moving about underneath. You don't want that, in a courtroom." · 3 "They've been at it for years, those two, the river and the bar."
 
 ### THE LONG TOM
@@ -206,8 +206,8 @@ Proposed for Tyler and left by him to the writer (doc 107, open question 2). G4 
 ### THE LOOKOUT
 *At the foot of the path, in the tents. G3.*
 
-**LOOK** 1 "A man at the foot of the path, holding a gold pan across his chest like a shield." · 2 "His boots are new, his hat is new, and his eyes haven't closed since spring." · 3 "He's richer than anybody in Consolation, and he looks like it's keeping him up at night."
-**LISTEN** 1 "Breathing through his nose, on purpose." · 2 "His pan, tapping against a button." · 3 "Muttering 'jumper' to himself, not unkindly."
+**LOOK** 1 "There's a man at the bottom of the path, and he's holding a gold pan in front of him, like a shield. I bowed to the pan." · 2 "He's got new boots, and he's got a new hat, and I don't think he's been to sleep since he bought them." · 3 "He's richer than anybody back in town, and he looks dreadful."
+**LISTEN** 1 "He's breathing at me, through his nose. He means it." · 2 "His pan's tapping on his button. He's a bit shaky." · 3 "He's saying 'jumper,' under his breath. I don't think he means it nastily."
 
 **Barks, before G3** — 1 "You're late. Whatever you want, you're late for it." · 2 "Stop there, jumper." · 3 "I know what you are. Don't tell me. I know."
 **Barks, after G3** — 1 "There he is. Mr. Nothing." · 2 "You're late again. We all are, but you're later." · 3 "Still own nothing? Good man."
@@ -238,8 +238,8 @@ Proposed for Tyler and left by him to the writer (doc 107, open question 2). G4 
 ### THE RULE-KEEPER
 *On a barrel in the grog tent. Keeps the camp's Assay, from memory, and gets it wrong. G5, G7.*
 
-**LOOK** 1 "A big man on a barrel with a glass and a bag of pebbles. He keeps the camp's rules, from memory." · 2 "He's sure of every rule and wrong about most of them, and nobody's ever checked." · 3 "He wears a gold watch-chain with no watch on it. He tells the time by looking at the pole."
-**LISTEN** 1 "Pebbles clicking in the bag." · 2 "Muttering the rules under his breath, in a new order." · 3 "A long swallow, then a satisfied 'ah'."
+**LOOK** 1 "He's a big man on a barrel, with a drink, and a bag of pebbles. He looks after the rules. He's got them all in his head." · 2 "He's so sure about the rules! He's got most of them wrong. They're all too polite to say." · 3 "He's got a gold watch-chain, and there isn't a watch on it. If he wants the time, he looks up at the pole."
+**LISTEN** 1 "That's his pebbles, clicking." · 2 "He's going through the rules, very quietly. That isn't the order he had them in before." · 3 "That was a big swallow, and that was an 'ah.'"
 
 **Barks** — 1 "Gold on the plank." · 2 "Rule four: the judge is me." · 3 "There's a rule about that. I'll think of it."
 
@@ -259,8 +259,8 @@ Proposed for Tyler and left by him to the writer (doc 107, open question 2). G4 
 ### THE PANNER
 *Knee-deep in the river, in a good coat. Sure the man upstream has found something bigger. He is the voice that mutters the counters in Duel One.*
 
-**LOOK** 1 "A man in the river to his knees, in a good coat, panning like he's angry at it." · 2 "His coat cost more than my claim. The sleeves are wet to the elbow." · 3 "Every few swirls he looks upstream, as if the gold might be going there instead."
-**LISTEN** 1 "Gravel swirling in his pan." · 2 "His teeth chattering, expensively." · 3 "Muttering about upstream."
+**LOOK** 1 "He's up to his knees in the river, in a very good coat, and he's panning as if it had insulted him." · 2 "That coat cost more than my claim did. It's wet to the elbows." · 3 "He keeps looking upstream. I think he thinks the other man's getting his gold."
+**LISTEN** 1 "That's gravel, going round." · 2 "That's his teeth. He could afford to get out." · 3 "He's muttering, and it's all about upstream."
 
 **Barks** — 1 "Don't stand there. You're in my light." · 2 "He's found something. I know he has." · 3 "Cold? It's not cold. It's rich."
 
@@ -278,8 +278,8 @@ Proposed for Tyler and left by him to the writer (doc 107, open question 2). G4 
 ### THE MAN UPSTREAM
 *Alone at the head of the gulch, guarding the best ground with a shovel. Sure the panner has found something bigger.*
 
-**LOOK** 1 "A man upstream, alone, with a shovel, standing guard over gravel." · 2 "He hasn't dug since the argument started. He just stands on it." · 3 "His tent is pitched right on the claim line, so he can sleep on the dispute."
-**LISTEN** 1 "Grumbling, to the river." · 2 "A shovel blade tapping a stake, warningly." · 3 "A sigh. A rich man's sigh, very long."
+**LOOK** 1 "There's a man all on his own up here, with a shovel, and he's guarding some gravel." · 2 "I don't think he's dug anything since the argument. He just stands on it." · 3 "He's put his tent right on the line. So he can be cross in his sleep."
+**LISTEN** 1 "He's having a grumble at the river. It's going straight past him." · 2 "Tap, tap. That's his shovel on a stake. I think it's for me." · 3 "That was a sigh. It must be nice, to be able to afford one that long."
 
 **Barks** — 1 "Did he send you? He sent you." · 2 "Not a step past that stake." · 3 "Tell him I'm not worried. Tell him loudly."
 
@@ -297,8 +297,8 @@ Proposed for Tyler and left by him to the writer (doc 107, open question 2). G4 
 ### THE DEACON, before he is found
 *Behind the plank. Every word is true.*
 
-**LOOK** 1 "The man behind the plank: clean-shaven, sunburnt, and very pleased with himself." · 2 "There's a pale stripe across his top lip, as if something used to live there." · 3 "He seems to know me. He hasn't said so. He hasn't said he doesn't, either."
-**LISTEN** 1 "Whistling, between customers." · 2 "Coins dropping into a box under the plank." · 3 "Chuckling. Possibly at me."
+**LOOK** 1 "There's a man behind the plank, and he's very clean-shaven, and he's very sunburnt, and he's very pleased about something." · 2 "He's got a white stripe on his top lip. Something used to live there." · 3 "I think he knows me. He hasn't said he does. He hasn't said he doesn't, either."
+**LISTEN** 1 "He whistles, when there's nobody to serve." · 2 "Clink. There's a box under that plank. Clink. It's a deep one." · 3 "He's having a little laugh. I hope it isn't about me. It's about me."
 
 **`DEA_G1`**
 > **THE DEACON:** "What'll it be, son? We take dust."
@@ -314,7 +314,7 @@ Proposed for Tyler and left by him to the writer (doc 107, open question 2). G4 
 ### DEKE VESSEL, found
 *After THE FIND. TALK TO opens doc 04's VES_B1, extracted from doc 04, with these Gulch differences.*
 
-**LOOK** 1 "Deke Vessel, without his mustache. I'd have known the mustache anywhere. That was the trouble." · 2 "He's selling whiskey to men who can pay for it, and he's never looked happier." · 3 "He winked at me just now, fondly. I'm a good memory to him."
+**LOOK** 1 "It's Deke Vessel, and he's shaved it off! I didn't know him without it. I expect that was the idea." · 2 "He's selling whiskey to people who've got money. I've never seen him so happy." · 3 "He just winked at me! I think I'm one of his happiest memories."
 *LISTEN as before he was found.*
 
 - **Options 1, 2 and 4** as doc 04 writes them.
@@ -394,9 +394,9 @@ Proposed for Tyler and left by him to the writer (doc 107, open question 2). G4 
 
 **GRIEVANCE** · USE, *after G9* — "Home, Grievance." Then **the ride**, over black: "The long way back on Grievance. Vessel took the coach, and was in the Nugget's back room before me, with a drink and the good chair." → Thad is placed in the Nugget, as B3 places him today.
 
-**GRIEVANCE** · USE, *before G9* — "Home for now, Grievance. Vessel will keep." Then **the ride**, over black: "Back the way we came, the whole of it, with nothing to show for the trip but the trip." → Thad is placed at the livery. *(Errata 355: the Act II review found the player held in the Gulch until it was finished, with the rod only hireable at home.)*
+**GRIEVANCE** · USE, *before G9* — "Back to town, Grievance. He'll still be here." Then **the ride**, over black: "We went all the way back again. I hadn't got a thing to show for it, except how to get there." → Thad is placed at the livery. *(Errata 355: the Act II review found the player held in the Gulch until it was finished, with the rod only hireable at home.)*
 
-**GRIEVANCE, at the livery** · USE, *while the trip is unfinished* — "Back to the Gulch, Grievance." Then **the ride**, over black: "The road again. It had held while we were away, which is more than it ever did with me on it." → Thad is placed at the washout.
+**GRIEVANCE, at the livery** · USE, *while the trip is unfinished* — "Back to the Gulch, Grievance." Then **the ride**, over black: "It was the same road, and it hadn't fallen off. It did that a lot more with me on it." → Thad is placed at the washout.
 
 **VESSEL, in Room 4, after the trip** — his first TALK TO opens with: "Grubb! You came all this way. Again." *(In place of doc 03's opening, which is now said in the Gulch.)*
 

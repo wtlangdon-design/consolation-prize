@@ -66,7 +66,7 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A printed advertisement for detachable collars, pinned inside the door. The gentleman modeling them is square-jawed, confident, and — I am increasingly sure — the same man as in every printed image in this town.",
+            "say": "It's an advertisement for collars, stuck up inside the door. He's got a very square jaw, and he's very sure of himself. I know that face. I've seen it all over town.",
             "repeat": [
               "A portrait of a gentleman in an excellent collar, advertising the excellence of the collar. I've seen this man somewhere. It's a very good chin, and I don't forget a chin.",
               "Up close, the printing is very fine. He has a dimple. I hadn't noticed the dimple in the Clarion."
@@ -84,7 +84,7 @@
         ]
       },
       "overrides": {
-        "TALK_TO": "I asked the gentleman who he really was. He kept his jaw square and his counsel. He is the most consistent man in Consolation and he does not exist."
+        "TALK_TO": "I asked him who he really was. He kept his jaw square. You always know where you are with him, and there isn't one of him."
       },
       "walkTo": {
         "x": 1672,
@@ -416,7 +416,7 @@
             "when": {
               "T_COLLAR_TAKEN": false
             },
-            "say": "PIKE, E. At the back of the box, behind the important ones, starched, and never once collected. I am the nearest thing he has to a caller, so I have called for it.",
+            "say": "PIKE, E.! It was right at the back, behind all the important ones, and nobody's ever come for it. I'm the nearest thing he's got to a visitor, so I've come for it.",
             "set": {
               "T_COLLAR_TAKEN": true
             },
@@ -429,7 +429,7 @@
             "when": {
               "T_COLLAR_TAKEN": true
             },
-            "say": "The other hundred and ninety-nine have owners with a pulse.",
+            "say": "The rest of them have all got necks to go to.",
             "sceneLine": "docs/121-the-not-done-list.md::### N-3 and N-4 · The objects: the lines · **THE COLLARS** · *the laundry* - PICK UP, *again*"
           }
         ]
@@ -904,22 +904,22 @@
     "sheng": {
       "PICK_UP": [
         {
-          "say": "He would tell me my weight to the ounce, and what I owe him for the information."
+          "say": "He'd tell me what I weigh, and then he'd tell me what I owe him for it."
         }
       ],
       "PUSH": [
         {
-          "say": "He is ironing. I value my hand."
+          "say": "He's ironing! I need that hand."
         }
       ],
       "USE": [
         {
-          "say": "Everybody in town uses Sheng. He keeps a book of it."
+          "say": "Everybody uses Mr. Sheng, and he's got it all in a book."
         }
       ],
       "LOOK_AT": [
         {
-          "say": "Mr. Sheng, ironing. He presses a collar as if signing a contract: once, and meaning it.",
+          "say": "That's Mr. Sheng. He does a collar the way you'd sign your name, once, and he means it.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **AH-LAM SHENG** · *at his ironing board* - LOOK"
         }
       ]

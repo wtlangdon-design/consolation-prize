@@ -102,7 +102,7 @@
         "Canvas, ticking in the wind like a flag."
       ],
       "overrides": {
-        "USE": "I sat in it. The trench looked back at me, all square corners. For a moment I understood him completely, and it was very restful."
+        "USE": "I sat in it, and I had a look at his trench. It's got lovely corners. I could see how you'd stay nine years."
       }
     },
     {
@@ -179,9 +179,9 @@
   ],
   "exitsAndUnplaced": {
     "NICKEL PRATT": {
-      "PICK_UP": "He would put up with it exactly once, and remember it exactly forever.",
-      "PUSH": "He has not moved off his line in nine years. I do not intend to be the exception.",
-      "USE": "He has a use already. It is this claim, and he is busy with it."
+      "PICK_UP": "He'd let me do it once. He'd remember it for a lot longer than that.",
+      "PUSH": "He hasn't moved off his line in nine years. He isn't going to start because I leaned on him.",
+      "USE": "He's busy. He's got a claim to rake."
     }
   }
 }

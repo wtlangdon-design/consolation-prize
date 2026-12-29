@@ -7,19 +7,19 @@
   "examine": {
     "LOOK_AT": [
       {
-        "say": "A man at the bar with his hat pushed back, entirely at ease, watching the door.",
+        "say": "He's got his hat pushed back, and his elbow on the bar, and he's watching the door. I've never seen anybody so comfortable.",
         "repeat": [
-          "His boots are good. Everything above the boots isn't, and I've decided that's on purpose.",
-          "He's been in the territory a long time and he's leaving it in a very good mood. I'd like whatever he's having."
+          "Those are very good boots. The rest of him isn't as good as the boots. I think he's done that on purpose.",
+          "He's been out here for years, and he's leaving, and he couldn't be happier about it. I'd like whatever he's having."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Talking. He's been talking since before I came in, and he hasn't said anything yet.",
+        "say": "He was talking when I came in, and he's still talking, and I couldn't tell you one thing he's said.",
         "repeat": [
-          "Still talking. A lovely voice for saying nothing in.",
-          "He's stopped talking. He's looking at me."
+          "It's a lovely voice. It's a pity there's nothing in it.",
+          "He's stopped talking. He's looking at me!"
         ]
       }
     ]

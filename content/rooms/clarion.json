@@ -66,7 +66,7 @@
               },
               "T_OBITUARY": true
             },
-            "say": "A paper spike, loaded with stories that didn't run. Somewhere in there is the version of me that lived."
+            "say": "That's where the stories go when they don't get printed. I'm in there somewhere, alive."
           },
           {
             "say": "This is where Mr. Frame puts the stories that didn't run. It's packed to the hilt!",
@@ -190,7 +190,7 @@
             "when": {
               "T_HEADLINE_E5_SEEN": false
             },
-            "say": "OBITUARY, PAGE ONE. 'THADEUS GRUBBE.' I have read my own death in the street, misspelled with great care.",
+            "say": "OBITUARY, PAGE ONE. 'THADEUS GRUBBE.' I read it out in the street, all about how I'm dead. He's spelled it so carefully, and it's so wrong.",
             "set": {
               "T_HEADLINE_A3_SEEN": true,
               "T_HEADLINE_A5_SEEN": true,
@@ -215,7 +215,7 @@
             "when": {
               "T_HEADLINE_E3_SEEN": false
             },
-            "say": "FUNERAL THURSDAY: THE PIANO MAN. They have not used my name at all. It is the most accurate they have been.",
+            "say": "FUNERAL THURSDAY: THE PIANO MAN. They haven't put my name in at all. So they've got it right!",
             "set": {
               "T_HEADLINE_A3_SEEN": true,
               "T_HEADLINE_A5_SEEN": true,
@@ -239,7 +239,7 @@
             "when": {
               "T_HEADLINE_E1_SEEN": false
             },
-            "say": "MOTT SPEAKS: 'I AM DEAD.' The first thing I have said in this town that they printed exactly as I said it.",
+            "say": "MOTT SPEAKS: 'I AM DEAD.' That was me! It's the first thing I've ever said that they've printed the way I said it.",
             "set": {
               "T_HEADLINE_A3_SEEN": true,
               "T_HEADLINE_A5_SEEN": true,
@@ -262,7 +262,7 @@
             "when": {
               "T_HEADLINE_C3_SEEN": false
             },
-            "say": "MEMORIAL FOR E. PIKE, LATE. ALL WELCOME. REFRESHMENTS. Frame added the refreshments. He was right to.",
+            "say": "MEMORIAL FOR E. PIKE, LATE. ALL WELCOME. REFRESHMENTS. Mr. Frame put the refreshments in himself. He knows us.",
             "set": {
               "T_HEADLINE_A3_SEEN": true,
               "T_HEADLINE_A5_SEEN": true,
@@ -284,7 +284,7 @@
             "when": {
               "T_HEADLINE_C5_SEEN": false
             },
-            "say": "ASSAY QUEUE 'SLIMS,' SAYS LEDGER. 'Mr. GRUBBE, a client.' The E is back. It was always going to come back.",
+            "say": "ASSAY QUEUE 'SLIMS,' SAYS LEDGER. 'Mr. GRUBBE, a client.' The E's back! I'd started to miss it.",
             "set": {
               "T_HEADLINE_A3_SEEN": true,
               "T_HEADLINE_A5_SEEN": true,
@@ -325,7 +325,7 @@
             "when": {
               "T_HEADLINE_B5_SEEN": false
             },
-            "say": "VESSEL TROUNCES NEWCOMER IN ASSAY. 'A Mr. Grubbe of the East.' I am now a region.",
+            "say": "VESSEL TROUNCES NEWCOMER IN ASSAY. 'A Mr. Grubbe of the East.' That's all of the East. I'd only like to be from Providence.",
             "set": {
               "T_HEADLINE_A3_SEEN": true,
               "T_HEADLINE_A5_SEEN": true,
@@ -344,7 +344,7 @@
             "when": {
               "T_HEADLINE_A7_SEEN": false
             },
-            "say": "DIVINER SURVEYS CLAIM TWO; EARTH 'BRIEF.' 'Mr. GRABB.' He has given me an A I did not ask for.",
+            "say": "DIVINER SURVEYS CLAIM TWO; EARTH 'BRIEF.' 'Mr. GRABB.' He's given me an A. I usually have to hit something for those.",
             "set": {
               "T_HEADLINE_A3_SEEN": true,
               "T_HEADLINE_A5_SEEN": true,
@@ -362,7 +362,7 @@
             "when": {
               "T_HEADLINE_A5_SEEN": false
             },
-            "say": "RACCOON EVICTED BY PIANO MAN. 'Mr. GRUB.' I have lost a B to a raccoon.",
+            "say": "RACCOON EVICTED BY PIANO MAN. 'Mr. GRUB.' So the raccoon's lost his house, and I've lost a B.",
             "set": {
               "T_HEADLINE_A3_SEEN": true,
               "T_HEADLINE_A5_SEEN": true
@@ -379,7 +379,7 @@
             "when": {
               "T_HEADLINE_A3_SEEN": false
             },
-            "say": "EASTERN GENTLEMAN BUYS CLAIM TWO, IS DELIGHTED. 'Mr. T. GRUBBS of Providence.' The S is new.",
+            "say": "EASTERN GENTLEMAN BUYS CLAIM TWO, IS DELIGHTED. 'Mr. T. GRUBBS of Providence.' He's put an S on. There must be more than one of me.",
             "set": {
               "T_HEADLINE_A3_SEEN": true
             },
@@ -497,7 +497,7 @@
             "when": {
               "T_B_TAKEN": false
             },
-            "say": "The B is worn nearly flat, and my name has been spending it. I have taken one of the spent ones. I feel I have paid for it.",
+            "say": "The B's worn nearly flat, and that's all my fault. I've taken one of the old ones. I feel I've paid for it.",
             "set": {
               "T_B_TAKEN": true
             },
@@ -510,7 +510,7 @@
             "when": {
               "T_B_TAKEN": true
             },
-            "say": "One B is a keepsake. Two is how he spells me already.",
+            "say": "I've got my B. If I had two, I'd be spelled the way he spells me.",
             "sceneLine": "docs/121-the-not-done-list.md::### N-3 and N-4 · The objects: the lines · **THE TYPE CASE** · *the Clarion* - PICK UP, *again*"
           }
         ]
@@ -593,7 +593,7 @@
               },
               "T_OBITUARY": true
             },
-            "say": "Main Street, and someone reading aloud about the Piano Man. Both of them are pleased."
+            "say": "There's somebody out there, reading about the Piano Man to somebody else. They're both enjoying it."
           },
           {
             "say": "Somebody out there's reading a headline aloud to a man who can't read.",
@@ -663,11 +663,11 @@
               "T_NOTICE_SET": true,
               "T_NOTICE_IN_HAND": false
             },
-            "say": "Sleeve clear. Both hands. Haul.",
+            "say": "Mind the sleeve. Both hands on. Pull!",
             "then": [
               "…",
               "One sheet, wet.",
-              "I am in print, by my own arm. I have kept the sleeve."
+              "I'm in print, and I did it myself! I've still got my sleeve."
             ],
             "set": {
               "T_NOTICE_SET": false,
@@ -690,11 +690,11 @@
             "when": {
               "T_NOTICE_IN_HAND": true
             },
-            "say": "One notice is an invitation. Two is a campaign, and Mr. Pike was never that sort of man.",
+            "say": "We only want the one. If I put two up, it'd look as if Mr. Pike was running for something.",
             "sceneLine": "docs/118-objects-the-lines.md::### O-2 · The notice · **THE PRESS** · *the Clarion* - PULL, *the notice in his hand*"
           },
           {
-            "say": "The bar is as long as my arm and it is Mr. Frame's. I have nothing I want said that badly.",
+            "say": "That bar's as long as my arm, and it's Mr. Frame's. I haven't got anything to say that needs that much pulling.",
             "sceneLine": "docs/118-objects-the-lines.md::### O-2 · The notice · **THE PRESS** · *the Clarion* - PULL, *nothing set*"
           }
         ]
@@ -818,30 +818,30 @@
     "frame": {
       "PICK_UP": [
         {
-          "say": "He would print it. He would print it on the front page, and he would spell it GRUBBE."
+          "say": "He'd print it. It'd be on the front page, and it'd say GRUBBE."
         }
       ],
       "PUSH": [
         {
-          "say": "He is already leaning toward the next sentence. He does not need help."
+          "say": "He's leaning over so far already. He doesn't need any help from me."
         }
       ],
       "USE": [
         {
-          "say": "Everybody in town uses him. He calls it circulation."
+          "say": "Everybody uses Mr. Frame. He calls it circulation."
         }
       ],
       "GIVE": [
         {
-          "say": "Anything I hand him becomes a story. I am being careful what I hand him."
+          "say": "If I give him something, it'll be a story by teatime."
         }
       ],
       "LOOK_AT": [
         {
-          "say": "A tall man with a notebook. The pencil over his ear has never rested there long.",
+          "say": "He's very tall, and he's got a notebook, and he's got a pencil tucked over his ear. I don't think it gets much sleep.",
           "repeat": [
-            "He looks at everyone as if they might be a headline. Some of us, I suspect, already are.",
-            "He hasn't asked me anything yet. In a newspaperman that isn't politeness. It's a trap being set."
+            "He looks at you as if you might be a headline. I stood up straighter.",
+            "He hasn't asked me anything yet. That's worse."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **IGNATIUS FRAME** - LOOK"
         }
@@ -850,27 +850,27 @@
     "frame_stood_back": {
       "PICK_UP": [
         {
-          "say": "He would print it. He would print it on the front page, and he would spell it GRUBBE."
+          "say": "He'd print it. It'd be on the front page, and it'd say GRUBBE."
         }
       ],
       "PUSH": [
         {
-          "say": "He is already leaning toward the next sentence. He does not need help."
+          "say": "He's leaning over so far already. He doesn't need any help from me."
         }
       ],
       "USE": [
         {
-          "say": "Everybody in town uses him. He calls it circulation."
+          "say": "Everybody uses Mr. Frame. He calls it circulation."
         }
       ],
       "GIVE": [
         {
-          "say": "Anything I hand him becomes a story. I am being careful what I hand him."
+          "say": "If I give him something, it'll be a story by teatime."
         }
       ],
       "LOOK_AT": [
         {
-          "say": "Mr. Frame, arms folded, stood back from his own press. A newspaperman letting somebody else make the news. It does not suit him.",
+          "say": "He's standing back from his own press, with his arms folded, watching somebody else do it. He hates it.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **IGNATIUS FRAME** · *stood back from his press* - LOOK"
         }
       ]

@@ -48,7 +48,7 @@
             "when": {
               "T_COFFEE_SMELLED": false
             },
-            "say": "I have lifted the lid and put it back. I shall tell people I drank a cup. It is the same reputation at a fraction of the cost.",
+            "say": "I had the lid up, and I put it straight back down. I'm going to tell people I had a cup.",
             "set": {
               "T_COFFEE_SMELLED": true
             },
@@ -58,7 +58,7 @@
             "when": {
               "T_COFFEE_SMELLED": true
             },
-            "say": "The lid stays on. Some things are best left punctual.",
+            "say": "I'm leaving the lid on. I've met what's under it.",
             "sceneLine": "docs/123-five-more-things-to-find.md::### F-4 · The coffee pot: the lines · **THE COFFEE POT** · *Mr. Pratt's claim* - OPEN, *again*"
           }
         ]
@@ -142,7 +142,7 @@
         ]
       },
       "overrides": {
-        "USE": "I sat in it. The trench looked back at me, all square corners. For a moment I understood him completely, and it was very restful."
+        "USE": "I sat in it, and I had a look at his trench. It's got lovely corners. I could see how you'd stay nine years."
       },
       "walkTo": {
         "x": 717,
@@ -441,7 +441,7 @@
               "T_PRATT_PAID": true,
               "T_SHENG_HOLDS_PAPER": false
             },
-            "say": "Forty feet, raked, and somebody pays him two dollars a week to jump mine. Money that regular gets written down, and Sheng writes everything down.",
+            "say": "That's forty feet, all raked, and somebody's giving him two dollars a week to stand on mine. That's regular money, so somebody's written it down. Mr. Sheng writes everything down.",
             "sceneLine": true
           },
           {
@@ -615,25 +615,25 @@
     "pratt": {
       "PICK_UP": [
         {
-          "say": "He would put up with it exactly once, and remember it exactly forever."
+          "say": "He'd let me do it once. He'd remember it for a lot longer than that."
         }
       ],
       "PUSH": [
         {
-          "say": "He has not moved off his line in nine years. I do not intend to be the exception."
+          "say": "He hasn't moved off his line in nine years. He isn't going to start because I leaned on him."
         }
       ],
       "USE": [
         {
-          "say": "He has a use already. It is this claim, and he is busy with it."
+          "say": "He's busy. He's got a claim to rake."
         }
       ],
       "LOOK_AT": [
         {
-          "say": "A man leaning on a rake, checking the sky between strokes, as though the weather might be up to something.",
+          "say": "He rakes a bit, and he looks at the sky, and he rakes a bit more. I think he thinks it's up to something.",
           "repeat": [
-            "Every few strokes he stops to look at what he's raked up. So far it's been gravel. He takes that well.",
-            "A patience about him that only comes from small claims or large debts."
+            "He keeps stopping to see what he's raked up. It's gravel. He's being very good about it.",
+            "He's so patient! I expect he owes somebody."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **NICKEL PRATT** - LOOK"
         }

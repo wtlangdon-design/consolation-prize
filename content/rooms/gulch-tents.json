@@ -606,19 +606,19 @@
       ],
       "LOOK_AT": [
         {
-          "say": "A man at the foot of the path, holding a gold pan across his chest like a shield.",
+          "say": "There's a man at the bottom of the path, and he's holding a gold pan in front of him, like a shield. I bowed to the pan.",
           "repeat": [
-            "His boots are new, his hat is new, and his eyes haven't closed since spring.",
-            "He's richer than anybody in Consolation, and he looks like it's keeping him up at night."
+            "He's got new boots, and he's got a new hat, and I don't think he's been to sleep since he bought them.",
+            "He's richer than anybody back in town, and he looks dreadful."
           ]
         }
       ],
       "LISTEN_TO": [
         {
-          "say": "Breathing through his nose, on purpose.",
+          "say": "He's breathing at me, through his nose. He means it.",
           "repeat": [
-            "His pan, tapping against a button.",
-            "Muttering 'jumper' to himself, not unkindly."
+            "His pan's tapping on his button. He's a bit shaky.",
+            "He's saying 'jumper,' under his breath. I don't think he means it nastily."
           ]
         }
       ]

@@ -192,10 +192,10 @@
   "sign_painter": {
    "LOOK_AT": [
     {
-     "say": "A man up a ladder at dawn, with a paintbrush. I like him already.",
+     "say": "There's a man up a ladder, and the sun's hardly up, and he's got a paintbrush. I like him already.",
      "repeat": [
-      "He's lettering the sign one stroke at a time, as if there's no hurry left in the world.",
-      "I'd call up and wish him well, but he's on a ladder, and I've done enough to this town."
+      "He's doing the sign, one stroke at a time. He isn't in any hurry. Nor's the morning.",
+      "I'd call up and say good luck, but he's on a ladder, and I've done enough to this town."
      ]
     }
    ]

@@ -188,13 +188,13 @@ Night one is the town: Main Street, Lower Street, the Lane, and their doors, and
 
 *Tyler, 2026-11-15: "TALK TO THE PIANIST has the tiniest little sliver of an interactable area. It needs to be much bigger so that a player knows they can actually interact with him." He stood inside the piano's hotspot, so only the edge of him outside it answered, and nothing was written for him to answer with. Now he answers wherever he is drawn in front of the piano (errata 330), with lines of his own. He still says nothing: he plays.*
 
-**LOOK** 1 "The man at the piano plays with tremendous confidence. The piano plays back with none." · 2 "A glass on the lid and a song in his head. Only the glass is going down well." · 3 "He hit a wrong note, looked at it, and hit it again, harder. I admire the conviction. I wince at the rest."
-**LISTEN** 1 "Every key, played with feeling. Several of the feelings are wrong." · 2 "He hums along, a shade off his own piano. Between the two of them they cover most of the notes." · 3 "A chord with an extra finger in it. Possibly two."
+**LOOK** 1 "He's so sure of himself! I wish the piano was." · 2 "He's got a drink on the lid, and he's got a song in his head. The drink's going down better." · 3 "He hit a wrong one, and he had a look at it, and he hit it again, harder. I couldn't do that."
+**LISTEN** 1 "He plays every note with feeling. I think he's feeling for them." · 2 "He hums along, and he's a bit off the piano, and the piano's a bit off him. They've got most of the notes between them." · 3 "That chord had an extra finger in it. I don't know whose."
 
 **THE TRIES**
-- TALK TO — "I said hello. He answered on the piano, at length, in a key I can't place."
-- PICK UP — "He and that stool are held together by music. I wouldn't come between them."
-- PUSH — "Push a man mid-song? He'd only go on playing from the floor."
+- TALK TO — "I said hello, and he answered on the piano. He went on for quite a while. I don't know what key it was. I don't think he did."
+- PICK UP — "I don't think he comes off the stool. I think that's all one piece."
+- PUSH — "He'd only carry on from the floor."
 
 ## THE PIE WOMAN'S TASTE
 
@@ -207,7 +207,7 @@ No new drawing: she already has a frame holding a pie out. Thad asks to try a li
 *Errata 336 (Tyler, 2026-11-15, approved). The review team found lines true only after an event the player may not have reached. Each of these is said in the state named, and the line it stands in for is said after.*
 
 **THE REGISTER** · *the hotel lobby, before he has given his name*
-- LOOK — "A register, open, with a pen beside it. Forty-one names, and none of them mine yet."
+- LOOK — "It's the register, and there's a pen, all ready. There are forty-one people in there. I'm not one of them yet."
 
 **THE MUD** · *Prosperity, before the deed is filed*
 - USE — "I am using it. I'm standing in it. That's most of what it offers."
@@ -220,71 +220,71 @@ No new drawing: she already has a frame holding a pie out. Thad asks to try a li
 *Errata 344 (Tyler, 2026-11-15, approved). The playtester found that LOOK AT on nearly everyone in Act I answered with the one line written for a person nobody had written for. Each of these is what the figure is drawn doing, and is said where the figure first stands. Errata 359 gives each a second and a third look, so a second click is not the first line again.*
 
 **THE PIE WOMAN**
-- LOOK — "A woman with a basket of pies and the look of somebody who has never once been haggled down." *(second)* "She carries the basket on her hip as other people carry a grudge: easily, and for years." "I could ask the price. She would tell me, and then I would know."
+- LOOK — "She's got a basket of pies, and a look that says don't try it." *(second)* "She carries that basket as if it didn't weigh a thing. I expect it's the pies that've done that to her arm." "I could ask her how much. But she'd tell me, and then I'd know."
 
 **THE MAP SELLER**
-- LOOK — "A man holding up a map the way a watchman holds up a lantern. He has a pencil behind his ear, in case the gold moves." *(second)* "He holds the map so the creek faces me. I suspect it faces whoever is buying." "He hasn't glanced at his own map once. He knows it by heart, or he'd rather not."
+- LOOK — "He's holding that map up like a lantern. He's got a pencil behind his ear, in case the gold moves." *(second)* "He's turned the map so that I get the creek. I think everybody gets the creek." "He hasn't looked at his own map. Either he knows it by heart, or he's afraid to."
 
 **THE MAN LEAVING TOMORROW**
-- LOOK — "Hands in his pockets, a bag at his feet. He looks like a man waiting for a coach, and the bag looks like it's heard that before." *(second)* "He has packed light. Whatever he brought out here, most of it seems to have stayed in the ground." "Now and then he checks the bag is still there, as you check on a decision."
+- LOOK — "He's got his hands in his pockets, and he's got his bag by his feet. He looks as if there's a coach coming. The bag doesn't." *(second)* "It isn't a very big bag. I think most of what he brought's still in the ground." "Every so often, he has a look to see if the bag's still there. I think he's hoping it's gone without him."
 
 **HOB**
-- LOOK — "An old man with a lantern, looking at the gap between two buildings as if it owed him money." *(second)* "He holds the lantern low, as if what he's looking for is short." "Whatever is in that gap, he has been waiting for it longer than I've been in town."
+- LOOK — "There's an old man with a lantern, and he's looking down that gap as if it owes him money." *(second)* "He's holding the lantern right down low. So it's something short." "I don't know what's in that gap, but he's been waiting for it a lot longer than I've been here."
 
 **THE DOG'S OWNER**
-- LOOK — "A man with a coiled leash and nothing on the end of it. He keeps looking up the alley." *(second)* "The leash is coiled neatly. He expects to need it again." "He holds it at exactly the height of a dog. Old habits are the last thing to leave."
+- LOOK — "He's got a dog's leash, all coiled up, and he hasn't got a dog. He keeps looking up the alley." *(second)* "He's coiled it up so neatly. He's planning on needing it." "He's holding it just as high as a dog. I don't think he knows he's doing it."
 
 **THE LETTER-WRITER**
-- LOOK — "A man in a bowler with a writing case under his arm. He looks like he charges by the word and thinks in long ones." *(second)* "He holds the writing case like it has other people's secrets in it, which, professionally, it does." "He watches passers-by as a tailor watches a coat, working out how many words each would take."
+- LOOK — "He's got a bowler hat, and he's got a writing case. He looks as if he charges by the word, and only knows long ones." *(second)* "He's holding on to that case very tightly. It's got everybody's secrets in it. He wrote them." "He's watching people go by, and he's working out how many words they'd be. I think I'm about forty."
 
 **THE BELL-RINGER**
-- LOOK — "A man standing under a bell with a mallet. I've rarely seen anyone so plainly between jobs." *(second)* "He holds the mallet loosely, for a man whose whole career is one swing." "The bell isn't ringing and he isn't ringing it. They seem to have come to an arrangement."
+- LOOK — "He's got a bell, and he's got a mallet, and he's just standing there. I've never wanted to help a man so much." *(second)* "He's holding that mallet very loosely. It's the only thing he's got to hold!" "He isn't ringing it, and it isn't ringing. They seem very happy."
 
 **THE MESSAGE BOY**
-- LOOK — "A boy with a note in one hand and a penny in the other. He's weighing which to deliver." *(second)* "The note is folded small. Whoever wrote it didn't want it read on the way, so it will be." "He has looked at the penny more than the note. I can't fault his priorities."
+- LOOK — "He's got a note in one hand, and a penny in the other, and he's deciding which one to deliver." *(second)* "It's folded up tiny, so that nobody'll read it on the way. He's read it." "He's looked at that penny a lot more than he's looked at the note. I'd be the same."
 
 **THE CARD SHARP**
-- LOOK — "He holds his cards closer than his drink. His drink I could reach." *(second)* "He hasn't looked at his own cards once. He looks at everybody else's." "He's smiling at nobody in particular. In a card player that isn't friendliness; it's inventory."
+- LOOK — "He's holding his cards very close. I could get at his drink." *(second)* "He hasn't looked at his cards at all. He's been looking at everybody else's." "He's smiling, and it isn't at anybody. I've checked my pockets."
 
 **THE FIDDLER**
-- LOOK — "A fiddler, keeping time with a piano that isn't keeping time with anything. I admire the loyalty." *(second)* "He nods along to his own playing, which is more than the room does." "Nobody is paying him that I can see. He plays like a man who stopped expecting it."
+- LOOK — "He's trying to keep time with that piano. It's like walking a dog that's seen something." *(second)* "He's nodding along to himself. Well, somebody ought to." "I can't see who's paying him. I don't think he's noticed."
 
 **THE ONE-STRIKE MAN**
-- LOOK — "A man who was right once, loudly, and has been dining on it since." *(second)* "He leans on the bar like he paid for it. Once, he very nearly could have." "The posture of a man who was right once, and the coat of a man who hasn't been since."
+- LOOK — "He was right about something once, and he's told everybody. I think he's still telling them." *(second)* "He leans on that bar as if he'd paid for it. He very nearly could have, for about a week." "He stands like a rich man. It's only the coat that lets on."
 
 **THE MEN AT THE BAR**
-- LOOK — "Men at a bar, facing the bottles. Whatever they came to forget, they're being thorough." *(second)* "None of them has turned around. The bottles are better company, and they never ask what you've found." "Three backs and one opinion between them, which they are keeping to themselves."
-- TALK TO — "I said good evening to the row of them. One nodded. I'm counting it."
+- LOOK — "They've come here to forget something, and they're doing it properly." *(second)* "Nobody's turned round. A bottle never asks you if you've found anything." "That's three backs. I've been trying to work out which one's friendliest."
+- TALK TO — "I said good evening to all three of them, and one of them nodded! I'm counting that."
 
 **COLONEL FANSHAWE**
-- LOOK — "A silver gentleman with his hands on his waistcoat. He looks delighted to see me. He looked delighted before I came in." *(second)* "He smiles with everything but his eyes. Those are doing sums." "A waistcoat with more buttons than it needs. He has wanted for nothing all his life, and bought it anyway."
+- LOOK — "He's all silver, and he's got his hands on his waistcoat, and he's delighted to see me! He was delighted before I came in." *(second)* "He smiles with all of his face, except the eyes. The eyes are adding up." "He's got more buttons than he needs. I count four that don't do a thing."
 
 **THE COMPANY'S CLERK**
-- LOOK — "A clerk with both hands flat on a bare desk, guarding it." *(second)* "There's nothing on the desk to guard. He guards it anyway. That is what makes him good at it." "He sits very straight. I think the chair was issued to him with instructions."
+- LOOK — "He's got both hands flat on the desk, and there's nothing on it. He's guarding it." *(second)* "There isn't a thing on that desk to guard, and he's guarding it anyway. I call that dedication." "He's sitting up very straight. I think the chair came with a letter."
 
 **IGNATIUS FRAME**
-- LOOK — "A tall man with a notebook. The pencil over his ear has never rested there long." *(second)* "He looks at everyone as if they might be a headline. Some of us, I suspect, already are." "He hasn't asked me anything yet. In a newspaperman that isn't politeness. It's a trap being set."
+- LOOK — "He's very tall, and he's got a notebook, and he's got a pencil tucked over his ear. I don't think it gets much sleep." *(second)* "He looks at you as if you might be a headline. I stood up straighter." "He hasn't asked me anything yet. That's worse."
 
 **REGISTRAR SUMP**
-- LOOK — "A man behind a ledger, in spectacles. He hasn't looked up. I don't think the ledger has finished with him." *(second)* "He reads the ledger as other men read scripture: slowly, and hoping it says what he needs." "If I stood here long enough, I think he would file me."
+- LOOK — "There's a man back there, in spectacles, behind a very big book. He hasn't looked up. I don't think the book's finished with him." *(second)* "He's reading that ledger very slowly, as if it might turn out differently." "If I stand here much longer, he's going to file me."
 
 **WINNIE LEDGER**
-- LOOK — "A woman writing, in a hand I can tell is neat from here. She hasn't looked up either, but hers feels like a decision." *(second)* "She hasn't crossed out a single word. I've never managed a page like that, and mine were mostly my name." "She knows I'm here. She is letting the pen finish its sentence first."
+- LOOK — "She's writing, and I can see how neat it is from here. She hasn't looked up. I think she's decided not to." *(second)* "She hasn't crossed anything out! I can't get to the end of a page like that, and mine were mostly my name." "She knows I'm here. She's just letting the pen finish."
 
 **THE LIVERY MAN**
-- LOOK — "Tipped back in a chair with his hat over his eyes. He's either asleep or the most relaxed man in the territory. There may be no difference." *(second)* "The chair is on two legs, and so, as far as I can tell, is the business." "He breathes like a man who has been told the horses will wake him if anything matters."
+- LOOK — "He's tipped right back, with his hat over his eyes. He might be asleep. I'm not sure he can tell." *(second)* "The chair's on two legs. I think the business is, too." "He isn't worried about a thing. If it matters, a horse'll tell him."
 
 **MADAME OZYMANDIA**
-- LOOK — "Fingertips at her temples, eyes closed. Either the spirits are speaking or she has a headache. I'd charge for both." *(second)* "She is sitting very still. Whatever she is receiving, it's a long message." "The tent smells of incense and of somebody who knows exactly what incense is for."
+- LOOK — "She's got her eyes shut, and her fingers on her head. It's either the spirits or it's a headache. I'd charge for both." *(second)* "She's keeping very still. It must be a long message." "It smells of incense in here. She knows just what she's doing with it."
 
 **NICKEL PRATT**
-- LOOK — "A man leaning on a rake, checking the sky between strokes, as though the weather might be up to something." *(second)* "Every few strokes he stops to look at what he's raked up. So far it's been gravel. He takes that well." "A patience about him that only comes from small claims or large debts."
+- LOOK — "He rakes a bit, and he looks at the sky, and he rakes a bit more. I think he thinks it's up to something." *(second)* "He keeps stopping to see what he's raked up. It's gravel. He's being very good about it." "He's so patient! I expect he owes somebody."
 
 **THE BOUNDARY MAN**
-- LOOK — "Arms folded. He's standing exactly on what he believes is the line." *(second)* "He hasn't looked at the other man once. That's how you can tell he's sure where he stands." "His boots are planted. If the line moves, it will have to go around him."
+- LOOK — "He's got his arms folded, and he's standing right on the line. That's what he says, anyway." *(second)* "He won't look at the other man. That's how you can tell he can see him." "He isn't budging. If that line wants to move, it'll have to go round him."
 
 **THE OTHER BOUNDARY MAN**
-- LOOK — "Hands on his hips. He's standing exactly on what he believes is the line, a foot to the left." *(second)* "He keeps glancing at the other man's feet, in case they've gained an inch." "Chin out. He's ready to argue with a surveyor, and there isn't one in sight."
+- LOOK — "He's got his hands on his hips, and he's standing right on the line. It's his line. It's a foot to the left of the other man's." *(second)* "He keeps looking at the other man's boots, in case they've moved." "He's got his chin out. He's all ready for a surveyor, and there isn't one."
 ## THE ACT ONE REVIEW: TRUE WHEN SAID
 
 *Errata 342 (Tyler, 2026-11-15, approved). Two lines that are true in one state and not the other. Each is said in the state named; the line it stands beside is said in the other.*
@@ -322,18 +322,18 @@ No new drawing: she already has a frame holding a pie out. Thad asks to try a li
 *Errata 352. The reviewers found places where the player had done what was asked and nothing said what came next, or where the right try was refused without a reason. Each line below is said in a state the player is already in, and says what stands in the way, never the action that removes it (doc 94's rules).*
 
 **NICKEL PRATT** · *on the claim*
-- LOOK, *at first* — "Mr. Pratt, on my claim, beside a stake that is newer than mine and better driven."
-- LOOK, *once he has said he is paid* — "A man paid two dollars a week to stand on forty feet of mud. Money that regular gets written down somewhere, and the one man in town who writes everything down keeps the laundry."
+- LOOK, *at first* — "That's Mr. Pratt, and he's on my claim! He's got his own stake. It's newer than mine, and it's in straighter."
+- LOOK, *once he has said he is paid* — "Somebody's paying him two dollars a week to stand on my mud. If it's every week, it'll be written down. There's only one man in town who writes everything down, and he does the laundry."
 
 **THE SEALED ARCHIVE DOOR**
-- OPEN, *alive, once Sump has named section nineteen* — "Locked. The statute lets in the executor of a dead claimholder. Nobody I know is dead, least of all me."
-- LOOK, *once I have been through it* — "The archive door, locked again behind me. I found what I went in for."
-- OPEN, *dead on paper, with no executor* — "Locked. The statute lets in the executor of a dead man. I am the dead man. It is the other one I have not got."
-- OPEN, *with an executor and no obituary* — "Locked. I have an executor and no obituary, and in this town nothing has happened until the Clarion has misspelled it."
-- OPEN, *with both, and no burial* — "Locked. Dead on paper, dead in print, and not yet in the ground. Boot Hill is expecting me, and it would be rude to be late."
+- OPEN, *alive, once Sump has named section nineteen* — "It's locked. The book says it opens for a dead claimholder's executor. I don't know anybody dead who'd do. I'm certainly not."
+- LOOK, *once I have been through it* — "It's locked again. I don't mind. I got what I went in for."
+- OPEN, *dead on paper, with no executor* — "It's locked. It opens for a dead man's executor. Well, I'm the dead man. I haven't got the other one."
+- OPEN, *with an executor and no obituary* — "It's locked. I've got an executor, and I haven't got an obituary. Nothing's happened in this town till the Clarion's spelled it wrong."
+- OPEN, *with both, and no burial* — "It's locked. I'm dead on paper, and I'm dead in the paper, and I'm not in the ground yet. They're expecting me on Boot Hill. I'd hate to be late."
 
 **THE STATUTE BOOK**
-- OPEN, *once the strike is found* — "Section nineteen has a sub-section four. A neighbor holding a Certificate of Contiguity may file an amended location on behalf of an absent claimholder." "I hold a certificate that says I am a neighbor. I had taken it for a ticket to look at a page."
+- OPEN, *once the strike is found* — "There's a sub-section four, in section nineteen. If you're a neighbor, and you've got a Certificate of Contiguity, you can file an amended location for a claimholder who isn't here." "I've got a certificate that says I'm a neighbor! I thought it only got me in to look at a page."
 
 ## THE ACTS TWO TO FOUR REVIEW: THE SOUND OF THINGS
 
@@ -420,81 +420,81 @@ No new drawing: she already has a frame holding a pie out. Thad asks to try a li
 *Errata 354. The rest of the cast who answered LOOK AT with the line written for nobody ("A person! I've decided to be polite about it."), in Acts II to IV and the Lane, each in the place they stand.*
 
 **AH-LAM SHENG** · *at his ironing board*
-- LOOK — "Mr. Sheng, ironing. He presses a collar as if signing a contract: once, and meaning it."
+- LOOK — "That's Mr. Sheng. He does a collar the way you'd sign your name, once, and he means it."
 
 **REVEREND SOWERBY** · *with the pencil*
-- LOOK — "The Reverend Sowerby, holding the pencil. He keeps the score the way he keeps a funeral, by the word, and the words are not cheap."
+- LOOK — "That's the Reverend, with the pencil. He's keeping the score. I hope he isn't charging for it."
 
 **THE JUDGES** · *the first*
-- LOOK — "A judge of the Assay, sitting where the lamp can't reach him. I suspect that's in the rules."
+- LOOK — "He's a judge. He's sitting just where the lamp doesn't get to. I expect there's a rule."
 
 **THE JUDGES** · *the second*
-- LOOK — "The middle judge. He has not blinked once while I've stood here, which is either judicial or taxidermy."
+- LOOK — "That's the middle one. He hasn't blinked once. I've blinked for both of us."
 
 **THE JUDGES** · *the third*
-- LOOK — "The third judge, at the dark end of the table, writing nothing down and remembering all of it."
+- LOOK — "That's the third one, right down in the dark. He isn't writing it down. He's just going to remember it."
 
 **IGNATIUS FRAME** · *stood back from his press*
-- LOOK — "Mr. Frame, arms folded, stood back from his own press. A newspaperman letting somebody else make the news. It does not suit him."
+- LOOK — "He's standing back from his own press, with his arms folded, watching somebody else do it. He hates it."
 
 **NICKEL PRATT** · *at the Registrar's counter*
-- LOOK — "Mr. Pratt, at the counter with his mallet, waiting his turn to swear. He has never met a queue he couldn't outstand."
+- LOOK — "Mr. Pratt's in the queue, and he's brought his mallet. I'm sorry for the queue. He'll outlast it."
 
 **WINNIE LEDGER** · *at the loose board*
-- LOOK — "Winnie, out from behind her counter and down at the floor. In all my visits it's the first I've seen of her below the window."
+- LOOK — "She's come out from behind the counter, and she's down on the floor! I'd never seen her below the elbows."
 
 **WINNIE LEDGER** · *at the filing*
-- LOOK — "Winnie, at the end of Sump's counter, arms folded. She has come to sign something true, and she would like it done before anyone argues."
+- LOOK — "There's Winnie, at the end of the counter, with her arms folded. She's come to sign something true, and she wants to do it before anybody argues."
 - TALK TO — **WINNIE:** "Not now, Mr. Grubb. I came to sign one thing, and I'd like to do it before I think better of it."
 
 **THE UNDERTAKER** · *at the coffin*
-- LOOK — "The undertaker, at my coffin. He is the only man here who knows how full it will be, and he is keeping it professional."
-- TALK TO — "Not here. He's working, and the work is me."
+- LOOK — "There's the undertaker, next to my coffin. He knows how full it's going to be, and his face isn't telling anybody."
+- TALK TO — "I can't talk to him now. He's working, and it's me he's working on."
 
 **THE ONE WHO KNOWS** · *at my funeral, by the far stones*
 - TALK TO — "Not here. Not with the whole town watching me be dead."
 
 **MADAME OZYMANDIA** · *on Prosperity*
-- LOOK — "Madame Ozymandia, on my claim, holding the rod and saying nothing. I've paid two dollars for less."
+- LOOK — "That's Madame Ozymandia, on my claim, with the rod, and she's being quiet! That's usually extra."
 
 **COLONEL FANSHAWE** · *in the street*
-- LOOK — "The Colonel, out in the open street with the town behind him, looking like a man who has already had the portrait done."
+- LOOK — "There's the Colonel, out in the street, with everybody behind him. He looks as if somebody's already painted it."
 
 **REVEREND SOWERBY** · *on the porch*
-- LOOK — "The Reverend on the porch, holding the pencil out here exactly as he holds it indoors, as if the street had a lamp over it."
+- LOOK — "The Reverend's got his pencil up, just the way he does indoors. I think it only goes at that height."
 
 **THE BALD JUDGE**
-- LOOK — "A judge, out of the back room and into the street. He stands like a man who has never been seen below the knees."
+- LOOK — "He's a judge! I've only known him behind a table. He's got legs."
 
 **THE GAUNT JUDGE**
-- LOOK — "The gaunt judge. In the open air he looks exactly as he did in the dark, which I find unsettling."
+- LOOK — "That's the thin one. I thought it was the lamp that made him look like that. It wasn't."
 
 **THE BEARDED JUDGE**
-- LOOK — "The bearded judge, as solemn on a porch as at a table. He has brought the back room with him in his face."
+- LOOK — "That's the one with the beard. He's brought his indoor face out with him."
 
 **THE TOWN** · *at the saloon end*
-- LOOK — "Half of Consolation, at the saloon end, ready to be on whichever side wins."
+- LOOK — "That's half the town, up at the saloon end. They're on my side if I win."
 
 **THE TOWN** · *at the road end*
-- LOOK — "The rest of Consolation, at the road end. They have the better view and the shorter walk home."
+- LOOK — "That's the other half of town. They've got the better view, and it's not so far to their beds."
 
 **THE BARBER-DENTIST-SURGEON**
-- LOOK — "The barber, who is also the dentist, who is also the surgeon. One chair, one set of instruments, and a great deal of confidence."
+- LOOK — "He's the barber, and he's the dentist, and he's the surgeon. He's only got the one chair. You'd want to be very clear."
 
 **THE PHOTOGRAPHER**
-- LOOK — "The photographer, beside his camera, standing as close as he can to the one thing in the room he trusts."
+- LOOK — "He's standing as close as he can get to that camera. I don't think he trusts the rest of the room."
 
 **THE BOARDING HOUSE WOMAN**
-- LOOK — "One of the two women who keep the boarding house. She regards the gold rush as weather, and has dressed for it."
+- LOOK — "She's one of the two who run the place. I don't think she's got any time for gold. She's got sheets."
 
 **THE OTHER BOARDING HOUSE WOMAN**
-- LOOK — "The other proprietress. Between them they run the one business in Consolation that has never once gone looking for gold."
+- LOOK — "That's the other one. They've been here all this time, and they've never once gone out to look for gold. They've done very well."
 
 **GRIEVANCE** · *out of her stall*
 - LOOK — "Grievance, stepping out of her stall as if she'd only been waiting for somebody to get the note right."
 
 **GRIEVANCE** · *at the washout*
-- LOOK — "Grievance, on the one patch of grass for a mile, eating it slowly so it lasts."
+- LOOK — "There's one patch of grass for a mile, and she's found it. She's making it last."
 
 
 ## THE ACTS TWO TO FOUR REVIEW: AN ITEM BEFORE IT IS FINISHED
@@ -507,7 +507,7 @@ No new drawing: she already has a frame holding a pie out. Thad asks to try a li
 
 *Errata 356. Act IV's lines that every player walks past, said where the act is played; and the room under Prosperity before the wall gives.*
 
-**ON ARRIVAL, AFTER THE BREAKTHROUGH** — "The wall gave, and the dark behind it came round to the back of my own tunnel. There, at a slant, a seam the lamp cannot stop looking at. Mott said here. Mott was right, and never knew it."
+**ON ARRIVAL, AFTER THE BREAKTHROUGH** — "The wall gave way, and I came round through the dark, and I was at the back of my own tunnel. And there's a seam, right across it, and the lamp won't look at anything else. Mott said it was here. He was right, and he never knew."
 
 **ON ARRIVAL, AT DAWN** — "Morning, and not a pick going in the hills. The mud is where I left it. It held my boot the first night and the truth the whole time."
 
@@ -519,7 +519,7 @@ No new drawing: she already has a frame holding a pie out. Thad asks to try a li
 - LISTEN — "Somebody laughed, up there, ever so far off. It wasn't at me, for once."
 
 **THE WINDOW** · *the watchman's shack, in Act IV*
-- LOOK — "It faces the Improvement Company, as it always has. Nobody is standing at it now."
+- LOOK — "It looks straight at the Company. It always has. There's nobody standing at it now."
 
 ## THE ACTS TWO TO FOUR REVIEW: WHAT IS TRUE LATER
 
@@ -536,16 +536,16 @@ No new drawing: she already has a frame holding a pie out. Thad asks to try a li
 - `the_lane` · `to_empty_storefront` · LISTEN — "That's the wind, going round and round in there. It's very pleased with all the room."
 
 **WINNIE LEDGER** · *at her window, once Act II has begun*
-- LOOK — "Winnie Ledger, writing. Every line she writes is true, which in this town makes her the most dangerous person in it."
+- LOOK — "That's Winnie, writing. It's all true, everything she puts down. In this town, that makes her dangerous."
 
 **WINNIE LEDGER** · *at her window, once she has certified me*
-- LOOK — "Winnie, writing. She has certified me dead and has not once looked at me as if I were."
+- LOOK — "She's written me down as dead, and she hasn't treated me any differently. I do like that."
 
 **EVERY ROCK SURFACE** · *in the listening chamber, once I have broken through*
-- LOOK — "Rock, and in it the hole I made. It comes out at the back of my own tunnel, where the seam is." *(second)* "Rock, and my hole in it."
+- LOOK — "That's the hole I made. It comes out behind my own tunnel, where the seam is." *(second)* "Rock, and my hole in it."
 
 **THE CLAIM MARKER** · *on Prosperity, the last morning, before the strike*
-- LOOK — "My stake, still standing, still mine. I've come to say goodbye to it, and it's taking it better than I am."
+- LOOK — "It's still standing, and it's still mine. I've come to say goodbye. It's taking it better than I am."
 
 **THE LAMP** · *on the stump under Prosperity, where I set it down*
 - PICK UP — "Not yet. I put it there to see by, and I'm still looking."
@@ -554,4 +554,4 @@ No new drawing: she already has a frame holding a pie out. Thad asks to try a li
 - PICK UP — "I'll have it when I want it. I know where it is."
 
 **WINNIE LEDGER** · *at her window, once she has run my assay*
-- LOOK — "Winnie, at the window, with a number she believes written in her book. She looks, for once, like somebody who has been paid."
+- LOOK — "She's written down a number, and she believes it. I've never seen her look like that. She looks as if somebody's finally paid her."

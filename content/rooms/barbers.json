@@ -624,7 +624,7 @@
     "barber": {
       "LOOK_AT": [
         {
-          "say": "The barber, who is also the dentist, who is also the surgeon. One chair, one set of instruments, and a great deal of confidence.",
+          "say": "He's the barber, and he's the dentist, and he's the surgeon. He's only got the one chair. You'd want to be very clear.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **THE BARBER-DENTIST-SURGEON** - LOOK"
         }
       ]

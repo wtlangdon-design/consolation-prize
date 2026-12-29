@@ -393,7 +393,7 @@
       "item": "tuning_fork",
       "room": "main_street",
       "target": "company_sign",
-      "say": "Gilt over pine. It sounds like pine."
+      "say": "It looks like gold, and it sounds like pine."
     },
     {
       "item": "blanket",
@@ -715,7 +715,7 @@
       "room": "ozymandias_tent",
       "target": "ozymandia",
       "puzzle": "A7",
-      "say": "The earth has spoken. The earth was brief.",
+      "say": "The earth's had its say. It didn't go on.",
       "note": "Doc 57 A7: the map divined -- THE SURVEY, on Form 12-C. She hands the map back.",
       "rules": [
         {
@@ -938,7 +938,7 @@
       "room": "prosperity",
       "target": "hole",
       "puzzle": "A5",
-      "say": "An egg at the entrance, as an inducement.",
+      "say": "I've left an egg on the step, to be friendly.",
       "note": "Doc 54 A5, the bait: three more raccoons arrive and settle in around the first; the eggs are spent; the three are gone the next time Thad enters (T_RACCOON_MEETING, cleared on leaving).",
       "rules": [
         {
@@ -976,7 +976,7 @@
           "when": {
             "T_WARM_HOLE": false
           },
-          "say": "An egg at the entrance, as an inducement.",
+          "say": "I've left an egg on the step, to be friendly.",
           "then": [
             "He's called a meeting."
           ],
@@ -1034,7 +1034,7 @@
       "room": "prosperity",
       "target": "hole",
       "puzzle": "F1",
-      "say": "Days of it. Forty feet. The head came off once, forwards, which I took as encouragement.",
+      "say": "It took days. It was forty feet! The head came off once, and it went forward, so I followed it.",
       "note": "Doc 57 F1: the pickaxe on the hole, after the draught is understood: three days, forty feet. \"Room 34 opens below the hole\": the line is read and he is in Room 34, and the hole is the way down from then on (T_DUG_DOWN, errata 99 H).",
       "rules": [
         {
@@ -1045,10 +1045,10 @@
           "holds": [
             "hotel_lamp"
           ],
-          "say": "Days of it. Forty feet. The head came off once, forwards, which I took as encouragement.",
+          "say": "It took days. It was forty feet! The head came off once, and it went forward, so I followed it.",
           "then": [
-            "I have borrowed the lamp from my room. That is the second thing in this territory I have promised to give back.",
-            "The draught got warmer the whole way down."
+            "I've borrowed the lamp out of my room. That's two things I've promised to take back.",
+            "It got warmer, and warmer, all the way down."
           ],
           "set": {
             "T_DUG_DOWN": true
@@ -1060,14 +1060,14 @@
           "when": {
             "T_DRAUGHT": true
           },
-          "say": "Forty feet of dark, with a pickaxe that sheds its head. I shall want a light, and I know where one is kept turned down."
+          "say": "It's forty feet of dark, and my pickaxe keeps losing its head. I'll need a light. I know where there's one, turned down low."
         },
         {
           "case": "before F1",
           "when": {
             "T_DRAUGHT": false
           },
-          "say": "Dig where? I have been digging at this town for weeks and it has not moved."
+          "say": "Dig where? I've been digging at this town for weeks, and it hasn't budged."
         }
       ]
     },
@@ -1076,7 +1076,7 @@
       "room": "listening_chamber",
       "target": "every_rock_surface",
       "puzzle": "F3",
-      "say": "I have dug enough holes in this territory on faith.",
+      "say": "I've dug enough holes round here just because I had a feeling.",
       "note": "Doc 54 Room 33 (errata 70 E): the pickaxe on the rock before the void is found; on the void, three swings, then F3 -- THE SAMPLE, T_BROKE_THROUGH, T_STRIKE_FOUND -- and Room 34's second state (errata 69 A, 99 H).",
       "rules": [
         {
@@ -1084,7 +1084,7 @@
           "when": {
             "T_IN_TUNE": false
           },
-          "say": "I have dug enough holes in this territory on faith."
+          "say": "I've dug enough holes round here just because I had a feeling."
         },
         {
           "case": "first",
@@ -1093,7 +1093,7 @@
             "T_BROKE_THROUGH": false,
             "PICK_SWINGS": 0
           },
-          "say": "The head has flown off into the dark, somewhere I cannot see.",
+          "say": "The head's come off! It's gone off into the dark somewhere.",
           "then": [
             "The Mercantile's pickaxe, performing to its price.",
             {
@@ -1113,9 +1113,9 @@
             "T_BROKE_THROUGH": false,
             "PICK_SWINGS": 1
           },
-          "say": "Off again. Gently, as if it were apologizing.",
+          "say": "It's come off again. It was very gentle about it. I think it was sorry.",
           "then": [
-            "Twice. It is consistent. Down here I have come to value that.",
+            "That's twice. At least I know where I am with it.",
             {
               "speaker": "thad",
               "line": "He fits it back.",
@@ -1133,11 +1133,11 @@
             "T_BROKE_THROUGH": false,
             "PICK_SWINGS": 2
           },
-          "say": "One hand on the head and one on the handle.",
+          "say": "I'll have one hand on the head, and one on the handle.",
           "then": [
             "…",
-            "It gives. Warm air, and behind it a dark that goes a long way down.",
-            "A piece of the wall has come away in my hand. It is much heavier than a piece of wall should be."
+            "It's gone through! There's warm air, and there's a dark back there that goes a long way down.",
+            "There's a bit of the wall come off in my hand. It's a lot heavier than a bit of wall."
           ],
           "items": [
             "sample"
@@ -1156,7 +1156,7 @@
       "room": "church",
       "target": "sowerby",
       "puzzle": "C3",
-      "say": "A letter of introduction to Mr. Pike, from my father. Sealed. I have carried it three thousand miles.",
+      "say": "It's a letter to Mr. Pike, from my father. It's still sealed. I've brought it all the way from Providence.",
       "note": "Doc 57 C3, step 3: the letter of introduction is his standing to arrange the memorial; Sowerby gives it back.",
       "rules": [
         {
@@ -1165,7 +1165,7 @@
             "T_SOW_FUNERAL_ASKED": true,
             "T_MEMORIAL_BOOKED": false
           },
-          "say": "A letter of introduction to Mr. Pike, from my father. Sealed. I have carried it three thousand miles.",
+          "say": "It's a letter to Mr. Pike, from my father. It's still sealed. I've brought it all the way from Providence.",
           "then": [
             {
               "speaker": "sowerby",
@@ -1198,14 +1198,14 @@
           "when": {
             "T_GULCH_TRIP": true
           },
-          "say": "She has heard it. She does not need to hear it twice."
+          "say": "She heard it. She doesn't want it again."
         },
         {
           "case": "after B3, Vessel back",
           "when": {
             "T_VESSEL_FOUND": true
           },
-          "say": "She has heard it. She does not need to hear it twice."
+          "say": "She heard it. She doesn't want it again."
         },
         {
           "case": "with both",
@@ -1222,7 +1222,7 @@
             },
             {
               "speaker": "thad",
-              "line": "Days on Grievance. The road held for most of them, which Mr. Frame would call a miracle.",
+              "line": "I spent days on that mule. The road stayed put for most of them.",
               "overBlack": true
             }
           ],
@@ -1237,14 +1237,14 @@
           "when": {
             "T_HUM_HEARD": true
           },
-          "say": "She would go, I think. I do not yet know where to, and she does not strike me as an animal who enjoys a vague errand."
+          "say": "I think she'd come. I don't know where to, yet, and she's not a mule you can be vague with."
         },
         {
           "case": "before the livery man has hummed",
           "when": {
             "T_HUM_HEARD": false
           },
-          "say": "I could give her an A. I do not think an A is what she is waiting for."
+          "say": "I could give her an A. I don't think it's an A she's after."
         }
       ]
     },
@@ -1505,7 +1505,7 @@
       "room": "mine_line",
       "target": "left_passage",
       "puzzle": "G2",
-      "say": "Left, it shivers. Right, not a quiver.",
+      "say": "If I go left, it shivers. If I go right, it doesn't.",
       "note": "Doc 108, THE MINE · THE LINE: THE BRASS ROD · USE, at the line -- either passage, one run (ROD_AT_LINE). It tells, and since errata 375 (Tyler: make the rod required) it is what opens the right passage: before it, the right passage loops back like the left (right_passage_loop).",
       "rules": [
         {
@@ -1518,7 +1518,7 @@
           "then": [
             {
               "speaker": "thad",
-              "line": "Left, it shivers. Right, not a quiver."
+              "line": "If I go left, it shivers. If I go right, it doesn't."
             }
           ],
           "add": {
@@ -1542,7 +1542,7 @@
               "atLeast": 2
             }
           },
-          "say": "A third time, the same answer. It has more patience than I do."
+          "say": "That's three goes, and it's told me the same thing every one. It's very patient, for a stick."
         }
       ]
     },
@@ -1551,7 +1551,7 @@
       "room": "mine_line",
       "target": "right_passage",
       "puzzle": "G2",
-      "say": "Left, it shivers. Right, not a quiver.",
+      "say": "If I go left, it shivers. If I go right, it doesn't.",
       "note": "Doc 108, THE MINE · THE LINE: THE BRASS ROD · USE, at the line -- either passage, one run (ROD_AT_LINE). It tells, and since errata 375 (Tyler: make the rod required) it is what opens the right passage: before it, the right passage loops back like the left (right_passage_loop).",
       "rules": [
         {
@@ -1564,7 +1564,7 @@
           "then": [
             {
               "speaker": "thad",
-              "line": "Left, it shivers. Right, not a quiver."
+              "line": "If I go left, it shivers. If I go right, it doesn't."
             }
           ],
           "add": {
@@ -1588,7 +1588,7 @@
               "atLeast": 2
             }
           },
-          "say": "A third time, the same answer. It has more patience than I do."
+          "say": "That's three goes, and it's told me the same thing every one. It's very patient, for a stick."
         }
       ]
     },
@@ -1597,7 +1597,7 @@
       "room": "mine_line",
       "target": "right_passage_loop",
       "puzzle": "G2",
-      "say": "Left, it shivers. Right, not a quiver.",
+      "say": "If I go left, it shivers. If I go right, it doesn't.",
       "note": "Doc 108, THE MINE · THE LINE: THE BRASS ROD · USE, at the line -- either passage, one run (ROD_AT_LINE). It tells, and since errata 375 (Tyler: make the rod required) it is what opens the right passage: before it, the right passage loops back like the left (right_passage_loop).",
       "rules": [
         {
@@ -1610,7 +1610,7 @@
           "then": [
             {
               "speaker": "thad",
-              "line": "Left, it shivers. Right, not a quiver."
+              "line": "If I go left, it shivers. If I go right, it doesn't."
             }
           ],
           "add": {
@@ -1634,7 +1634,7 @@
               "atLeast": 2
             }
           },
-          "say": "A third time, the same answer. It has more patience than I do."
+          "say": "That's three goes, and it's told me the same thing every one. It's very patient, for a stick."
         }
       ]
     },
@@ -1718,7 +1718,7 @@
           "then": [
             {
               "speaker": "thad",
-              "line": "There. Four strings, on speaking terms again."
+              "line": "There! They're all talking to each other again, all four of them."
             },
             {
               "speaker": "gulch_rule_keeper",
@@ -1757,7 +1757,7 @@
       "item": "tuning_fork",
       "room": "boot_hill",
       "target": "grievance_at_the_gate",
-      "say": "She has heard it. She does not need to hear it twice.",
+      "say": "She heard it. She doesn't want it again.",
       "note": "Doc 110 section 2, THE WRONG TRIES: the fork on Grievance at the gate is answered with B3's own line, which doc 110 calls \"the existing line\" (she has heard it). Read from doc 110 by tools/extract-content.mjs (errata 233)."
     },
     {
@@ -1765,7 +1765,7 @@
       "room": "prosperity",
       "target": "raccoon",
       "otherwise": "pool",
-      "say": "He has heard a great deal of A in his time. None of it has moved him.",
+      "say": "He's heard a lot of A. It hasn't moved him yet.",
       "note": "Doc 111 (THE LINES, C; errata 237): the fork on the raccoon in the hole, once Pratt wants him; before that, the fork's own pool.",
       "rules": [
         {
@@ -1774,7 +1774,7 @@
             "T_RACCOON_WANTED": true,
             "T_RACCOON_IN_COAT": false
           },
-          "say": "He has heard a great deal of A in his time. None of it has moved him."
+          "say": "He's heard a lot of A. It hasn't moved him yet."
         }
       ]
     },
@@ -1783,7 +1783,7 @@
       "room": "prosperity",
       "target": "hole",
       "otherwise": "pool",
-      "say": "The hen, at the mouth of the hole.",
+      "say": "There. One hen, right by the hole.",
       "note": "Doc 111 (THE LINES, C; errata 237): the hen at the hole's mouth brings the raccoon halfway out (T_RACCOON_OUT). The hen stays with Thad.",
       "rules": [
         {
@@ -1793,12 +1793,12 @@
             "T_RACCOON_IN_COAT": false,
             "T_RACCOON_OUT": false
           },
-          "say": "The hen, at the mouth of the hole.",
+          "say": "There. One hen, right by the hole.",
           "then": [
             "…",
-            "She considers the hole. The hole considers her.",
+            "She's looking at the hole. Something in the hole's looking at her.",
             "…",
-            "Halfway. He is a careful animal."
+            "He's come halfway. He isn't stupid."
           ],
           "set": {
             "T_RACCOON_OUT": true
@@ -1811,7 +1811,7 @@
       "room": "prosperity",
       "target": "raccoon",
       "otherwise": "pool",
-      "say": "He looks at the hen. The hen looks at him. Neither of them will settle this without my coat.",
+      "say": "He's looking at the hen, and the hen's looking at him. Nothing's going to happen till I get my coat.",
       "note": "Doc 111 (THE LINES, C; errata 237): the hen to the raccoon without the coat.",
       "rules": [
         {
@@ -1821,7 +1821,7 @@
             "T_RACCOON_IN_COAT": false,
             "T_RACCOON_OUT": true
           },
-          "say": "He looks at the hen. The hen looks at him. Neither of them will settle this without my coat."
+          "say": "He's looking at the hen, and the hen's looking at him. Nothing's going to happen till I get my coat."
         }
       ],
       "verbs": [
@@ -1834,7 +1834,7 @@
       "room": "pratts_claim",
       "target": "pratt",
       "otherwise": "pool",
-      "say": "He opens the coat a little and looks in.",
+      "say": "He's opened the coat a bit, and he's had a look.",
       "note": "Doc 111 (THE LINES, C; errata 237), THE SALE: the raccoon, in the coat, to Pratt. He counts out MR. PRATT'S TWO DOLLARS AND SIXTY CENTS and takes back the hen; the raccoon goes with him (T_RACCOON_SOLD).",
       "rules": [
         {
@@ -1845,7 +1845,7 @@
           "holds": [
             "hen"
           ],
-          "say": "He opens the coat a little and looks in.",
+          "say": "He's opened the coat a bit, and he's had a look.",
           "by": "pratt",
           "direction": true,
           "then": [
@@ -1880,7 +1880,7 @@
               "speaker": "pratt",
               "line": "Keep the coat."
             },
-            "He regards this as generous. Coming from Mr. Pratt, it is."
+            "He thinks that's generous. For Mr. Pratt, it is."
           ],
           "takes": [
             "raccoon_in_coat",
@@ -2007,7 +2007,7 @@
       "target": "submission_log",
       "otherwise": "pool",
       "puzzle": "C4",
-      "say": "The log up, the ledger down where it lay, and an inch to the left.",
+      "say": "The log comes up, and the ledger goes down, and then it goes an inch to the left.",
       "note": "Doc 113 (THE LINES; errata 242), THE SWAP: the ledger laid where the log lay, and the log taken (THE SUBMISSION LOG, T_QUEUE_PADDED). Doc 54's empty-office line for the log is said after the direction, as doc 113 says.",
       "rules": [
         {
@@ -2018,10 +2018,10 @@
             "T_LEDGER_PLAIN": true,
             "T_LEDGER_CRACKED": true
           },
-          "say": "The log up, the ledger down where it lay, and an inch to the left.",
+          "say": "The log comes up, and the ledger goes down, and then it goes an inch to the left.",
           "then": [
-            "Nine years of priority submissions, filed one day a month, every month, in one hand. Winnie is going to want to see this, and she is not going to enjoy it.",
-            "From the door it is the same desk. He reads the room. I am counting on him not to read the books."
+            "It's nine years of going to the front of the queue, one day in every month, and it's all one man's writing. Winnie'll want to see this. She isn't going to enjoy it.",
+            "From the door, it's the same desk. He'll look at the room. I'm hoping he won't look at the books."
           ],
           "takes": [
             "company_ledger"
@@ -2041,7 +2041,7 @@
             "T_LEDGER_PLAIN": false,
             "T_LEDGER_CRACKED": false
           },
-          "say": "A year in gilt on the spine, facing his chair. And it has never once been opened. He would know it from the door."
+          "say": "It's got a year on the back, in gold, and that'd be facing his chair. And it's never been opened. He'd spot it from the door."
         },
         {
           "case": "refused: the spine",
@@ -2051,7 +2051,7 @@
             "T_LEDGER_PLAIN": true,
             "T_LEDGER_CRACKED": false
           },
-          "say": "Plain enough now. But his opens flat at one place, like a hymnal at the favorite, and this one has never been asked to."
+          "say": "It's plain enough now. But his falls open at one place, like a hymnal at the good one. This one doesn't fall open at all."
         },
         {
           "case": "refused: the gilt",
@@ -2061,7 +2061,7 @@
             "T_LEDGER_PLAIN": false,
             "T_LEDGER_CRACKED": true
           },
-          "say": "It lies open like the other. And it wears its year on its back, in gold, which the other has the modesty not to."
+          "say": "It lies open just like his. But it's got its year on its back, in gold, and his hasn't."
         }
       ]
     },
@@ -2079,9 +2079,9 @@
             "T_LEDGER_PLAIN": false,
             "T_HANDKERCHIEF_DOSED": true
           },
-          "say": "One pass, and the year is gone. So is some of the green.",
+          "say": "One wipe, and the year's gone! So's some of the green.",
           "then": [
-            "Dr. Purvis has taken the gold off a book faster than this town takes it off a man. I shall write and tell him."
+            "Dr. Purvis got the gold off that book quicker than this town got it off me. I ought to write and tell him."
           ],
           "set": {
             "T_LEDGER_PLAIN": true
@@ -2094,7 +2094,7 @@
           },
           "say": "The year has come away on the Colonel's handkerchief.",
           "then": [
-            "It was that kind of gold. Most of it here is."
+            "It's that sort of gold. There's a lot of it about."
           ],
           "set": {
             "T_LEDGER_PLAIN": true
@@ -2105,7 +2105,7 @@
           "when": {
             "T_LEDGER_PLAIN": true
           },
-          "say": "There is no more year to take off. The handkerchief has it now, and I notice it is the first thing of his I have ever marked."
+          "say": "There isn't any more year to take off. It's all on the handkerchief. I've finally left a mark on something of his."
         }
       ]
     },
@@ -2123,9 +2123,9 @@
             "T_LEDGER_PLAIN": false,
             "T_HANDKERCHIEF_DOSED": true
           },
-          "say": "One pass, and the year is gone. So is some of the green.",
+          "say": "One wipe, and the year's gone! So's some of the green.",
           "then": [
-            "Dr. Purvis has taken the gold off a book faster than this town takes it off a man. I shall write and tell him."
+            "Dr. Purvis got the gold off that book quicker than this town got it off me. I ought to write and tell him."
           ],
           "set": {
             "T_LEDGER_PLAIN": true
@@ -2138,7 +2138,7 @@
           },
           "say": "The year has come away on the Colonel's handkerchief.",
           "then": [
-            "It was that kind of gold. Most of it here is."
+            "It's that sort of gold. There's a lot of it about."
           ],
           "set": {
             "T_LEDGER_PLAIN": true
@@ -2149,7 +2149,7 @@
           "when": {
             "T_LEDGER_PLAIN": true
           },
-          "say": "There is no more year to take off. The handkerchief has it now, and I notice it is the first thing of his I have ever marked."
+          "say": "There isn't any more year to take off. It's all on the handkerchief. I've finally left a mark on something of his."
         }
       ]
     },
@@ -2168,7 +2168,7 @@
           },
           "say": "A corner of the Colonel's handkerchief, and a drop of Dr. Purvis.",
           "then": [
-            "The linen has gone a color I have no name for. The label says it restores. It does not say to what."
+            "It's gone a color, and I don't know what they call it. The label says it restores you. It ought to say what to."
           ],
           "takes": [
             "tonic"
@@ -2194,7 +2194,7 @@
           },
           "say": "A corner of the Colonel's handkerchief, and a drop of Dr. Purvis.",
           "then": [
-            "The linen has gone a color I have no name for. The label says it restores. It does not say to what."
+            "It's gone a color, and I don't know what they call it. The label says it restores you. It ought to say what to."
           ],
           "takes": [
             "tonic"
@@ -2210,7 +2210,7 @@
       "room": "fanshawe_office",
       "target": "chairs",
       "otherwise": "pool",
-      "say": "Open on a chair, and sat on, briefly, as a visitor would.",
+      "say": "I opened it on a chair, and I sat on it, like somebody waiting to be seen.",
       "note": "Doc 115 (THE LINES, II-3; errata 244), THE SPINE: the ledger's spine broken in on a chair (T_LEDGER_CRACKED).",
       "rules": [
         {
@@ -2218,9 +2218,9 @@
           "when": {
             "T_LEDGER_CRACKED": false
           },
-          "say": "Open on a chair, and sat on, briefly, as a visitor would.",
+          "say": "I opened it on a chair, and I sat on it, like somebody waiting to be seen.",
           "then": [
-            "Eleven chairs, and at last one of them has done something for me. The spine has gone in one place, as his has."
+            "He's got eleven chairs, and I've got some good out of one at last! The back's gone, in just the one place, like his."
           ],
           "set": {
             "T_LEDGER_CRACKED": true
@@ -2231,7 +2231,7 @@
           "when": {
             "T_LEDGER_CRACKED": true
           },
-          "say": "Once is consulted. Twice is studied, and nobody has ever studied these."
+          "say": "If I sit on it again, it'll look as if somebody's studied it. Nobody'd believe that."
         }
       ]
     },
@@ -2239,12 +2239,12 @@
       "item": "company_ledger",
       "room": "fanshawe_office",
       "target": "sabre",
-      "say": "It has never cut anything. I will not ask it to start on bookbinding.",
+      "say": "I don't think it's ever cut anything. I'm not starting it on books.",
       "note": "Doc 115 (THE LINES, II-3; errata 244), THE WRONG TRIES: THE SABRE · USE A COMPANY LEDGER.",
       "rules": [
         {
           "case": "any time",
-          "say": "It has never cut anything. I will not ask it to start on bookbinding."
+          "say": "I don't think it's ever cut anything. I'm not starting it on books."
         }
       ]
     },
@@ -2252,12 +2252,12 @@
       "item": "company_ledger",
       "room": "fanshawe_office",
       "target": "decanter",
-      "say": "Whisky would take the gilt off, and leave a ring he would know by its year.",
+      "say": "Whisky'd shift the gold, but it'd leave a ring. He'd know which bottle.",
       "note": "Doc 115 (THE LINES, II-3; errata 244), THE WRONG TRIES: THE DECANTER · USE A COMPANY LEDGER.",
       "rules": [
         {
           "case": "any time",
-          "say": "Whisky would take the gilt off, and leave a ring he would know by its year."
+          "say": "Whisky'd shift the gold, but it'd leave a ring. He'd know which bottle."
         }
       ]
     },
@@ -2265,12 +2265,12 @@
       "item": "company_ledger",
       "room": "fanshawe_office",
       "target": "portrait",
-      "say": "I held it up to him. In oils he did not recognize it either.",
+      "say": "I held it up, so he could see. The painting didn't know what it was, either.",
       "note": "Doc 115 (THE LINES, II-3; errata 244), THE WRONG TRIES: THE PORTRAIT · USE A COMPANY LEDGER.",
       "rules": [
         {
           "case": "any time",
-          "say": "I held it up to him. In oils he did not recognize it either."
+          "say": "I held it up, so he could see. The painting didn't know what it was, either."
         }
       ]
     },
@@ -2278,12 +2278,12 @@
       "item": "company_ledger",
       "room": "fanshawe_office",
       "target": "ledgers",
-      "say": "It has one more thing to do before it goes home.",
+      "say": "It isn't finished yet. It's got one more job.",
       "note": "Doc 113 (THE LINES; errata 242), THE WRONG TRIES: the ledger back on its shelf.",
       "rules": [
         {
           "case": "any time",
-          "say": "It has one more thing to do before it goes home."
+          "say": "It isn't finished yet. It's got one more job."
         }
       ]
     },
@@ -2324,12 +2324,12 @@
       "room": "prosperity",
       "target": "pratt_jump",
       "otherwise": "pool",
-      "say": "I struck an A for him. He waited for it to finish.",
+      "say": "I gave him an A. He waited till it'd finished.",
       "note": "Doc 113 (THE LINES; errata 242), B · The stake: USE THE TUNING FORK on Pratt, on the claim.",
       "rules": [
         {
           "case": "on the claim",
-          "say": "I struck an A for him. He waited for it to finish.",
+          "say": "I gave him an A. He waited till it'd finished.",
           "then": [
             {
               "speaker": "pratt_jump",
@@ -2417,7 +2417,7 @@
             "T_PRATT_TURNED": false,
             "T_FIGURE_TOLD": false
           },
-          "say": "It has a number on it already. I have no better one to offer it yet."
+          "say": "It's got a number on it already. I can't beat it yet."
         }
       ]
     },
@@ -2440,12 +2440,12 @@
       "item": "chalk",
       "room": "prosperity",
       "target": "hole",
-      "say": "I could mark it PROSPERITY. It would be the first sign in this town to undersell.",
+      "say": "I could write PROSPERITY on it. You'd have to lean right in to read it.",
       "note": "Doc 118 (THE LINES; errata 245), O-1, THE WRONG TRIES: THE HOLE · USE A STUB OF CHALK.",
       "rules": [
         {
           "case": "any time",
-          "say": "I could mark it PROSPERITY. It would be the first sign in this town to undersell."
+          "say": "I could write PROSPERITY on it. You'd have to lean right in to read it."
         }
       ]
     },
@@ -2453,14 +2453,14 @@
       "item": "funeral_notice",
       "room": "main_street",
       "target": "posted_notices",
-      "say": "Over a claim for sale. It holds by its own ink.",
+      "say": "I've stuck it over a claim for sale. It's holding on with its own ink.",
       "note": "Doc 118 (THE LINES; errata 245), O-2: the notice put up on Main Street begins the funeral day (T_FUNERAL_DAY), which Frame's printing used to.",
       "rules": [
         {
           "case": "posted",
-          "say": "Over a claim for sale. It holds by its own ink.",
+          "say": "I've stuck it over a claim for sale. It's holding on with its own ink.",
           "then": [
-            "There. The whole town is now invited to mourn a man it has never met, and one man in it is certain to come."
+            "There! That's the whole town asked to come and be sad about a man they didn't know. And I know one who's bound to turn up."
           ],
           "takes": [
             "funeral_notice"
@@ -2496,12 +2496,12 @@
       "item": "wreath",
       "room": "funeral",
       "target": "coffin",
-      "say": "My own wreath, on my own coffin. I have straightened the ribbon.",
+      "say": "That's my own wreath, on my own coffin. I've straightened the ribbon. You want to look nice.",
       "note": "Doc 118 (THE LINES; errata 246), O-6: the Colonel's wreath laid on Thad's own coffin. Nothing reads T_WREATH_LAID.",
       "rules": [
         {
           "case": "laid, with its card",
-          "say": "My own wreath, on my own coffin. I have straightened the ribbon.",
+          "say": "That's my own wreath, on my own coffin. I've straightened the ribbon. You want to look nice.",
           "then": [
             {
               "speaker": "funeral_undertaker",
@@ -2516,7 +2516,7 @@
               "speaker": "funeral_undertaker",
               "line": "Card's spelled wrong."
             },
-            "It is the correct wrong spelling."
+            "They've spelled it wrong, and it matches!"
           ],
           "takes": [
             "wreath"
@@ -2530,7 +2530,7 @@
         },
         {
           "case": "laid",
-          "say": "My own wreath, on my own coffin. I have straightened the ribbon.",
+          "say": "That's my own wreath, on my own coffin. I've straightened the ribbon. You want to look nice.",
           "then": [
             {
               "speaker": "funeral_undertaker",
@@ -2571,7 +2571,7 @@
       "item": "letter",
       "room": "boot_hill",
       "target": "pike_s_marker",
-      "say": "I am holding a letter out to a plank, as one would to a butler.",
+      "say": "I'm holding a letter out to a plank. I feel I ought to have a tray.",
       "note": "Doc 120 (THE LINES; errata 248), I-2: the letter of introduction held out to Pike's board. Nothing is written but that it was done; the letter stays (C3 wants it).",
       "rules": [
         {
@@ -2583,8 +2583,8 @@
           },
           "say": "A nail through the corner, tapped into Mr. Pike's board with the fork. Each tap is an A.",
           "then": [
-            "Delivered. Sealed, as my father sent it, by the hand of his son. It is only late.",
-            "I shall not be wanting an introduction now. The town has met me."
+            "There. It's delivered. It's still sealed, just as my father sent it, and I put it in his hand, nearly. It's only late.",
+            "I don't need introducing now. The town's met me."
           ],
           "takes": [
             "letter",
@@ -2599,10 +2599,10 @@
           "when": {
             "T_LETTER_OFFERED": false
           },
-          "say": "I am holding a letter out to a plank, as one would to a butler.",
+          "say": "I'm holding a letter out to a plank. I feel I ought to have a tray.",
           "then": [
-            "'To Mr. Ezra Pike, by the hand of my son.' I am the hand. I regret to say he is the late.",
-            "I cannot leave it with him. The wind would have it at the Improvement Company by morning, and I may want an introduction yet."
+            "'To Mr. Ezra Pike, by the hand of my son.' I'm the hand. I'm sorry I'm late. I'm sorry he is, too.",
+            "I can't just leave it. The wind'd have it down at the Company by morning, and I might want an introduction yet."
           ],
           "set": {
             "T_LETTER_OFFERED": true
@@ -2613,7 +2613,7 @@
           "when": {
             "T_LETTER_OFFERED": true
           },
-          "say": "He has been introduced to me once. I will not press the acquaintance."
+          "say": "We've been introduced. I won't make a pest of myself."
         }
       ]
     },
@@ -2633,7 +2633,7 @@
           "say": "A drop of Dr. Purvis.",
           "then": [
             "…",
-            "The brine has gone the color of a bruise. The eggs have been restored. I could not say to what, and I notice the label does not either."
+            "It's gone the color of a bruise. The eggs have been restored. They don't look any happier."
           ],
           "set": {
             "T_EGGS_IMPROVED": true
@@ -2657,7 +2657,7 @@
           "say": "A drop of Dr. Purvis.",
           "then": [
             "…",
-            "The brine has gone the color of a bruise. The eggs have been restored. I could not say to what, and I notice the label does not either."
+            "It's gone the color of a bruise. The eggs have been restored. They don't look any happier."
           ],
           "set": {
             "T_EGGS_IMPROVED": true
@@ -2670,7 +2670,7 @@
       "room": "boot_hill",
       "target": "wreath",
       "otherwise": "pool",
-      "say": "Folded, and tucked under the ribbon.",
+      "say": "I've folded it up, and I've tucked it in under the ribbon.",
       "note": "Doc 120 (THE LINES; errata 248): the obituary tucked under the wreath's ribbon, where a card goes, either way round. It leaves with the wreath.",
       "rules": [
         {
@@ -2678,9 +2678,9 @@
           "when": {
             "T_WREATH_CARDED": false
           },
-          "say": "Folded, and tucked under the ribbon.",
+          "say": "I've folded it up, and I've tucked it in under the ribbon.",
           "then": [
-            "Every wreath wants a card. This one says THADEUS GRUBBE, twice wrong, and SINCERELY, which I shall take on trust."
+            "It ought to have a card. So now it says THADEUS GRUBBE, and that's wrong twice, and SINCERELY, and I'm hoping that's right."
           ],
           "takes": [
             "obituary"
@@ -2696,7 +2696,7 @@
       "room": "boot_hill",
       "target": "obituary",
       "otherwise": "pool",
-      "say": "Folded, and tucked under the ribbon.",
+      "say": "I've folded it up, and I've tucked it in under the ribbon.",
       "note": "Doc 120 (THE LINES; errata 248): the obituary tucked under the wreath's ribbon, where a card goes, either way round. It leaves with the wreath.",
       "rules": [
         {
@@ -2704,9 +2704,9 @@
           "when": {
             "T_WREATH_CARDED": false
           },
-          "say": "Folded, and tucked under the ribbon.",
+          "say": "I've folded it up, and I've tucked it in under the ribbon.",
           "then": [
-            "Every wreath wants a card. This one says THADEUS GRUBBE, twice wrong, and SINCERELY, which I shall take on trust."
+            "It ought to have a card. So now it says THADEUS GRUBBE, and that's wrong twice, and SINCERELY, and I'm hoping that's right."
           ],
           "takes": [
             "obituary"
@@ -2722,7 +2722,7 @@
       "room": "funeral",
       "target": "wreath",
       "otherwise": "pool",
-      "say": "Folded, and tucked under the ribbon.",
+      "say": "I've folded it up, and I've tucked it in under the ribbon.",
       "note": "Doc 120 (THE LINES; errata 248): the obituary tucked under the wreath's ribbon, where a card goes, either way round. It leaves with the wreath.",
       "rules": [
         {
@@ -2730,9 +2730,9 @@
           "when": {
             "T_WREATH_CARDED": false
           },
-          "say": "Folded, and tucked under the ribbon.",
+          "say": "I've folded it up, and I've tucked it in under the ribbon.",
           "then": [
-            "Every wreath wants a card. This one says THADEUS GRUBBE, twice wrong, and SINCERELY, which I shall take on trust."
+            "It ought to have a card. So now it says THADEUS GRUBBE, and that's wrong twice, and SINCERELY, and I'm hoping that's right."
           ],
           "takes": [
             "obituary"
@@ -2748,7 +2748,7 @@
       "room": "funeral",
       "target": "obituary",
       "otherwise": "pool",
-      "say": "Folded, and tucked under the ribbon.",
+      "say": "I've folded it up, and I've tucked it in under the ribbon.",
       "note": "Doc 120 (THE LINES; errata 248): the obituary tucked under the wreath's ribbon, where a card goes, either way round. It leaves with the wreath.",
       "rules": [
         {
@@ -2756,9 +2756,9 @@
           "when": {
             "T_WREATH_CARDED": false
           },
-          "say": "Folded, and tucked under the ribbon.",
+          "say": "I've folded it up, and I've tucked it in under the ribbon.",
           "then": [
-            "Every wreath wants a card. This one says THADEUS GRUBBE, twice wrong, and SINCERELY, which I shall take on trust."
+            "It ought to have a card. So now it says THADEUS GRUBBE, and that's wrong twice, and SINCERELY, and I'm hoping that's right."
           ],
           "takes": [
             "obituary"
@@ -2773,7 +2773,7 @@
       "item": "nail",
       "room": "boot_hill",
       "target": "pike_s_marker",
-      "say": "Into a dead man's board, for nothing? I should want something to hang on it first.",
+      "say": "You can't just bang a nail in a man's board. I'd want something to hang on it.",
       "note": "Doc 121 (THE LINES; errata 250), N-2: the nail on Pike's board. With the letter done with at the church, it is the delivery, either way round.",
       "rules": [
         {
@@ -2785,8 +2785,8 @@
           },
           "say": "A nail through the corner, tapped into Mr. Pike's board with the fork. Each tap is an A.",
           "then": [
-            "Delivered. Sealed, as my father sent it, by the hand of his son. It is only late.",
-            "I shall not be wanting an introduction now. The town has met me."
+            "There. It's delivered. It's still sealed, just as my father sent it, and I put it in his hand, nearly. It's only late.",
+            "I don't need introducing now. The town's met me."
           ],
           "takes": [
             "letter",
@@ -2798,7 +2798,7 @@
         },
         {
           "case": "without the letter's leave",
-          "say": "Into a dead man's board, for nothing? I should want something to hang on it first."
+          "say": "You can't just bang a nail in a man's board. I'd want something to hang on it."
         }
       ]
     },
@@ -2806,12 +2806,12 @@
       "item": "nail",
       "room": "main_street",
       "target": "posted_notices",
-      "say": "They hold by habit. A nail would only encourage them.",
+      "say": "They're all holding each other up. If I put a nail in, they'd only get ideas.",
       "note": "Doc 121 (THE LINES; errata 250), N-2, THE WRONG TRIES: THE POSTED NOTICES · USE A NAIL.",
       "rules": [
         {
           "case": "any time",
-          "say": "They hold by habit. A nail would only encourage them."
+          "say": "They're all holding each other up. If I put a nail in, they'd only get ideas."
         }
       ]
     },
@@ -2820,14 +2820,14 @@
       "room": "prosperity",
       "target": "hen",
       "otherwise": "pool",
-      "say": "She eats out of my hand, briskly, like a clerk stamping forms.",
+      "say": "She's eating out of my hand, very fast, like a clerk stamping forms.",
       "note": "Doc 121 (THE LINES; errata 250), N-4: the oats fed to the hen, either way round. They leave.",
       "rules": [
         {
           "case": "fed",
-          "say": "She eats out of my hand, briskly, like a clerk stamping forms.",
+          "say": "She's eating out of my hand, very fast, like a clerk stamping forms.",
           "then": [
-            "She has taken the lot, and looked at the hand afterwards as though it had come up short."
+            "She's had the lot, and then she looked at my hand as if I was hiding some."
           ],
           "takes": [
             "oats"
@@ -2840,14 +2840,14 @@
       "room": "prosperity",
       "target": "oats",
       "otherwise": "pool",
-      "say": "She eats out of my hand, briskly, like a clerk stamping forms.",
+      "say": "She's eating out of my hand, very fast, like a clerk stamping forms.",
       "note": "Doc 121 (THE LINES; errata 250), N-4: the oats fed to the hen, either way round. They leave.",
       "rules": [
         {
           "case": "fed",
-          "say": "She eats out of my hand, briskly, like a clerk stamping forms.",
+          "say": "She's eating out of my hand, very fast, like a clerk stamping forms.",
           "then": [
-            "She has taken the lot, and looked at the hand afterwards as though it had come up short."
+            "She's had the lot, and then she looked at my hand as if I was hiding some."
           ],
           "takes": [
             "oats"
@@ -2860,14 +2860,14 @@
       "room": "pratts_claim",
       "target": "hen",
       "otherwise": "pool",
-      "say": "She eats out of my hand, briskly, like a clerk stamping forms.",
+      "say": "She's eating out of my hand, very fast, like a clerk stamping forms.",
       "note": "Doc 121 (THE LINES; errata 250), N-4: the oats fed to the hen, either way round. They leave.",
       "rules": [
         {
           "case": "fed",
-          "say": "She eats out of my hand, briskly, like a clerk stamping forms.",
+          "say": "She's eating out of my hand, very fast, like a clerk stamping forms.",
           "then": [
-            "She has taken the lot, and looked at the hand afterwards as though it had come up short."
+            "She's had the lot, and then she looked at my hand as if I was hiding some."
           ],
           "takes": [
             "oats"
@@ -2880,14 +2880,14 @@
       "room": "pratts_claim",
       "target": "oats",
       "otherwise": "pool",
-      "say": "She eats out of my hand, briskly, like a clerk stamping forms.",
+      "say": "She's eating out of my hand, very fast, like a clerk stamping forms.",
       "note": "Doc 121 (THE LINES; errata 250), N-4: the oats fed to the hen, either way round. They leave.",
       "rules": [
         {
           "case": "fed",
-          "say": "She eats out of my hand, briskly, like a clerk stamping forms.",
+          "say": "She's eating out of my hand, very fast, like a clerk stamping forms.",
           "then": [
-            "She has taken the lot, and looked at the hand afterwards as though it had come up short."
+            "She's had the lot, and then she looked at my hand as if I was hiding some."
           ],
           "takes": [
             "oats"
@@ -2900,14 +2900,14 @@
       "room": "claim_row",
       "target": "hen",
       "otherwise": "pool",
-      "say": "She eats out of my hand, briskly, like a clerk stamping forms.",
+      "say": "She's eating out of my hand, very fast, like a clerk stamping forms.",
       "note": "Doc 121 (THE LINES; errata 250), N-4: the oats fed to the hen, either way round. They leave.",
       "rules": [
         {
           "case": "fed",
-          "say": "She eats out of my hand, briskly, like a clerk stamping forms.",
+          "say": "She's eating out of my hand, very fast, like a clerk stamping forms.",
           "then": [
-            "She has taken the lot, and looked at the hand afterwards as though it had come up short."
+            "She's had the lot, and then she looked at my hand as if I was hiding some."
           ],
           "takes": [
             "oats"
@@ -2920,14 +2920,14 @@
       "room": "claim_row",
       "target": "oats",
       "otherwise": "pool",
-      "say": "She eats out of my hand, briskly, like a clerk stamping forms.",
+      "say": "She's eating out of my hand, very fast, like a clerk stamping forms.",
       "note": "Doc 121 (THE LINES; errata 250), N-4: the oats fed to the hen, either way round. They leave.",
       "rules": [
         {
           "case": "fed",
-          "say": "She eats out of my hand, briskly, like a clerk stamping forms.",
+          "say": "She's eating out of my hand, very fast, like a clerk stamping forms.",
           "then": [
-            "She has taken the lot, and looked at the hand afterwards as though it had come up short."
+            "She's had the lot, and then she looked at my hand as if I was hiding some."
           ],
           "takes": [
             "oats"
@@ -2940,14 +2940,14 @@
       "room": "claims_road",
       "target": "hen",
       "otherwise": "pool",
-      "say": "She eats out of my hand, briskly, like a clerk stamping forms.",
+      "say": "She's eating out of my hand, very fast, like a clerk stamping forms.",
       "note": "Doc 121 (THE LINES; errata 250), N-4: the oats fed to the hen, either way round. They leave.",
       "rules": [
         {
           "case": "fed",
-          "say": "She eats out of my hand, briskly, like a clerk stamping forms.",
+          "say": "She's eating out of my hand, very fast, like a clerk stamping forms.",
           "then": [
-            "She has taken the lot, and looked at the hand afterwards as though it had come up short."
+            "She's had the lot, and then she looked at my hand as if I was hiding some."
           ],
           "takes": [
             "oats"
@@ -2960,14 +2960,14 @@
       "room": "claims_road",
       "target": "oats",
       "otherwise": "pool",
-      "say": "She eats out of my hand, briskly, like a clerk stamping forms.",
+      "say": "She's eating out of my hand, very fast, like a clerk stamping forms.",
       "note": "Doc 121 (THE LINES; errata 250), N-4: the oats fed to the hen, either way round. They leave.",
       "rules": [
         {
           "case": "fed",
-          "say": "She eats out of my hand, briskly, like a clerk stamping forms.",
+          "say": "She's eating out of my hand, very fast, like a clerk stamping forms.",
           "then": [
-            "She has taken the lot, and looked at the hand afterwards as though it had come up short."
+            "She's had the lot, and then she looked at my hand as if I was hiding some."
           ],
           "takes": [
             "oats"
@@ -2980,14 +2980,14 @@
       "room": "prosperity",
       "target": "raccoon_in_coat",
       "otherwise": "pool",
-      "say": "Into the empty top buttonhole. He permits it.",
+      "say": "There, in the top one. He held still for it.",
       "note": "Doc 121 (THE LINES; errata 250), N-3: A BUTTON on the raccoon in his coat, either way round. It leaves with him.",
       "rules": [
         {
           "case": "dressed",
-          "say": "Into the empty top buttonhole. He permits it.",
+          "say": "There, in the top one. He held still for it.",
           "then": [
-            "The coat has wanted that button since Sacramento. It took a raccoon to make me see to it."
+            "That coat's been missing a button since before the coach. I couldn't be bothered, for me."
           ],
           "takes": [
             "button"
@@ -3000,14 +3000,14 @@
       "room": "prosperity",
       "target": "button",
       "otherwise": "pool",
-      "say": "Into the empty top buttonhole. He permits it.",
+      "say": "There, in the top one. He held still for it.",
       "note": "Doc 121 (THE LINES; errata 250), N-3: A BUTTON on the raccoon in his coat, either way round. It leaves with him.",
       "rules": [
         {
           "case": "dressed",
-          "say": "Into the empty top buttonhole. He permits it.",
+          "say": "There, in the top one. He held still for it.",
           "then": [
-            "The coat has wanted that button since Sacramento. It took a raccoon to make me see to it."
+            "That coat's been missing a button since before the coach. I couldn't be bothered, for me."
           ],
           "takes": [
             "button"
@@ -3020,14 +3020,14 @@
       "room": "pratts_claim",
       "target": "raccoon_in_coat",
       "otherwise": "pool",
-      "say": "Into the empty top buttonhole. He permits it.",
+      "say": "There, in the top one. He held still for it.",
       "note": "Doc 121 (THE LINES; errata 250), N-3: A BUTTON on the raccoon in his coat, either way round. It leaves with him.",
       "rules": [
         {
           "case": "dressed",
-          "say": "Into the empty top buttonhole. He permits it.",
+          "say": "There, in the top one. He held still for it.",
           "then": [
-            "The coat has wanted that button since Sacramento. It took a raccoon to make me see to it."
+            "That coat's been missing a button since before the coach. I couldn't be bothered, for me."
           ],
           "takes": [
             "button"
@@ -3040,14 +3040,14 @@
       "room": "pratts_claim",
       "target": "button",
       "otherwise": "pool",
-      "say": "Into the empty top buttonhole. He permits it.",
+      "say": "There, in the top one. He held still for it.",
       "note": "Doc 121 (THE LINES; errata 250), N-3: A BUTTON on the raccoon in his coat, either way round. It leaves with him.",
       "rules": [
         {
           "case": "dressed",
-          "say": "Into the empty top buttonhole. He permits it.",
+          "say": "There, in the top one. He held still for it.",
           "then": [
-            "The coat has wanted that button since Sacramento. It took a raccoon to make me see to it."
+            "That coat's been missing a button since before the coach. I couldn't be bothered, for me."
           ],
           "takes": [
             "button"
@@ -3060,14 +3060,14 @@
       "room": "claim_row",
       "target": "raccoon_in_coat",
       "otherwise": "pool",
-      "say": "Into the empty top buttonhole. He permits it.",
+      "say": "There, in the top one. He held still for it.",
       "note": "Doc 121 (THE LINES; errata 250), N-3: A BUTTON on the raccoon in his coat, either way round. It leaves with him.",
       "rules": [
         {
           "case": "dressed",
-          "say": "Into the empty top buttonhole. He permits it.",
+          "say": "There, in the top one. He held still for it.",
           "then": [
-            "The coat has wanted that button since Sacramento. It took a raccoon to make me see to it."
+            "That coat's been missing a button since before the coach. I couldn't be bothered, for me."
           ],
           "takes": [
             "button"
@@ -3080,14 +3080,14 @@
       "room": "claim_row",
       "target": "button",
       "otherwise": "pool",
-      "say": "Into the empty top buttonhole. He permits it.",
+      "say": "There, in the top one. He held still for it.",
       "note": "Doc 121 (THE LINES; errata 250), N-3: A BUTTON on the raccoon in his coat, either way round. It leaves with him.",
       "rules": [
         {
           "case": "dressed",
-          "say": "Into the empty top buttonhole. He permits it.",
+          "say": "There, in the top one. He held still for it.",
           "then": [
-            "The coat has wanted that button since Sacramento. It took a raccoon to make me see to it."
+            "That coat's been missing a button since before the coach. I couldn't be bothered, for me."
           ],
           "takes": [
             "button"
@@ -3100,14 +3100,14 @@
       "room": "claims_road",
       "target": "raccoon_in_coat",
       "otherwise": "pool",
-      "say": "Into the empty top buttonhole. He permits it.",
+      "say": "There, in the top one. He held still for it.",
       "note": "Doc 121 (THE LINES; errata 250), N-3: A BUTTON on the raccoon in his coat, either way round. It leaves with him.",
       "rules": [
         {
           "case": "dressed",
-          "say": "Into the empty top buttonhole. He permits it.",
+          "say": "There, in the top one. He held still for it.",
           "then": [
-            "The coat has wanted that button since Sacramento. It took a raccoon to make me see to it."
+            "That coat's been missing a button since before the coach. I couldn't be bothered, for me."
           ],
           "takes": [
             "button"
@@ -3120,14 +3120,14 @@
       "room": "claims_road",
       "target": "button",
       "otherwise": "pool",
-      "say": "Into the empty top buttonhole. He permits it.",
+      "say": "There, in the top one. He held still for it.",
       "note": "Doc 121 (THE LINES; errata 250), N-3: A BUTTON on the raccoon in his coat, either way round. It leaves with him.",
       "rules": [
         {
           "case": "dressed",
-          "say": "Into the empty top buttonhole. He permits it.",
+          "say": "There, in the top one. He held still for it.",
           "then": [
-            "The coat has wanted that button since Sacramento. It took a raccoon to make me see to it."
+            "That coat's been missing a button since before the coach. I couldn't be bothered, for me."
           ],
           "takes": [
             "button"
@@ -3140,14 +3140,14 @@
       "room": "prosperity",
       "target": "raccoon_in_coat",
       "otherwise": "pool",
-      "say": "Round his neck. His expression has not changed, which in a collar is correct.",
+      "say": "There, round his neck. He hasn't changed his face at all. That's just how you should wear one.",
       "note": "Doc 121 (THE LINES; errata 250), N-3: MR. PIKE'S COLLAR on the raccoon in his coat, either way round. It leaves with him.",
       "rules": [
         {
           "case": "dressed",
-          "say": "Round his neck. His expression has not changed, which in a collar is correct.",
+          "say": "There, round his neck. He hasn't changed his face at all. That's just how you should wear one.",
           "then": [
-            "Mr. Pike's collar, on a caller at last. He has the neck for it."
+            "That's Mr. Pike's collar, and somebody's wearing it! It suits him."
           ],
           "takes": [
             "pikes_collar"
@@ -3160,14 +3160,14 @@
       "room": "prosperity",
       "target": "pikes_collar",
       "otherwise": "pool",
-      "say": "Round his neck. His expression has not changed, which in a collar is correct.",
+      "say": "There, round his neck. He hasn't changed his face at all. That's just how you should wear one.",
       "note": "Doc 121 (THE LINES; errata 250), N-3: MR. PIKE'S COLLAR on the raccoon in his coat, either way round. It leaves with him.",
       "rules": [
         {
           "case": "dressed",
-          "say": "Round his neck. His expression has not changed, which in a collar is correct.",
+          "say": "There, round his neck. He hasn't changed his face at all. That's just how you should wear one.",
           "then": [
-            "Mr. Pike's collar, on a caller at last. He has the neck for it."
+            "That's Mr. Pike's collar, and somebody's wearing it! It suits him."
           ],
           "takes": [
             "pikes_collar"
@@ -3180,14 +3180,14 @@
       "room": "pratts_claim",
       "target": "raccoon_in_coat",
       "otherwise": "pool",
-      "say": "Round his neck. His expression has not changed, which in a collar is correct.",
+      "say": "There, round his neck. He hasn't changed his face at all. That's just how you should wear one.",
       "note": "Doc 121 (THE LINES; errata 250), N-3: MR. PIKE'S COLLAR on the raccoon in his coat, either way round. It leaves with him.",
       "rules": [
         {
           "case": "dressed",
-          "say": "Round his neck. His expression has not changed, which in a collar is correct.",
+          "say": "There, round his neck. He hasn't changed his face at all. That's just how you should wear one.",
           "then": [
-            "Mr. Pike's collar, on a caller at last. He has the neck for it."
+            "That's Mr. Pike's collar, and somebody's wearing it! It suits him."
           ],
           "takes": [
             "pikes_collar"
@@ -3200,14 +3200,14 @@
       "room": "pratts_claim",
       "target": "pikes_collar",
       "otherwise": "pool",
-      "say": "Round his neck. His expression has not changed, which in a collar is correct.",
+      "say": "There, round his neck. He hasn't changed his face at all. That's just how you should wear one.",
       "note": "Doc 121 (THE LINES; errata 250), N-3: MR. PIKE'S COLLAR on the raccoon in his coat, either way round. It leaves with him.",
       "rules": [
         {
           "case": "dressed",
-          "say": "Round his neck. His expression has not changed, which in a collar is correct.",
+          "say": "There, round his neck. He hasn't changed his face at all. That's just how you should wear one.",
           "then": [
-            "Mr. Pike's collar, on a caller at last. He has the neck for it."
+            "That's Mr. Pike's collar, and somebody's wearing it! It suits him."
           ],
           "takes": [
             "pikes_collar"
@@ -3220,14 +3220,14 @@
       "room": "claim_row",
       "target": "raccoon_in_coat",
       "otherwise": "pool",
-      "say": "Round his neck. His expression has not changed, which in a collar is correct.",
+      "say": "There, round his neck. He hasn't changed his face at all. That's just how you should wear one.",
       "note": "Doc 121 (THE LINES; errata 250), N-3: MR. PIKE'S COLLAR on the raccoon in his coat, either way round. It leaves with him.",
       "rules": [
         {
           "case": "dressed",
-          "say": "Round his neck. His expression has not changed, which in a collar is correct.",
+          "say": "There, round his neck. He hasn't changed his face at all. That's just how you should wear one.",
           "then": [
-            "Mr. Pike's collar, on a caller at last. He has the neck for it."
+            "That's Mr. Pike's collar, and somebody's wearing it! It suits him."
           ],
           "takes": [
             "pikes_collar"
@@ -3240,14 +3240,14 @@
       "room": "claim_row",
       "target": "pikes_collar",
       "otherwise": "pool",
-      "say": "Round his neck. His expression has not changed, which in a collar is correct.",
+      "say": "There, round his neck. He hasn't changed his face at all. That's just how you should wear one.",
       "note": "Doc 121 (THE LINES; errata 250), N-3: MR. PIKE'S COLLAR on the raccoon in his coat, either way round. It leaves with him.",
       "rules": [
         {
           "case": "dressed",
-          "say": "Round his neck. His expression has not changed, which in a collar is correct.",
+          "say": "There, round his neck. He hasn't changed his face at all. That's just how you should wear one.",
           "then": [
-            "Mr. Pike's collar, on a caller at last. He has the neck for it."
+            "That's Mr. Pike's collar, and somebody's wearing it! It suits him."
           ],
           "takes": [
             "pikes_collar"
@@ -3260,14 +3260,14 @@
       "room": "claims_road",
       "target": "raccoon_in_coat",
       "otherwise": "pool",
-      "say": "Round his neck. His expression has not changed, which in a collar is correct.",
+      "say": "There, round his neck. He hasn't changed his face at all. That's just how you should wear one.",
       "note": "Doc 121 (THE LINES; errata 250), N-3: MR. PIKE'S COLLAR on the raccoon in his coat, either way round. It leaves with him.",
       "rules": [
         {
           "case": "dressed",
-          "say": "Round his neck. His expression has not changed, which in a collar is correct.",
+          "say": "There, round his neck. He hasn't changed his face at all. That's just how you should wear one.",
           "then": [
-            "Mr. Pike's collar, on a caller at last. He has the neck for it."
+            "That's Mr. Pike's collar, and somebody's wearing it! It suits him."
           ],
           "takes": [
             "pikes_collar"
@@ -3280,14 +3280,14 @@
       "room": "claims_road",
       "target": "pikes_collar",
       "otherwise": "pool",
-      "say": "Round his neck. His expression has not changed, which in a collar is correct.",
+      "say": "There, round his neck. He hasn't changed his face at all. That's just how you should wear one.",
       "note": "Doc 121 (THE LINES; errata 250), N-3: MR. PIKE'S COLLAR on the raccoon in his coat, either way round. It leaves with him.",
       "rules": [
         {
           "case": "dressed",
-          "say": "Round his neck. His expression has not changed, which in a collar is correct.",
+          "say": "There, round his neck. He hasn't changed his face at all. That's just how you should wear one.",
           "then": [
-            "Mr. Pike's collar, on a caller at last. He has the neck for it."
+            "That's Mr. Pike's collar, and somebody's wearing it! It suits him."
           ],
           "takes": [
             "pikes_collar"
@@ -3307,7 +3307,7 @@
           "case": "dressed",
           "say": "In the lapel.",
           "then": [
-            "A buttonhole. He came out of a hole in my claim, and he is now dressed for the Colonel's table."
+            "He's got a buttonhole! He came up out of a hole, and now he could sit down with the Colonel."
           ],
           "takes": [
             "parsley"
@@ -3327,7 +3327,7 @@
           "case": "dressed",
           "say": "In the lapel.",
           "then": [
-            "A buttonhole. He came out of a hole in my claim, and he is now dressed for the Colonel's table."
+            "He's got a buttonhole! He came up out of a hole, and now he could sit down with the Colonel."
           ],
           "takes": [
             "parsley"
@@ -3347,7 +3347,7 @@
           "case": "dressed",
           "say": "In the lapel.",
           "then": [
-            "A buttonhole. He came out of a hole in my claim, and he is now dressed for the Colonel's table."
+            "He's got a buttonhole! He came up out of a hole, and now he could sit down with the Colonel."
           ],
           "takes": [
             "parsley"
@@ -3367,7 +3367,7 @@
           "case": "dressed",
           "say": "In the lapel.",
           "then": [
-            "A buttonhole. He came out of a hole in my claim, and he is now dressed for the Colonel's table."
+            "He's got a buttonhole! He came up out of a hole, and now he could sit down with the Colonel."
           ],
           "takes": [
             "parsley"
@@ -3387,7 +3387,7 @@
           "case": "dressed",
           "say": "In the lapel.",
           "then": [
-            "A buttonhole. He came out of a hole in my claim, and he is now dressed for the Colonel's table."
+            "He's got a buttonhole! He came up out of a hole, and now he could sit down with the Colonel."
           ],
           "takes": [
             "parsley"
@@ -3407,7 +3407,7 @@
           "case": "dressed",
           "say": "In the lapel.",
           "then": [
-            "A buttonhole. He came out of a hole in my claim, and he is now dressed for the Colonel's table."
+            "He's got a buttonhole! He came up out of a hole, and now he could sit down with the Colonel."
           ],
           "takes": [
             "parsley"
@@ -3427,7 +3427,7 @@
           "case": "dressed",
           "say": "In the lapel.",
           "then": [
-            "A buttonhole. He came out of a hole in my claim, and he is now dressed for the Colonel's table."
+            "He's got a buttonhole! He came up out of a hole, and now he could sit down with the Colonel."
           ],
           "takes": [
             "parsley"
@@ -3447,7 +3447,7 @@
           "case": "dressed",
           "say": "In the lapel.",
           "then": [
-            "A buttonhole. He came out of a hole in my claim, and he is now dressed for the Colonel's table."
+            "He's got a buttonhole! He came up out of a hole, and now he could sit down with the Colonel."
           ],
           "takes": [
             "parsley"
@@ -3459,12 +3459,12 @@
       "item": "capital_b",
       "room": "funeral",
       "target": "coffin",
-      "say": "A B for the lid, beside the name plate.",
+      "say": "I've put a B on the lid, next to my name. He'd want me to have a spare.",
       "note": "Doc 121 (THE LINES; errata 250), N-4: the worn B laid on his own coffin. It leaves. Nothing reads it.",
       "rules": [
         {
           "case": "laid",
-          "say": "A B for the lid, beside the name plate.",
+          "say": "I've put a B on the lid, next to my name. He'd want me to have a spare.",
           "then": [
             "My name has had more B's out of this town than it ever had from my family. I return one, with the rest of me."
           ],
@@ -3496,7 +3496,7 @@
       "item": "room_key",
       "room": "thads_room",
       "target": "wardrobe",
-      "say": "It fits. It fits everything in this hotel; I have stopped being surprised.",
+      "say": "It fits. It fits everything in this hotel. I've stopped jumping.",
       "note": "Doc 121 (THE LINES; errata 250), N-4: his room key locks the wardrobe that drifts open in the night. Nothing reads T_WARDROBE_LOCKED but the second line.",
       "rules": [
         {
@@ -3504,9 +3504,9 @@
           "when": {
             "T_WARDROBE_LOCKED": false
           },
-          "say": "It fits. It fits everything in this hotel; I have stopped being surprised.",
+          "say": "It fits. It fits everything in this hotel. I've stopped jumping.",
           "then": [
-            "Locked. It may check on somebody else tonight."
+            "That's locked. It can go and look in on somebody else tonight."
           ],
           "set": {
             "T_WARDROBE_LOCKED": true
@@ -3517,7 +3517,7 @@
           "when": {
             "T_WARDROBE_LOCKED": true
           },
-          "say": "It is locked. I heard it try the door a moment ago, from the inside, and give up."
+          "say": "It's locked. I heard it try the door, from the inside, and then I heard it give up."
         }
       ]
     }

@@ -135,25 +135,25 @@
 *The thirty lines. Each character is a hotspot in their room like anything else.*
 
 ## THE UNDERTAKER
-**LOOK** 1 "A man in his fifties in a clean apron, doing something careful with a plane. He has not looked up." · 2 "His hands are a carpenter's. Everything else about him is a clerk's." · 3 "He is the only man in Consolation who is not waiting for something."
-**LISTEN** 1 "Nothing. He works quietly and he does not hum." · 2 "Nothing." · 3 "Breathing, and a plane on pine. It is the most restful sound in the territory and I would rather it were anywhere else."
+**LOOK** 1 "He's got a very clean apron, and he's doing something careful with a plane. He hasn't looked up yet." · 2 "He's got a carpenter's hands. The rest of him's a clerk." · 3 "The whole street's waiting for something. He isn't. It comes to him."
+**LISTEN** 1 "He's very quiet, and he doesn't hum. I'd hum." · 2 "Nothing." · 3 "That's a plane, going down a bit of pine. It's such a restful noise. I wish it was for a table."
 
 ## THE HOTEL CLERK
-**LOOK** 1 "A young man behind a counter, in a coat that has been brushed a great deal more often than it has been cleaned." · 2 "He is twenty-two at the outside and he has the manner of a man defending an institution." · 3 "He has not once looked at the door. Nobody is coming through it and he knows the timetable."
-**LISTEN** 1 "A pen. He is writing something that is not the register." · 2 "Still writing." · 3 "Nothing. He has stopped, and he is waiting for me to go so that he can start again."
+**LOOK** 1 "He's got a coat on that's been brushed, and brushed. I don't think it's been washed. I think it's been spoken to." · 2 "He can't be more than twenty-two, and he's looking after this place as if it was a cathedral." · 3 "He hasn't looked at the door once. He knows there's nobody coming."
+**LISTEN** 1 "That's his pen. He's writing something, and it isn't the register." · 2 "He's still at it." · 3 "He's stopped. He's waiting for me to go, so that he can get on."
 
 ## DEKE VESSEL
-**LOOK** 1 "A man at the bar with his hat pushed back, entirely at ease, watching the door." · 2 "His boots are good. Everything above the boots isn't, and I've decided that's on purpose." · 3 "He's been in the territory a long time and he's leaving it in a very good mood. I'd like whatever he's having."
-**LISTEN** 1 "Talking. He's been talking since before I came in, and he hasn't said anything yet." · 2 "Still talking. A lovely voice for saying nothing in." · 3 "He's stopped talking. He's looking at me."
+**LOOK** 1 "He's got his hat pushed back, and his elbow on the bar, and he's watching the door. I've never seen anybody so comfortable." · 2 "Those are very good boots. The rest of him isn't as good as the boots. I think he's done that on purpose." · 3 "He's been out here for years, and he's leaving, and he couldn't be happier about it. I'd like whatever he's having."
+**LISTEN** 1 "He was talking when I came in, and he's still talking, and I couldn't tell you one thing he's said." · 2 "It's a lovely voice. It's a pity there's nothing in it." · 3 "He's stopped talking. He's looking at me!"
 
 
 ## THE BARMAN
-**LOOK** 1 "The barman. He is polishing a glass that was clean when he started." · 2 "His mustache is trimmed, his lamps are trimmed, and both sleeves are rolled to the same height. Nothing else in this town has been looked after." · 3 "He has watched me the whole time, without once appearing to."
-**LISTEN** 1 "A cloth on a glass. It squeaks, which means it's clean, which it was." · 2 "Still polishing." · 3 "Nothing. He's put the glass down to listen to me listening."
+**LOOK** 1 "He's polishing a glass, and it was clean when he started." · 2 "His mustache is just so, and his lamps are just so, and he's got both his sleeves rolled up to the same place. The rest of the town could do with him." · 3 "He's had his eye on me since the door. I've only just caught him at it."
+**LISTEN** 1 "That's his cloth, squeaking on the glass. So it's clean. It was clean before." · 2 "He's rubbing it still. There'll be no glass left." · 3 "He's put the glass down. He wants to hear what I'm listening to."
 
 ## THE STOREKEEPER
-**LOOK** 1 "The storekeeper, behind his counter, in sleeve garters, with a pencil behind each ear." · 2 "He keeps one hand on the ledger at all times, the way other men keep a hand on a gun." · 3 "He smiles at everyone who comes in. He has a page for every one of them."
-**LISTEN** 1 "A pencil, adding." · 2 "Still adding. He has not yet subtracted anything." · 3 "Nothing. He's stopped writing to watch what I'm holding."
+**LOOK** 1 "He's got garters on his sleeves, and he's got a pencil for each ear. I think one's for adding." · 2 "He never takes his hand off that ledger. You'd think it was going to bolt." · 3 "He's got a smile for everybody who comes in, and he's got a page for them, too."
+**LISTEN** 1 "That's his pencil. He's adding." · 2 "He's still adding. I'm waiting for a take-away." · 3 "He's stopped. He's seen that I've got something in my hand."
 ---
 
 # VESSEL'S AUTO-OPEN — what re-arms it
@@ -188,5 +188,5 @@ onEnter (room 3):
 2. **The undertaker never gets a name.** Everyone else in Consolation is named, several of them absurdly. He is the only person in town whose function is entirely sufficient.
 3. **Vessel's exit line is "Course you will," which is the driver's line from the opening.** Two different men, an hour apart, in the same four words, about the same young man. Nothing points at it.
 4. **Vessel is "watching the door" in his first LOOK.** He is not waiting for a friend.
-5. **The undertaker's LISTEN 3 — "the most restful sound in the territory and I would rather it were anywhere else."** It is the only time in Act I that Thad admits a place is getting to him.
+5. **The undertaker's LISTEN 3 — "It's such a restful noise. I wish it was for a table."** It is the only time in Act I that Thad admits a place is getting to him.
 6. **The clerk's "Then you have four dollars and no room. Those are compatible."** He is not refusing. He is explaining that the situation is consistent.

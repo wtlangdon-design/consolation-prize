@@ -28,7 +28,7 @@
         {
           "act": "3",
           "LOOK_AT": [
-            "My line is ruled through, respectfully. The clerk did it with a straightedge. In this town even the erasures are filed."
+            "They've crossed me out, very respectfully. He used a ruler."
           ],
           "LISTEN_TO": []
         }
@@ -116,7 +116,7 @@
           "act": "3",
           "LOOK_AT": [],
           "LISTEN_TO": [
-            "Horsehair, sighing, same as when I was alive."
+            "It sighed at me, just the way it did when I was alive."
           ]
         }
       ],

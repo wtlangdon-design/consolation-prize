@@ -319,6 +319,10 @@
     {
      "doc": "04-dialogue-trees",
      "quote": "Has she ever moved for anybody?"
+    },
+    {
+     "doc": "07-ambient-layer",
+     "quote": "It was given to *me* that way."
     }
    ]
   },
@@ -445,6 +449,10 @@
     {
      "doc": "17-opening-sequence",
      "quote": "He has not broken stride once. Not once, in the whole length of the street."
+    },
+    {
+     "doc": "26-batch-a",
+     "quote": "It is the cleanest surface in the territory and I would rather look at the ceiling."
     }
    ]
   },
@@ -707,6 +715,10 @@
     {
      "doc": "54-batch-c",
      "quote": "on his rounds at night (Main Street, the back alley)"
+    },
+    {
+     "doc": "54-batch-c",
+     "quote": ")* — LOOK 2"
     }
    ]
   },
@@ -1067,6 +1079,14 @@
     {
      "doc": "04-dialogue-trees",
      "quote": "Hen's not for sale."
+    },
+    {
+     "doc": "04-dialogue-trees",
+     "quote": "I believe it most on Sundays. So does the collection plate."
+    },
+    {
+     "doc": "04-dialogue-trees",
+     "quote": "Still not a ground. I have consulted the statute, in case."
     }
    ]
   },
@@ -1101,6 +1121,10 @@
     {
      "doc": "96-cutaways",
      "quote": "Grubbs. Now it looks like a family."
+    },
+    {
+     "doc": "96-cutaways",
+     "quote": "‘Mr. T. Grubbs of Providence.’ Front page. Within the hour."
     }
    ]
   }

@@ -5,7 +5,7 @@
 
 | Where | Before | After |
 |---|---|---|
-| COLLECTION PLATE · PICK UP | It is bolted down, which I take to be doctrine informed by experience. | It's bolted down, which I take to be doctrine informed by experience. |
+| COLLECTION PLATE · PICK UP | It is bolted down, which I take to be doctrine informed by experience. | It's bolted down. They've had people like us in before. |
 | HYMNAL · LISTEN | Nothing. It is waiting for Sunday, when it will be overruled. | Nothing. It's waiting for Sunday, when it'll be overruled. |
 | BELL · LOOK 1 | You cannot see it from here. | You can't see it from here. |
 | BELL · LOOK | I have never seen it and I could draw you its crack. | I've never seen it, and I could draw you its crack. |

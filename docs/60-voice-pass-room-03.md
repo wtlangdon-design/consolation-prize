@@ -59,7 +59,7 @@
 | PIANO · LISTEN 2 | Still C-sharp. Still flat. Still nobody. | C-sharp. Still flat. It's like a stone in my shoe, if my shoe were across the room. |
 | PIANO · LISTEN 3 | I could put it right in four minutes, and I have begun to think about it during other activities. | I could put it right in four minutes. I've started thinking about it at mealtimes. |
 | PIANO · LOOK (Act II) | I tune it Thursdays now. It is the only thing in Consolation that is more honest when I finish with it. | I tune it Thursdays now. It's the only thing in Consolation that comes out more honest after I've been at it. |
-| PIANO · LOOK (Act IV) | Tuned, and staying tuned. The room plays it differently now — softer, like the instrument earned something. | Tuned, and staying tuned. The room plays it softer now, like it knows what it cost. |
+| PIANO · LOOK (Act IV) | Tuned, and staying tuned. The room plays it differently now — softer, like the instrument earned something. | It's in tune, and it's stayed in tune! They play it a bit softer now. I think they've noticed. |
 | PIANO · LISTEN (Act IV) | A. Four hundred and forty. In this town, at last, that is not a foreign language. | A. Four hundred and forty. In this town, at last, that's not a foreign language. |
 | CHANDELIER · LOOK 1 | A chandelier. Below it, a dirt floor. The two have never been introduced. | A chandelier. Underneath it, a dirt floor. The two have never been introduced. |
 | CHANDELIER · LISTEN 1 | It ticks as it cools. It is the most expensive object in the territory and it is hanging over mud. | It ticks as it cools. The most expensive object in the territory, and it's hanging over mud. |
@@ -101,10 +101,10 @@
 | BACK ROOM · LOOK 3 | A door behind the bar. Shut, and shut in a way that has been decided rather than just closed. | Shut in a way that's been decided, not just closed. I didn't know doors could do that. This one can. |
 | BACK ROOM · LISTEN 3 | Two men going in. A little later, two men coming out, and one of the two is pleased. | Two men going in. A while later, two men coming out, and one of them pleased. |
 | BACK ROOM · PUSH | It gives half an inch and stops. Somebody has a chair against it. | It gives half an inch and stops. There's a chair against it. I apologise to the chair. |
-| VESSEL · LOOK 2 | His boots are good. Everything above the boots is not, and I have decided that is deliberate. | His boots are good. Everything above the boots isn't, and I've decided that's on purpose. |
-| VESSEL · LOOK 3 | He has been in this territory a long time and he is leaving it in a very good mood. | He's been in the territory a long time and he's leaving it in a very good mood. I'd like whatever he's having. |
-| VESSEL · LISTEN 1 | Talking. He has been talking since before I came in and he has not yet said anything. | Talking. He's been talking since before I came in, and he hasn't said anything yet. |
-| VESSEL · LISTEN 2 | Still talking. / He has stopped, which is worse. | Still talking. A lovely voice for saying nothing in. / He's stopped talking. He's looking at me. |
+| VESSEL · LOOK 2 | His boots are good. Everything above the boots is not, and I have decided that is deliberate. | Those are very good boots. The rest of him isn't as good as the boots. I think he's done that on purpose. |
+| VESSEL · LOOK 3 | He has been in this territory a long time and he is leaving it in a very good mood. | He's been out here for years, and he's leaving, and he couldn't be happier about it. I'd like whatever he's having. |
+| VESSEL · LISTEN 1 | Talking. He has been talking since before I came in and he has not yet said anything. | He was talking when I came in, and he's still talking, and I couldn't tell you one thing he's said. |
+| VESSEL · LISTEN 2 | Still talking. / He has stopped, which is worse. | It's a lovely voice. It's a pity there's nothing in it. / He's stopped talking. He's looking at me! |
 | VESSEL · reply 1 | Everybody knows. It's a small place and you're a new thing in it. | Everybody knows. Small place, and you're the newest thing in it. |
 | VESSEL · reply 5 [COMIC] | I've made my peace with it. | I've made my peace with it. / She hasn't, but she's a long way off. |
 | VESSEL · reply 3 *(after Tyler's play, 2026-11-05)* | Claim Two. Producing, mind. But my sister's poorly and Sacramento's four days. | Claim Two. A producing claim, mind you. It's never once stopped producing. But my sister's poorly, and Sacramento's four days. |

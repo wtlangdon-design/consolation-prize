@@ -472,7 +472,7 @@
               },
               "T_OBITUARY": true
             },
-            "say": "Paper in wind. One of those sheets is my whole official existence, flapping."
+            "say": "One of those is all there is of me, officially, and it's flapping."
           },
           {
             "when": {
@@ -725,7 +725,7 @@
               },
               "T_FUNERAL_DONE": true
             },
-            "say": "My reflection, in three inches of water. For a man the whole town has buried, I look remarkably well. A touch worried about the eyes."
+            "say": "There I am, in three inches of water. I look very well, for a man they've buried. I'm a touch worried round the eyes."
           },
           {
             "say": "It's a trough, with three inches of water in it and the whole sky.",
@@ -914,7 +914,7 @@
                 "atMost": 4
               }
             },
-            "say": "Picks, far off. Honest work, every stroke of it, on a story."
+            "say": "That's picks, a long way off. They're all digging as hard as they can, and it's only a story."
           },
           {
             "say": "They're very big, and they're not letting on.",
@@ -957,7 +957,7 @@
               },
               "T_OBITUARY": true
             },
-            "say": "Dear old mud. The one thing on this street that treats me exactly as it did before I died."
+            "say": "Dear old mud. I died, and it hasn't treated me any differently."
           },
           {
             "say": "It's the mud again! It's followed me in from the road.",
@@ -976,7 +976,7 @@
               },
               "T_OBITUARY": true
             },
-            "say": "Not a sound. The mud sent no flowers."
+            "say": "Not a squelch. I notice it didn't send flowers."
           },
           {
             "say": "It's not saying anything. It's only breathing in.",
@@ -1052,7 +1052,7 @@
                 "atMost": 2
               }
             },
-            "say": "Wind behind them, and under it, my own name being discussed. Approximately my name."
+            "say": "There's somebody back there, talking about me. It's nearly my name."
           },
           {
             "when": {
@@ -1071,7 +1071,7 @@
                 "atMost": 4
               }
             },
-            "say": "Wind behind them, and nothing else. They never pretended otherwise."
+            "say": "That's just the wind, back there. They didn't promise me anything else."
           },
           {
             "say": "There's wind behind them, and nothing else. They do creak very grandly.",
@@ -3347,7 +3347,7 @@
       "Half the street is false fronts: two stories of painted board, with a shed behind.",
       "The other half is real. That's the half with the money.",
       "Two errands, then. Mr. Pike, and a bed.",
-      "The hotel wants a dollar more than I have. I have a very good ear, which must be worth a dollar to somebody."
+      "The hotel wants a dollar more than I've got. But I've got a very good ear. That must be worth a dollar to somebody!"
     ],
     "walkTo": [
       3300,
@@ -3385,7 +3385,7 @@
         "lines": [
           {
             "speaker": "thad",
-            "line": "The street's quieter than usual. Everyone in town who owns a black coat is up the hill."
+            "line": "The street's ever so quiet. Everybody who's got a black coat has gone up the hill."
           }
         ],
         "after": {
@@ -3404,7 +3404,7 @@
         "lines": [
           {
             "speaker": "thad",
-            "line": "Not quite everyone. Colonel Fanshawe is in his own doorway, behind a wreath the size of a cartwheel. The doorway is the size of a door."
+            "line": "Not quite everybody. The Colonel's stuck in his own doorway, behind a wreath as big as a cartwheel. The door's only as big as a door."
           }
         ],
         "note": "Errata 246, doc 115 II-5: said after the street's own line on the first entry of the funeral day, while the Colonel is in his doorway."
@@ -3737,32 +3737,32 @@
     "wreath_fanshawe": {
       "LOOK_AT": [
         {
-          "say": "Black gloves, black hat, and a wreath of lilies he must have ordered by the acre. He has got it most of the way out, and himself none of the way.",
+          "say": "That's a black hat, and black gloves, and about an acre of lilies. He's got most of it out of the door, and he hasn't got any of himself out.",
           "repeat": [
-            "He is pushing from inside, with great goodwill. The wreath is being reasonable about it and the door is not.",
-            "A ribbon across it says SINCERELY, in gilt. The rest of the word is still in the lobby."
+            "He's pushing from the inside, ever so politely. The wreath's doing its best. It's the door.",
+            "It says SINCERELY, across the front, in gold. The end of it's still indoors."
           ]
         }
       ],
       "LISTEN_TO": [
         {
-          "say": "Lilies, creaking. And behind them a man apologizing to a door.",
+          "say": "That's lilies, creaking, and there's a man in there saying sorry to a door.",
           "repeat": [
-            "'After you,' he says, to the wreath. It does not go.",
-            "Wire, straining. Somebody was paid by the lily."
+            "He said, 'After you,' to the wreath. It didn't go.",
+            "That's the wire, straining. I think he paid by the lily."
           ]
         }
       ],
       "PUSH": [
         {
-          "say": "Shoulder to it, and—",
+          "say": "I got my shoulder to it, and—",
           "then": [
             {
               "speaker": "wreath_fanshawe",
               "line": "Obliged, Mr. Grubb! You are the only man in Consolation who has ever helped me out of my own office."
             },
-            "Off he goes, with it on his arm like a wheel to be mended.",
-            "I have helped a man leave so that I can rob him, and he thanked me. I expect he will again."
+            "There he goes, with it over his arm, like a wheel he's taking to be mended.",
+            "I've just helped a man out of the house so that I can rob it, and he said thank you."
           ],
           "set": {
             "T_COLONEL_OUT": true
@@ -3772,31 +3772,31 @@
       ],
       "USE": [
         {
-          "say": "I put a hand on it, to look helpful. It is the kind of help he gives.",
+          "say": "I put a hand on it, so I'd look helpful. I learned that from him.",
           "sceneLine": "docs/115-the-three-papers.md::### THE COLONEL, IN HIS DOORWAY · **THE TRIES** - USE"
         }
       ],
       "OPEN": [
         {
-          "say": "I put a hand on it, to look helpful. It is the kind of help he gives.",
+          "say": "I put a hand on it, so I'd look helpful. I learned that from him.",
           "sceneLine": "docs/115-the-three-papers.md::### THE COLONEL, IN HIS DOORWAY · **THE TRIES** - USE"
         }
       ],
       "CLOSE": [
         {
-          "say": "I put a hand on it, to look helpful. It is the kind of help he gives.",
+          "say": "I put a hand on it, so I'd look helpful. I learned that from him.",
           "sceneLine": "docs/115-the-three-papers.md::### THE COLONEL, IN HIS DOORWAY · **THE TRIES** - USE"
         }
       ],
       "PICK_UP": [
         {
-          "say": "It took a florist and two boys to carry it here. There is one of me.",
+          "say": "It took three people to get that here. There's only me.",
           "sceneLine": "docs/115-the-three-papers.md::### THE COLONEL, IN HIS DOORWAY · **THE TRIES** - PICK UP"
         }
       ],
       "PULL": [
         {
-          "say": "From this side, pulling brings me the wreath, and the Colonel directly after it. I should prefer them to go the other way.",
+          "say": "If I pull, I'll get the wreath, and then I'll get the Colonel. I want them to go the other way.",
           "sceneLine": "docs/115-the-three-papers.md::### THE COLONEL, IN HIS DOORWAY · **THE TRIES** - PULL"
         }
       ],
@@ -3814,7 +3814,7 @@
     "duel_town_right": {
       "LOOK_AT": [
         {
-          "say": "The rest of Consolation, at the road end. They have the better view and the shorter walk home.",
+          "say": "That's the other half of town. They've got the better view, and it's not so far to their beds.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **THE TOWN** · *at the road end* - LOOK"
         }
       ]
@@ -3822,7 +3822,7 @@
     "duel_town_left": {
       "LOOK_AT": [
         {
-          "say": "Half of Consolation, at the saloon end, ready to be on whichever side wins.",
+          "say": "That's half the town, up at the saloon end. They're on my side if I win.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **THE TOWN** · *at the saloon end* - LOOK"
         }
       ]
@@ -3830,7 +3830,7 @@
     "duel_judge_3": {
       "LOOK_AT": [
         {
-          "say": "The bearded judge, as solemn on a porch as at a table. He has brought the back room with him in his face.",
+          "say": "That's the one with the beard. He's brought his indoor face out with him.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **THE BEARDED JUDGE** - LOOK"
         }
       ]
@@ -3838,7 +3838,7 @@
     "duel_judge_2": {
       "LOOK_AT": [
         {
-          "say": "The gaunt judge. In the open air he looks exactly as he did in the dark, which I find unsettling.",
+          "say": "That's the thin one. I thought it was the lamp that made him look like that. It wasn't.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **THE GAUNT JUDGE** - LOOK"
         }
       ]
@@ -3846,7 +3846,7 @@
     "duel_judge_1": {
       "LOOK_AT": [
         {
-          "say": "A judge, out of the back room and into the street. He stands like a man who has never been seen below the knees.",
+          "say": "He's a judge! I've only known him behind a table. He's got legs.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **THE BALD JUDGE** - LOOK"
         }
       ]
@@ -3854,7 +3854,7 @@
     "duel_sowerby": {
       "LOOK_AT": [
         {
-          "say": "The Reverend on the porch, holding the pencil out here exactly as he holds it indoors, as if the street had a lamp over it.",
+          "say": "The Reverend's got his pencil up, just the way he does indoors. I think it only goes at that height.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **REVEREND SOWERBY** · *on the porch* - LOOK"
         }
       ]
@@ -3862,7 +3862,7 @@
     "duel_fanshawe": {
       "LOOK_AT": [
         {
-          "say": "The Colonel, out in the open street with the town behind him, looking like a man who has already had the portrait done.",
+          "say": "There's the Colonel, out in the street, with everybody behind him. He looks as if somebody's already painted it.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **COLONEL FANSHAWE** · *in the street* - LOOK"
         }
       ]
@@ -3870,10 +3870,10 @@
     "man_leaving_tomorrow": {
       "LOOK_AT": [
         {
-          "say": "Hands in his pockets, a bag at his feet. He looks like a man waiting for a coach, and the bag looks like it's heard that before.",
+          "say": "He's got his hands in his pockets, and he's got his bag by his feet. He looks as if there's a coach coming. The bag doesn't.",
           "repeat": [
-            "He has packed light. Whatever he brought out here, most of it seems to have stayed in the ground.",
-            "Now and then he checks the bag is still there, as you check on a decision."
+            "It isn't a very big bag. I think most of what he brought's still in the ground.",
+            "Every so often, he has a look to see if the bag's still there. I think he's hoping it's gone without him."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE MAN LEAVING TOMORROW** - LOOK"
         }
@@ -3882,10 +3882,10 @@
     "map_seller": {
       "LOOK_AT": [
         {
-          "say": "A man holding up a map the way a watchman holds up a lantern. He has a pencil behind his ear, in case the gold moves.",
+          "say": "He's holding that map up like a lantern. He's got a pencil behind his ear, in case the gold moves.",
           "repeat": [
-            "He holds the map so the creek faces me. I suspect it faces whoever is buying.",
-            "He hasn't glanced at his own map once. He knows it by heart, or he'd rather not."
+            "He's turned the map so that I get the creek. I think everybody gets the creek.",
+            "He hasn't looked at his own map. Either he knows it by heart, or he's afraid to."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE MAP SELLER** - LOOK"
         }
@@ -3894,10 +3894,10 @@
     "pie_woman": {
       "LOOK_AT": [
         {
-          "say": "A woman with a basket of pies and the look of somebody who has never once been haggled down.",
+          "say": "She's got a basket of pies, and a look that says don't try it.",
           "repeat": [
-            "She carries the basket on her hip as other people carry a grudge: easily, and for years.",
-            "I could ask the price. She would tell me, and then I would know."
+            "She carries that basket as if it didn't weigh a thing. I expect it's the pies that've done that to her arm.",
+            "I could ask her how much. But she'd tell me, and then I'd know."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE PIE WOMAN** - LOOK"
         }

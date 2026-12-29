@@ -119,7 +119,7 @@
               "T_NEED_TO_DIE": true,
               "T_FUNERAL_BOOKED": false
             },
-            "say": "My funeral, priced in chalk, with the Reverend's words to come on top. I can't afford to die. I shall have to sell something, and only one man in this town has ever made me an offer.",
+            "say": "That's what I'd cost, in chalk, and the Reverend's words are extra. I can't afford to die! I'll have to sell something. There's only one man in town who's ever made me an offer.",
             "sceneLine": true
           },
           {
@@ -430,7 +430,7 @@
             "when": {
               "T_WALL_MEASURED": false
             },
-            "say": "Heels to the frame, and a hand flat on my head. I come out between the same two men. I have made no mark. The mark is his trade, and I am not looking to give him custom.",
+            "say": "I put my heels to the frame, and I flattened my hair down. I come out between the same two men. I haven't made a mark. That's his job, and I don't want to start him off.",
             "set": {
               "T_WALL_MEASURED": true
             },
@@ -440,7 +440,7 @@
             "when": {
               "T_WALL_MEASURED": true
             },
-            "say": "I know where I come to. The wall has not been told, and I mean to keep it guessing.",
+            "say": "I know where I come up to. I haven't told the wall.",
             "sceneLine": "docs/123-five-more-things-to-find.md::### F-3 · The measuring wall: the lines · **THE MEASURING WALL** · *the undertaker's* - USE, *again*"
           }
         ]

@@ -7,19 +7,19 @@
   "examine": {
     "LOOK_AT": [
       {
-        "say": "A man in his fifties in a clean apron, doing something careful with a plane. He has not looked up.",
+        "say": "He's got a very clean apron, and he's doing something careful with a plane. He hasn't looked up yet.",
         "repeat": [
-          "His hands are a carpenter's. Everything else about him is a clerk's.",
-          "He is the only man in Consolation who is not waiting for something."
+          "He's got a carpenter's hands. The rest of him's a clerk.",
+          "The whole street's waiting for something. He isn't. It comes to him."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Nothing. He works quietly and he does not hum.",
+        "say": "He's very quiet, and he doesn't hum. I'd hum.",
         "repeat": [
           "Nothing.",
-          "Breathing, and a plane on pine. It is the most restful sound in the territory and I would rather it were anywhere else."
+          "That's a plane, going down a bit of pine. It's such a restful noise. I wish it was for a table."
         ]
       }
     ]

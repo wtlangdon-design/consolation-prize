@@ -7,19 +7,19 @@
   "examine": {
     "LOOK_AT": [
       {
-        "say": "The barman. He is polishing a glass that was clean when he started.",
+        "say": "He's polishing a glass, and it was clean when he started.",
         "repeat": [
-          "His mustache is trimmed, his lamps are trimmed, and both sleeves are rolled to the same height. Nothing else in this town has been looked after.",
-          "He has watched me the whole time, without once appearing to."
+          "His mustache is just so, and his lamps are just so, and he's got both his sleeves rolled up to the same place. The rest of the town could do with him.",
+          "He's had his eye on me since the door. I've only just caught him at it."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "A cloth on a glass. It squeaks, which means it's clean, which it was.",
+        "say": "That's his cloth, squeaking on the glass. So it's clean. It was clean before.",
         "repeat": [
-          "Still polishing.",
-          "Nothing. He's put the glass down to listen to me listening."
+          "He's rubbing it still. There'll be no glass left.",
+          "He's put the glass down. He wants to hear what I'm listening to."
         ]
       }
     ]

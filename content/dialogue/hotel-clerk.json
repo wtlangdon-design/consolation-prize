@@ -7,19 +7,19 @@
   "examine": {
     "LOOK_AT": [
       {
-        "say": "A young man behind a counter, in a coat that has been brushed a great deal more often than it has been cleaned.",
+        "say": "He's got a coat on that's been brushed, and brushed. I don't think it's been washed. I think it's been spoken to.",
         "repeat": [
-          "He is twenty-two at the outside and he has the manner of a man defending an institution.",
-          "He has not once looked at the door. Nobody is coming through it and he knows the timetable."
+          "He can't be more than twenty-two, and he's looking after this place as if it was a cathedral.",
+          "He hasn't looked at the door once. He knows there's nobody coming."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "A pen. He is writing something that is not the register.",
+        "say": "That's his pen. He's writing something, and it isn't the register.",
         "repeat": [
-          "Still writing.",
-          "Nothing. He has stopped, and he is waiting for me to go so that he can start again."
+          "He's still at it.",
+          "He's stopped. He's waiting for me to go, so that he can get on."
         ]
       }
     ]

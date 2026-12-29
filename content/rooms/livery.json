@@ -226,7 +226,7 @@
             "say": "Thad lifts the blanket off her, a corner at a time. Grievance watches each corner go.",
             "direction": true,
             "then": [
-              "She has let me have it. I have been given to understand it is a loan and that she keeps accounts."
+              "She's let me have it! It's only a loan. She's made that clear, and she didn't use a word."
             ],
             "set": {
               "T_BLANKET_BORROWED": true
@@ -284,7 +284,7 @@
             "when": {
               "T_OATS_TAKEN": false
             },
-            "say": "One handful, off the top. Grievance watched it go, and then the level, and then me. It has been entered.",
+            "say": "I took one handful, off the top. She watched it go, and she looked at the level, and she looked at me. That's gone down somewhere.",
             "set": {
               "T_OATS_TAKEN": true
             },
@@ -297,7 +297,7 @@
             "when": {
               "T_OATS_TAKEN": true
             },
-            "say": "She can count. I do not care to learn how high.",
+            "say": "She can count. I don't want to find out how far.",
             "sceneLine": "docs/121-the-not-done-list.md::### N-3 and N-4 · The objects: the lines · **GRIEVANCE'S FEED BIN** · *the livery* - PICK UP, *again*"
           }
         ]
@@ -428,7 +428,7 @@
             "then": [
               {
                 "speaker": "thad",
-                "line": "The road again. It had held while we were away, which is more than it ever did with me on it.",
+                "line": "It was the same road, and it hadn't fallen off. It did that a lot more with me on it.",
                 "overBlack": true
               }
             ],
@@ -653,17 +653,17 @@
     "livery_man": {
       "PICK_UP": [
         {
-          "say": "He has lifted every animal in this stable at one time or another. I am not going to give him the satisfaction of the comparison."
+          "say": "He's picked up everything in this stable. I don't want him telling me how I'd compare."
         }
       ],
       "PUSH": [
         {
-          "say": "He is tipped back on two chair legs. One push and we would both learn something."
+          "say": "He's only got two of the chair's legs down. One push, and we'd both learn something."
         }
       ],
       "USE": [
         {
-          "say": "You do not use the livery man. You apply, like everybody else."
+          "say": "You don't use him. You ask, and then you wait."
         }
       ],
       "LISTEN_TO": [
@@ -671,10 +671,10 @@
           "when": {
             "T_GRIEVANCE_MOTT": true
           },
-          "say": "He's humming. The same eight bars, under his breath, over and over. The fourth bar sags every time, like a step worn hollow.",
+          "say": "He's humming, and it's the same eight bars, over and over. The fourth one sags every time, like a step that's been worn down.",
           "repeat": [
-            "The tune again. The fourth bar sags again. Twelve years of practice have made it very reliably wrong.",
-            "Still humming. It is the only wrong note in the building, and the building is mostly wrong notes."
+            "There's that tune again, and there goes the fourth bar. He's had twelve years to practice, and he never misses getting it wrong.",
+            "He's still humming. I know that wrong note now. I'd miss it."
           ],
           "set": {
             "T_HUM_HEARD": true
@@ -684,19 +684,19 @@
           "when": {
             "T_GRIEVANCE_MOTT": false
           },
-          "say": "Breathing, and the chair. He is a man at rest, and he means to stay one.",
+          "say": "That's him breathing, and that's the chair. He's resting, and he means it.",
           "repeat": [
-            "Nothing. He is listening to me listen to him.",
-            "The chair creaks. He has tipped it back another degree, to make a point."
+            "He's gone quiet. I think he's listening to me listening.",
+            "That was the chair. He's gone back a bit further, just to show me."
           ]
         }
       ],
       "LOOK_AT": [
         {
-          "say": "Tipped back in a chair with his hat over his eyes. He's either asleep or the most relaxed man in the territory. There may be no difference.",
+          "say": "He's tipped right back, with his hat over his eyes. He might be asleep. I'm not sure he can tell.",
           "repeat": [
-            "The chair is on two legs, and so, as far as I can tell, is the business.",
-            "He breathes like a man who has been told the horses will wake him if anything matters."
+            "The chair's on two legs. I think the business is, too.",
+            "He isn't worried about a thing. If it matters, a horse'll tell him."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE LIVERY MAN** - LOOK"
         }

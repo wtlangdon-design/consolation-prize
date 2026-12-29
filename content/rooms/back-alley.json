@@ -470,7 +470,7 @@
                 "atMost": 4
               }
             },
-            "say": "The space behind Main Street, where the false fronts stop pretending. I used to come here for the honesty. Now I bring my own."
+            "say": "This is where the fronts stop pretending. I used to come round here for a bit of honesty. I've got my own now."
           },
           {
             "say": "This is what's behind it all! It's bare boards, and props, and mud.",
@@ -816,25 +816,25 @@
     "hob": {
       "PICK_UP": [
         {
-          "say": "I am not going to pick up the night watchman. He has somewhere to be, and it is every door in this alley, in order."
+          "say": "I'm not picking up the watchman. He's got every door in this alley to see to, and they've got to be in order."
         }
       ],
       "PUSH": [
         {
-          "say": "I am not going to push a man carrying a lit lantern down an alley full of dry crates."
+          "say": "I'm not pushing a man who's holding a lit lantern. Look at all these crates!"
         }
       ],
       "USE": [
         {
-          "say": "He is holding a lantern and a great deal of patience. I am not going to put either of them to work."
+          "say": "He's got a lantern, and he's got plenty of patience, and he's using both of them."
         }
       ],
       "LOOK_AT": [
         {
-          "say": "An old man with a lantern, looking at the gap between two buildings as if it owed him money.",
+          "say": "There's an old man with a lantern, and he's looking down that gap as if it owes him money.",
           "repeat": [
-            "He holds the lantern low, as if what he's looking for is short.",
-            "Whatever is in that gap, he has been waiting for it longer than I've been in town."
+            "He's holding the lantern right down low. So it's something short.",
+            "I don't know what's in that gap, but he's been waiting for it a lot longer than I've been here."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **HOB** - LOOK"
         }
@@ -843,10 +843,10 @@
     "dogs_owner": {
       "LOOK_AT": [
         {
-          "say": "A man with a coiled leash and nothing on the end of it. He keeps looking up the alley.",
+          "say": "He's got a dog's leash, all coiled up, and he hasn't got a dog. He keeps looking up the alley.",
           "repeat": [
-            "The leash is coiled neatly. He expects to need it again.",
-            "He holds it at exactly the height of a dog. Old habits are the last thing to leave."
+            "He's coiled it up so neatly. He's planning on needing it.",
+            "He's holding it just as high as a dog. I don't think he knows he's doing it."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE DOG'S OWNER** - LOOK"
         }
