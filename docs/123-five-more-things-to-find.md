@@ -35,17 +35,17 @@ One voice, to doc 59. Each is a verb the room has never answered, on a thing tha
 ### F-3 · The measuring wall: the lines
 
 **THE MEASURING WALL** · *the undertaker's*
-- USE, *the first time* — "Heels to the frame, and a hand flat on my head. I come out between the same two men. I have made no mark. The mark is his trade, and I am not looking to give him custom." → `T_WALL_MEASURED`
-- USE, *again* — "I know where I come to. The wall has not been told, and I mean to keep it guessing."
+- USE, *the first time* — "I put my heels to the frame, and I flattened my hair down. I come out between the same two men. I haven't made a mark. That's his job, and I don't want to start him off." → `T_WALL_MEASURED`
+- USE, *again* — "I know where I come up to. I haven't told the wall."
 
 ### F-4 · The coffee pot: the lines
 
 **THE COFFEE POT** · *Mr. Pratt's claim*
-- OPEN, *the first time* — "I have lifted the lid and put it back. I shall tell people I drank a cup. It is the same reputation at a fraction of the cost." → `T_COFFEE_SMELLED`
-- OPEN, *again* — "The lid stays on. Some things are best left punctual."
+- OPEN, *the first time* — "I had the lid up, and I put it straight back down. I'm going to tell people I had a cup." → `T_COFFEE_SMELLED`
+- OPEN, *again* — "I'm leaving the lid on. I've met what's under it."
 
 ### F-5 · The champagne: the lines
 
 **THE CHAMPAGNE** · *the Company's vault*
-- PICK UP, *the first time* — "I have turned it to the lamp and laid it back in its own outline in the dust. FOR THE DAY. It is not for me to say which." → `T_CHAMPAGNE_TURNED`
-- PICK UP, *again* — "Twelve years unopened. I will not be the man who spoils the run."
+- PICK UP, *the first time* — "I held it up to the lamp, and then I put it back, exactly in its own dust. FOR THE DAY, it says. I don't know which day. It isn't up to me." → `T_CHAMPAGNE_TURNED`
+- PICK UP, *again* — "It's gone twelve years without anybody opening it. I'm not going to be the one."

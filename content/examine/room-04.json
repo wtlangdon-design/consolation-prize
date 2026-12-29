@@ -179,11 +179,11 @@
   ],
   "exitsAndUnplaced": {
     "DEKE VESSEL": {
-      "PICK_UP (in a duel)": "Not across the line. There are amendments."
+      "PICK_UP (in a duel)": "I can't go over the line. There are amendments about it."
     },
     "THE JUDGES": {
-      "TALK_TO (in a duel)": "They are deliberating. I can hear them chewing the pencil.",
-      "USE": "Nobody uses the judges. That is the one thing everyone here agrees on."
+      "TALK_TO (in a duel)": "They're thinking it over. I can hear somebody chewing the pencil.",
+      "USE": "You can't use the judges. I think it's the only thing that everybody here agrees about."
     }
   }
 }

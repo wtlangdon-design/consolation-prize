@@ -304,7 +304,7 @@
               },
               "T_LAMP_TAKEN": false
             },
-            "say": "Management's lamp, turned low. I shall want it where I am going, and management will not. I have left a note. It says KINDLY.",
+            "say": "That's the lamp, turned down low, the way they like it. I need it more than they do, just for tonight. I've left a note. It says KINDLY.",
             "set": {
               "T_LAMP_TAKEN": true
             },
@@ -344,7 +344,7 @@
               },
               "T_FUNERAL_DONE": true
             },
-            "say": "My good coat. It has been in a grave."
+            "say": "That's my good coat. It's been in a grave. It's brushed up very well."
           },
           {
             "say": "That's my good coat.",
@@ -490,7 +490,7 @@
                 "atMost": 4
               }
             },
-            "say": "The alley. The cat has gone. The barrels are the same."
+            "say": "The cat's gone. The barrels haven't. They were never going to."
           },
           {
             "say": "I've got a view! It's the alley.",

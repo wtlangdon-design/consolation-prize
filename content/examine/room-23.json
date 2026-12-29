@@ -29,7 +29,7 @@
         {
           "act": "4",
           "LOOK_AT": [
-            "Prosperity. Named by a liar, bought by a fool, and correct the entire time. There is a sermon in that and Sowerby cannot have it."
+            "Prosperity! It was a joke when they sold it to me, and I wrote it on, and it was right all along. I'm not telling the Reverend. He'd charge."
           ],
           "LISTEN_TO": []
         }
@@ -70,7 +70,7 @@
       "overrides": {
         "CLOSE": "You can't shut a hole. You can only fill it in, and I haven't got anything I can spare.",
         "TALK_TO": "I called good morning down it, and it said good morning back. It sounded warmer than they do in town.",
-        "OPEN": "Vacant, per the eviction. The warm air keeps it aired. Best-ventilated address I own."
+        "OPEN": "He's moved out, and it's lovely and aired. It's the nicest place I've got."
       }
     },
     {

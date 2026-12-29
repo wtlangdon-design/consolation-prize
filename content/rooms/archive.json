@@ -416,7 +416,7 @@
             "when": {
               "T_HOB_HANDWRITING": true
             },
-            "say": "The famous filing, under glass. A very neat hand. I have told its owner so, to his face, and he looked at me for a long time.",
+            "say": "That's the famous filing, under the glass. It's such neat writing. I told him so, to his face, and he looked at me for a long time.",
             "set": {
               "T_SAME_HAND": true
             },

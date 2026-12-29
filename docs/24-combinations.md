@@ -99,7 +99,7 @@ A small number, because the joke is specific. **Room 2 only** — other rooms ge
 > **FORK on THE MUD** — "Mud doesn't ring. Now I know. I'd like everybody to forget how."
 > **FORK on THE DOG** — "He heard it. One ear went up, and then it went down again. I've had worse reviews."
 > **FORK on THE CHURCH STEEPLE** — "I've struck a tuning fork at a church, from the other end of the street. It's a good job it's such a forgiving church."
-> **FORK on THE IMPROVEMENT COMPANY SIGN** — "Gilt over pine. It sounds like pine."
+> **FORK on THE IMPROVEMENT COMPANY SIGN** — "It looks like gold, and it sounds like pine."
 > **BLANKET on THE DOG** — "He's warmer than I am. I nearly asked him for a corner."
 > **MAP on THE HILLS** — "I held the map up against the hills. The hills are a lot better at it."
 > **DEED on THE MUD** — "I showed the mud a deed. I thought it might be pleased."
@@ -110,5 +110,5 @@ A small number, because the joke is specific. **Room 2 only** — other rooms ge
 
 1. **The fork pool is the single highest-traffic piece of writing in Act I.** The fork never leaves inventory, striking it against things is what the character does, and the player will discover within minutes that it always answers. Five variants, rotating, never consecutive. Add more as rooms are built rather than adding pairs.
 2. **"I am beginning to think the fault is not with the fork"** is the closest Thad comes to self-knowledge in Act I. It should stay buried in a rotation.
-3. **The gilt sign pair — "Gilt over pine. It sounds like pine."** — is the LISTEN verb's whole thesis stated as a joke about an item, twelve hours before it matters.
+3. **The gilt sign pair — "It looks like gold, and it sounds like pine."** — is the LISTEN verb's whole thesis stated as a joke about an item, twelve hours before it matters.
 4. **No authored pair may exist without a written line.** If a combination should do something and no line exists, it goes in doc 15 as unwritten and the check reports it. Do not fall through to a pool to hide a gap.

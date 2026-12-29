@@ -227,7 +227,7 @@
             "when": {
               "SURVEY_LEG": 0
             },
-            "say": "The tip of the rod, on the stake.",
+            "say": "That's the end of the rod, and that's the stake.",
             "then": [
               {
                 "speaker": "ozymandia",
@@ -249,7 +249,7 @@
             "then": [
               {
                 "speaker": "ozymandia",
-                "line": "The earth has spoken. The earth was brief."
+                "line": "The earth's had its say. It didn't go on."
               },
               "Is that a Form 12-C?",
               {
@@ -496,7 +496,7 @@
               },
               "T_OBITUARY": true
             },
-            "say": "A glass ball. In it: the tent, upside down, and me, small, and apparently deceased. I look well, considering."
+            "say": "There's the tent, upside down, and there's me, very small. I'm supposed to be dead. I look very well on it."
           },
           {
             "say": "A crystal ball, and there's a tent in it, upside down, with a very small me!",
@@ -1355,7 +1355,7 @@
             "when": {
               "T_SEANCE_DARK": false
             },
-            "say": "Not in this light. Five people would see a grown man go under a table, and one of them would print it.",
+            "say": "I can't in this light. That's five people who'd see me going under a table, and one of them owns a newspaper.",
             "sceneLine": "docs/111-scenes-b-and-c.md::#### B · In Ozymandia's tent · **THE SÉANCE TABLE** · USE - *while the lamp is lit*"
           },
           {
@@ -1481,7 +1481,7 @@
             "say": "Thence uphill! With feeling, darling. More feeling than that.",
             "by": "ozymandia",
             "then": [
-              "I am pushing a stick up a map.",
+              "I'm pushing a stick up a map. That's all this is.",
               {
                 "speaker": "ozymandia",
                 "line": "And it shows."
@@ -1622,25 +1622,25 @@
     "ozymandia": {
       "PICK_UP": [
         {
-          "say": "There would be a fee, and then a curse, and the fee would be larger."
+          "say": "There'd be a fee, and then there'd be a curse. I can't afford either."
         }
       ],
       "PUSH": [
         {
-          "say": "She would sway, theatrically, and describe it afterward as a vision."
+          "say": "She'd sway about, and she'd tell everybody it was a vision."
         }
       ],
       "GIVE": [
         {
-          "say": "Anything I give her, she prices."
+          "say": "If I give her anything, she'll tell me what it's worth."
         }
       ],
       "LOOK_AT": [
         {
-          "say": "Fingertips at her temples, eyes closed. Either the spirits are speaking or she has a headache. I'd charge for both.",
+          "say": "She's got her eyes shut, and her fingers on her head. It's either the spirits or it's a headache. I'd charge for both.",
           "repeat": [
-            "She is sitting very still. Whatever she is receiving, it's a long message.",
-            "The tent smells of incense and of somebody who knows exactly what incense is for."
+            "She's keeping very still. It must be a long message.",
+            "It smells of incense in here. She knows just what she's doing with it."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **MADAME OZYMANDIA** - LOOK"
         }

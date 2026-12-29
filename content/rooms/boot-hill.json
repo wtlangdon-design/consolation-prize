@@ -176,7 +176,7 @@
               "T_LINEN_ASKED": true,
               "T_HYMNAL_TAKEN": false
             },
-            "say": "They each have a hymnal held to the chest, like a pass. I have a tuning fork. I would be found out by the first widow.",
+            "say": "They've all got a hymnal, held up in front of them, like a ticket. I've got a tuning fork. The first widow'd have me.",
             "sceneLine": "docs/118-objects-the-lines.md::### O-3 · The hymnal · **THE TOWN, COMING DOWN** · USE - *without the hymnal*"
           },
           {
@@ -187,9 +187,9 @@
               "T_LINEN_ASKED": true,
               "T_HYMNAL_TAKEN": true
             },
-            "say": "At the end of the line, head bowed. The plate has come down it, hand to hand, and stopped with me.",
+            "say": "I stood at the end of the line, and I looked at my boots. The plate came along, hand to hand, and it stopped at me.",
             "then": [
-              "I am holding Mr. Pike's collection. It is the most money I have touched since Providence, and every eye on this hill knows whose it is not.",
+              "I'm holding Mr. Pike's collection! I haven't touched this much money since Providence, and there isn't an eye on this hill that thinks it's mine.",
               {
                 "speaker": "sowerby_gate",
                 "line": "Mr. Grubb. The plate."
@@ -214,7 +214,7 @@
             "sceneLine": "docs/115-the-three-papers.md::### II-1 · The collection: the lines · **THE LINE** - USE, *after*"
           },
           {
-            "say": "It is in the hands of a widow, and she has a firm grip on other people's generosity.",
+            "say": "A widow's got it. I wouldn't like to try.",
             "sceneLine": "docs/115-the-three-papers.md::### II-1 · The collection: the lines · **THE PLATE, IN THE LINE** - PICK UP"
           }
         ],
@@ -224,7 +224,7 @@
               "T_PLATE_AT_GATE": true,
               "T_LINEN_ASKED": false
             },
-            "say": "If I stand in that line I shall be handed a plate, and expected to improve it.",
+            "say": "If I stand in that line, they'll hand me a plate, and they'll want me to put something in it.",
             "sceneLine": "docs/115-the-three-papers.md::### II-1 · The collection: the lines · **THE LINE** - USE, *before the Reverend is asked*"
           },
           {
@@ -235,7 +235,7 @@
               "T_LINEN_ASKED": true,
               "T_HYMNAL_TAKEN": false
             },
-            "say": "They each have a hymnal held to the chest, like a pass. I have a tuning fork. I would be found out by the first widow.",
+            "say": "They've all got a hymnal, held up in front of them, like a ticket. I've got a tuning fork. The first widow'd have me.",
             "sceneLine": "docs/118-objects-the-lines.md::### O-3 · The hymnal · **THE TOWN, COMING DOWN** · USE - *without the hymnal*"
           },
           {
@@ -246,9 +246,9 @@
               "T_LINEN_ASKED": true,
               "T_HYMNAL_TAKEN": true
             },
-            "say": "At the end of the line, head bowed. The plate has come down it, hand to hand, and stopped with me.",
+            "say": "I stood at the end of the line, and I looked at my boots. The plate came along, hand to hand, and it stopped at me.",
             "then": [
-              "I am holding Mr. Pike's collection. It is the most money I have touched since Providence, and every eye on this hill knows whose it is not.",
+              "I'm holding Mr. Pike's collection! I haven't touched this much money since Providence, and there isn't an eye on this hill that thinks it's mine.",
               {
                 "speaker": "sowerby_gate",
                 "line": "Mr. Grubb. The plate."
@@ -311,7 +311,7 @@
           {
             "say": "The coins, shifting toward whichever of us is winning.",
             "repeat": [
-              "The Reverend, breathing through his nose. It is the nearest he comes to an oath.",
+              "That's the Reverend, breathing through his nose. I think that's him swearing.",
               "A hill full of people being quiet so as not to miss anything."
             ]
           }
@@ -376,19 +376,19 @@
         ],
         "PICK_UP": [
           {
-            "say": "I have it. That is the whole difficulty, and he has the other half of it.",
+            "say": "I've got it. So's he. That's what all this is about.",
             "sceneLine": "docs/115-the-three-papers.md::### II-1 · The collection: the lines · **THE PLATE, HELD** - PICK UP"
           }
         ],
         "USE": [
           {
-            "say": "It is not mine to use. That is rather the position I am pressing.",
+            "say": "I can't use it. It isn't mine. That's what I keep telling him about it.",
             "sceneLine": "docs/115-the-three-papers.md::### II-1 · The collection: the lines · **THE PLATE, HELD** - USE"
           }
         ],
         "PUSH": [
           {
-            "say": "If I push, he has it. I have never won anything by pushing, except once today, and that was a wreath.",
+            "say": "If I push, he's got it. I've only ever won one thing by pushing, and that was this morning, and that was a wreath.",
             "sceneLine": "docs/115-the-three-papers.md::### II-1 · The collection: the lines · **THE PLATE, HELD** - PUSH"
           }
         ]
@@ -437,14 +437,14 @@
             "when": {
               "T_TOWN_ON_HILL": true
             },
-            "say": "Not while he is forty feet off, counting who looks at it.",
+            "say": "I can't, not with him standing over there, counting who looks at it.",
             "sceneLine": "docs/118-objects-the-lines.md::### O-6 · The wreath · **THE WREATH, AT THE MARKER** - PICK UP, *while the town is on the hill*"
           },
           {
             "when": {
               "T_TOWN_ON_HILL": false
             },
-            "say": "Mr. Pike has had the use of it. I know of a funeral coming that has no flowers at all, and the deceased is not proud.",
+            "say": "Mr. Pike's finished with it. I know of a funeral that hasn't got any flowers, and I don't think the dead man'd mind.",
             "set": {
               "T_WREATH_TAKEN": true
             },
@@ -478,16 +478,16 @@
               "T_LETTER_DELIVERED": true
             },
             "sceneLine": true,
-            "say": "Ezra Pike. The man who was going to give me my start.",
+            "say": "That's Ezra Pike. He was going to give me my start.",
             "repeat": [
-              "A plain board, kept upright. The undertaker's work, and paid for, I would guess, by the undertaker."
+              "It's a plain board, and somebody's kept it straight. That's the undertaker. I don't expect he sent a bill."
             ]
           },
           {
-            "say": "Ezra Pike. The man who was going to give me my start.",
+            "say": "That's Ezra Pike. He was going to give me my start.",
             "repeat": [
-              "A plain board, kept upright. The undertaker's work, and paid for, I would guess, by the undertaker.",
-              "I have his letter of introduction in my coat. It introduces me to this."
+              "It's a plain board, and somebody's kept it straight. That's the undertaker. I don't expect he sent a bill.",
+              "I've got his letter in my coat. I'd wondered what he'd be like. He's a plank."
             ],
             "then": [
               "Six years gone, and nobody thought to tell my father."
@@ -496,10 +496,10 @@
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. I have come a very long way to hear it.",
+            "say": "Not a word. I came such a long way, too.",
             "repeat": [
               "Nothing, still. He was never going to answer, and I keep asking anyway.",
-              "Wind in the grass over him, and that is all the reply there is."
+              "That's the wind, in his grass. I don't think I'm going to get any more than that."
             ]
           }
         ]
@@ -624,7 +624,7 @@
             "when": {
               "T_HILL_PRAYER": true
             },
-            "say": "He is mid-prayer, with his eyes shut and the whole town's shut with him. I have never had a better chance at anything.",
+            "say": "He's halfway through a prayer, and his eyes are shut, and so are everybody else's. I could do anything! I'd better be quick.",
             "sceneLine": "docs/110-act-three-scenes.md::### THE LINES · **TALK TO REVEREND SOWERBY**, while the prayer runs"
           }
         ]
@@ -701,17 +701,17 @@
       "responses": {
         "WALK_TO": [
           {
-            "say": "The funeral is waiting on the mule. So am I."
+            "say": "They're all waiting for the mule. I'm waiting, too, and I'm in a hurry."
           }
         ],
         "USE": [
           {
-            "say": "The funeral is waiting on the mule. So am I."
+            "say": "They're all waiting for the mule. I'm waiting, too, and I'm in a hurry."
           }
         ],
         "OPEN": [
           {
-            "say": "The funeral is waiting on the mule. So am I."
+            "say": "They're all waiting for the mule. I'm waiting, too, and I'm in a hurry."
           }
         ],
         "LOOK_AT": [
@@ -755,11 +755,11 @@
           {
             "say": "My plot, my headboard, HE TUNED. I visit.",
             "repeat": [
-              "The grass has started over it. I am the first man in Consolation to watch his own grave come in.",
+              "The grass has started coming up. I didn't think I'd be around to see that.",
               "Someone has left a tuning peg on the headboard, a piano's. I know whose piano. I'm not going to say."
             ],
             "then": [
-              "It is restful, in the way of problems that have been filed."
+              "It's very peaceful. It's the only thing I've ever finished."
             ]
           }
         ],
@@ -795,7 +795,7 @@
             "say": "A marker for Obadiah Mott, erected by public subscription in the fifth year. Well kept.",
             "repeat": [
               "The flowers are wax. The undertaker's lilies, on loan for the look of the thing.",
-              "It is the best-kept grave on the hill, for a man nobody here ever buried."
+              "It's the nicest grave up here, and there's nobody in it."
             ],
             "then": [
               "Flowers, even."
@@ -913,9 +913,9 @@
         ],
         "TALK_TO": [
           {
-            "say": "One of them tells me it is a shame about the piano man, and asks whether I knew him. I say not well.",
+            "say": "One of them says it's a shame about the piano man, and did I know him? I said, not well.",
             "repeat": [
-              "Another tells me he was very quiet. I agree with her. I was."
+              "Another one says he was very quiet. I said yes, he was. He is."
             ],
             "sceneLine": "docs/110-act-three-scenes.md::### THE LINES · **TALK TO THE MOURNERS**"
           }
@@ -967,13 +967,13 @@
         ],
         "TALK_TO": [
           {
-            "say": "I tell her, very quietly, that I am not in there. She knows.",
+            "say": "I told her, very quietly, that I'm not in there. She knows.",
             "sceneLine": "docs/110-act-three-scenes.md::### THE LINES · **TALK TO GRIEVANCE**"
           }
         ]
       },
       "overrides": {
-        "PULL": "She thinks it over, says no, and goes back to looking at the coffin.",
+        "PULL": "She thought about it, and it was no. She's gone back to looking at the coffin.",
         "PUSH": "From behind? At a funeral? I'd be the second thing they buried.",
         "PICK_UP": "She's in harness, and in no mood."
       },
@@ -1001,7 +1001,7 @@
           {
             "say": "Every black coat in Consolation, coming down from a funeral for a man none of them knew. They look as if it did them good.",
             "repeat": [
-              "Colonel Fanshawe leads, grieving handsomely. He has been out of his office for an hour, which I have reason to know.",
+              "There's the Colonel, out in front, being sad beautifully. He's been out of his office for an hour. I happen to know.",
               "Nobody is in a hurry. Refreshments were promised, and nobody has yet asked where."
             ]
           }
@@ -1021,7 +1021,7 @@
               "T_PLATE_AT_GATE": true,
               "T_LINEN_ASKED": false
             },
-            "say": "If I stand in that line I shall be handed a plate, and expected to improve it.",
+            "say": "If I stand in that line, they'll hand me a plate, and they'll want me to put something in it.",
             "sceneLine": "docs/115-the-three-papers.md::### II-1 · The collection: the lines · **THE LINE** - USE, *before the Reverend is asked*"
           },
           {
@@ -1032,7 +1032,7 @@
               "T_LINEN_ASKED": true,
               "T_HYMNAL_TAKEN": false
             },
-            "say": "They each have a hymnal held to the chest, like a pass. I have a tuning fork. I would be found out by the first widow.",
+            "say": "They've all got a hymnal, held up in front of them, like a ticket. I've got a tuning fork. The first widow'd have me.",
             "sceneLine": "docs/118-objects-the-lines.md::### O-3 · The hymnal · **THE TOWN, COMING DOWN** · USE - *without the hymnal*"
           },
           {
@@ -1043,9 +1043,9 @@
               "T_LINEN_ASKED": true,
               "T_HYMNAL_TAKEN": true
             },
-            "say": "At the end of the line, head bowed. The plate has come down it, hand to hand, and stopped with me.",
+            "say": "I stood at the end of the line, and I looked at my boots. The plate came along, hand to hand, and it stopped at me.",
             "then": [
-              "I am holding Mr. Pike's collection. It is the most money I have touched since Providence, and every eye on this hill knows whose it is not.",
+              "I'm holding Mr. Pike's collection! I haven't touched this much money since Providence, and there isn't an eye on this hill that thinks it's mine.",
               {
                 "speaker": "sowerby_gate",
                 "line": "Mr. Grubb. The plate."
@@ -1072,7 +1072,7 @@
         ]
       },
       "overrides": {
-        "TALK_TO": "They have just been spoken to for an hour. I'll let them recover."
+        "TALK_TO": "They've had an hour of the Reverend. I'll let them get over it."
       },
       "walkTo": {
         "x": 640,
@@ -1123,29 +1123,29 @@
             "when": {
               "T_HILL_PRAYER": false
             },
-            "say": "Not with half the town watching. A man climbing into his own coffin draws a crowd, and I already have one.",
+            "say": "I can't, not with half the town looking. If you climb into your own coffin, you draw a crowd, and I've already got one.",
             "sceneLine": "docs/110-act-three-scenes.md::### THE LINES · **THE HEARSE** · USE, while stalled, before the prayer"
           },
           {
             "when": {
               "T_HILL_PRAYER": true
             },
-            "say": "In the back, and into my own box.",
+            "say": "I got in the back, and I got in the box.",
             "then": [
               "Ahead of schedule.",
               {
                 "speaker": "thad",
-                "line": "Grievance went through the gate before the amen.",
+                "line": "Grievance was through that gate before he'd got to amen.",
                 "overBlack": true
               },
               {
                 "speaker": "thad",
-                "line": "Behind us, Reverend Sowerby asked the Lord to look kindly on this creature, and opened his eyes to find the creature gone.",
+                "line": "The Reverend was asking the Lord to look kindly on this creature, and he opened his eyes, and there wasn't a creature.",
                 "overBlack": true
               },
               {
                 "speaker": "thad",
-                "line": "It was a smoother ride than the stagecoach. I recommend it to anyone, at the end.",
+                "line": "It was a lovely ride. It beat the coach! I'd tell anybody to try it, when they've finished.",
                 "overBlack": true
               }
             ],
@@ -1164,29 +1164,29 @@
             "when": {
               "T_HILL_PRAYER": false
             },
-            "say": "Not with half the town watching. A man climbing into his own coffin draws a crowd, and I already have one.",
+            "say": "I can't, not with half the town looking. If you climb into your own coffin, you draw a crowd, and I've already got one.",
             "sceneLine": "docs/110-act-three-scenes.md::### THE LINES · **THE HEARSE** · USE, while stalled, before the prayer"
           },
           {
             "when": {
               "T_HILL_PRAYER": true
             },
-            "say": "In the back, and into my own box.",
+            "say": "I got in the back, and I got in the box.",
             "then": [
               "Ahead of schedule.",
               {
                 "speaker": "thad",
-                "line": "Grievance went through the gate before the amen.",
+                "line": "Grievance was through that gate before he'd got to amen.",
                 "overBlack": true
               },
               {
                 "speaker": "thad",
-                "line": "Behind us, Reverend Sowerby asked the Lord to look kindly on this creature, and opened his eyes to find the creature gone.",
+                "line": "The Reverend was asking the Lord to look kindly on this creature, and he opened his eyes, and there wasn't a creature.",
                 "overBlack": true
               },
               {
                 "speaker": "thad",
-                "line": "It was a smoother ride than the stagecoach. I recommend it to anyone, at the end.",
+                "line": "It was a lovely ride. It beat the coach! I'd tell anybody to try it, when they've finished.",
                 "overBlack": true
               }
             ],
@@ -2182,11 +2182,11 @@
         "lines": [
           {
             "speaker": "thad",
-            "line": "Boot Hill. Mr. Pike's board is at the back, where they put a man who is not expected to have callers."
+            "line": "This is Boot Hill. Mr. Pike's right at the back. I don't think they were expecting anybody to call."
           },
           {
             "speaker": "thad",
-            "line": "A coach, four dollars, and my father's best handwriting. I had better at least knock."
+            "line": "I've come on a coach, and I've spent all my money, and I've got my father's best handwriting. I'd better at least say hello."
           }
         ],
         "after": {
@@ -2207,7 +2207,7 @@
         "lines": [
           {
             "speaker": "thad",
-            "line": "The procession has stopped at the gate. Everyone is looking at the mule, and the mule is looking at my coffin."
+            "line": "They've all stopped at the gate. Everybody's looking at the mule, and the mule's looking at my coffin."
           }
         ],
         "note": "Doc 110 section 2, ARRIVING: said on the entry that stalls the procession, so once."
@@ -2271,19 +2271,19 @@
     "memorial_fanshawe": {
       "LOOK_AT": [
         {
-          "say": "The Colonel, in front, hat in hand, grieving handsomely. He has left the wreath where it will be seen from the road.",
+          "say": "There he is, right at the front, with his hat off, being sad beautifully. He's put the wreath where you can see it from the road.",
           "repeat": [
-            "He put a coin in the plate from high enough up that everybody heard it land.",
-            "He has been out of his office for an hour. I am the only man on this hill who knows exactly how long."
+            "He put a coin in the plate, and he dropped it from high up, so that we'd all hear.",
+            "He's been out of his office for an hour. I'm the only one up here who's been counting."
           ]
         }
       ],
       "LISTEN_TO": [
         {
-          "say": "'A great loss,' he is saying, to a man who has just asked him who Pike was.",
+          "say": "'A great loss,' he's saying. The other man's just asked him who Pike was.",
           "repeat": [
-            "His watch chain. He has looked at it twice and at the town below it once.",
-            "Nothing. He is being seen, which he does very quietly."
+            "That's his watch chain. He's looked at his watch twice, and then he's looked at the town.",
+            "He isn't making any noise at all. He's just being looked at."
           ]
         }
       ],

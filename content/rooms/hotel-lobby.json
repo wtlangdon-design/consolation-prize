@@ -212,7 +212,7 @@
             "when": {
               "T_CLERK_MET": false
             },
-            "say": "A register, open, with a pen beside it. Forty-one names, and none of them mine yet.",
+            "say": "It's the register, and there's a pen, all ready. There are forty-one people in there. I'm not one of them yet.",
             "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: LINES THAT WAIT FOR THEIR MOMENT · **THE REGISTER** - LOOK"
           },
           {
@@ -223,7 +223,7 @@
               },
               "T_OBITUARY": true
             },
-            "say": "My line is ruled through, respectfully. The clerk did it with a straightedge. In this town even the erasures are filed."
+            "say": "They've crossed me out, very respectfully. He used a ruler."
           },
           {
             "say": "There I am! 'Thaddeus Grubbe.' They've put an E on the end. I think it's complimentary.",
@@ -441,7 +441,7 @@
               "T_KEY_TAKEN": false,
               "T_ROOM_GRANTED": true
             },
-            "say": "Number nineteen. Mine, by arrangement with a piano. The clerk watched it leave the rack as if it might not come back, which shows how little he knows of my alternatives.",
+            "say": "That's nineteen, and it's mine! I paid for it with a piano. The clerk watched it go as if he'd never see it again. He doesn't know how little else I've got on.",
             "set": {
               "T_KEY_TAKEN": true
             },
@@ -454,7 +454,7 @@
             "when": {
               "T_KEY_TAKEN": true
             },
-            "say": "The other three belong to men I have never seen. I shall leave them their mystery.",
+            "say": "I've never seen the other three. They might be very nice. I'm leaving their keys alone.",
             "sceneLine": "docs/121-the-not-done-list.md::### N-3 and N-4 · The objects: the lines · **THE KEY RACK** · *the hotel lobby, once he has a room* - PICK UP, *again*"
           }
         ]
@@ -501,7 +501,7 @@
               },
               "T_OBITUARY": true
             },
-            "say": "Horsehair, sighing, same as when I was alive."
+            "say": "It sighed at me, just the way it did when I was alive."
           },
           {
             "say": "That's horsehair, settling back down. It's got a longer sigh than I have.",

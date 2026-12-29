@@ -1368,7 +1368,7 @@
           "when": {
             "T_ASSAY_RUN": true
           },
-          "say": "Winnie, at the window, with a number she believes written in her book. She looks, for once, like somebody who has been paid.",
+          "say": "She's written down a number, and she believes it. I've never seen her look like that. She looks as if somebody's finally paid her.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: WHAT IS TRUE LATER · **WINNIE LEDGER** · *at her window, once she has run my assay* - LOOK"
         },
         {
@@ -1376,7 +1376,7 @@
             "T_DEATH_CERTIFIED": true,
             "T_STRIKE_FOUND": false
           },
-          "say": "Winnie, writing. She has certified me dead and has not once looked at me as if I were.",
+          "say": "She's written me down as dead, and she hasn't treated me any differently. I do like that.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: WHAT IS TRUE LATER · **WINNIE LEDGER** · *at her window, once she has certified me* - LOOK"
         },
         {
@@ -1387,14 +1387,14 @@
             "T_DEATH_CERTIFIED": false,
             "T_STRIKE_FOUND": false
           },
-          "say": "Winnie Ledger, writing. Every line she writes is true, which in this town makes her the most dangerous person in it.",
+          "say": "That's Winnie, writing. It's all true, everything she puts down. In this town, that makes her dangerous.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: WHAT IS TRUE LATER · **WINNIE LEDGER** · *at her window, once Act II has begun* - LOOK"
         },
         {
-          "say": "A woman writing, in a hand I can tell is neat from here. She hasn't looked up either, but hers feels like a decision.",
+          "say": "She's writing, and I can see how neat it is from here. She hasn't looked up. I think she's decided not to.",
           "repeat": [
-            "She hasn't crossed out a single word. I've never managed a page like that, and mine were mostly my name.",
-            "She knows I'm here. She is letting the pen finish its sentence first."
+            "She hasn't crossed anything out! I can't get to the end of a page like that, and mine were mostly my name.",
+            "She knows I'm here. She's just letting the pen finish."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **WINNIE LEDGER** - LOOK"
         }
@@ -1403,7 +1403,7 @@
     "winnie_at_board": {
       "LOOK_AT": [
         {
-          "say": "Winnie, out from behind her counter and down at the floor. In all my visits it's the first I've seen of her below the window.",
+          "say": "She's come out from behind the counter, and she's down on the floor! I'd never seen her below the elbows.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **WINNIE LEDGER** · *at the loose board* - LOOK"
         }
       ]

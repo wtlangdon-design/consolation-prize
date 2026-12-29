@@ -301,8 +301,8 @@ Twelve rooms, fully written. These include every load-bearing room and every spe
 > "Nothing."
 
 *The tenth marker the player checks:*
-> **LOOK:** "Ezra Pike. The man who was going to give me my start. Six years gone, and nobody thought to tell my father."
-> **LISTEN:** "Nothing. I have come a very long way to hear it."
+> **LOOK:** "That's Ezra Pike. He was going to give me my start. Six years gone, and nobody thought to tell my father."
+> **LISTEN:** "Not a word. I came such a long way, too."
 
 **PIKE'S NEIGHBOR** · **THE FRESH PLOT** *(dug in Act III, for Thad)*
 > **LOOK:** "A grave, open, waiting, with my name on the marker. Frame has spelled it wrong."
@@ -351,7 +351,7 @@ When Hob digs him out, **the first thing that returns is the verb panel**, befor
 > "Rock."
 > "Rock. Identical to the last rock."
 > "This is the same rock. I'm confident it's the same rock."
-> "Rock. I have stopped drawing distinctions."
+> "That's rock. I used to have favorites."
 
 *The LOOK verb — the game's comedy engine for twenty hours — is systematically emptied out over about thirty selections. It is the funniest running joke in the game and it exists to teach the player, without a single line of instruction, to stop looking.*
 
@@ -1056,7 +1056,7 @@ The only prose line in the entire room, on the correct spot:
 > **LISTEN:** "Cloth, filling and falling. The hill's got its sails up."
 
 **THE COLLAR ADVERTISEMENT**
-> **LOOK:** "A printed advertisement for detachable collars, pinned inside the door. The gentleman modeling them is square-jawed, confident, and — I am increasingly sure — the same man as in every printed image in this town."
+> **LOOK:** "It's an advertisement for collars, stuck up inside the door. He's got a very square jaw, and he's very sure of himself. I know that face. I've seen it all over town."
 > **LISTEN:** "Paper on a nail. The gentleman keeps his own counsel."
 
 **THE TICKET RAIL**
@@ -1327,11 +1327,11 @@ bark budget, not here.
 
 **THE FALSE FRONTS** *(act: 2)*
 > **LOOK:** "Two stories in front, one behind, same as ever — but now every doorway says good morning to me by name! Approximately by name. It's a start."
-> **LISTEN:** "Wind behind them, and under it, my own name being discussed. Approximately my name."
+> **LISTEN:** "There's somebody back there, talking about me. It's nearly my name."
 
 **POSTED NOTICES** *(act: 3)*
 > **LOOK:** "My own funeral notice, very prominently posted! 'THE PIANO MAN, MOURNED BY ALL.' At last, Frame has found a way of spelling me he can't get wrong."
-> **LISTEN:** "Paper in wind. One of those sheets is my whole official existence, flapping."
+> **LISTEN:** "One of those is all there is of me, officially, and it's flapping."
 
 **THE IMPROVEMENT COMPANY SIGN** *(act: 3)*
 > **LOOK:** "Fresh gilt on the lettering. Business is good. The Company's business is the search, and the search has just outlived its most annoying obstacle, which was me. I'm not finished being annoying."
@@ -1346,15 +1346,15 @@ bark budget, not here.
 > **LISTEN:** "Wind, and two men agreeing I was a fine fellow. Neither one ever met me. I'm touched."
 
 **THE WATER TROUGH** *(act: 3)*
-> **LOOK:** "My reflection, in three inches of water. For a man the whole town has buried, I look remarkably well. A touch worried about the eyes."
+> **LOOK:** "There I am, in three inches of water. I look very well, for a man they've buried. I'm a touch worried round the eyes."
 > **LISTEN:** "Something's still living in it. So am I, whatever the paper says."
 
 **THE BOARDWALK** *(act: 3)*
 > **LOOK:** "Six inches above the mud. People still step aside for me, then remember I'm dead and look terribly embarrassed. I raise my hat to put them at their ease."
 
 **THE MUD** *(act: 3)*
-> **LOOK:** "Dear old mud. The one thing on this street that treats me exactly as it did before I died."
-> **LISTEN:** "Not a sound. The mud sent no flowers."
+> **LOOK:** "Dear old mud. I died, and it hasn't treated me any differently."
+> **LISTEN:** "Not a squelch. I notice it didn't send flowers."
 
 **THE HILLS** *(act: 3)*
 > **LOOK:** "Every pick in those hills is still looking for Mott's strike. Nobody's looking for me. I find I mind."
@@ -1368,14 +1368,14 @@ bark budget, not here.
 
 **THE FALSE FRONTS** *(act: 4)*
 > **LOOK:** "Two stories in front, one behind. I used to call these the town's lie. I've since met the town's lie. These are just carpentry."
-> **LISTEN:** "Wind behind them, and nothing else. They never pretended otherwise."
+> **LISTEN:** "That's just the wind, back there. They didn't promise me anything else."
 
 **A DOG** *(act: 4)*
 > **LOOK:** "Good old dog. He was here before the rumor, he'll be here after it, and he's never once looked worried. I'd pay handsomely for his secret, if I had anything to pay with."
 
 **THE HILLS** *(act: 4)*
 > **LOOK:** "Every pick in those hills is after Mott's strike. Mott never struck anything. They all look so busy."
-> **LISTEN:** "Picks, far off. Honest work, every stroke of it, on a story."
+> **LISTEN:** "That's picks, a long way off. They're all digging as hard as they can, and it's only a story."
 
 ## ROOM 3 — THE BOUNTIFUL NUGGET
 
@@ -1387,7 +1387,7 @@ bark budget, not here.
 > **LOOK:** "I tune it every time I'm in. It's the only thing in Consolation that comes out more honest after I've been at it."
 
 **THE PIANO** *(act: 4)*
-> **LOOK:** "Tuned, and staying tuned. The room plays it softer now, like it knows what it cost."
+> **LOOK:** "It's in tune, and it's stayed in tune! They play it a bit softer now. I think they've noticed."
 > **LISTEN:** "A. Four hundred and forty. In this town, at last, that's not a foreign language."
 
 *New writing, errata 113's act-change pass (doc 92):*
@@ -1396,13 +1396,13 @@ bark budget, not here.
 > **LOOK:** "The stove, still lit. I've been buried since I last looked at it, and it's still the warmest thing in here."
 
 **THE MIRROR** *(act: 3)*
-> **LOOK:** "I look like a man who has recently been buried and is being brave about it."
+> **LOOK:** "I look like a man who's just been buried, and doesn't want any fuss."
 
 **THE MIRROR** *(act: 4)*
 > **LOOK:** "I look like a man who knows something the whole room doesn't. It's not a good look on me. I'm keeping it."
 
 **THE PATRONS** *(act: 3)*
-> **LISTEN:** "Talk, all at the same volume. I came up once, between a mule and the price of flour."
+> **LISTEN:** "They're all talking at once. I came up, between a mule and the price of flour."
 
 **THE PATRONS** *(act: 4)*
 > **LOOK:** "Men drinking to Mott's strike, who'll be up at dawn to dig for it. I could tell them. I'm not sure who that would help."
@@ -1424,8 +1424,8 @@ bark budget, not here.
 ## ROOM 7 — CLAIMS REGISTRAR
 
 **THE COUNTER** *(act: 3)*
-> **LOOK:** "Somewhere behind that partition is a certificate asserting my death, filed correctly, in perfect order. It is the best-organized thing that has ever happened to me."
-> **LISTEN:** "Sump, stamping. Every third document is somebody becoming official. I know the weight of it now."
+> **LOOK:** "There's a certificate back there that says I'm dead, and it's in exactly the right drawer. I've never been so well looked after."
+> **LISTEN:** "That's Mr. Sump, stamping. Every so often somebody goes official. I've been one of those."
 
 *New writing, errata 113's act-change pass (doc 92):*
 
@@ -1438,10 +1438,10 @@ bark budget, not here.
 ## ROOM 12 — THE MERCANTILE
 
 **THE CREDIT LEDGER** *(act: 3)*
-> **LOOK:** "My account is ruled off and marked DECEASED. Cleanest my finances have ever looked."
+> **LOOK:** "He's ruled a line under me, and he's written DECEASED. I don't owe a thing! It's the best my money's ever looked."
 
 **THE DYNAMITE CRATE** *(act: "3-4")*
-> **LOOK:** "Still beside the stove. The town has survived twelve years of lies and one crate of dynamite, and I no longer know which is the greater miracle."
+> **LOOK:** "It's still there, next to the stove. That's twelve years, and nobody's been blown up. I don't know how this town does it."
 
 *New writing, errata 113's act-change pass (doc 92):*
 
@@ -1450,7 +1450,7 @@ bark budget, not here.
 
 **THE STOVE** *(act: 3)*
 > **LOOK:** "The stove where the town's opinions are formed. This week the opinion is me, and it's very generous, considering."
-> **LISTEN:** "Iron ticking, and my name, said kindly."
+> **LISTEN:** "That's the stove, ticking, and that's my name, and somebody's being nice about it."
 
 **THE PANS** *(act: 4)*
 > **LOOK:** "Gold pans to the ceiling. He's never had to reorder. I know why now, and I wish I didn't."
@@ -1458,13 +1458,13 @@ bark budget, not here.
 ## ROOM 14 — BOOT HILL
 
 **MY OWN PLOT** *(act: "3-4")*
-> **LOOK:** "My plot, my headboard, HE TUNED. I visit. It is restful, in the way of problems that have been filed."
+> **LOOK:** "My plot, my headboard, HE TUNED. I visit. It's very peaceful. It's the only thing I've ever finished."
 > **LISTEN:** "Wind in the oats. My grave is the only one here whose tenant can review the accommodations, and I give it high marks."
 
 ## ROOM 18 — HOTEL LOBBY
 
 **THE REGISTER** *(act: 3)*
-> **LOOK:** "My line is ruled through, respectfully. The clerk did it with a straightedge. In this town even the erasures are filed."
+> **LOOK:** "They've crossed me out, very respectfully. He used a ruler."
 
 *New writing, errata 113's act-change pass (doc 92):*
 
@@ -1475,7 +1475,7 @@ bark budget, not here.
 > **LOOK:** "The lobby clock, nineteen minutes off the Registrar's. After what I've learned, a lie that small is practically good manners."
 
 **THE SETTEE** *(act: 3)*
-> **LISTEN:** "Horsehair, sighing, same as when I was alive."
+> **LISTEN:** "It sighed at me, just the way it did when I was alive."
 
 **THE ENGRAVING** *(act: 4)*
 > **LOOK:** "The Bay of Naples, carried four hundred miles on purpose. Somebody here believed in something real once. I've started to respect that."
@@ -1502,22 +1502,22 @@ bark budget, not here.
 *(Errata 350: THE HOLE had an act 3 LOOK and LISTEN here. Both are struck. The LOOK called the hole the front door of a fortune an act before Thad works it out, and the LISTEN remarked on the one line the game rests on, which no line may do (doc 92 rule 2; doc 54, A5). In Act III the hole says what it has always said.)*
 
 **THE CLAIM MARKER (MINE)** *(act: 4)*
-> **LOOK:** "Prosperity. Named by a liar, bought by a fool, and correct the entire time. There is a sermon in that and Sowerby cannot have it."
+> **LOOK:** "Prosperity! It was a joke when they sold it to me, and I wrote it on, and it was right all along. I'm not telling the Reverend. He'd charge."
 
 ## ROOM 30 — MOTT'S SUPPOSED SITE
 
 **THE SITE ENTIRE** *(act: 4)*
-> **LOOK:** "The famous nothing, resting. The pilgrims have stopped coming — the gold has an address now, and it was never this one. The moon can have its claim back."
-> **LISTEN:** "Wind in the workings, same as ever. It sounds different when it is no longer lying to anyone."
+> **LOOK:** "It's having a rest. Nobody comes to look at it any more. The gold's got an address now, and this was never it."
+> **LISTEN:** "That's just the wind, same as always. It sounds nicer when it isn't lying to anybody."
 
 ## ROOM 10 — IMPROVEMENT COMPANY LOBBY
 
 **THE PROSPECTUS RACK** *(act: 4)*
-> **LOOK:** "The rack is empty. TERRITORY OF TOMORROW has gone out of print, and nobody has said when."
+> **LOOK:** "There's none left! They've run out of TERRITORY OF TOMORROW, and nobody's said if there's going to be any more."
 > **LISTEN:** "The draft, unemployed."
 
 **THE CHAIRS** *(act: 4)*
-> **LOOK:** "Six chairs, and for the first time in Company history, nobody waiting in any of them. Comfort with no takers. It is the saddest furniture in the territory and I cannot spare it a full minute."
+> **LOOK:** "That's six chairs, and there's nobody waiting. I nearly sat in one, to cheer them up."
 
 *New writing, errata 113's act-change pass (doc 92):*
 
@@ -1525,20 +1525,20 @@ bark budget, not here.
 > **LOOK:** "Half-drawn, at the same angle, as if the building were in mourning. It isn't. It's always like this."
 
 **THE MODEL** *(act: 4)*
-> **LOOK:** "A scale model of a town built on a strike that never was. Beautifully made. Like the strike."
+> **LOOK:** "It's a lovely little town, and it's built on something that didn't happen. So was the big one."
 
 ## ROOM 9 — THE CLARION OFFICE
 
 *New writing, errata 113's act-change pass (doc 92):*
 
 **THE SPIKE** *(act: 3)*
-> **LOOK:** "A paper spike, loaded with stories that didn't run. Somewhere in there is the version of me that lived."
+> **LOOK:** "That's where the stories go when they don't get printed. I'm in there somewhere, alive."
 
 **THE PRESS** *(act: 4)*
 > **LOOK:** "The press, running Mott's legend again. Twelve years of front pages, and I've met the man who'd be most embarrassed by them."
 
 **THE WINDOW** *(act: 3)*
-> **LISTEN:** "Main Street, and someone reading aloud about the Piano Man. Both of them are pleased."
+> **LISTEN:** "There's somebody out there, reading about the Piano Man to somebody else. They're both enjoying it."
 
 ## ROOM 13 — THE UNDERTAKER'S
 
@@ -1564,7 +1564,7 @@ bark budget, not here.
 > **LOOK:** "The same shirt and the same long underwear, still at half mast. I've decided to take it personally."
 
 **THE ALLEY ITSELF** *(act: 4)*
-> **LOOK:** "The space behind Main Street, where the false fronts stop pretending. I used to come here for the honesty. Now I bring my own."
+> **LOOK:** "This is where the fronts stop pretending. I used to come round here for a bit of honesty. I've got my own now."
 
 **THE MUD** *(act: 4)*
 > **LOOK:** "Alley mud. Hob's boots have been through it every night for twelve years, and I never once looked down."
@@ -1584,7 +1584,7 @@ bark budget, not here.
 *New writing, errata 113's act-change pass (doc 92):*
 
 **THE CRYSTAL BALL** *(act: 3)*
-> **LOOK:** "A glass ball. In it: the tent, upside down, and me, small, and apparently deceased. I look well, considering."
+> **LOOK:** "There's the tent, upside down, and there's me, very small. I'm supposed to be dead. I look very well on it."
 
 **THE CHART** *(act: 4)*
 > **LOOK:** "A chart of the humors of the earth, entirely invented, and it took somebody weeks. In this town that's practically a founding document."

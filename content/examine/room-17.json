@@ -145,7 +145,7 @@
         "That's the bolt, ticking. Yes, it's bolted."
       ],
       "overrides": {
-        "PICK_UP": "It's bolted down, which I take to be doctrine informed by experience."
+        "PICK_UP": "It's bolted down. They've had people like us in before."
       }
     },
     {
@@ -212,9 +212,9 @@
   ],
   "exitsAndUnplaced": {
     "REVEREND SOWERBY": {
-      "PICK_UP": "There would be a charge. There is a charge for everything here, including, I suspect, the suggestion.",
-      "PUSH": "He would bless me for it, at the standard rate.",
-      "USE": "He is available, by the word."
+      "PICK_UP": "There'd be a charge. I think there's a charge for asking.",
+      "PUSH": "He'd bless me, and I'd get a bill.",
+      "USE": "He's for hire, a word at a time."
     }
   }
 }

@@ -583,19 +583,19 @@
             "T_VESSEL_FOUND": true,
             "T_ASSAY_ADJOURNED": false
           },
-          "say": "Not across the line. There are amendments."
+          "say": "I can't go over the line. There are amendments about it."
         }
       ],
       "LOOK_AT": [
         {
           "sceneLine": true,
-          "say": "Deke Vessel! Same hat, smaller room."
+          "say": "It's Deke Vessel! He's got the same hat on. It's a smaller room."
         }
       ],
       "LISTEN_TO": [
         {
           "sceneLine": true,
-          "say": "He's humming. It stopped when I came in."
+          "say": "He was humming. He stopped when he saw me."
         }
       ]
     },
@@ -606,17 +606,17 @@
             "T_VESSEL_FOUND": true,
             "T_ASSAY_ADJOURNED": false
           },
-          "say": "They are deliberating. I can hear them chewing the pencil."
+          "say": "They're thinking it over. I can hear somebody chewing the pencil."
         }
       ],
       "USE": [
         {
-          "say": "Nobody uses the judges. That is the one thing everyone here agrees on."
+          "say": "You can't use the judges. I think it's the only thing that everybody here agrees about."
         }
       ],
       "LOOK_AT": [
         {
-          "say": "A judge of the Assay, sitting where the lamp can't reach him. I suspect that's in the rules.",
+          "say": "He's a judge. He's sitting just where the lamp doesn't get to. I expect there's a rule.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **THE JUDGES** · *the first* - LOOK"
         }
       ]
@@ -628,17 +628,17 @@
             "T_VESSEL_FOUND": true,
             "T_ASSAY_ADJOURNED": false
           },
-          "say": "They are deliberating. I can hear them chewing the pencil."
+          "say": "They're thinking it over. I can hear somebody chewing the pencil."
         }
       ],
       "USE": [
         {
-          "say": "Nobody uses the judges. That is the one thing everyone here agrees on."
+          "say": "You can't use the judges. I think it's the only thing that everybody here agrees about."
         }
       ],
       "LOOK_AT": [
         {
-          "say": "The middle judge. He has not blinked once while I've stood here, which is either judicial or taxidermy.",
+          "say": "That's the middle one. He hasn't blinked once. I've blinked for both of us.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **THE JUDGES** · *the second* - LOOK"
         }
       ]
@@ -650,17 +650,17 @@
             "T_VESSEL_FOUND": true,
             "T_ASSAY_ADJOURNED": false
           },
-          "say": "They are deliberating. I can hear them chewing the pencil."
+          "say": "They're thinking it over. I can hear somebody chewing the pencil."
         }
       ],
       "USE": [
         {
-          "say": "Nobody uses the judges. That is the one thing everyone here agrees on."
+          "say": "You can't use the judges. I think it's the only thing that everybody here agrees about."
         }
       ],
       "LOOK_AT": [
         {
-          "say": "The third judge, at the dark end of the table, writing nothing down and remembering all of it.",
+          "say": "That's the third one, right down in the dark. He isn't writing it down. He's just going to remember it.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **THE JUDGES** · *the third* - LOOK"
         }
       ]
@@ -668,7 +668,7 @@
     "sowerby": {
       "LOOK_AT": [
         {
-          "say": "The Reverend Sowerby, holding the pencil. He keeps the score the way he keeps a funeral, by the word, and the words are not cheap.",
+          "say": "That's the Reverend, with the pencil. He's keeping the score. I hope he isn't charging for it.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **REVEREND SOWERBY** · *with the pencil* - LOOK"
         }
       ]

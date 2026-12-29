@@ -64,43 +64,43 @@ Nothing here changes a flag the rest of the game reads, a puzzle's answer outsid
 *Main Street on the funeral day, until the Colonel is through his door.*
 
 **ARRIVING** · *Main Street, the funeral day, after the street's own line*
-> "Not quite everyone. Colonel Fanshawe is in his own doorway, behind a wreath the size of a cartwheel. The doorway is the size of a door."
+> "Not quite everybody. The Colonel's stuck in his own doorway, behind a wreath as big as a cartwheel. The door's only as big as a door."
 
 **THE COMPANY'S DOOR** *(while the Colonel is in it: WALK TO, OPEN or USE)* — "The door is full of Colonel."
 
 ### THE COLONEL, IN HIS DOORWAY
 
-**LOOK** 1 "Black gloves, black hat, and a wreath of lilies he must have ordered by the acre. He has got it most of the way out, and himself none of the way." · 2 "He is pushing from inside, with great goodwill. The wreath is being reasonable about it and the door is not." · 3 "A ribbon across it says SINCERELY, in gilt. The rest of the word is still in the lobby."
-**LISTEN** 1 "Lilies, creaking. And behind them a man apologizing to a door." · 2 "'After you,' he says, to the wreath. It does not go." · 3 "Wire, straining. Somebody was paid by the lily."
+**LOOK** 1 "That's a black hat, and black gloves, and about an acre of lilies. He's got most of it out of the door, and he hasn't got any of himself out." · 2 "He's pushing from the inside, ever so politely. The wreath's doing its best. It's the door." · 3 "It says SINCERELY, across the front, in gold. The end of it's still indoors."
+**LISTEN** 1 "That's lilies, creaking, and there's a man in there saying sorry to a door." · 2 "He said, 'After you,' to the wreath. It didn't go." · 3 "That's the wire, straining. I think he paid by the lily."
 
 **THE TRIES**
 - TALK TO — **FANSHAWE:** "Mr. Grubb! A sad day. Pike was — I am told Pike was a great many things. You'll forgive my not shaking hands." *(second)* **FANSHAWE:** "No hurry, no hurry. They never start without me. I have seen to that."
-- PULL — "From this side, pulling brings me the wreath, and the Colonel directly after it. I should prefer them to go the other way."
-- PICK UP — "It took a florist and two boys to carry it here. There is one of me."
-- USE — "I put a hand on it, to look helpful. It is the kind of help he gives."
-- PUSH — "Shoulder to it, and—" **FANSHAWE:** "Obliged, Mr. Grubb! You are the only man in Consolation who has ever helped me out of my own office." *"Off he goes, with it on his arm like a wheel to be mended."* *"I have helped a man leave so that I can rob him, and he thanked me. I expect he will again."* → `T_COLONEL_OUT`
+- PULL — "If I pull, I'll get the wreath, and then I'll get the Colonel. I want them to go the other way."
+- PICK UP — "It took three people to get that here. There's only me."
+- USE — "I put a hand on it, so I'd look helpful. I learned that from him."
+- PUSH — "I got my shoulder to it, and—" **FANSHAWE:** "Obliged, Mr. Grubb! You are the only man in Consolation who has ever helped me out of my own office." *"There he goes, with it over his arm, like a wheel he's taking to be mended."* *"I've just helped a man out of the house so that I can rob it, and he said thank you."* → `T_COLONEL_OUT`
 
 ### II-3 · The double, earned
 
 *Fanshawe's office on the funeral day, with A COMPANY LEDGER in hand.*
 
 **THE SWAP, REFUSED** · USE A COMPANY LEDGER *on THE SUBMISSION LOG, before the ledger is ready*
-- *with the gilt on it and the spine whole* — "A year in gilt on the spine, facing his chair. And it has never once been opened. He would know it from the door."
-- *with the gilt gone and the spine whole* — "Plain enough now. But his opens flat at one place, like a hymnal at the favorite, and this one has never been asked to."
-- *with the spine broken and the gilt on it* — "It lies open like the other. And it wears its year on its back, in gold, which the other has the modesty not to."
+- *with the gilt on it and the spine whole* — "It's got a year on the back, in gold, and that'd be facing his chair. And it's never been opened. He'd spot it from the door."
+- *with the gilt gone and the spine whole* — "It's plain enough now. But his falls open at one place, like a hymnal at the good one. This one doesn't fall open at all."
+- *with the spine broken and the gilt on it* — "It lies open just like his. But it's got its year on its back, in gold, and his hasn't."
 
 **THE GILT** · USE THE HANDKERCHIEF *on A COMPANY LEDGER*
-- USE THE HANDKERCHIEF — "The year has come away on the Colonel's handkerchief." "It was that kind of gold. Most of it here is." → `T_LEDGER_PLAIN`
-- USE THE HANDKERCHIEF, *again* — "There is no more year to take off. The handkerchief has it now, and I notice it is the first thing of his I have ever marked."
+- USE THE HANDKERCHIEF — "The year has come away on the Colonel's handkerchief." "It's that sort of gold. There's a lot of it about." → `T_LEDGER_PLAIN`
+- USE THE HANDKERCHIEF, *again* — "There isn't any more year to take off. It's all on the handkerchief. I've finally left a mark on something of his."
 
 **THE SPINE** · USE A COMPANY LEDGER *on THE CHAIRS*
-- USE A COMPANY LEDGER — "Open on a chair, and sat on, briefly, as a visitor would." "Eleven chairs, and at last one of them has done something for me. The spine has gone in one place, as his has." → `T_LEDGER_CRACKED`
-- USE A COMPANY LEDGER, *again* — "Once is consulted. Twice is studied, and nobody has ever studied these."
+- USE A COMPANY LEDGER — "I opened it on a chair, and I sat on it, like somebody waiting to be seen." "He's got eleven chairs, and I've got some good out of one at last! The back's gone, in just the one place, like his." → `T_LEDGER_CRACKED`
+- USE A COMPANY LEDGER, *again* — "If I sit on it again, it'll look as if somebody's studied it. Nobody'd believe that."
 
 **THE WRONG TRIES**
-- **THE SABRE** · USE A COMPANY LEDGER — "It has never cut anything. I will not ask it to start on bookbinding."
-- **THE DECANTER** · USE A COMPANY LEDGER — "Whisky would take the gilt off, and leave a ring he would know by its year."
-- **THE PORTRAIT** · USE A COMPANY LEDGER — "I held it up to him. In oils he did not recognize it either."
+- **THE SABRE** · USE A COMPANY LEDGER — "I don't think it's ever cut anything. I'm not starting it on books."
+- **THE DECANTER** · USE A COMPANY LEDGER — "Whisky'd shift the gold, but it'd leave a ring. He'd know which bottle."
+- **THE PORTRAIT** · USE A COMPANY LEDGER — "I held it up, so he could see. The painting didn't know what it was, either."
 
 ### II-1 · The collection: the lines
 
@@ -112,10 +112,10 @@ Nothing here changes a flag the rest of the game reads, a puzzle's answer outsid
 
 **MR. PIKE'S COLLECTION** · *in Thad's hands, the Reverend's hand on it*
 **LOOK** 1 "Mr. Pike's collection, in my hands, with the Reverend's thumb on the rim. I can see my face in it, between a dollar and the button." · 2 "He holds it the way a man holds a hymn he means to finish. So do I." · 3 "Nine funerals of linen are in here somewhere. I can very nearly count them."
-**LISTEN** 1 "The coins, shifting toward whichever of us is winning." · 2 "The Reverend, breathing through his nose. It is the nearest he comes to an oath." · 3 "A hill full of people being quiet so as not to miss anything."
+**LISTEN** 1 "The coins, shifting toward whichever of us is winning." · 2 "That's the Reverend, breathing through his nose. I think that's him swearing." · 3 "A hill full of people being quiet so as not to miss anything."
 
 **THE PLATE, IN THE LINE**
-- PICK UP — "It is in the hands of a widow, and she has a firm grip on other people's generosity."
+- PICK UP — "A widow's got it. I wouldn't like to try."
 - USE THE TUNING FORK — "I rang it as it went by. It gave a full, round note. An empty one rings higher, and the Reverend has the ear for that."
 
 **THE REVEREND, AT THE GATE**
@@ -127,13 +127,13 @@ Nothing here changes a flag the rest of the game reads, a puzzle's answer outsid
 The asking is doc 57 D4's three lines, word for word, then his.
 
 **THE LINE**
-- USE, *before the Reverend is asked* — "If I stand in that line I shall be handed a plate, and expected to improve it."
-- USE, *after* — "At the end of the line, head bowed. The plate has come down it, hand to hand, and stopped with me." "I am holding Mr. Pike's collection. It is the most money I have touched since Providence, and every eye on this hill knows whose it is not." **SOWERBY:** "Mr. Grubb. The plate." "I have the rim." → `T_HOLDS_PLATE`
+- USE, *before the Reverend is asked* — "If I stand in that line, they'll hand me a plate, and they'll want me to put something in it."
+- USE, *after* — "I stood at the end of the line, and I looked at my boots. The plate came along, hand to hand, and it stopped at me." "I'm holding Mr. Pike's collection! I haven't touched this much money since Providence, and there isn't an eye on this hill that thinks it's mine." **SOWERBY:** "Mr. Grubb. The plate." "I have the rim." → `T_HOLDS_PLATE`
 
 **THE PLATE, HELD**
-- PUSH — "If I push, he has it. I have never won anything by pushing, except once today, and that was a wreath."
-- USE — "It is not mine to use. That is rather the position I am pressing."
-- PICK UP — "I have it. That is the whole difficulty, and he has the other half of it."
+- PUSH — "If I push, he's got it. I've only ever won one thing by pushing, and that was this morning, and that was a wreath."
+- USE — "I can't use it. It isn't mine. That's what I keep telling him about it."
+- PICK UP — "I've got it. So's he. That's what all this is about."
 - PULL — **SOWERBY:** *(He does not let go. Neither does Thad.)* "Mr. Grubb." *"Reverend. The whole town is watching two men hold a plate."* *"Nine funerals of linen."* **SOWERBY:** "Not in front of the bereaved." *"They are not bereaved. They never met him."* **SOWERBY:** *(long pause)* "I shall count it with my eyes shut. It is more respectful." "Nine funerals of linen. He starches with feeling." → THE LINEN MONEY, `T_LINEN_COLLECTED`
 
 PULL ends in doc 57 D4's own direction and line, word for word.
@@ -142,8 +142,8 @@ PULL ends in doc 57 D4's own direction and line, word for word.
 
 ### COLONEL FANSHAWE, HAT IN HAND
 
-**LOOK** 1 "The Colonel, in front, hat in hand, grieving handsomely. He has left the wreath where it will be seen from the road." · 2 "He put a coin in the plate from high enough up that everybody heard it land." · 3 "He has been out of his office for an hour. I am the only man on this hill who knows exactly how long."
-**LISTEN** 1 "'A great loss,' he is saying, to a man who has just asked him who Pike was." · 2 "His watch chain. He has looked at it twice and at the town below it once." · 3 "Nothing. He is being seen, which he does very quietly."
+**LOOK** 1 "There he is, right at the front, with his hat off, being sad beautifully. He's put the wreath where you can see it from the road." · 2 "He put a coin in the plate, and he dropped it from high up, so that we'd all hear." · 3 "He's been out of his office for an hour. I'm the only one up here who's been counting."
+**LISTEN** 1 "'A great loss,' he's saying. The other man's just asked him who Pike was." · 2 "That's his watch chain. He's looked at his watch twice, and then he's looked at the town." · 3 "He isn't making any noise at all. He's just being looked at."
 
 **THE COLONEL'S TRIES**
 - TALK TO — **FANSHAWE:** "A beautiful service, Mr. Grubb. I wept. I always do. It is very good for the Company." *(second)* **FANSHAWE:** "Walk down with me! No? Another time. My door is always open."

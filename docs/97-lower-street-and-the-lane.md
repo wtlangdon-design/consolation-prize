@@ -88,9 +88,9 @@
 
 *The bell-ringer (doc 07 #4) stands on the church steps beside the bell. These answer a wrong verb on him; his tree and his barks are doc 07's.*
 
-> **THE BELL-RINGER** · PICK UP — "I am not going to pick up the bell-ringer. He is the only thing holding the bell up, morally."
-> **THE BELL-RINGER** · PUSH — "He sways enough on his own. I'm not going to add a vote."
-> **THE BELL-RINGER** · USE — "He has one use, and he is already putting it to work, half a step flat."
+> **THE BELL-RINGER** · PICK UP — "I'm not picking up the bell-ringer. I think he's what's holding the bell up."
+> **THE BELL-RINGER** · PUSH — "He's swaying already. I'd hate to settle it."
+> **THE BELL-RINGER** · USE — "He's only got the one job, and he's doing it now, half a step flat."
 
 ---
 

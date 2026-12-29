@@ -204,7 +204,7 @@
                 "atMost": 4
               }
             },
-            "say": "The rack is empty. TERRITORY OF TOMORROW has gone out of print, and nobody has said when."
+            "say": "There's none left! They've run out of TERRITORY OF TOMORROW, and nobody's said if there's going to be any more."
           },
           {
             "say": "CONSOLATION: TERRITORY OF TOMORROW! There's a drawing of the town, and it's got a river. I've been all over this town. I'd have noticed a river.",
@@ -297,7 +297,7 @@
                 "atMost": 4
               }
             },
-            "say": "A scale model of a town built on a strike that never was. Beautifully made. Like the strike."
+            "say": "It's a lovely little town, and it's built on something that didn't happen. So was the big one."
           },
           {
             "say": "It's Consolation, only finished! There's a bank, and an opera house, and another church, and a park. It's beautiful work. From the dust, it's been beautiful for some time.",
@@ -645,7 +645,7 @@
               },
               "T_FANSHAWE_BEATEN": true
             },
-            "say": "Six chairs, and for the first time in Company history, nobody waiting in any of them. Comfort with no takers. It is the saddest furniture in the territory and I cannot spare it a full minute."
+            "say": "That's six chairs, and there's nobody waiting. I nearly sat in one, to cheer them up."
           },
           {
             "say": "Look at those! I've slept on worse than that, and paid for it.",
@@ -1147,10 +1147,10 @@
     "lobby_clerk": {
       "LOOK_AT": [
         {
-          "say": "A clerk with both hands flat on a bare desk, guarding it.",
+          "say": "He's got both hands flat on the desk, and there's nothing on it. He's guarding it.",
           "repeat": [
-            "There's nothing on the desk to guard. He guards it anyway. That is what makes him good at it.",
-            "He sits very straight. I think the chair was issued to him with instructions."
+            "There isn't a thing on that desk to guard, and he's guarding it anyway. I call that dedication.",
+            "He's sitting up very straight. I think the chair came with a letter."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE COMPANY'S CLERK** - LOOK"
         }

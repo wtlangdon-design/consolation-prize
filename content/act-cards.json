@@ -10,21 +10,21 @@
     "2": {
       "room": "main_street",
       "say": [
-        "I have decided. The richest strike in the territory is next door to my mud, and gold doesn't stop at a fence. Mr. Sump has Claim One's filing, and I am going to read it."
+        "I've made up my mind! The richest strike in the territory's right next door to my mud, and gold doesn't stop at a fence. Mr. Sump's got Claim One's filing, and I'm going to read it."
       ],
       "due": "T_ACT_II_OPENING"
     },
     "3": {
       "room": "main_street",
       "say": [
-        "I have decided. Claim One's filing is a blank page, and Mr. Fanshawe will pay eleven thousand dollars to keep it blank. The rest of Claim One is behind Mr. Sump's sealed door, and I am going through it."
+        "I've made up my mind. Claim One's filing is a blank page, and Mr. Fanshawe'd pay eleven thousand dollars to keep it blank. The rest of it's behind Mr. Sump's sealed door, so that's where I'm going."
       ],
       "due": "T_ACT_III_OPENING"
     },
     "4": {
       "room": "thads_room",
       "say": [
-        "Packed. It didn't take long; there was less to pack than there was to leave. There will be a coach east, and I mean to be on it. I am going to look at my mud once more first, because nobody else will."
+        "I'm packed! It didn't take long. There's a coach going east, and I'm going to be on it. I just want one more look at my mud first. It hasn't got anybody to say goodbye to it but me."
       ],
       "due": "T_ACT_IV_OPENING"
     }

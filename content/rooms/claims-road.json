@@ -209,17 +209,17 @@
         ],
         "WALK_TO": [
           {
-            "say": "Claims up every one of these paths, and the whole hillside is stakes. A man would need a map to find anything up there, and a good one."
+            "say": "There's a claim up every one of these paths. It's nothing but stakes. I'd need a map to find anybody up there, and it'd have to be a good one."
           }
         ],
         "USE": [
           {
-            "say": "Claims up every one of these paths, and the whole hillside is stakes. A man would need a map to find anything up there, and a good one."
+            "say": "There's a claim up every one of these paths. It's nothing but stakes. I'd need a map to find anybody up there, and it'd have to be a good one."
           }
         ],
         "OPEN": [
           {
-            "say": "Claims up every one of these paths, and the whole hillside is stakes. A man would need a map to find anything up there, and a good one."
+            "say": "There's a claim up every one of these paths. It's nothing but stakes. I'd need a map to find anybody up there, and it'd have to be a good one."
           }
         ]
       },

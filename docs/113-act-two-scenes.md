@@ -27,17 +27,17 @@ That is the ruling these lines are written under: new lines for these three scen
 *Fanshawe's office on the funeral day, Fanshawe on the hill.*
 
 **THE SUBMISSION LOG** · *on the funeral day, until the swap*
-- PICK UP — "He knows where this book lies to the inch. A bare patch of desk would be read before he had his gloves off." *(second)* "Not and leave a gap. Something has to lie there when he comes back, and it has to be green."
-- OPEN — "Nine years, one day a month, in one hand. I could read it here until the hymns ran out, and Miss Ledger would still have only my word for it. She does not take words."
-- PUSH, *or* PULL — "I moved it an inch, and then I moved it back, and now I am not certain it is the right inch."
+- PICK UP — "He knows just where this book goes. If I take it, there's a bare patch, and he'll see that before he's got his gloves off." *(second)* "I can't leave a gap. There's got to be something lying there when he gets back, and it's got to be green."
+- OPEN — "It's nine years, a day every month, and it's all the same writing. I could stand here and read it till they've run out of hymns, and Miss Ledger'd still only have my word for it. She doesn't take words."
+- PUSH, *or* PULL — "I moved it an inch, and I moved it back. Now I don't know if it's the same inch."
 
 **THE LEDGERS** · *on the funeral day*
-- PICK UP, *the first time* — "Eighteen fifty-one. Green, gilt, and exactly as thick as every other year. The shelf closes over the gap without being asked." → A COMPANY LEDGER
-- PICK UP, *with the ledger taken* — "One year is all I need. They are all the same year."
-- OPEN — "Income, outgoings, and a balance so reasonable it could run for office."
+- PICK UP, *the first time* — "That's eighteen fifty-one. It's green, and it's gold, and it's as thick as all the rest. The others leaned over, and now there isn't a gap." → A COMPANY LEDGER
+- PICK UP, *with the ledger taken* — "I only want the one year. They're all the same year anyway."
+- OPEN — "There's money in, and there's money out, and it all comes out so sensibly that I'd vote for it."
 
 **THE SWAP** · USE A COMPANY LEDGER *on THE SUBMISSION LOG*
-- USE A COMPANY LEDGER — "The log up, the ledger down where it lay, and an inch to the left." "From the door it is the same desk. He reads the room. I am counting on him not to read the books." → THE SUBMISSION LOG; A COMPANY LEDGER leaves inventory.
+- USE A COMPANY LEDGER — "The log comes up, and the ledger goes down, and then it goes an inch to the left." "From the door, it's the same desk. He'll look at the room. I'm hoping he won't look at the books." → THE SUBMISSION LOG; A COMPANY LEDGER leaves inventory.
 
 Doc 54's line for the log ("Nine years of priority submissions…") is said after the direction and before the new one, unchanged.
 
@@ -50,7 +50,7 @@ Doc 54's line for the log ("Nine years of priority submissions…") is said afte
 - **THE DECANTER** · USE — "I'd better not. I like to have all my wits in here, and I only brought the usual number."
 - **THE LEDGER ON THE DESK** · PICK UP — "It's doing my lying for me. I'd better let it get on."
 - **THE LEDGER ON THE DESK** · OPEN — "If I crack the spine, it'll look read. Then he might read it."
-- **THE LEDGERS** · USE A COMPANY LEDGER — "It has one more thing to do before it goes home."
+- **THE LEDGERS** · USE A COMPANY LEDGER — "It isn't finished yet. It's got one more job."
 
 ### B · The stake
 
@@ -58,27 +58,27 @@ Doc 54's line for the log ("Nine years of priority submissions…") is said afte
 
 **THE CLAIM MARKER** · *while Pratt is on the claim*
 - PUSH — "There. Straight." **PRATT:** "Leans." *(Pratt drives his own, one stroke.)* **PRATT:** "Mine don't."
-- PULL — "If I pull it up myself he has only to stand here. He is very good at standing here."
-- PICK UP — "Carry it off and I have jumped my own claim. He would thank me, briefly."
-- USE — "I stood beside my stake, firmly. He stood beside his. Mine has the number. His has him." — **PRATT:** "Yep."
+- PULL — "If I pull mine up, he's only got to stand there. He's very good at standing there."
+- PICK UP — "If I carry that off, I've jumped my own claim. He'd say thank you."
+- USE — "I stood by my stake, and he stood by his. Mine's got the number on it. His has got him." — **PRATT:** "Yep."
 
 **NICKEL PRATT** · *on the claim*
-- PUSH — "He is planted deeper than the stake."
+- PUSH — "He's in deeper than the stake is."
 - PULL — "I took hold of his sleeve. He looked at my hand until I took it back."
 - PICK UP — *"May I see your mallet?"* — **PRATT:** "You're seeing it."
 - USE THE DEED TO PROSPERITY — *"This is the deed."* — **PRATT:** "Paper." *(Pratt drives his stake, one stroke.)* **PRATT:** "Stake."
-- USE THE TUNING FORK — "I struck an A for him. He waited for it to finish." — **PRATT:** "Done?"
+- USE THE TUNING FORK — "I gave him an A. He waited till it'd finished." — **PRATT:** "Done?"
 
 ### C · The town on the hill
 
 *Boot Hill, on the entry that ends the funeral day. No line of the arrival or of the collection changes.*
 
 **THE TOWN, COMING DOWN**
-**LOOK** 1 "Every black coat in Consolation, coming down from a funeral for a man none of them knew. They look as if it did them good." · 2 "Colonel Fanshawe leads, grieving handsomely. He has been out of his office for an hour, which I have reason to know." · 3 "Nobody is in a hurry. Refreshments were promised, and nobody has yet asked where."
+**LOOK** 1 "Every black coat in Consolation, coming down from a funeral for a man none of them knew. They look as if it did them good." · 2 "There's the Colonel, out in front, being sad beautifully. He's been out of his office for an hour. I happen to know." · 3 "Nobody is in a hurry. Refreshments were promised, and nobody has yet asked where."
 **LISTEN** 1 "Boots on the hill path, and somebody still humming the hymn a little behind the rest." · 2 "'A lovely service.' 'Who was he?' 'A lovely service.'" · 3 "Black cloth, moving. A town makes very little noise when it has been told to be sorry."
 
 **THE WRONG TRIES**
-- **THE TOWN, COMING DOWN** · TALK TO — "They have just been spoken to for an hour. I'll let them recover."
+- **THE TOWN, COMING DOWN** · TALK TO — "They've had an hour of the Reverend. I'll let them get over it."
 
 ### The item
 

@@ -79,7 +79,7 @@
           "when": {
             "T_LAID_IN": false
           },
-          "say": "It is my funeral. I should stay for it.",
+          "say": "It's my funeral! I can't leave before I've gone.",
           "stays": true,
           "sceneLine": "docs/57-puzzle-completion.md::## E7 · The coffin · During the funeral"
         }
@@ -593,7 +593,7 @@
             "say": "Three words and a free amen! I bought the smallest funeral in the district, and I'm proud of every inch of it. He keeps almost catching my eye and electing not to.",
             "repeat": [
               "He's got the whole service written on one thumbnail. He keeps checking it.",
-              "He has the face of a man with a great deal more to say and nobody paying for it."
+              "He looks as if there's plenty more in there, and nobody's paying for it."
             ]
           }
         ],
@@ -611,7 +611,7 @@
             "when": {
               "T_LAID_IN": false
             },
-            "say": "He has three words to get through. If I interrupt, I'll be a third of my own eulogy.",
+            "say": "He's only got the three words. If I say anything, I'll be a quarter of my own eulogy.",
             "sceneLine": "docs/54-batch-c.md::# ROOM 31 · THE FUNERAL >> ## Overrides · during the service"
           }
         ]
@@ -704,7 +704,7 @@
             "when": {
               "T_GOOD_TURNOUT": false
             },
-            "say": "Not yet. I should stand at my own graveside a moment first. A man only gets the one.",
+            "say": "Not yet. I want to stand here for a minute. You only get the one.",
             "sceneLine": true
           },
           {
@@ -712,7 +712,7 @@
               "T_GOOD_TURNOUT": true,
               "T_LAID_IN": false
             },
-            "say": "This is the part of the plan where I lie down.",
+            "say": "This is the bit where I lie down.",
             "then": [
               {
                 "speaker": "funeral_undertaker",
@@ -951,7 +951,7 @@
     },
     "note": "Doc 57 E8: out of Room 32 and HOB_C1, Thad on the hill at night; his line writes T_FUNERAL_DONE.",
     "say": [
-      "Out. I have been buried and dug up in one evening, and of the two I preferred the second."
+      "I'm out! I've been buried, and I've been dug up, all in one evening. I liked the second one better."
     ],
     "scenes": [
       {
@@ -963,7 +963,7 @@
         "lines": [
           {
             "speaker": "thad",
-            "line": "By the time the town caught us up, the coffin was on its trestles and I was at the back with my head down, as out of breath as anybody."
+            "line": "When they'd all caught up, the coffin was on its trestles, and I was at the back with my head down, puffing like the rest of them."
           }
         ],
         "after": {
@@ -1021,13 +1021,13 @@
     "funeral_undertaker": {
       "TALK_TO": [
         {
-          "say": "Not here. He's working, and the work is me.",
+          "say": "I can't talk to him now. He's working, and it's me he's working on.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **THE UNDERTAKER** · *at the coffin* - TALK TO"
         }
       ],
       "LOOK_AT": [
         {
-          "say": "The undertaker, at my coffin. He is the only man here who knows how full it will be, and he is keeping it professional.",
+          "say": "There's the undertaker, next to my coffin. He knows how full it's going to be, and his face isn't telling anybody.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **THE UNDERTAKER** · *at the coffin* - LOOK"
         }
       ]

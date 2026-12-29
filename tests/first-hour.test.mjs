@@ -18,7 +18,7 @@ test("Thad's first sight of the town names the hotel and the dollar he is short"
   const said = street.onEnter.say.join(' ');
   assert.equal(street.onEnter.sayOnce, 'T_SEEN_MAIN_STREET', 'said once, on arrival');
   assert.match(said, /hotel/i);
-  assert.match(said, /a dollar more than I have/i);
+  assert.match(said, /a dollar more than I(?:'ve| have)/i);
 });
 
 test('the map seller says who Mott is before any question of Thad\'s assumes it', () => {

@@ -55,11 +55,11 @@ Doc 04's first line of the turn, then his. The option stays until he is turned. 
 Doc 04's PRA_D5 from "For the mud.", word for word, with its two directions added; then "He signs" and the rest of PRA_D5 as written. → `T_PRATT_TURNED`, **D5**. Pratt hands the chalk back; it stays with Thad.
 
 **THE CLAIM MARKER** · USE A STUB OF CHALK, *before he has been told the figure*
-- USE A STUB OF CHALK — "It has a number on it already. I have no better one to offer it yet."
+- USE A STUB OF CHALK — "It's got a number on it already. I can't beat it yet."
 
 **THE WRONG TRIES** · *with the chalk*
 - **NICKEL PRATT** · USE A STUB OF CHALK — **PRATT:** "Don't write on me."
-- **THE HOLE** · USE A STUB OF CHALK — "I could mark it PROSPERITY. It would be the first sign in this town to undersell."
+- **THE HOLE** · USE A STUB OF CHALK — "I could write PROSPERITY on it. You'd have to lean right in to read it."
 
 ### O-2 · The notice
 
@@ -70,17 +70,17 @@ Doc 04's PRA_D5 from "For the mud.", word for word, with its two directions adde
 → `T_NOTICE_SET`. The notice is in the press, and his to pull (errata 249).
 
 **THE PRESS** · *the Clarion*
-- PULL, *the notice set* — "Sleeve clear. Both hands. Haul." *(beat)* "One sheet, wet." "I am in print, by my own arm. I have kept the sleeve." → THE FUNERAL NOTICE
-- PULL, *the notice in his hand* — "One notice is an invitation. Two is a campaign, and Mr. Pike was never that sort of man."
-- PULL, *nothing set* — "The bar is as long as my arm and it is Mr. Frame's. I have nothing I want said that badly."
+- PULL, *the notice set* — "Mind the sleeve. Both hands on. Pull!" *(beat)* "One sheet, wet." "I'm in print, and I did it myself! I've still got my sleeve." → THE FUNERAL NOTICE
+- PULL, *the notice in his hand* — "We only want the one. If I put two up, it'd look as if Mr. Pike was running for something."
+- PULL, *nothing set* — "That bar's as long as my arm, and it's Mr. Frame's. I haven't got anything to say that needs that much pulling."
 
 **THE FUNERAL NOTICE** *(item)*
 **LOOK** 1 "'MEMORIAL FOR E. PIKE, LATE. ALL WELCOME. REFRESHMENTS.' The ink's still wet. It's mostly on me." · 2 "They've done REFRESHMENTS bigger than PIKE. Mr. Frame knows what gets people out of the house." · 3 "It doesn't say who's paying. I noticed that straight away."
 **LISTEN** 1 "It's wet, and it's stuck to itself. Now it's stuck to me as well." · 2 "It's very quiet, for something in capitals." · 3 "It dripped on my boot. I think that was the K."
 
 **THE POSTED NOTICES** · USE THE FUNERAL NOTICE
-> "Over a claim for sale. It holds by its own ink."
-> "There. The whole town is now invited to mourn a man it has never met, and one man in it is certain to come."
+> "I've stuck it over a claim for sale. It's holding on with its own ink."
+> "There! That's the whole town asked to come and be sad about a man they didn't know. And I know one who's bound to turn up."
 
 → the funeral day begins; THE FUNERAL NOTICE leaves inventory.
 
@@ -90,10 +90,10 @@ Doc 04's PRA_D5 from "For the mud.", word for word, with its two directions adde
 ### O-4 · The tonic
 
 **DR. PURVIS'S TONIC** · USE *on THE HANDKERCHIEF*
-- USE DR. PURVIS'S TONIC — "A corner of the Colonel's handkerchief, and a drop of Dr. Purvis." "The linen has gone a color I have no name for. The label says it restores. It does not say to what." → the handkerchief, dosed; the bottle is spent.
+- USE DR. PURVIS'S TONIC — "A corner of the Colonel's handkerchief, and a drop of Dr. Purvis." "It's gone a color, and I don't know what they call it. The label says it restores you. It ought to say what to." → the handkerchief, dosed; the bottle is spent.
 
 **THE GILT, WITH THE TONIC** · USE THE HANDKERCHIEF *on A COMPANY LEDGER, the handkerchief dosed*
-- USE THE HANDKERCHIEF, *dosed* — "One pass, and the year is gone. So is some of the green." "Dr. Purvis has taken the gold off a book faster than this town takes it off a man. I shall write and tell him." → `T_LEDGER_PLAIN`
+- USE THE HANDKERCHIEF, *dosed* — "One wipe, and the year's gone! So's some of the green." "Dr. Purvis got the gold off that book quicker than this town got it off me. I ought to write and tell him." → `T_LEDGER_PLAIN`
 
 Dry, doc 115's line stands.
 
@@ -102,19 +102,19 @@ Dry, doc 115's line stands.
 **`LIV_A1`, "Could I borrow a blanket?"** — doc 04's reply, unchanged. The blanket is then his to take.
 
 **GRIEVANCE'S BLANKET** · PICK UP, *with leave*
-- PICK UP, *with leave* — *(Thad lifts the blanket off her, a corner at a time. Grievance watches each corner go.)* "She has let me have it. I have been given to understand it is a loan and that she keeps accounts."
+- PICK UP, *with leave* — *(Thad lifts the blanket off her, a corner at a time. Grievance watches each corner go.)* "She's let me have it! It's only a loan. She's made that clear, and she didn't use a word."
 
 ### O-7 · The lamp
 
 **THE LAMP** · *Thad's room, Act IV*
-- PICK UP — "Management's lamp, turned low. I shall want it where I am going, and management will not. I have left a note. It says KINDLY." → THE HOTEL'S LAMP
+- PICK UP — "That's the lamp, turned down low, the way they like it. I need it more than they do, just for tonight. I've left a note. It says KINDLY." → THE HOTEL'S LAMP
 
 **THE HOTEL'S LAMP** *(item)*
 **LOOK** 1 "It's the hotel's lamp, turned down low, the way they like it. I'm going to bring it back." · 2 "It's half full of oil. That'll get me forty feet down. I haven't worked out up." · 3 "There was a notice about it, on the wall. I didn't take the notice."
 **LISTEN** 1 "That's the flame, having its supper. It's got very nice manners." · 2 "The oil slops about when I walk. I'm trying to walk flatter." · 3 "It fluttered. I don't think it likes holes. I've told it that there's only the one."
 
 **THE HOLE** · USE A PICKAXE WITH A LOOSE HEAD, *in Act IV, without the lamp*
-- *without the lamp* — "Forty feet of dark, with a pickaxe that sheds its head. I shall want a light, and I know where one is kept turned down."
+- *without the lamp* — "It's forty feet of dark, and my pickaxe keeps losing its head. I'll need a light. I know where there's one, turned down low."
 
 With it, doc 57's three lines stand, "I have borrowed the lamp from my room" among them.
 
@@ -123,15 +123,15 @@ With it, doc 57's three lines stand, "I have borrowed the lamp from my room" amo
 *Built with doc 115, II-1.*
 
 **THE HYMNAL** · *in the church*
-- PICK UP, *the first time* — "One copy per pew, and nobody opens them. I have taken mine, and somebody's pencil corrections with it." → A HYMNAL
-- PICK UP, *again* — "One hymnal is devotion. Two is a choir, and I have heard this town's."
+- PICK UP, *the first time* — "There's one in every pew, and they've hardly been touched. I've had mine, and it's got somebody's pencil in it." → A HYMNAL
+- PICK UP, *again* — "If I had two, somebody'd ask me to sing in the choir."
 
 **A HYMNAL** *(item)*
 **LOOK** 1 "It's the church's hymnal. I've corrected it, in pencil, and then somebody's corrected me, in pencil." · 2 "There's a flower pressed in at Hymn 41. I've left it in. It was here first." · 3 "You hold it up in front of you, and you look like a mourner. I've tried it. It's very good for the posture."
 **LISTEN** 1 "If you flick through it, all the hymns go by at once, and nobody's flat." · 2 "It wants a volunteer for the first note. It isn't going to be me." · 3 "The spine creaked. That was the hymn everybody thinks he knows."
 
 **THE TOWN, COMING DOWN** · USE, *after the Reverend is asked, without the hymnal* (replaces doc 115's line for joining the line; with A HYMNAL in hand, doc 115's line stands)
-- *without the hymnal* — "They each have a hymnal held to the chest, like a pass. I have a tuning fork. I would be found out by the first widow."
+- *without the hymnal* — "They've all got a hymnal, held up in front of them, like a ticket. I've got a tuning fork. The first widow'd have me."
 
 ### O-6 · The wreath
 
@@ -142,15 +142,15 @@ With it, doc 57's three lines stand, "I have borrowed the lamp from my room" amo
 **LISTEN** 1 "Lilies, settling, and the wire doing the real work." · 2 "The ribbon, lifting in the wind and lying straight again." · 3 "Leaves, going dry already."
 
 **THE WREATH, AT THE MARKER**
-- PICK UP, *while the town is on the hill* — "Not while he is forty feet off, counting who looks at it."
-- PICK UP, *after* — "Mr. Pike has had the use of it. I know of a funeral coming that has no flowers at all, and the deceased is not proud." → THE COLONEL'S WREATH
+- PICK UP, *while the town is on the hill* — "I can't, not with him standing over there, counting who looks at it."
+- PICK UP, *after* — "Mr. Pike's finished with it. I know of a funeral that hasn't got any flowers, and I don't think the dead man'd mind." → THE COLONEL'S WREATH
 
 **THE COLONEL'S WREATH** *(item)*
 **LOOK** 1 "It's Colonel Fanshawe's wreath. I've got it over my arm, like a wheel I'm taking to be mended. SINCERELY, it says." · 2 "It's been to one funeral already, for a man the Colonel didn't know. It's getting very experienced." · 3 "They're wax, the lilies. I sniffed one. I ought to've known."
 **LISTEN** 1 "It creaks like a gate. That's the wire." · 2 "The ribbon's whispering. It only knows the one word." · 3 "It's saving itself. It's got another one to go to."
 
 **THE COFFIN** · USE THE COLONEL'S WREATH, *at the funeral*
-> "My own wreath, on my own coffin. I have straightened the ribbon."
+> "That's my own wreath, on my own coffin. I've straightened the ribbon. You want to look nice."
 > **THE UNDERTAKER:** "Flowers weren't paid for."
 > **THAD:** "They were. Not by me."
 > **THE UNDERTAKER:** "Mm."

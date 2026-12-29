@@ -63,7 +63,7 @@
       "LOOK_AT": [
         "Three words and a free amen! I bought the smallest funeral in the district, and I'm proud of every inch of it. He keeps almost catching my eye and electing not to.",
         "He's got the whole service written on one thumbnail. He keeps checking it.",
-        "He has the face of a man with a great deal more to say and nobody paying for it."
+        "He looks as if there's plenty more in there, and nobody's paying for it."
       ],
       "LISTEN_TO": [
         "'He was present.' He's trying it under his breath, three different ways.",
@@ -71,7 +71,7 @@
         "A deep breath. Far too deep for three words."
       ],
       "overrides": {
-        "TALK_TO (during the service)": "He has three words to get through. If I interrupt, I'll be a third of my own eulogy."
+        "TALK_TO (during the service)": "He's only got the three words. If I say anything, I'll be a quarter of my own eulogy."
       }
     },
     {

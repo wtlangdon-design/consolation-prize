@@ -128,7 +128,7 @@
         {
           "act": "3",
           "LOOK_AT": [
-            "A paper spike, loaded with stories that didn't run. Somewhere in there is the version of me that lived."
+            "That's where the stories go when they don't get printed. I'm in there somewhere, alive."
           ],
           "LISTEN_TO": []
         }
@@ -154,7 +154,7 @@
           "act": "3",
           "LOOK_AT": [],
           "LISTEN_TO": [
-            "Main Street, and someone reading aloud about the Piano Man. Both of them are pleased."
+            "There's somebody out there, reading about the Piano Man to somebody else. They're both enjoying it."
           ]
         }
       ]
@@ -178,10 +178,10 @@
   ],
   "exitsAndUnplaced": {
     "IGNATIUS FRAME": {
-      "PICK_UP": "He would print it. He would print it on the front page, and he would spell it GRUBBE.",
-      "PUSH": "He is already leaning toward the next sentence. He does not need help.",
-      "USE": "Everybody in town uses him. He calls it circulation.",
-      "GIVE": "Anything I hand him becomes a story. I am being careful what I hand him."
+      "PICK_UP": "He'd print it. It'd be on the front page, and it'd say GRUBBE.",
+      "PUSH": "He's leaning over so far already. He doesn't need any help from me.",
+      "USE": "Everybody uses Mr. Frame. He calls it circulation.",
+      "GIVE": "If I give him something, it'll be a story by teatime."
     }
   }
 }

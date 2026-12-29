@@ -825,25 +825,25 @@
     "bell_ringer": {
       "PICK_UP": [
         {
-          "say": "I am not going to pick up the bell-ringer. He is the only thing holding the bell up, morally."
+          "say": "I'm not picking up the bell-ringer. I think he's what's holding the bell up."
         }
       ],
       "PUSH": [
         {
-          "say": "He sways enough on his own. I'm not going to add a vote."
+          "say": "He's swaying already. I'd hate to settle it."
         }
       ],
       "USE": [
         {
-          "say": "He has one use, and he is already putting it to work, half a step flat."
+          "say": "He's only got the one job, and he's doing it now, half a step flat."
         }
       ],
       "LOOK_AT": [
         {
-          "say": "A man standing under a bell with a mallet. I've rarely seen anyone so plainly between jobs.",
+          "say": "He's got a bell, and he's got a mallet, and he's just standing there. I've never wanted to help a man so much.",
           "repeat": [
-            "He holds the mallet loosely, for a man whose whole career is one swing.",
-            "The bell isn't ringing and he isn't ringing it. They seem to have come to an arrangement."
+            "He's holding that mallet very loosely. It's the only thing he's got to hold!",
+            "He isn't ringing it, and it isn't ringing. They seem very happy."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE BELL-RINGER** - LOOK"
         }
@@ -852,10 +852,10 @@
     "letter_writer": {
       "LOOK_AT": [
         {
-          "say": "A man in a bowler with a writing case under his arm. He looks like he charges by the word and thinks in long ones.",
+          "say": "He's got a bowler hat, and he's got a writing case. He looks as if he charges by the word, and only knows long ones.",
           "repeat": [
-            "He holds the writing case like it has other people's secrets in it, which, professionally, it does.",
-            "He watches passers-by as a tailor watches a coat, working out how many words each would take."
+            "He's holding on to that case very tightly. It's got everybody's secrets in it. He wrote them.",
+            "He's watching people go by, and he's working out how many words they'd be. I think I'm about forty."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE LETTER-WRITER** - LOOK"
         }

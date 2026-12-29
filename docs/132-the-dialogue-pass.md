@@ -52,7 +52,7 @@ Kept, whatever the standard says: every flag, puzzle, gate and option id; the lo
 | Frame, the funeral notice | *(He has the type set before Thad has finished the name.)* | "A FUNERAL!" — "For Mr. Ez—" — "PIKE! Set already." | doc 130 |
 | Frame, Pike | *(He reaches for his pencil, then puts it down.)* | Cut: "PIKE!" carries it | doc 130 |
 | Hob, HOB_A1 | *(nothing)*; *(He stops. Then:)* … *(He does not walk on for four seconds.)* | "…"; "…" "No." "…" | doc 130 |
-| The wardrobe | *(Thad locks the wardrobe. The key fits, as it fits everything.)* | "It fits. It fits everything in this hotel; I have stopped being surprised." | doc 130 |
+| The wardrobe | *(Thad locks the wardrobe. The key fits, as it fits everything.)* | "It fits. It fits everything in this hotel. I've stopped jumping." | doc 130 |
 | The Nugget's portrait, LOOK 3 | "It's the same photograph the Clarion prints as Obadiah Mott." | "It's a face that gets around. I have a feeling I'll meet that collar again in this town." | 2: the Nugget comes before the Clarion |
 
 With errata 305 to 309 (the man leaving tomorrow, Pike in the present tense, Deke's lines, the no-parentheticals sample, and the town explained on Main Street), this is Act I.
@@ -78,8 +78,8 @@ Read in play order: the Registrar and the three papers, Fiddler's Gulch and back
 | Sump, the read-back | *(He turns the glass over. The back of the sheet is blank.)* | "And on the back?" — "Blank." | doc 130 |
 | Sowerby, the plate | *(He looks at the collection plate for a long time. Then he counts out of it with his eyes shut.)* | "…" "I shall count it with my eyes shut. It is more respectful." | doc 130 |
 | The Gulch | Thad turning to the beaming barman; the rule-keeper thinking and giving up; the panner's lowered voice; the ride home | "…"; "I give up. Begin."; "Closer."; "Home, Grievance." | doc 130 |
-| The funeral day | The wreath, the line, the plate, the ledger's gilt and spine, the swap, the stake | Said by Thad in a few words each ("Shoulder to it, and—"; "Hat off, at the end of the line."; "There. Straight.") | doc 130 |
-| The dinner, the survey, the press, the notice, the letter on the board | Printed actions | Said ("Steady! Not a drop on the cloth. Take my handkerchief."; her hum is "Mmmmmmmm."; "Sleeve clear. Both hands. Haul."); the hum, the press and the nail keep their sounds, on the line that says them | doc 130 |
+| The funeral day | The wreath, the line, the plate, the ledger's gilt and spine, the swap, the stake | Said by Thad in a few words each ("I got my shoulder to it, and—"; "Hat off, at the end of the line."; "There. Straight.") | doc 130 |
+| The dinner, the survey, the press, the notice, the letter on the board | Printed actions | Said ("Steady! Not a drop on the cloth. Take my handkerchief."; her hum is "Mmmmmmmm."; "Mind the sleeve. Both hands on. Pull!"); the hum, the press and the nail keep their sounds, on the line that says them | doc 130 |
 | A long or very long pause, anywhere | Printed: "long pause", "a very long pause" | The speaker says "…" (doc 58 rule 2), in every extractor | doc 130 |
 
 What is still printed is Act III's and Act IV's: 58 places, by `tests/no-parentheticals.test.mjs`.
@@ -99,9 +99,9 @@ Read in play order: the offer, the petition, the eulogy's price, the estate sale
 | Pratt, the estate sale | *(He thinks about it for some time.)*; *(He hands Thad the hen.)* | "…"; "Hen." | doc 130 |
 | Sump | *(Stamp. Thad is alive.)*; *(reading)* | *(Stamp.)* "Alive."; nothing | doc 130 |
 | The undertaker at the gate | *(low)* | nothing: he says it | doc 130 |
-| The hearse | *(Thad opens the back of the hearse, climbs in and lies down in his own coffin. Grievance's ears come up.)* | "In the back, and into my own box." "Ahead of schedule." | doc 130 |
-| The pickaxe, three swings and the piece of wall | Printed (doc 95 had kept them printed) | "The head has flown off into the dark, somewhere I cannot see."; "Off again. Gently, as if it were apologizing."; "One hand on the head and one on the handle." … "It gives. …"; "A piece of the wall has come away in my hand. …" The refitting stays acted. | doc 130 |
-| The hen and the raccoon | Printed actions: the hen at the hole, the coat, the oats, the button, the collar, the sprig | Said in a few words each ("The hen, at the mouth of the hole." … "She considers the hole. The hole considers her."; "Coat off, and over him." …) | doc 130 |
-| The funeral's wreath, card and B | Printed | "My own wreath, on my own coffin. I have straightened the ribbon."; "Folded, and tucked under the ribbon."; "A B for the lid, beside the name plate." | doc 130 |
+| The hearse | *(Thad opens the back of the hearse, climbs in and lies down in his own coffin. Grievance's ears come up.)* | "I got in the back, and I got in the box." "Ahead of schedule." | doc 130 |
+| The pickaxe, three swings and the piece of wall | Printed (doc 95 had kept them printed) | "The head's come off! It's gone off into the dark somewhere."; "It's come off again. It was very gentle about it. I think it was sorry."; "I'll have one hand on the head, and one on the handle." … "It gives. …"; "A piece of the wall has come away in my hand. …" The refitting stays acted. | doc 130 |
+| The hen and the raccoon | Printed actions: the hen at the hole, the coat, the oats, the button, the collar, the sprig | Said in a few words each ("There. One hen, right by the hole." … "She's looking at the hole. Something in the hole's looking at her."; "Coat off, and over him." …) | doc 130 |
+| The funeral's wreath, card and B | Printed | "That's my own wreath, on my own coffin. I've straightened the ribbon. You want to look nice."; "I've folded it up, and I've tucked it in under the ribbon."; "I've put a B on the lid, next to my name. He'd want me to have a spare." | doc 130 |
 
 Nothing in the game is printed in parentheses now. Doc 95 keeps only the 65 acted directions.

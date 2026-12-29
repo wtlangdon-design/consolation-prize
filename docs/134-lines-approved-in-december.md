@@ -4,17 +4,17 @@
 *Errata 385 (Tyler, 2026-12-28, of the thirty-two items in `claude/new-lines-2026-12-28.md`: "approve"). The December audit found people nobody had written a look for, and lines that were untrue in some of the states they could be heard in. The conversations are in docs 04 and 27, and lines replaced outright are changed where they stood. Below are the ones a thing or a person says only in one place or one state. Each run is the first answer and its repeats, the last holding; `reference/act-line-gates.json` says when.*
 
 **REVEREND SOWERBY** · *in the church*
-- LOOK — "The Reverend! That is a voice built for a cathedral, and it's living in a shed." · "He looks at everyone as if they might need burying. He's very hopeful about it." · "He's smiling at me. I think I've been priced."
+- LOOK — "That's the Reverend! He's got a voice for a cathedral, and he's keeping it in a shed." · "He looks at everyone as if they might need burying. He's very hopeful about it." · "He's smiling at me. I think I've been priced."
 
 **REVEREND SOWERBY** · *at the gate on the day of Pike's memorial*
 - LOOK — "He never knew Ezra Pike, and he's weeping. That's either faith or craftsmanship." · "He's dabbing the dry eye. The other one's real." · "I came to town with a letter for Mr. Pike. The Reverend's delivering it, more or less."
 
 **THE MAN ON THE LADDER** · *at the coach stop, the last morning*
-- LOOK — "A man up a ladder at dawn, with a paintbrush. I like him already." · "He's lettering the sign one stroke at a time, as if there's no hurry left in the world." · "I'd call up and wish him well, but he's on a ladder, and I've done enough to this town."
+- LOOK — "There's a man up a ladder, and the sun's hardly up, and he's got a paintbrush. I like him already." · "He's doing the sign, one stroke at a time. He isn't in any hurry. Nor's the morning." · "I'd call up and say good luck, but he's on a ladder, and I've done enough to this town."
 
 **DEKE VESSEL** · *in the Nugget's back room*
-- LOOK — "Deke Vessel! Same hat, smaller room."
-- LISTEN — "He's humming. It stopped when I came in."
+- LOOK — "It's Deke Vessel! He's got the same hat on. It's a smaller room."
+- LISTEN — "He was humming. He stopped when he saw me."
 
 **THE QUEUE BOOK** · *once Winnie has read the log and cut the queue*
 - LOOK — "Three weeks! It was eight months before that log was read. I've never been so popular with a book."

@@ -114,7 +114,7 @@
               "T_RACCOON_WANTED": true,
               "T_RACCOON_OUT": false
             },
-            "say": "Not while he's in the hole. I have seen how that goes, and so has Mr. Pratt's thumb.",
+            "say": "Not while he's down there. I've seen Mr. Pratt's thumb.",
             "sceneLine": "docs/111-scenes-b-and-c.md::### C · The estate sale · **THE RACCOON** · *in the hole - PICK UP, *or* USE"
           },
           {
@@ -125,8 +125,8 @@
             "say": "Coat off, and over him.",
             "then": [
               "…",
-              "There was a great deal of coat, and then a great deal of raccoon.",
-              "I have him. I am not sure which of us is winning."
+              "There was a lot of coat, and then there was a lot of raccoon.",
+              "I've got him! I think. He might've got me."
             ],
             "set": {
               "T_RACCOON_IN_COAT": true
@@ -163,7 +163,7 @@
               "T_RACCOON_WANTED": true,
               "T_RACCOON_OUT": false
             },
-            "say": "Not while he's in the hole. I have seen how that goes, and so has Mr. Pratt's thumb.",
+            "say": "Not while he's down there. I've seen Mr. Pratt's thumb.",
             "sceneLine": "docs/111-scenes-b-and-c.md::### C · The estate sale · **THE RACCOON** · *in the hole - PICK UP, *or* USE"
           },
           {
@@ -174,8 +174,8 @@
             "say": "Coat off, and over him.",
             "then": [
               "…",
-              "There was a great deal of coat, and then a great deal of raccoon.",
-              "I have him. I am not sure which of us is winning."
+              "There was a lot of coat, and then there was a lot of raccoon.",
+              "I've got him! I think. He might've got me."
             ],
             "set": {
               "T_RACCOON_IN_COAT": true
@@ -212,7 +212,7 @@
               "T_RACCOON_OUT": true,
               "T_RACCOON_IN_COAT": false
             },
-            "say": "With my hands? Mr. Pratt tried that, and now he has respect.",
+            "say": "With my hands? Mr. Pratt tried that. He counts to nine and a half now.",
             "sceneLine": "docs/111-scenes-b-and-c.md::### C · The estate sale · **THE RACCOON** · *in the hole - PICK UP, *with the raccoon halfway out*"
           },
           {
@@ -235,7 +235,7 @@
               "T_RACCOON_OUT": true,
               "T_RACCOON_IN_COAT": false
             },
-            "say": "With my hands? Mr. Pratt tried that, and now he has respect.",
+            "say": "With my hands? Mr. Pratt tried that. He counts to nine and a half now.",
             "sceneLine": "docs/111-scenes-b-and-c.md::### C · The estate sale · **THE RACCOON** · *in the hole - PICK UP, *with the raccoon halfway out*"
           }
         ],
@@ -376,7 +376,7 @@
               },
               "T_STRIKE_FOUND": false
             },
-            "say": "My stake, still standing, still mine. I've come to say goodbye to it, and it's taking it better than I am.",
+            "say": "It's still standing, and it's still mine. I've come to say goodbye. It's taking it better than I am.",
             "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: WHAT IS TRUE LATER · **THE CLAIM MARKER** · *on Prosperity, the last morning, before the strike* - LOOK"
           },
           {
@@ -387,7 +387,7 @@
               },
               "T_STRIKE_FOUND": true
             },
-            "say": "Prosperity. Named by a liar, bought by a fool, and correct the entire time. There is a sermon in that and Sowerby cannot have it."
+            "say": "Prosperity! It was a joke when they sold it to me, and I wrote it on, and it was right all along. I'm not telling the Reverend. He'd charge."
           },
           {
             "say": "It's a stake, and it's got a number on it, and the number's mine! I've never owned any land before. I've never owned any anything. That's forty feet, and it's all mine, right down to the bottom.",
@@ -414,7 +414,7 @@
               },
               "T_PRATT_TURNED": false
             },
-            "say": "I stood beside my stake, firmly. He stood beside his. Mine has the number. His has him.",
+            "say": "I stood by my stake, and he stood by his. Mine's got the number on it. His has got him.",
             "then": [
               {
                 "speaker": "pratt_jump",
@@ -432,7 +432,7 @@
               },
               "T_PRATT_TURNED": false
             },
-            "say": "Carry it off and I have jumped my own claim. He would thank me, briefly.",
+            "say": "If I carry that off, I've jumped my own claim. He'd say thank you.",
             "sceneLine": "docs/113-act-two-scenes.md::### B · The stake · **THE CLAIM MARKER** · *while Pratt is on the claim - PICK UP"
           }
         ],
@@ -444,7 +444,7 @@
               },
               "T_PRATT_TURNED": false
             },
-            "say": "If I pull it up myself he has only to stand here. He is very good at standing here.",
+            "say": "If I pull mine up, he's only got to stand there. He's very good at standing there.",
             "sceneLine": "docs/113-act-two-scenes.md::### B · The stake · **THE CLAIM MARKER** · *while Pratt is on the claim - PULL"
           }
         ],
@@ -611,7 +611,7 @@
               "T_RACCOON_WANTED": true,
               "T_RACCOON_OUT": false
             },
-            "say": "My coat over the hole would only make it warmer. He would write to thank me.",
+            "say": "If I put my coat over that, he'd only be warmer. He'd ask if I had a scarf.",
             "sceneLine": "docs/111-scenes-b-and-c.md::### C · The estate sale · **THE RACCOON** · *in the hole - **THE HOLE** · USE, *before the hen*"
           }
         ],
@@ -638,7 +638,7 @@
             "when": {
               "T_WARM_HOLE": true
             },
-            "say": "Vacant, per the eviction. The warm air keeps it aired. Best-ventilated address I own."
+            "say": "He's moved out, and it's lovely and aired. It's the nicest place I've got."
           },
           {
             "when": {
@@ -1206,7 +1206,7 @@
       ],
       "LOOK_AT": [
         {
-          "say": "Madame Ozymandia, on my claim, holding the rod and saying nothing. I've paid two dollars for less.",
+          "say": "That's Madame Ozymandia, on my claim, with the rod, and she's being quiet! That's usually extra.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **MADAME OZYMANDIA** · *on Prosperity* - LOOK"
         }
       ]
@@ -1218,11 +1218,11 @@
             "T_PRATT_PAID": true,
             "T_SHENG_HOLDS_PAPER": false
           },
-          "say": "A man paid two dollars a week to stand on forty feet of mud. Money that regular gets written down somewhere, and the one man in town who writes everything down keeps the laundry.",
+          "say": "Somebody's paying him two dollars a week to stand on my mud. If it's every week, it'll be written down. There's only one man in town who writes everything down, and he does the laundry.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: THE NEXT THING IS SAID · **NICKEL PRATT** · *on the claim* - LOOK, *once he has said he is paid*"
         },
         {
-          "say": "Mr. Pratt, on my claim, beside a stake that is newer than mine and better driven.",
+          "say": "That's Mr. Pratt, and he's on my claim! He's got his own stake. It's newer than mine, and it's in straighter.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: THE NEXT THING IS SAID · **NICKEL PRATT** · *on the claim* - LOOK, *at first*"
         }
       ],
@@ -1246,7 +1246,7 @@
       ],
       "PUSH": [
         {
-          "say": "He is planted deeper than the stake.",
+          "say": "He's in deeper than the stake is.",
           "sceneLine": "docs/113-act-two-scenes.md::### B · The stake · **NICKEL PRATT** · *on the claim - PUSH"
         }
       ]

@@ -26,7 +26,7 @@
         {
           "act": "4",
           "LOOK_AT": [
-            "Six chairs, and for the first time in Company history, nobody waiting in any of them. Comfort with no takers. It is the saddest furniture in the territory and I cannot spare it a full minute."
+            "That's six chairs, and there's nobody waiting. I nearly sat in one, to cheer them up."
           ],
           "LISTEN_TO": []
         }
@@ -87,7 +87,7 @@
         {
           "act": "4",
           "LOOK_AT": [
-            "The rack is empty. TERRITORY OF TOMORROW has gone out of print, and nobody has said when."
+            "There's none left! They've run out of TERRITORY OF TOMORROW, and nobody's said if there's going to be any more."
           ],
           "LISTEN_TO": [
             "The draft, unemployed."
@@ -230,7 +230,7 @@
         {
           "act": "4",
           "LOOK_AT": [
-            "A scale model of a town built on a strike that never was. Beautifully made. Like the strike."
+            "It's a lovely little town, and it's built on something that didn't happen. So was the big one."
           ],
           "LISTEN_TO": []
         }

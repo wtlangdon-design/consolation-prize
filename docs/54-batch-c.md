@@ -89,9 +89,9 @@
 
 *Hob is in this room only in doc 48's S4 (the confession, E10), whose control is `none` and `dialogue`; these answer a wrong verb if the build ever leaves the panel live around him.*
 
-> **HOB** · PICK UP — "No. Some men you leave exactly where they have chosen to stand."
-> **HOB** · PUSH — "He has stood in one place for twelve years. I am not going to be the one who moves him."
-> **HOB** · USE — "No. Everybody in this town has had some use of him, and none of them noticed. I will not make one more."
+> **HOB** · PICK UP — "No. He's standing just where he wants to be."
+> **HOB** · PUSH — "He's stood in the one place for twelve years. It isn't going to be me who moves him."
+> **HOB** · USE — "No. They've all had some use out of him, and not one of them ever noticed. I'm not going to be another."
 
 ---
 
@@ -139,7 +139,7 @@
 
 *The naming is doc 04's `RAC_A1`; sending Pratt is doc 04's `PRA_A1`; the blanket is LIV_A1 option 5. The attempts below are Thad's lines and the stage directions doc 31 Table 3 asks for. Nothing here is set by LISTENING to the hole, and the blanket goes back into inventory, so the hole's LISTEN never changes.*
 
-**The bait** · USE THE PICKLED EGGS on THE HOLE — "An egg at the entrance, as an inducement." *(Rustling. Sniffing. Three more raccoons arrive from nowhere in particular and settle in around the first.)* "He's called a meeting." *(The eggs are spent. The three are gone the next time Thad enters.)*
+**The bait** · USE THE PICKLED EGGS on THE HOLE — "I've left an egg on the step, to be friendly." *(Rustling. Sniffing. Three more raccoons arrive from nowhere in particular and settle in around the first.)* "He's called a meeting." *(The eggs are spent. The three are gone the next time Thad enters.)*
 
 **The smoke** · USE DR. PURVIS'S TONIC on THE HOLE — "Dr. Purvis's Restorative Bile Tonic, applied where it might do some good." *(It fumes. Thad retreats, coughing, as far as the claim marker.)* "He doesn't mind it a bit! It's me who can't get near. I've smoked myself out of my own hole." *(The tonic is spent.)*
 > While the fumes last, any verb on THE HOLE or THE RACCOON — "I've got to wait till the air clears. That might be spring."
@@ -190,10 +190,10 @@
 
 ## Overrides
 
-> **IGNATIUS FRAME** · PICK UP — "He would print it. He would print it on the front page, and he would spell it GRUBBE."
-> **IGNATIUS FRAME** · PUSH — "He is already leaning toward the next sentence. He does not need help."
-> **IGNATIUS FRAME** · USE — "Everybody in town uses him. He calls it circulation."
-> **IGNATIUS FRAME** · GIVE — "Anything I hand him becomes a story. I am being careful what I hand him."
+> **IGNATIUS FRAME** · PICK UP — "He'd print it. It'd be on the front page, and it'd say GRUBBE."
+> **IGNATIUS FRAME** · PUSH — "He's leaning over so far already. He doesn't need any help from me."
+> **IGNATIUS FRAME** · USE — "Everybody uses Mr. Frame. He calls it circulation."
+> **IGNATIUS FRAME** · GIVE — "If I give him something, it'll be a story by teatime."
 
 ---
 
@@ -242,18 +242,18 @@
 ## C3/C4 — the office, empty *(errata 68 D)*
 
 *While the funeral C3 manufactures is running, the room is drawn without Fanshawe. On first entering it:*
-> "Empty. I have never seen this room without somebody being generous in it."
+> "There's nobody here! I've never been in this room without somebody being nice to me."
 
-> **THE SUBMISSION LOG** · PICK UP, *empty office* — "Nine years of priority submissions, filed one day a month, every month, in one hand. Winnie is going to want to see this, and she is not going to enjoy it." → the padded log (C4)
-> **THE STOCK PORTRAIT DRAWER** · OPEN or PICK UP, *empty office* — "The drawer is full of the same gentleman. Dozens of him, stacked, all looking nobly at nothing. Every one of him is Obadiah Mott." → the fake photograph (C4)
+> **THE SUBMISSION LOG** · PICK UP, *empty office* — "It's nine years of going to the front of the queue, one day in every month, and it's all one man's writing. Winnie'll want to see this. She isn't going to enjoy it." → the padded log (C4)
+> **THE STOCK PORTRAIT DRAWER** · OPEN or PICK UP, *empty office* — "It's full of the same man! There's dozens of him, all in a stack, looking noble. They're all Obadiah Mott." → the fake photograph (C4)
 > **THE SUBMISSION LOG** or **THE STOCK PORTRAIT DRAWER** · PICK UP or OPEN, *Fanshawe present* — "Not with him in the room. He'd offer to help me carry it."
 
 ## Overrides
 
-> **COLONEL FANSHAWE** · PICK UP — "He would allow it. He would find it delightful. That is the reason not to."
-> **COLONEL FANSHAWE** · PUSH — "He would step aside before I touched him, and thank me, and I would be further in than I was."
-> **COLONEL FANSHAWE** · GIVE — "Whatever I give him, he gives back something nicer. I have stopped giving him things."
-> **COLONEL FANSHAWE** · USE — "He is the one who uses. It is not a position open to applicants."
+> **COLONEL FANSHAWE** · PICK UP — "He'd let me. He'd love it. That's why I'm not going to."
+> **COLONEL FANSHAWE** · PUSH — "He'd get out of the way, and he'd thank me, and I'd be further in than I was before."
+> **COLONEL FANSHAWE** · GIVE — "If I give him something, he gives me something nicer. I've got to stop. I can't afford it."
+> **COLONEL FANSHAWE** · USE — "I don't use him. He uses me. He's had more practice."
 
 ---
 
@@ -367,9 +367,9 @@
 
 *Hob is in the alley only on his rounds for HOB_E6 (doc 04: "on his rounds at night (Main Street, the back alley)"). These answer a wrong verb on him there. Written 2026-11-05 by the Room 20 builder at Tyler's request ("write three lines for Hob on his rounds"), errata 93 G; not from an earlier pass.*
 
-> **HOB** · PICK UP — "I am not going to pick up the night watchman. He has somewhere to be, and it is every door in this alley, in order."
-> **HOB** · PUSH — "I am not going to push a man carrying a lit lantern down an alley full of dry crates."
-> **HOB** · USE — "He is holding a lantern and a great deal of patience. I am not going to put either of them to work."
+> **HOB** · PICK UP — "I'm not picking up the watchman. He's got every door in this alley to see to, and they've got to be in order."
+> **HOB** · PUSH — "I'm not pushing a man who's holding a lit lantern. Look at all these crates!"
+> **HOB** · USE — "He's got a lantern, and he's got plenty of patience, and he's using both of them."
 
 ## Merge decisions *(errata 68 H)*
 
@@ -463,15 +463,15 @@
 
 ## B3 — the Grievance puzzle *(errata 68 F)*
 
-> **GRIEVANCE** · USE THE TUNING FORK, *before the livery man has hummed* — "I could give her an A. I do not think an A is what she is waiting for."
+> **GRIEVANCE** · USE THE TUNING FORK, *before the livery man has hummed* — "I could give her an A. I don't think it's an A she's after."
 > **GRIEVANCE** · USE THE TUNING FORK, *after `T_HUM_HEARD`* — *(Thad strikes the fork on his boot heel and listens to it. Then he whistles the livery man's tune, corrected: the fourth bar lifted where the livery man let it sag. Grievance's ears come round. She looks at Thad for a long moment. Then she walks out of her stall.)* **LIVERY MAN:** "Twelve years." *(He says nothing else.)* → B3, Grievance
-> **GRIEVANCE** · USE THE TUNING FORK, *after B3* — "She has heard it. She does not need to hear it twice."
+> **GRIEVANCE** · USE THE TUNING FORK, *after B3* — "She heard it. She doesn't want it again."
 
 ## Overrides
 
-> **THE LIVERY MAN** · PICK UP — "He has lifted every animal in this stable at one time or another. I am not going to give him the satisfaction of the comparison."
-> **THE LIVERY MAN** · PUSH — "He is tipped back on two chair legs. One push and we would both learn something."
-> **THE LIVERY MAN** · USE — "You do not use the livery man. You apply, like everybody else."
+> **THE LIVERY MAN** · PICK UP — "He's picked up everything in this stable. I don't want him telling me how I'd compare."
+> **THE LIVERY MAN** · PUSH — "He's only got two of the chair's legs down. One push, and we'd both learn something."
+> **THE LIVERY MAN** · USE — "You don't use him. You ask, and then you wait."
 
 ## Merge decisions *(errata 68 H)*
 
@@ -574,9 +574,9 @@
 
 ## Overrides
 
-> **NICKEL PRATT** · PICK UP — "He would put up with it exactly once, and remember it exactly forever."
-> **NICKEL PRATT** · PUSH — "He has not moved off his line in nine years. I do not intend to be the exception."
-> **NICKEL PRATT** · USE — "He has a use already. It is this claim, and he is busy with it."
+> **NICKEL PRATT** · PICK UP — "He'd let me do it once. He'd remember it for a lot longer than that."
+> **NICKEL PRATT** · PUSH — "He hasn't moved off his line in nine years. He isn't going to start because I leaned on him."
+> **NICKEL PRATT** · USE — "He's busy. He's got a claim to rake."
 
 ## Merge decisions *(errata 68 H)*
 
@@ -781,9 +781,9 @@
 
 ## Overrides
 
-> **REVEREND SOWERBY** · PICK UP — "There would be a charge. There is a charge for everything here, including, I suspect, the suggestion."
-> **REVEREND SOWERBY** · PUSH — "He would bless me for it, at the standard rate."
-> **REVEREND SOWERBY** · USE — "He is available, by the word."
+> **REVEREND SOWERBY** · PICK UP — "There'd be a charge. I think there's a charge for asking."
+> **REVEREND SOWERBY** · PUSH — "He'd bless me, and I'd get a bill."
+> **REVEREND SOWERBY** · USE — "He's for hire, a word at a time."
 
 ---
 
@@ -808,7 +808,7 @@
 
 **THE MOURNERS** — LOOK 3 "One of them's got his hat over his heart and his other hand over his wallet. He's been to funerals here before." | LISTEN 3 "A sniff at the back, and then a nose blown into a sleeve with real feeling."
 
-**REVEREND SOWERBY, OFFICIATING** — LOOK 3 "He has the face of a man with a great deal more to say and nobody paying for it." | LISTEN 3 "A deep breath. Far too deep for three words."
+**REVEREND SOWERBY, OFFICIATING** — LOOK 3 "He looks as if there's plenty more in there, and nobody's paying for it." | LISTEN 3 "A deep breath. Far too deep for three words."
 
 **THE FLOWERS, WAXED** — LOOK 2 "He's wiped the dust off them, specially. I'm more touched by that than I expected to be." · 3 "They lean a little toward the grave. I'm trying not to do the same." | LISTEN 2 "A faint tap, petal on petal, when the wind finds them." · 3 "Wind, going round them."
 
@@ -834,7 +834,7 @@
 
 ## Overrides
 
-> **REVEREND SOWERBY** · TALK TO, *during the service* — "He has three words to get through. If I interrupt, I'll be a third of my own eulogy."
+> **REVEREND SOWERBY** · TALK TO, *during the service* — "He's only got the three words. If I say anything, I'll be a quarter of my own eulogy."
 > **THE ONE WHO KNOWS** · TALK TO, *before S2 beat 3* — "Not here. Not with the whole town watching me be dead."
 > **GRIEVANCE, IN BLACK** · PICK UP — "She's working."
 
@@ -1066,9 +1066,9 @@
 
 ## Overrides
 
-> **AH-LAM SHENG** · PICK UP — "He would tell me my weight to the ounce, and what I owe him for the information."
-> **AH-LAM SHENG** · PUSH — "He is ironing. I value my hand."
-> **AH-LAM SHENG** · USE — "Everybody in town uses Sheng. He keeps a book of it."
+> **AH-LAM SHENG** · PICK UP — "He'd tell me what I weigh, and then he'd tell me what I owe him for it."
+> **AH-LAM SHENG** · PUSH — "He's ironing! I need that hand."
+> **AH-LAM SHENG** · USE — "Everybody uses Mr. Sheng, and he's got it all in a book."
 
 ---
 
@@ -1132,9 +1132,9 @@
 
 ## Overrides
 
-> **MADAME OZYMANDIA** · PICK UP — "There would be a fee, and then a curse, and the fee would be larger."
-> **MADAME OZYMANDIA** · PUSH — "She would sway, theatrically, and describe it afterward as a vision."
-> **MADAME OZYMANDIA** · GIVE — "Anything I give her, she prices."
+> **MADAME OZYMANDIA** · PICK UP — "There'd be a fee, and then there'd be a curse. I can't afford either."
+> **MADAME OZYMANDIA** · PUSH — "She'd sway about, and she'd tell everybody it was a vision."
+> **MADAME OZYMANDIA** · GIVE — "If I give her anything, she'll tell me what it's worth."
 
 ---
 
@@ -1201,11 +1201,11 @@
 ## Overrides *(errata 68 A)*
 
 > **THE PICKLE JAR** · PICK UP — "One jar, on my account. I have an account now! I'm told that makes me a resident." *(→ the pickled eggs)*
-> **DR. PURVIS'S TONIC** · PICK UP — "On account, with the eggs. It was wrapped for me as though it might go off, in either sense." *(→ the tonic)*
-> **DR. PURVIS'S TONIC** · PICK UP, *again* — "One bottle of Dr. Purvis is a remedy. Two is a diagnosis." *(errata 189)*
-> **THE PICKLE JAR** · PICK UP, *again* — "One is an account. Two is a habit."
+> **DR. PURVIS'S TONIC** · PICK UP — "It's on my account, with the eggs. He wrapped it at arm's length." *(→ the tonic)*
+> **DR. PURVIS'S TONIC** · PICK UP, *again* — "You can have one bottle of that, and you've got a cough. If you have two, people start being kind." *(errata 189)*
+> **THE PICKLE JAR** · PICK UP, *again* — "If I have one jar, I've got an account. If I have two, I've got a problem."
 > **THE PICKAXES** · PICK UP — "The cheapest, on my account. Its head is loose, which is why I can afford it, and why it's the only one honest about itself." *(→ THE PICKAXE; errata 75)*
-> **THE PICKAXES** · PICK UP, *again* — "One pickaxe is equipment. Two is a statement, and I have nothing to say."
+> **THE PICKAXES** · PICK UP, *again* — "I've got a pickaxe. If I had two, people'd think I knew what I was doing."
 
 ### THE BOOTS
 **LOOK** 1 "Boots, tied together in pairs. They're the only two of anything in this town that you can count on to leave together." · 2 "It's good leather, and it's a better price. I mean better for him." · 3 "There's one on its own, marked down to half. I'd like to hear how that happened. I'd like to hear it from the man."
@@ -1296,8 +1296,8 @@
 *(PIKE'S HEADBOARD and PLOT ELEVEN are doc 49's names for Ezra Pike's grave — "Plot eleven" (UND_A1), "third row, second from the end" (doc 27). Doc 05 gives Pike's line as "the tenth marker the player checks"; errata 69 E makes his grave its own hotspot, findable from Act I, with doc 05's line as its first LOOK. THE GATE is the room's exit. Doc 49's THE WILD OATS names an object no pass places and is retired under errata 68 E. Its THE FENCE was retired too, until errata 185 described the fence the plate draws.)*
 
 ### PIKE'S MARKER
-**LOOK** 1 "Ezra Pike. The man who was going to give me my start. Six years gone, and nobody thought to tell my father." · 2 "A plain board, kept upright. The undertaker's work, and paid for, I would guess, by the undertaker." · 3 "I have his letter of introduction in my coat. It introduces me to this."
-**LISTEN** 1 "Nothing. I have come a very long way to hear it." · 2 "Nothing, still. He was never going to answer, and I keep asking anyway." · 3 "Wind in the grass over him, and that is all the reply there is."
+**LOOK** 1 "That's Ezra Pike. He was going to give me my start. Six years gone, and nobody thought to tell my father." · 2 "It's a plain board, and somebody's kept it straight. That's the undertaker. I don't expect he sent a bill." · 3 "I've got his letter in my coat. I'd wondered what he'd be like. He's a plank."
+**LISTEN** 1 "Not a word. I came such a long way, too." · 2 "Nothing, still. He was never going to answer, and I keep asking anyway." · 3 "That's the wind, in his grass. I don't think I'm going to get any more than that."
 
 ## Newly written *(errata 185)*
 
@@ -1309,13 +1309,13 @@
 
 ## Repeats
 
-**MOTT'S MARKER** — LOOK 2 "The flowers are wax. The undertaker's lilies, on loan for the look of the thing." · 3 "It is the best-kept grave on the hill, for a man nobody here ever buried." | LISTEN 2 "Nothing under it, still." · 3 "Wind across the stone. It has a lot of town to cover and it starts here."
+**MOTT'S MARKER** — LOOK 2 "The flowers are wax. The undertaker's lilies, on loan for the look of the thing." · 3 "It's the nicest grave up here, and there's nobody in it." | LISTEN 2 "Nothing under it, still." · 3 "Wind across the stone. It has a lot of town to cover and it starts here."
 
 *(MOTT'S MARKER's LISTEN repeats keep doc 05's fact — there is nothing under it — and add none.)*
 
 **PIKE'S NEIGHBOR** — LOOK 2 "The spade is still in the spoil heap, waiting for a decision that has already been made." · 3 "Frame's spelling is on the marker in paint. The undertaker has left room to correct it, and will not." | LISTEN 2 "A trickle of dirt into the bottom of it. Practice." · 3 "Nothing yet, for the second time. The yet is doing a great deal of work."
 
-**MY OWN PLOT** *(act: "3-4")* — LOOK 2 "The grass has started over it. I am the first man in Consolation to watch his own grave come in." · 3 "Someone has left a tuning peg on the headboard, a piano's. I know whose piano. I'm not going to say." | LISTEN 2 "Nothing. Not from me, and I'd know." · 3 "The oats again, and somewhere down the hill, a piano, in tune."
+**MY OWN PLOT** *(act: "3-4")* — LOOK 2 "The grass has started coming up. I didn't think I'd be around to see that." · 3 "Someone has left a tuning peg on the headboard, a piano's. I know whose piano. I'm not going to say." | LISTEN 2 "Nothing. Not from me, and I'd know." · 3 "The oats again, and somewhere down the hill, a piano, in tune."
 
 *(MY OWN PLOT is Part Two-B's act 3–4 variant of the fresh plot, after the funeral; its repeats belong to the same acts.)*
 
@@ -1372,9 +1372,9 @@
 
 ## Overrides
 
-> **DEKE VESSEL** · PICK UP, *in a duel* — "Not across the line. There are amendments."
-> **THE JUDGES** · TALK TO, *in a duel* — "They are deliberating. I can hear them chewing the pencil."
-> **THE JUDGES** · USE — "Nobody uses the judges. That is the one thing everyone here agrees on."
+> **DEKE VESSEL** · PICK UP, *in a duel* — "I can't go over the line. There are amendments about it."
+> **THE JUDGES** · TALK TO, *in a duel* — "They're thinking it over. I can hear somebody chewing the pencil."
+> **THE JUDGES** · USE — "You can't use the judges. I think it's the only thing that everybody here agrees about."
 
 ---
 
@@ -1411,7 +1411,7 @@
 
 ## THE ROCK — LOOK, emptied *(errata 70 F)*
 
-**EVERY ROCK SURFACE** — LOOK 5 "Rock, a little to the left of the last rock." · 6 "More rock. It is being very consistent." · 7 "Rock, in the dark, where I left it." · 8 "Rock."
+**EVERY ROCK SURFACE** — LOOK 5 "Rock, a little to the left of the last rock." · 6 "There's more rock. You can't say it doesn't make an effort." · 7 "Rock, in the dark, where I left it." · 8 "Rock."
 
 *(LOOK 1–4 are doc 05's four lines, in doc 05's order. From the eighth LOOK on, every LOOK is line 8. No line tells the player to stop looking.)*
 
@@ -1430,10 +1430,10 @@
 
 ## F3 — breaking through *(errata 70 E)*
 
-> **THE ROCK** · USE THE PICKAXE, *before the void is found* — "I have dug enough holes in this territory on faith."
-> **THE VOID** · USE THE PICKAXE, *first* — "The head has flown off into the dark, somewhere I cannot see." "The Mercantile's pickaxe, performing to its price." *(He finds it and fits it back.)*
-> **THE VOID** · USE THE PICKAXE, *second* — "Off again. Gently, as if it were apologizing." "Twice. It is consistent. Down here I have come to value that." *(He fits it back.)*
-> **THE VOID** · USE THE PICKAXE, *third* — "One hand on the head and one on the handle." *(beat)* "It gives. Warm air, and behind it a dark that goes a long way down." → F3, `T_BROKE_THROUGH`; Room 34's second state.
+> **THE ROCK** · USE THE PICKAXE, *before the void is found* — "I've dug enough holes round here just because I had a feeling."
+> **THE VOID** · USE THE PICKAXE, *first* — "The head's come off! It's gone off into the dark somewhere." "The Mercantile's pickaxe, performing to its price." *(He finds it and fits it back.)*
+> **THE VOID** · USE THE PICKAXE, *second* — "It's come off again. It was very gentle about it. I think it was sorry." "That's twice. At least I know where I am with it." *(He fits it back.)*
+> **THE VOID** · USE THE PICKAXE, *third* — "I'll have one hand on the head, and one on the handle." *(beat)* "It's gone through! There's warm air, and there's a dark back there that goes a long way down." → F3, `T_BROKE_THROUGH`; Room 34's second state.
 
 ## Overrides
 

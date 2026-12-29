@@ -116,11 +116,11 @@
 
 **THE WINDOW**
 > **LOOK Acts I–III:** "I've got a view! It's the alley. There's a cat, and some barrels, and the back end of the Improvement Company."
-> **LOOK Act IV:** "The alley. The cat has gone. The barrels are the same."
+> **LOOK Act IV:** "The cat's gone. The barrels haven't. They were never going to."
 > **LISTEN:** "Somebody's unloading, out there in the dark. He goes on till morning. I've got so I can sleep through it, and I don't know that I like that."
 
 **THE BED** · **THE WASHSTAND** · **THE COAT ON THE DOOR** · **THE WALL**
-> *(The coat — **LOOK Act I:** "That's my good coat. It's the one thing I've got that looks as if I'm going to amount to something." **LOOK Act III:** "My good coat. It has been in a grave.")*
+> *(The coat — **LOOK Act I:** "That's my good coat. It's the one thing I've got that looks as if I'm going to amount to something." **LOOK Act III:** "That's my good coat. It's been in a grave. It's brushed up very well.")*
 > *(The wall — **LISTEN:** "There are two men in the next room, and they can both tell you just where Mott's strike is! It's in two different places.")*
 
 ---

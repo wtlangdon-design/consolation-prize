@@ -979,10 +979,10 @@
     "boundary_b": {
       "LOOK_AT": [
         {
-          "say": "Hands on his hips. He's standing exactly on what he believes is the line, a foot to the left.",
+          "say": "He's got his hands on his hips, and he's standing right on the line. It's his line. It's a foot to the left of the other man's.",
           "repeat": [
-            "He keeps glancing at the other man's feet, in case they've gained an inch.",
-            "Chin out. He's ready to argue with a surveyor, and there isn't one in sight."
+            "He keeps looking at the other man's boots, in case they've moved.",
+            "He's got his chin out. He's all ready for a surveyor, and there isn't one."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE OTHER BOUNDARY MAN** - LOOK"
         }
@@ -991,10 +991,10 @@
     "boundary_a": {
       "LOOK_AT": [
         {
-          "say": "Arms folded. He's standing exactly on what he believes is the line.",
+          "say": "He's got his arms folded, and he's standing right on the line. That's what he says, anyway.",
           "repeat": [
-            "He hasn't looked at the other man once. That's how you can tell he's sure where he stands.",
-            "His boots are planted. If the line moves, it will have to go around him."
+            "He won't look at the other man. That's how you can tell he can see him.",
+            "He isn't budging. If that line wants to move, it'll have to go round him."
           ],
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: A LOOK FOR EVERYBODY · **THE BOUNDARY MAN** - LOOK"
         }

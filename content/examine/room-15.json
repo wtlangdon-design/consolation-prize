@@ -23,8 +23,8 @@
         "A long breath, out through the nose. I've been insulted by experts, and that was the best yet."
       ],
       "overrides": {
-        "USE_THE_TUNING_FORK (before the livery man has hummed)": "I could give her an A. I do not think an A is what she is waiting for.",
-        "USE_THE_TUNING_FORK (after B3)": "She has heard it. She does not need to hear it twice.",
+        "USE_THE_TUNING_FORK (before the livery man has hummed)": "I could give her an A. I don't think it's an A she's after.",
+        "USE_THE_TUNING_FORK (after B3)": "She heard it. She doesn't want it again.",
         "USE": "You don't use Grievance. If she's willing, you get to be going the same way.",
         "PUSH": "I've pushed buildings, and felt more give."
       }
@@ -208,9 +208,9 @@
   ],
   "exitsAndUnplaced": {
     "THE LIVERY MAN": {
-      "PICK_UP": "He has lifted every animal in this stable at one time or another. I am not going to give him the satisfaction of the comparison.",
-      "PUSH": "He is tipped back on two chair legs. One push and we would both learn something.",
-      "USE": "You do not use the livery man. You apply, like everybody else."
+      "PICK_UP": "He's picked up everything in this stable. I don't want him telling me how I'd compare.",
+      "PUSH": "He's only got two of the chair's legs down. One push, and we'd both learn something.",
+      "USE": "You don't use him. You ask, and then you wait."
     }
   }
 }

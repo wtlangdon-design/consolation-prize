@@ -255,7 +255,7 @@
             "when": {
               "T_CHAMPAGNE_TURNED": false
             },
-            "say": "I have turned it to the lamp and laid it back in its own outline in the dust. FOR THE DAY. It is not for me to say which.",
+            "say": "I held it up to the lamp, and then I put it back, exactly in its own dust. FOR THE DAY, it says. I don't know which day. It isn't up to me.",
             "set": {
               "T_CHAMPAGNE_TURNED": true
             },
@@ -265,7 +265,7 @@
             "when": {
               "T_CHAMPAGNE_TURNED": true
             },
-            "say": "Twelve years unopened. I will not be the man who spoils the run.",
+            "say": "It's gone twelve years without anybody opening it. I'm not going to be the one.",
             "sceneLine": "docs/123-five-more-things-to-find.md::### F-5 · The champagne: the lines · **THE CHAMPAGNE** · *the Company's vault* - PICK UP, *again*"
           }
         ]

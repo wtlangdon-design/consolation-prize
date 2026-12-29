@@ -7,19 +7,19 @@
   "examine": {
     "LOOK_AT": [
       {
-        "say": "The storekeeper, behind his counter, in sleeve garters, with a pencil behind each ear.",
+        "say": "He's got garters on his sleeves, and he's got a pencil for each ear. I think one's for adding.",
         "repeat": [
-          "He keeps one hand on the ledger at all times, the way other men keep a hand on a gun.",
-          "He smiles at everyone who comes in. He has a page for every one of them."
+          "He never takes his hand off that ledger. You'd think it was going to bolt.",
+          "He's got a smile for everybody who comes in, and he's got a page for them, too."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "A pencil, adding.",
+        "say": "That's his pencil. He's adding.",
         "repeat": [
-          "Still adding. He has not yet subtracted anything.",
-          "Nothing. He's stopped writing to watch what I'm holding."
+          "He's still adding. I'm waiting for a take-away.",
+          "He's stopped. He's seen that I've got something in my hand."
         ]
       }
     ]

@@ -47,3 +47,36 @@ test('what he carries, and what he says when a thing does not work, are written 
   assert.ok(spoken.length > 200);
   assert.ok(long.length / spoken.length < 0.1, `${long.length} of ${spoken.length} are written the long way`);
 });
+
+test('what he says of people, and his replies in every act, are written as he talks (errata 406)', () => {
+  const manifest = read('../content/manifest.json');
+  const lines = [];
+  const take = (rules) => {
+    for (const rule of [rules].flat()) {
+      if (typeof rule === 'string') { lines.push(rule); continue; }
+      if (!rule || rule.by || rule.direction) continue;
+      lines.push(rule.say, ...(rule.repeat ?? []), ...(rule.then ?? []));
+    }
+  };
+  for (const file of manifest.rooms.filter((one) => !/harness|candidate|stub/.test(one))) {
+    const room = read(`../${file}`);
+    for (const verbs of Object.values(room.peopleResponses ?? {})) Object.values(verbs).forEach(take);
+    for (const target of [...(room.hotspots ?? []), ...(room.exits ?? [])]) {
+      // The letters home and his mother's are the documents' own, and stay as they were written.
+      if (/letters/.test(target.id)) continue;
+      for (const [verb, rules] of Object.entries(target.responses ?? {})) if (!/LOOK|LISTEN/.test(verb)) take(rules);
+    }
+  }
+  const spoken = lines.filter((line) => typeof line === 'string');
+  const long = spoken.filter((line) => LONG.test(line));
+  assert.ok(spoken.length > 600);
+  assert.ok(long.length / spoken.length < 0.03, `${long.length} of ${spoken.length} are written the long way: ${long.slice(0, 5).join(' / ')}`);
+});
+
+test('his key and the rack it hangs on give his room one number (errata 406)', () => {
+  const key = JSON.stringify(read('../content/items/room-key.json').responses);
+  const rack = read('../content/rooms/hotel-lobby.json').hotspots.find((one) => one.id === 'key_rack');
+  assert.match(JSON.stringify(rack), /nineteen/i);
+  assert.match(key, /number nineteen/);
+  assert.doesNotMatch(key, /number three/);
+});

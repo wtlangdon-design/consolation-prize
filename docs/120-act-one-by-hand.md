@@ -66,12 +66,12 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 ### I-2 · Pike's grave: the lines
 
 **ARRIVING** · *Boot Hill, the first time*
-> "Boot Hill. Mr. Pike's board is at the back, where they put a man who is not expected to have callers."
-> "A coach, four dollars, and my father's best handwriting. I had better at least knock."
+> "This is Boot Hill. Mr. Pike's right at the back. I don't think they were expecting anybody to call."
+> "I've come on a coach, and I've spent all my money, and I've got my father's best handwriting. I'd better at least say hello."
 
 **PIKE'S MARKER** · USE THE LETTER
-- USE THE LETTER, *the first time* — "I am holding a letter out to a plank, as one would to a butler." "'To Mr. Ezra Pike, by the hand of my son.' I am the hand. I regret to say he is the late." *"I cannot leave it with him. The wind would have it at the Improvement Company by morning, and I may want an introduction yet."*
-- USE THE LETTER, *again* — "He has been introduced to me once. I will not press the acquaintance."
+- USE THE LETTER, *the first time* — "I'm holding a letter out to a plank. I feel I ought to have a tray." "'To Mr. Ezra Pike, by the hand of my son.' I'm the hand. I'm sorry I'm late. I'm sorry he is, too." *"I can't just leave it. The wind'd have it down at the Company by morning, and I might want an introduction yet."*
+- USE THE LETTER, *again* — "We've been introduced. I won't make a pest of myself."
 
 ### I-1 · The dinner: the lines
 
@@ -144,8 +144,8 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 **LISTEN** 1 "The tip of the rod on the paper. A dry little scratch." · 2 "She's humming, all on one note, and it's nearly an A. I'm being very brave about the nearly." · 3 "The stake's got no more to say. It's made its point."
 
 **THE STAKE, WITH THE ROD**
-- USE, *commencing* — "The tip of the rod, on the stake." **OZYMANDIA:** "Commencing at the stake. Thereabouts. The earth is not a pedant, darling. Now: which way does it go?"
-- USE, *home* — **OZYMANDIA:** "Thence home." "The earth has spoken. The earth was brief." *"Is that a Form 12-C?"* **OZYMANDIA:** "The earth prefers them." → THE SURVEY, **A7**
+- USE, *commencing* — "That's the end of the rod, and that's the stake." **OZYMANDIA:** "Commencing at the stake. Thereabouts. The earth is not a pedant, darling. Now: which way does it go?"
+- USE, *home* — **OZYMANDIA:** "Thence home." "The earth's had its say. It didn't go on." *"Is that a Form 12-C?"* **OZYMANDIA:** "The earth prefers them." → THE SURVEY, **A7**
 - USE, *too soon* — **OZYMANDIA:** "Not home yet, darling. Nobody goes home from the doorstep."
 
 **THE SLOPE**
@@ -153,7 +153,7 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 **LISTEN** 1 "The tip of the rod, going over the strokes. It ticks on each one, like a stick along a fence!" · 2 "Her bracelets, when she leans in. The earth's voice turns out to be mostly brass." · 3 "A drawn hill's a very quiet hill. I can't vouch for the real one."
 
 **THE SLOPE, WITH THE ROD**
-- USE, *uphill* — **OZYMANDIA:** "Thence uphill! With feeling, darling. More feeling than that." *"I am pushing a stick up a map."* **OZYMANDIA:** "And it shows."
+- USE, *uphill* — **OZYMANDIA:** "Thence uphill! With feeling, darling. More feeling than that." *"I'm pushing a stick up a map. That's all this is."* **OZYMANDIA:** "And it shows."
 - USE, *the line the rod preferred* — **OZYMANDIA:** "Mmmmmmmm." "There. Some forty feet." *"Forty feet of what?"* **OZYMANDIA:** "Of preference, darling. Thence home."
 - USE, *out of turn* — **OZYMANDIA:** "Not the hill just now, darling. The earth keeps to an order. It is nearly the only thing here that does."
 
@@ -196,7 +196,7 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 ### The eggs, improved
 
 **DR. PURVIS'S TONIC** · USE *on THE PICKLED EGGS*
-- USE DR. PURVIS'S TONIC — "A drop of Dr. Purvis." *(beat)* "The brine has gone the color of a bruise. The eggs have been restored. I could not say to what, and I notice the label does not either." → the eggs, improved; the tonic is not spent.
+- USE DR. PURVIS'S TONIC — "A drop of Dr. Purvis." *(beat)* "It's gone the color of a bruise. The eggs have been restored. They don't look any happier." → the eggs, improved; the tonic is not spent.
 
 **THE HOLE** · USE THE PICKLED EGGS, *improved, with the raccoon in*
 - USE THE PICKLED EGGS, *improved* — "An egg at the entrance, with Dr. Purvis's compliments." *(beat)* *(Thad ducks.)* "He's sent it back, at speed! I didn't know they could throw."
@@ -204,11 +204,11 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 ### The card
 
 **THE OBITUARY** · USE *on THE COLONEL'S WREATH*
-- USE THE OBITUARY — "Folded, and tucked under the ribbon." "Every wreath wants a card. This one says THADEUS GRUBBE, twice wrong, and SINCERELY, which I shall take on trust." → THE OBITUARY leaves inventory.
+- USE THE OBITUARY — "I've folded it up, and I've tucked it in under the ribbon." "It ought to have a card. So now it says THADEUS GRUBBE, and that's wrong twice, and SINCERELY, and I'm hoping that's right." → THE OBITUARY leaves inventory.
 
 **THE COFFIN** · USE THE COLONEL'S WREATH, *with the card in it* — doc 118's exchange, then:
 > **THE UNDERTAKER:** "Card's spelled wrong."
-> **THAD:** "It is the correct wrong spelling."
+> **THAD:** "They've spelled it wrong, and it matches!"
 
 ---
 

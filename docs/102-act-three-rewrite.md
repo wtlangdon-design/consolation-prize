@@ -23,7 +23,7 @@ The comedy of E1–E6 already runs on doc 99's rule 6, the modern institution no
 
 1. **Act III opens on Main Street the next morning** (doc 57 E0b, `T_ACT_III_OPENING`, written by FAN_C1 option 1 beside `ACT` = 3):
 
-   > "I have decided. Claim One's filing is a blank page, and Mr. Fanshawe will pay eleven thousand dollars to keep it blank. The rest of Claim One is behind Mr. Sump's sealed door, and I am going through it."
+   > "I've made up my mind. Claim One's filing is a blank page, and Mr. Fanshawe'd pay eleven thousand dollars to keep it blank. The rest of it's behind Mr. Sump's sealed door, so that's where I'm going."
 
    **Why it is true when said:**
    - E0 showed him the blank page;

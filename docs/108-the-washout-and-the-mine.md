@@ -17,7 +17,7 @@
 
 *Replaces doc 57's B3 ride line when the trip is built. Doc 57's line stands until then.*
 
-> **THE RIDE**, over black — "Days on Grievance. The road held for most of them, which Mr. Frame would call a miracle."
+> **THE RIDE**, over black — "I spent days on that mule. The road stayed put for most of them."
 
 ---
 
@@ -170,4 +170,4 @@
 **LOOK** 1 "That's the way back to the two rocks." · 2 "I could go back and say sorry to the small one. I won't. But I could." · 3 "The small rock'll be pleased to see me. I think the big one's forgotten."
 **LISTEN** 1 "There's something trickling, back toward the rocks." · 2 "It's quiet back there, and it isn't getting any louder." · 3 "There's a drip, back there, keeping time."
 
-**THE BRASS ROD** · USE, *at the line* — 1 *(He holds the rod out down the left passage. It trembles in his hands like a plucked string. He turns it to the right passage. It goes still.)* "Left, it shivers. Right, not a quiver." · 2 "The same again. Left, it shivers. Right, it's still." · 3 "A third time, the same answer. It has more patience than I do."
+**THE BRASS ROD** · USE, *at the line* — 1 *(He holds the rod out down the left passage. It trembles in his hands like a plucked string. He turns it to the right passage. It goes still.)* "If I go left, it shivers. If I go right, it doesn't." · 2 "The same again. Left, it shivers. Right, it's still." · 3 "That's three goes, and it's told me the same thing every one. It's very patient, for a stick."

@@ -83,7 +83,7 @@
         {
           "act": "4",
           "LOOK_AT": [
-            "The alley. The cat has gone. The barrels are the same."
+            "The cat's gone. The barrels haven't. They were never going to."
           ],
           "LISTEN_TO": []
         }
@@ -286,7 +286,7 @@
         {
           "act": "3",
           "LOOK_AT": [
-            "My good coat. It has been in a grave."
+            "That's my good coat. It's been in a grave. It's brushed up very well."
           ],
           "LISTEN_TO": []
         }

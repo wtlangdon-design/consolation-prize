@@ -77,7 +77,7 @@ When option 6's exchange settles *(now written into doc 27's option 6, which is 
 
 *Rooms 11 → 22 → 23.* FAN_A1 gives THE COMPANY MAP (doc 04). **The map is what finds Prosperity:** Room 23 appears on the town map, and Room 22 offers the way to it, only while Thad holds the map.
 
-> **Room 22's way up to the claims** · walk, *without the map* — "Claims up every one of these paths, and the whole hillside is stakes. A man would need a map to find anything up there, and a good one."
+> **Room 22's way up to the claims** · walk, *without the map* — "There's a claim up every one of these paths. It's nothing but stakes. I'd need a map to find anybody up there, and it'd have to be a good one."
 
 ## A5 · The raccoon
 
@@ -105,7 +105,7 @@ When option 6's exchange settles *(now written into doc 27's option 6, which is 
 
 > **MADAME OZYMANDIA** · USE THE FILING FEE, *after OZY_A1 option 1* — "That was my filing fee. It's a divining fee now." **OZYMANDIA:** *(She takes it without looking at it.)* "The earth thanks you. I shall pass it on." *(beat)* "Now. Show me the ground." — "It's a mile away, and it's up a hill." — "Then show me a picture of it." → the fee is spent; `T_OZY_PAID`.
 > **MADAME OZYMANDIA** · USE THE FILING FEE, *before OZY_A1 option 1* — **OZYMANDIA:** "Put that away, darling. The rod has not yet told me what you owe." *(errata 189)*
-> **MADAME OZYMANDIA** · USE THE COMPANY MAP, *after `T_OZY_PAID`* — *(She unrolls it on her table and finds Claim Two at once; somebody has circled it. She holds the rod over it and hums. The humming goes on for some time. The rod does not move. She takes a Form 12-C from a stack of them and writes in purple ink.)* **OZYMANDIA:** "The earth has spoken. The earth was brief." — "Is that a Form 12-C?" — "The earth prefers them." *(She hands back the map.)* → THE SURVEY, **A7**.
+> **MADAME OZYMANDIA** · USE THE COMPANY MAP, *after `T_OZY_PAID`* — *(She unrolls it on her table and finds Claim Two at once; somebody has circled it. She holds the rod over it and hums. The humming goes on for some time. The rod does not move. She takes a Form 12-C from a stack of them and writes in purple ink.)* **OZYMANDIA:** "The earth's had its say. It didn't go on." — "Is that a Form 12-C?" — "The earth prefers them." *(She hands back the map.)* → THE SURVEY, **A7**.
 > **MADAME OZYMANDIA** · USE THE COMPANY MAP, *not yet paid* — **OZYMANDIA:** "The earth will read your map — two dollars — the earth reads *everything* — in advance —"
 
 **The survey, as written on the form** (Sump reads it aloud at A9):
@@ -161,7 +161,7 @@ When option 6's exchange settles *(now written into doc 27's option 6, which is 
 
 **Act II opens in Room 2, the next morning** *(errata 175: the act says what he wants and where it starts, as Main Street's first night does)*:
 
-> "I have decided. The richest strike in the territory is next door to my mud, and gold doesn't stop at a fence. Mr. Sump has Claim One's filing, and I am going to read it."
+> "I've made up my mind! The richest strike in the territory's right next door to my mud, and gold doesn't stop at a fence. Mr. Sump's got Claim One's filing, and I'm going to read it."
 
 ---
 
@@ -182,7 +182,7 @@ When option 6's exchange settles *(now written into doc 27's option 6, which is 
 *Room 15. Errata 68 F: the fork is the tool.*
 
 > **GRIEVANCE** · USE THE TUNING FORK, *before `T_HUM_HEARD`* — doc 54's refusal.
-> **GRIEVANCE** · USE THE TUNING FORK, *after `T_HUM_HEARD`, without `T_VESSEL_LOCATION`* — "She would go, I think. I do not yet know where to, and she does not strike me as an animal who enjoys a vague errand."
+> **GRIEVANCE** · USE THE TUNING FORK, *after `T_HUM_HEARD`, without `T_VESSEL_LOCATION`* — "I think she'd come. I don't know where to, yet, and she's not a mule you can be vague with."
 > **GRIEVANCE** · USE THE TUNING FORK, *with both* — doc 54's success line, then **the ride**, over black: "Fiddler's Gulch, two days out. Deke Vessel was delighted to see me, which was the worst part. He has agreed to settle the matter the local way, and the local way has a room." → **B3**; `T_VESSEL_FOUND`; Grievance is back in her stall; Vessel is in Room 4 (errata 73 B); Thad is placed in the Nugget.
 
 *Fiddler's Gulch (errata 213): the ride above is replaced by doc 108's THE RIDE, and B3 ends at the washout, Room 45; `T_VESSEL_FOUND` is G9's, and the ride home is doc 109's GOING HOME. A9's third copy, B1's Clarion and G1's rod are doc 109's THE CHANGES IN CONSOLATION. The trip's puzzles are G1 to G9 in doc 02.*
@@ -238,7 +238,7 @@ Duel Two needs fourteen; Duel One, Winnie and Pratt guarantee fifteen. Tier 4 an
 2. SOW_A1 option 5 → "Who speaks for the deceased?"
 3. The letter.
 
-> **REVEREND SOWERBY** · USE THE LETTER, *after SOW_A1 option 5* — "A letter of introduction to Mr. Pike, from my father. Sealed. I have carried it three thousand miles." **SOWERBY:** *(He holds it as though it were warm.)* "Then you are practically family, Mr. Grubb. The estate will be billed. Mr. Pike's estate is six years behind with the undertaker, so I shall be paid after him, which is to say in spirit." *(He gives the letter back.)* "Have it printed. Nobody comes to a funeral he hasn't read about." → `T_MEMORIAL_BOOKED`
+> **REVEREND SOWERBY** · USE THE LETTER, *after SOW_A1 option 5* — "It's a letter to Mr. Pike, from my father. It's still sealed. I've brought it all the way from Providence." **SOWERBY:** *(He holds it as though it were warm.)* "Then you are practically family, Mr. Grubb. The estate will be billed. Mr. Pike's estate is six years behind with the undertaker, so I shall be paid after him, which is to say in spirit." *(He gives the letter back.)* "Have it printed. Nobody comes to a funeral he hasn't read about." → `T_MEMORIAL_BOOKED`
 
 4. FRA_A1 option 6 → the notice → **the funeral day** begins (`T_FUNERAL_DAY`) → **C3**.
 
@@ -246,7 +246,7 @@ Duel Two needs fourteen; Duel One, Winnie and Pratt guarantee fifteen. Tier 4 an
 
 - **Room 11:** Fanshawe is not there (errata 68 D). Doc 54's empty-office line and C4's pickups.
 - **Room 17:** Sowerby is not there. He is up the hill.
-- **Main Street**, first entry that day: "The street's quieter than usual. Everyone in town who owns a black coat is up the hill." *(errata 196)*
+- **Main Street**, first entry that day: "The street's ever so quiet. Everybody who's got a black coat has gone up the hill." *(errata 196)*
 - **Room 14, Boot Hill — entering ends the day.** The service is just over:
 
 > "The service is over. Mr. Pike has been remembered, six years late and very thoroughly. The town is coming back down the hill, Colonel Fanshawe in front, holding his hat."
@@ -306,7 +306,7 @@ SHE_D1 option 1′ — Sheng takes it, reads the Thursday ledger, and gives Thad
 > **SUMP:** "How long have you known him?"
 > **PRATT:** *(long pause)* "…Ninety days."
 > **SUMP:** *(He notarizes it. He stamps it. He does not look up.)* "Document D."
-> **THAD:** "It has been nowhere near ninety days."
+> **THAD:** "It hasn't been anywhere near ninety days."
 > **SUMP:** "The stamp did not ask."
 > → THE ATTESTATION, **D6**.
 
@@ -329,7 +329,7 @@ SHE_D1 option 1′ — Sheng takes it, reads the Thursday ledger, and gives Thad
 
 **Act III opens in Room 2, the next morning** *(errata 177: as Act II's does, the act says what he wants and where it is)*:
 
-> "I have decided. Claim One's filing is a blank page, and Mr. Fanshawe will pay eleven thousand dollars to keep it blank. The rest of Claim One is behind Mr. Sump's sealed door, and I am going through it."
+> "I've made up my mind. Claim One's filing is a blank page, and Mr. Fanshawe'd pay eleven thousand dollars to keep it blank. The rest of it's behind Mr. Sump's sealed door, so that's where I'm going."
 
 ---
 
@@ -393,10 +393,10 @@ Asking anyone else to be executor is answered by the interest rule:
 
 *Room 31, then Room 32. Doc 48 S2 beats 1–3 stand; beat 4 is replaced. Doc 04's graveside note governs: Thad is in the box for Sowerby's eleven minutes and cannot hear them.*
 
-- During the funeral, Room 31's exits are refused: "It is my funeral. I should stay for it."
+- During the funeral, Room 31's exits are refused: "It's my funeral! I can't leave before I've gone."
 - Doc 49's refusals on THE COFFIN ("Ahead of schedule") stand until beat 3 has played.
 
-> **THE COFFIN** · USE, *after S2 beat 3* — "This is the part of the plan where I lie down." **UNDERTAKER:** "Lid stays loose. Knock twice when they've gone." *(Thad lies down. The lid comes over him. Outside, Sowerby clears his throat and departs from the agreed text.)* → Room 32, at 0 s: the nail. *(The undertaker nails it. In his trade everyone lies down eventually, and nobody has ever asked him to leave a lid loose.)* → **E7**.
+> **THE COFFIN** · USE, *after S2 beat 3* — "This is the bit where I lie down." **UNDERTAKER:** "Lid stays loose. Knock twice when they've gone." *(Thad lies down. The lid comes over him. Outside, Sowerby clears his throat and departs from the agreed text.)* → Room 32, at 0 s: the nail. *(The undertaker nails it. In his trade everyone lies down eventually, and nobody has ever asked him to leave a lid loose.)* → **E7**.
 
 *There is nothing to knock with. That is Room 32.*
 
@@ -404,7 +404,7 @@ Asking anyone else to be executor is answered by the interest rule:
 
 *Room 32* (errata 70, 71): four minutes sealed; the lid into HOB_C1. **When HOB_C1 ends**, Thad is in Room 31 at night beside the open grave; Hob has gone:
 
-> "Out. I have been buried and dug up in one evening, and of the two I preferred the second." → `T_FUNERAL_DONE`
+> "I'm out! I've been buried, and I've been dug up, all in one evening. I liked the second one better." → `T_FUNERAL_DONE`
 
 ## E9 · The archive — Hob is Mott
 
@@ -415,7 +415,7 @@ Asking anyone else to be executor is answered by the interest rule:
 **Two ways to see it**, both quiet:
 
 > **THE MOTT FILE** · USE THE EXECUTOR'S FORM — "Hob's signature. Mott's signature. The same small, upright hand, twelve years apart, in no hurry either time." → `T_SAME_HAND`, **E9**.
-> **THE MOTT FILE** · LOOK, *with `T_HOB_HANDWRITING`* — "The famous filing, under glass. A very neat hand. I have told its owner so, to his face, and he looked at me for a long time." → `T_SAME_HAND`, **E9**.
+> **THE MOTT FILE** · LOOK, *with `T_HOB_HANDWRITING`* — "That's the famous filing, under the glass. It's such neat writing. I told him so, to his face, and he looked at me for a long time." → `T_SAME_HAND`, **E9**.
 
 *The second is invariant 7 at work: the `[COMIC]` option is the one that solves the mystery, and nothing ever says so. THE TIMESHEET's LISTEN is unchanged, sets nothing, and is not pointed at (invariant 3). Without either, THE MOTT FILE's ordinary lines play and nothing is lost: the form is still in Thad's pocket, and HOB_C1 is still open.*
 
@@ -425,7 +425,7 @@ Asking anyone else to be executor is answered by the interest rule:
 
 **Act IV opens in Room 19, morning**, the case packed on the bed:
 
-> "Packed. It didn't take long; there was less to pack than there was to leave. There will be a coach east, and I mean to be on it. I am going to look at my mud once more first, because nobody else will."
+> "I'm packed! It didn't take long. There's a coach going east, and I'm going to be on it. I just want one more look at my mud first. It hasn't got anybody to say goodbye to it but me."
 
 ---
 
@@ -436,8 +436,8 @@ Asking anyone else to be executor is answered by the interest rule:
 *Rooms 23/24.*
 
 > **THE HOLE** · LOOK, *Act IV* — "The hole is warm. It has been warm since the day I bought it: warm air, out of solid rock, all autumn." *(beat)* "Air does not come out of rock. It comes through it." → `T_DRAUGHT`, **F1**.
-> **THE HOLE** · USE THE PICKAXE, *after F1* — "Days of it. Forty feet. The head came off once, forwards, which I took as encouragement." "I have borrowed the lamp from my room. That is the second thing in this territory I have promised to give back." "The draught got warmer the whole way down." → Room 34 opens below the hole.
-> **THE HOLE** · USE THE PICKAXE, *before F1* — "Dig where? I have been digging at this town for weeks and it has not moved."
+> **THE HOLE** · USE THE PICKAXE, *after F1* — "It took days. It was forty feet! The head came off once, and it went forward, so I followed it." "I've borrowed the lamp out of my room. That's two things I've promised to take back." "It got warmer, and warmer, all the way down." → Room 34 opens below the hole.
+> **THE HOLE** · USE THE PICKAXE, *before F1* — "Dig where? I've been digging at this town for weeks, and it hasn't budged."
 
 **Room 34 to Room 33** is THE GAP, where the tunnel broke into a hollow:
 
@@ -451,7 +451,7 @@ Asking anyone else to be executor is answered by the interest rule:
 
 *Room 33 → Room 34's second state.* Doc 54's three swings. On the third, after "a dark that goes a long way down":
 
-> "A piece of the wall has come away in my hand. It is much heavier than a piece of wall should be." → THE SAMPLE; `T_BROKE_THROUGH`; `T_STRIKE_FOUND` → **F3**.
+> "There's a bit of the wall come off in my hand. It's a lot heavier than a bit of wall." → THE SAMPLE; `T_BROKE_THROUGH`; `T_STRIKE_FOUND` → **F3**.
 
 *Doc 49's THE SEAM · PICK UP refusal stands: Thad takes nothing more. This one he will file.*
 
@@ -494,16 +494,16 @@ Asking anyone else to be executor is answered by the interest rule:
 
 *Errata 9's nine renderings needed somewhere to be read. Room 9's THE SCHEDULE BOARD ≡ THE HEADLINE BOARD carries the current edition: after each event below, its next LOOK is that edition's line (then its ordinary lines resume), and `MISSPELLINGS_SEEN` counts it.*
 
-> **THE HEADLINE BOARD** · LOOK, *after A3* — "EASTERN GENTLEMAN BUYS CLAIM TWO, IS DELIGHTED. 'Mr. T. GRUBBS of Providence.' The S is new."
-> *after A5* — "RACCOON EVICTED BY PIANO MAN. 'Mr. GRUB.' I have lost a B to a raccoon."
-> *after A7* — "DIVINER SURVEYS CLAIM TWO; EARTH 'BRIEF.' 'Mr. GRABB.' He has given me an A I did not ask for."
-> *after B5* — "VESSEL TROUNCES NEWCOMER IN ASSAY. 'A Mr. Grubbe of the East.' I am now a region."
+> **THE HEADLINE BOARD** · LOOK, *after A3* — "EASTERN GENTLEMAN BUYS CLAIM TWO, IS DELIGHTED. 'Mr. T. GRUBBS of Providence.' He's put an S on. There must be more than one of me."
+> *after A5* — "RACCOON EVICTED BY PIANO MAN. 'Mr. GRUB.' So the raccoon's lost his house, and I've lost a B."
+> *after A7* — "DIVINER SURVEYS CLAIM TWO; EARTH 'BRIEF.' 'Mr. GRABB.' He's given me an A. I usually have to hit something for those."
+> *after B5* — "VESSEL TROUNCES NEWCOMER IN ASSAY. 'A Mr. Grubbe of the East.' That's all of the East. I'd only like to be from Providence."
 > *after B6* — "VESSEL SIGNS! 'T. GRUB.' I won, and it cost me a letter."
-> *after C5* — "ASSAY QUEUE 'SLIMS,' SAYS LEDGER. 'Mr. GRUBBE, a client.' The E is back. It was always going to come back."
-> *after C3* — "MEMORIAL FOR E. PIKE, LATE. ALL WELCOME. REFRESHMENTS. Frame added the refreshments. He was right to."
-> *after E1* — "MOTT SPEAKS: 'I AM DEAD.' The first thing I have said in this town that they printed exactly as I said it."
-> *after E3* — "FUNERAL THURSDAY: THE PIANO MAN. They have not used my name at all. It is the most accurate they have been."
-> *after E5* — "OBITUARY, PAGE ONE. 'THADEUS GRUBBE.' I have read my own death in the street, misspelled with great care."
+> *after C5* — "ASSAY QUEUE 'SLIMS,' SAYS LEDGER. 'Mr. GRUBBE, a client.' The E's back! I'd started to miss it."
+> *after C3* — "MEMORIAL FOR E. PIKE, LATE. ALL WELCOME. REFRESHMENTS. Mr. Frame put the refreshments in himself. He knows us."
+> *after E1* — "MOTT SPEAKS: 'I AM DEAD.' That was me! It's the first thing I've ever said that they've printed the way I said it."
+> *after E3* — "FUNERAL THURSDAY: THE PIANO MAN. They haven't put my name in at all. So they've got it right!"
+> *after E5* — "OBITUARY, PAGE ONE. 'THADEUS GRUBBE.' I read it out in the street, all about how I'm dead. He's spelled it so carefully, and it's so wrong."
 
 *The ninth is Room 31's marker, spelled right (errata 9).*
 

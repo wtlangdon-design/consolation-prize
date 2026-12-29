@@ -7,7 +7,7 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "It's the key to number three, on a brass tag as big as a saucer. You couldn't steal it. You could hardly carry it.",
+        "say": "It's the key to number nineteen, on a brass tag as big as a saucer. You couldn't steal it. You could hardly carry it.",
         "repeat": [
           "I tried it in the wrong door, by mistake, and the door opened! It fits all of them. I haven't told a soul.",
           "It's my key, to my room, with my things in it. I didn't think a key could do that to a man."
@@ -18,7 +18,7 @@
       {
         "say": "It knocks on its tag when I walk. I sound expected.",
         "repeat": [
-          "Clunk. That's me, that is. That's the man in number three.",
+          "Clunk. That's me, that is. That's the man in number nineteen.",
           "It rings, if you tap it with the fork. It's flat. It's still my favorite."
         ]
       }

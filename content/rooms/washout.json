@@ -183,11 +183,11 @@
             "when": {
               "T_VESSEL_FOUND": false
             },
-            "say": "Home for now, Grievance. Vessel will keep.",
+            "say": "Back to town, Grievance. He'll still be here.",
             "then": [
               {
                 "speaker": "thad",
-                "line": "Back the way we came, the whole of it, with nothing to show for the trip but the trip.",
+                "line": "We went all the way back again. I hadn't got a thing to show for it, except how to get there.",
                 "overBlack": true
               }
             ],
@@ -817,7 +817,7 @@
     "washout_grievance": {
       "LOOK_AT": [
         {
-          "say": "Grievance, on the one patch of grass for a mile, eating it slowly so it lasts.",
+          "say": "There's one patch of grass for a mile, and she's found it. She's making it last.",
           "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: A LOOK FOR EVERYBODY · **GRIEVANCE** · *at the washout* - LOOK"
         }
       ]
