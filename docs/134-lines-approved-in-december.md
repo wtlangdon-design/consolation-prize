@@ -33,4 +33,7 @@
 **THE VIEW OF PROSPERITY** · *from Mott's site, once he has bought it (errata 390)*
 - LOOK — "If I stand on my toes I can just see my claim! One ridge over, not much to look at, and mine. Nobody's bothered to dig there twice." · "You couldn't pick it out from here if you didn't know. I know, though." · "That's my marker, if I squint. It's leaning. I'd know that lean anywhere."
 
+**THE CLAIMS** · *from the high ridge, once he has bought one (errata 391)*
+- LOOK — "Four hundred claims, all laid out like a badly ruled page, and one of them's mine! It doesn't look like much. I don't suppose I do, from there." · "You can see which ones have been given up on. Nobody ever gave up on mine. They'd have had to start." · "Mine's right beside the famous one. From up here they look exactly the same size. That's because they are."
+
 **THE SIDEBOARD DRAWER** · *what the drawer in Fanshawe's office is called until Thad has seen what is in it.*

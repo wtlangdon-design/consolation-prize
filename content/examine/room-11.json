@@ -13,92 +13,92 @@
     {
       "name": "THE PORTRAIT",
       "LOOK_AT": [
-        "Colonel Fanshawe, painted at approximately twice life size and one-third his actual age.",
-        "The uniform has more braid than a regiment would issue and fewer stains than a war would allow.",
-        "The painter has given him a battle in the background. It is not clear which battle. I suspect the painter was told several."
+        "The Colonel, at twice his size and a third of his age. I'd like one of those done of me, the other way round.",
+        "There's more braid on that uniform than they'd ever give one man, and there isn't a mark on it. He must've fought very carefully.",
+        "There's a battle going on behind him. You can't tell which one. I think he told the painter about several."
       ],
       "LISTEN_TO": [
-        "Nothing. Which is the first honest thing about it.",
-        "Canvas, stretched very taut, like the story.",
-        "Nothing. In oils he is the strong, silent type, which is the only thing the painter added."
+        "Nothing. It's the first time I've known him let a silence alone.",
+        "Canvas, pulled very tight. So's the story.",
+        "He's the strong, silent type, in oils. That must've been the painter's idea."
       ],
       "overrides": {
-        "TALK_TO": "The painted one listens exactly as well and commits to less. I prefer him slightly."
+        "TALK_TO": "This one's a very good listener, and he doesn't offer me anything. I think I like him a little better."
       }
     },
     {
       "name": "THE SABRE",
       "LOOK_AT": [
-        "A cavalry sabre, mounted and beautifully kept! I've always wanted a sabre. I've no idea what I'd do with it.",
-        "The scabbard is engraved with a battle honor. I would tell you which, but the engraving and the Colonel disagree.",
-        "Not a nick on it. Either it's the finest blade in the territory, or it's never met anything."
+        "A real cavalry sabre! I've always wanted a sabre. I've no idea what I'd do with it. Point, probably.",
+        "There's a battle engraved on the scabbard. I'd tell you which one, only the scabbard says one thing and the Colonel says another.",
+        "There isn't a nick on it. Either it's the finest blade in the territory, or it's never met anybody."
       ],
       "LISTEN_TO": [
-        "Nothing. It has never left this wall and it has never been sharpened.",
-        "Nothing. Steel at rest, and resting comfortably.",
-        "A faint ring when the door closes, and then it remembers itself."
+        "It's never been off that wall. It's never been sharpened, either. I listened for it.",
+        "Steel, having a nice rest.",
+        "It rang, just a bit, when the door shut. Then it remembered where it was."
       ],
       "overrides": {
-        "PICK_UP": "Never taken down, never sharpened. I'll honor both traditions."
+        "PICK_UP": "I'd only want to swing it, and then there'd be a lamp to pay for."
       }
     },
     {
       "name": "THE CHAIRS",
       "LOOK_AT": [
-        "Eleven chairs, in a room that receives visitors one at a time.",
-        "Each one is turned slightly toward his desk, the way flowers turn toward a window.",
-        "Eleven chairs. I counted twice, and on the second count I had the strong impression I had been offered one."
+        "All these chairs, and he only ever sees one person at a time! I suppose the rest are for the people he's already seen.",
+        "They're all turned a bit toward his desk, the way flowers do with a window.",
+        "I counted them twice. Before I'd finished, I'd been offered one."
       ],
       "LISTEN_TO": [
-        "Leather, settling. They're extremely comfortable, and I don't wish to sit in one.",
-        "A cushion slowly breathing out. Somebody sat in it recently and was relieved of something.",
-        "Nothing. Good furniture in this town is very patient."
+        "Leather, settling. They look wonderfully comfortable, and I'd rather stand. I can't explain it.",
+        "A cushion, breathing out. Somebody was sitting there not long ago, and I think he went home lighter.",
+        "They're being very patient. They know I'll sit down in the end."
       ],
       "overrides": {
-        "PUSH": "They're heavier than they look. Everything in this office is heavier than it looks."
+        "PUSH": "They're a lot heavier than they look. So's everything, in here."
       }
     },
     {
       "name": "THE MAP WALL",
       "LOOK_AT": [
-        "Every claim in the district, pinned. Two of them have red pins. One is Claim One. The other is mine.",
-        "Green pins for the Company, a great many. The two red pins are alone together near the middle.",
-        "My pin has been pushed all the way in. The others merely rest. I don't know why that bothers me as much as it does."
+        "Every claim in the district, each with its own pin! There are only two red ones. One of them's Claim One. The other one's me.",
+        "The Company's pins are green, and there are an awful lot of them. The two red ones are all by themselves, together, near the middle.",
+        "All the others are just stuck in. Mine's been pushed in right up to the head. I don't know why I mind that so much."
       ],
       "LISTEN_TO": [
-        "Nothing.",
-        "Pins ticking against the cork in the draft. A small, busy, acquisitive sound.",
-        "Nothing. The map is entirely up to date and has nothing further to report."
+        "Paper, and cork, and somebody else's plans.",
+        "The pins, ticking in the draft. It's a busy little noise. It sounds like shopping.",
+        "It's all up to date. It's got no more to tell me, and it's not sorry."
       ]
     },
     {
       "name": "THE DECANTER",
       "LOOK_AT": [
-        "Good whisky, offered freely to everyone, always.",
-        "Cut glass, and the whisky catches the light so well I suspect the light came with it.",
-        "He pours for every visitor and none for himself. A man who never drinks, in a room built for drinking, is a man keeping count."
+        "Good whisky, and he offers it to everybody. Nobody's turned away! I thought that was the nicest thing about him.",
+        "Look how that cut glass takes the light! I wouldn't be surprised if the light came with it.",
+        "He pours one for every visitor, and he never pours one for himself. That's either very generous, or he's keeping count."
       ],
       "LISTEN_TO": [
-        "Full. It's always full. He doesn't drink it.",
-        "The stopper rings faintly when the desk is struck. Even the glass is in a cordial mood.",
-        "Nothing. It is full again. Somebody refills it quietly."
+        "That's full. It's always full. I've never once heard it half empty.",
+        "The stopper rings a little when he puts his hand down on the desk. Everything in here agrees with him.",
+        "Full again! I never see who does it."
       ],
       "overrides": {
-        "USE": "Not on duty. In this office I am always, improbably, on duty.",
-        "OPEN": "It is always already open. Generosity, pre-loaded."
+        "USE": "I'd better not. I like to have all my wits in here, and I only brought the usual number.",
+        "OPEN": "It's open already. He got there first. He generally does."
       }
     },
     {
       "name": "THE SUBMISSION LOG",
       "LOOK_AT": [
-        "The Company's submission log, bound in green leather, closed, and lying where he can reach it and I cannot.",
-        "He has moved it an inch since I last looked. He is a courteous man and a careful one, and in him those are not in tension.",
-        "The spine is cracked in one place only, where it is opened most. Whatever is in it is consulted daily."
+        "The Company's submission log. Green leather, shut, and exactly as far from me as it is close to him. I don't think that's luck.",
+        "He's moved it an inch since I looked before. He did it so politely that I nearly thanked him.",
+        "The spine's only cracked in the one place. So it's always opened at the same page, and it's opened a lot."
       ],
       "LISTEN_TO": [
-        "Nothing. It's closed, and it'll stay closed while he's in the room.",
-        "Nothing. Even the paper in this office waits to be invited.",
-        "I have the distinct sense of the book listening back."
+        "It's shut, and it'll stay shut as long as he's in the room.",
+        "Even the paper waits to be asked, in here.",
+        "I had my ear right up to it, and I got the oddest feeling that it was listening to me."
       ],
       "overrides": {
         "PICK_UP (empty office)": "Nine years of priority submissions, filed one day a month, every month, in one hand. Winnie is going to want to see this, and she is not going to enjoy it.",
@@ -108,43 +108,43 @@
     {
       "name": "THE SAFE",
       "LOOK_AT": [
-        "A safe the size of a small cabin, painted with roses and a landscape, as though money could be made to feel at home.",
-        "The landscape has a river in it, running gold, toward the handle.",
-        "He has never opened it in front of me. He has opened everything else."
+        "That's a safe, and somebody's painted roses on it! It's as big as a wardrobe. You could keep a whole man in there.",
+        "There's a landscape on the door, with a river in it, all gold. It's running straight to the handle.",
+        "He's opened everything else for me: the door, the decanter, his heart. He's never once opened that."
       ],
       "LISTEN_TO": [
-        "Nothing. Iron this thick has heard nothing since it was cast.",
-        "Nothing. It doesn't tick, which is the first thing I listen for in a lock.",
-        "A dull note when the floor takes my weight. Heavy things have very little to say, and say it low."
+        "Iron that thick hasn't heard a thing since they cast it.",
+        "It isn't ticking. I always listen for the lock first. A good lock ticks.",
+        "A low, low note, when I stood on the floor beside it. That's a lot of iron. I'd say it goes back a long way."
       ],
       "overrides": {
-        "OPEN": "Locked, and painted with roses. He keeps his money where it can be admired."
+        "OPEN": "It's locked, and it's covered in roses. That's the politest no I've ever had from a door."
       }
     },
     {
       "name": "THE WINDOW",
       "LOOK_AT": [
-        "A tall window over Main Street, curtained in velvet the color of good port. He can see the whole town from here, and the town can see him being generous.",
-        "The glass is new, thick, and very slightly green. The town looks prosperous through it. That may be what the glass is for.",
-        "From here you can see the Assay Office door and the Registrar's, and how long the line is at each. One day I'll have a window like this."
+        "A tall window, with velvet curtains the color of good port. He can see the whole town from here, and the whole town can look up and see him being generous.",
+        "The glass is just the least bit green. Everything looks prosperous through it! I wonder if you can order that.",
+        "You can see the Assay Office from here, and the Registrar's, and who's waiting, and for how long. I'm going to have a window like this one day. I'll wave, though."
       ],
       "LISTEN_TO": [
-        "Main Street, with the edges taken off. Even the noise is muffled into good manners in this room.",
-        "A wagon passing. Through this glass it sounds as if it is paying a call.",
-        "Nothing gets in that he has not let in. The street knocks politely and is not answered."
+        "That's Main Street, with all the corners rubbed off. Even the noise minds its manners in here.",
+        "A wagon. Through this glass, it sounds as if it's come to pay a call.",
+        "He hasn't let the street in, so it's waiting outside with its hat off."
       ]
     },
     {
       "name": "THE STOCK PORTRAIT DRAWER",
       "LOOK_AT": [
-        "A wide, shallow drawer in the sideboard, the kind printers keep plates in. Fine joinery, for something nobody is meant to look in.",
-        "It does not quite close. A corner of card shows at the gap, the good heavy kind photographers use.",
-        "He has offered me everything else in this room. He has not offered me this."
+        "It's a wide, flat drawer, the sort that printers keep their plates in. That's lovely work, for something you're not supposed to look at.",
+        "It doesn't quite shut. There's a corner of card poking out, the heavy kind that photographers use.",
+        "He's offered me everything else in this room. He's never offered me that."
       ],
       "LISTEN_TO": [
-        "Nothing. Whatever is in there is packed too tight to shift.",
-        "The runners squeak a little when the sideboard takes my weight. It has been opened recently.",
-        "Nothing more. I'm being very good. It's killing me."
+        "Whatever's in there, it's packed in too tight to move.",
+        "The runners squeaked when I leaned on the sideboard. They've been used lately.",
+        "I'm being very good. It's killing me."
       ],
       "overrides": {
         "OPEN_or_PICK_UP (empty office)": "The drawer is full of the same gentleman. Dozens of him, stacked, all looking nobly at nothing. Every one of him is Obadiah Mott.",
@@ -154,109 +154,109 @@
     {
       "name": "THE HANDKERCHIEF",
       "LOOK_AT": [
-        "A handkerchief of white silk, monogrammed in thread finer than anything else in the territory.",
-        "He offers it to anyone who looks upset. Several men have left this office with one, and with nothing else.",
-        "The initials are A.F., the A rather larger than the F, as though the A had done most of the work."
+        "White silk, with a monogram! I own one handkerchief, and I'm not going to tell you what it's made of.",
+        "He'll give it to anybody who looks upset. A lot of men have gone out of here with a handkerchief, and that's all they've gone out with.",
+        "A.F., it says, and the A's about twice the size of the F. I think the A did most of the work."
       ],
       "LISTEN_TO": [
-        "Nothing. Silk is too well bred to rustle.",
-        "The faintest whisper of starch. Even his linen is persuasive.",
-        "Nothing at all. It is the softest thing in Consolation, and it has never once been used to wipe anything."
+        "Silk's too well brought up to rustle.",
+        "A tiny whisper of starch. Even his laundry's got charm.",
+        "It's the softest thing in Consolation, and I don't believe it's ever met a nose."
       ]
     },
     {
       "name": "THE LEDGERS",
       "LOOK_AT": [
-        "Company ledgers, a shelf of them, in green morocco with gilt dates. Twelve years of accounts, bound handsomely enough to be believed.",
-        "The spines are all one thickness, year after year. Business in Consolation, it appears, never rises and never falls. It merely continues.",
-        "He has offered to let me read them, and I believe he would. That is how I know there is nothing in them."
+        "A whole shelf of ledgers, in green leather, with the years in gold! Twelve years of accounts. You'd believe anything in a binding like that.",
+        "They're all just as thick as each other, every single year. It never goes up, and it never goes down. I didn't know business could do that.",
+        "He says I can read them any time I like, and I think he means it. So there can't be anything in them."
       ],
       "LISTEN_TO": [
-        "Nothing. A shelf of figures that all agree with each other.",
-        "The shelf creaks under them. They are heavier than the business they describe.",
-        "Nothing. The particular quiet of a book that has never been audited."
+        "A lot of numbers, all agreeing with each other.",
+        "The shelf's creaking. That's a heavy set of books for a business where nothing happens.",
+        "I'd say that's the sound of a book that's never been checked."
       ]
     },
     {
       "name": "THE DOOR",
       "LOOK_AT": [
-        "From this side it is a door like any other. From the lobby it is the most important door in the territory. He has arranged both.",
-        "The hinges are oiled so that it closes without a sound. Visitors find themselves inside before they have decided to come in.",
-        "There is no lock on this side. There has never been any need. Nobody leaves this office in a hurry."
+        "It's only a door, from this side. From the lobby, it's the grandest door in the territory! He's seen to both.",
+        "The hinges are oiled, so it shuts without a sound. You find you've come in before you've made up your mind to.",
+        "There's no lock on this side. I looked. I suppose nobody's ever tried to get out of here quickly."
       ],
       "LISTEN_TO": [
-        "The lobby, faintly, and the clock out there being eleven minutes wrong.",
-        "Nothing. A door this well hung keeps every secret in the room and lets in only the draft.",
-        "Voices in the lobby, waiting. Everyone waits out there. Nobody waits in here."
+        "The lobby, very faint, and that clock, being eleven minutes wrong.",
+        "A door hung that well doesn't tell you anything.",
+        "People, waiting. Everybody waits out there. I got in here in no time. I was so pleased about that."
       ]
     },
     {
       "name": "THE LEDGER ON THE DESK",
       "LOOK_AT": [
-        "Eighteen fifty-one, lying where the log lay, an inch off true, as he likes it. From his chair it is the same green book.",
-        "The spine is not cracked. I am trusting that a man who opens a book every day has stopped looking at it.",
-        "The only truthful book in the room, and it is here under a false name."
+        "Eighteen fifty-one, sitting where the log was sitting, an inch off straight, the way he likes it. From his chair it's just the same green book. I hope.",
+        "The spine isn't cracked. I'm counting on it that a man who opens a book every day has stopped looking at the outside.",
+        "It's an honest book, that one, and I've got it working under a false name. I did apologize."
       ],
       "LISTEN_TO": [
-        "Nothing. It has never been opened, and it lies there as if it means to keep that up.",
-        "Nothing. A year of the Company's business, holding its breath.",
-        "A cover, easing down into somebody else's place."
+        "It's never been opened in its life. It creaked a bit when I put it down. Nerves.",
+        "A whole year of business, holding its breath. So am I.",
+        "The cover, easing itself down into somebody else's place."
       ],
       "overrides": {
-        "PICK_UP": "It is doing my lying for me. I'll leave it to its work.",
-        "OPEN": "If I crack the spine it will look consulted, and then he might consult it."
+        "PICK_UP": "It's doing my lying for me. I'd better let it get on.",
+        "OPEN": "If I crack the spine, it'll look read. Then he might read it."
       }
     },
     {
       "name": "MY GLASS",
       "LOOK_AT": [
-        "My glass! Crystal. I've never drunk from crystal, and I'm trying to look as though I do it every Tuesday. It was full when I sat down and it has been full ever since, whatever I do to it.",
-        "The wine comes up to the same line each time, like a tide with a patron.",
-        "I have never seen him pour. I have only seen the bottle put down."
+        "My glass! Real crystal! I'm trying to hold it as if I did this every Tuesday. It was full when I sat down, and it's been full ever since, and I've been drinking it.",
+        "The wine's always at the same line. It's like a tide that likes me.",
+        "I haven't seen him pour once. I've only seen him put the bottle down."
       ],
       "LISTEN_TO": [
-        "A small note, when the bottle touches the rim. He plays it very well.",
-        "Wine, arriving. It does not glug. He would not allow it to glug.",
-        "Nothing. It is full, and full things are quiet."
+        "One small, clear note, when the bottle touches the rim. That's an E. He plays it beautifully.",
+        "Wine, going in. It doesn't glug. I don't think he'd have it in the house if it glugged.",
+        "A full glass doesn't ring. He'll never let me hear this one."
       ]
     },
     {
       "name": "THE BOTTLE",
       "LOOK_AT": [
-        "A dark bottle with a label in French. I can't read French. I'm nodding at it knowledgeably anyway. It has been at this table longer than I have and knows the form.",
-        "It is never emptier. I am beginning to think there is a second one, and that they take turns.",
-        "The label has a château on it. The château has more windows than Consolation."
+        "The label's in French. I can't read French, so I'm nodding at it. I think it's gone well so far.",
+        "It never gets any emptier. I'm beginning to think there are two of them, taking turns.",
+        "There's a château on the label. It's got more windows than the whole of Consolation."
       ],
       "LISTEN_TO": [
-        "Nothing, while it stands. It is biding his time for him.",
-        "A cork somewhere under the table, being managed.",
-        "The glass, ringing a little, the way a thing does when it knows what is coming."
+        "It's just standing there, waiting for him to need it.",
+        "A cork, somewhere down under the table, being dealt with.",
+        "The glass, starting to ring a little. It knows what's coming."
       ]
     },
     {
       "name": "THE COVERED DISH",
       "LOOK_AT": [
-        "A silver cover the size of a saddle. Whatever is under it has been kept warm for me.",
-        "I can see the whole table in it, bent, and the Colonel at the middle of the bend.",
-        "Everything else has been pressed on me twice. This he has not mentioned once."
+        "There's a silver cover on it the size of a saddle! Whatever's under there, somebody's been keeping it warm for me.",
+        "I can see the whole table in it, all bent, with the Colonel where it bends most. I'm down at the edge, waving.",
+        "He's offered me everything on this table twice. He hasn't said one word about that."
       ],
       "LISTEN_TO": [
-        "Nothing. A cover keeps the sound in with the heat.",
-        "A very small tick, as the silver cools. It is in no hurry and neither is he.",
-        "Nothing. It is the only quiet thing on the table, and I do not find that restful."
+        "Whatever it is, it isn't sizzling.",
+        "A tick, as the silver cools. It's in no hurry. He isn't, either.",
+        "It's the only quiet thing on the table. I don't trust it."
       ]
     },
     {
       "name": "THE CONTRACT",
       "LOOK_AT": [
-        "'The undersigned, being of sound mind and well dined.' My name is in it already, spelled correctly, which in this town amounts to a warning.",
-        "It is very warm, and very short, and the parsley is fresh. He has gone to more trouble over this than over the soup.",
-        "There is a line at the bottom with nothing on it. The whole dinner has been walking me toward that line, and I've been enjoying the walk."
+        "'The undersigned, being of sound mind and well dined.' And there's my name, and it's spelled right! In this town, that ought to worry me.",
+        "It's very short, and it's very warm, and that's fresh parsley. He went to less trouble over the soup.",
+        "There's a line at the bottom with nothing on it. I think the whole dinner's been walking me toward that line. It's been a lovely walk."
       ],
       "LISTEN_TO": [
-        "Paper, settling on hot china. It sounds comfortable there.",
-        "Nothing. It has said everything it means to, in small type.",
-        "The Colonel, not mentioning it. He is doing that quite loudly."
+        "Paper, settling down on hot china. It sounds very comfortable there.",
+        "It's said all it wants to say, in very small type.",
+        "The Colonel's not mentioning it. He's doing it so loudly that I can't taste the soup."
       ]
     }
   ],

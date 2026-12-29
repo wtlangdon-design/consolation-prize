@@ -218,7 +218,7 @@
   },
   {
    "id": "superseded",
-   "why": "SUPERSEDED: replaced by a later document or ruling -- doc 04 UND_A1 and VES_A1 (doc 27's trees, errata 75); Room 1's case on the coach roof (the opening restaged, errata 164); merge decisions that dropped one pass's line (doc 54 Merge decisions, errata 67-69); Room 36 doc 08 lines dropped where doc 05 governs (errata 69 B); the funeral day's \"further funerals\" (errata 75). Also (2026-11-08, found once notes stopped counting as lines): Room 1's coach and lamp lines that errata 19a's canonical sets replace; the case's roof state, which the opening no longer has; doc 54's declared drops of the church steeple's LISTEN, the tailings pile's and the coffin's LOOK; and Room 11's pen (no ink), retired by errata 68 E. Also (2026-11-09, errata 213): doc 57 B3's ride over black to the Gulch and Vessel's return, which doc 108's THE RIDE replaces now that B3 ends at the washout and Vessel is found in the grog tent.",
+   "why": "SUPERSEDED: replaced by a later document or ruling -- doc 04 UND_A1 and VES_A1 (doc 27's trees, errata 75); Room 1's case on the coach roof (the opening restaged, errata 164); merge decisions that dropped one pass's line (doc 54 Merge decisions, errata 67-69); Room 36 doc 08 lines dropped where doc 05 governs (errata 69 B); the funeral day's \"further funerals\" (errata 75). Also (2026-11-08, found once notes stopped counting as lines): Room 1's coach and lamp lines that errata 19a's canonical sets replace; the case's roof state, which the opening no longer has; doc 54's declared drops of the church steeple's LISTEN, the tailings pile's and the coffin's LOOK; and Room 11's pen (no ink), retired by errata 68 E. Also (2026-11-09, errata 213): doc 57 B3's ride over black to the Gulch and Vessel's return, which doc 108's THE RIDE replaces now that B3 ends at the washout and Vessel is found in the grog tent. Doc 09's one hymnal on the lectern (dropped by errata 68 H for doc 05's one a pew; hidden until errata 391 by words it shared with a vault line).",
    "lines": [
     {
      "doc": "04-dialogue-trees",
@@ -299,6 +299,14 @@
     {
      "doc": "57-puzzle-completion",
      "quote": "Fiddler's Gulch, two days out. Deke Vessel was delighted to see me, which was the worst part. He has agreed to settle the matter the local way, and the local way has a room."
+    },
+    {
+     "doc": "09-examine-batch-2",
+     "quote": "One hymnal, on the lectern, for a congregation of two hundred."
+    },
+    {
+     "doc": "54-batch-c",
+     "quote": "One hymnal, on the lectern, for a congregation of two hundred"
     }
    ]
   },

@@ -42,14 +42,14 @@ That is the ruling these lines are written under: new lines for these three scen
 Doc 54's line for the log ("Nine years of priority submissions…") is said after the direction and before the new one, unchanged.
 
 **THE LEDGER ON THE DESK** · *after the swap, for the rest of the game*
-**LOOK** 1 "Eighteen fifty-one, lying where the log lay, an inch off true, as he likes it. From his chair it is the same green book." · 2 "The spine is not cracked. I am trusting that a man who opens a book every day has stopped looking at it." · 3 "The only truthful book in the room, and it is here under a false name."
-**LISTEN** 1 "Nothing. It has never been opened, and it lies there as if it means to keep that up." · 2 "Nothing. A year of the Company's business, holding its breath." · 3 "A cover, easing down into somebody else's place."
+**LOOK** 1 "Eighteen fifty-one, sitting where the log was sitting, an inch off straight, the way he likes it. From his chair it's just the same green book. I hope." · 2 "The spine isn't cracked. I'm counting on it that a man who opens a book every day has stopped looking at the outside." · 3 "It's an honest book, that one, and I've got it working under a false name. I did apologize."
+**LISTEN** 1 "It's never been opened in its life. It creaked a bit when I put it down. Nerves." · 2 "A whole year of business, holding its breath. So am I." · 3 "The cover, easing itself down into somebody else's place."
 
 **THE WRONG TRIES**
-- **THE SAFE** · OPEN — "Locked, and painted with roses. He keeps his money where it can be admired."
-- **THE DECANTER** · USE — "Not on duty. In this office I am always, improbably, on duty."
-- **THE LEDGER ON THE DESK** · PICK UP — "It is doing my lying for me. I'll leave it to its work."
-- **THE LEDGER ON THE DESK** · OPEN — "If I crack the spine it will look consulted, and then he might consult it."
+- **THE SAFE** · OPEN — "It's locked, and it's covered in roses. That's the politest no I've ever had from a door."
+- **THE DECANTER** · USE — "I'd better not. I like to have all my wits in here, and I only brought the usual number."
+- **THE LEDGER ON THE DESK** · PICK UP — "It's doing my lying for me. I'd better let it get on."
+- **THE LEDGER ON THE DESK** · OPEN — "If I crack the spine, it'll look read. Then he might read it."
 - **THE LEDGERS** · USE A COMPANY LEDGER — "It has one more thing to do before it goes home."
 
 ### B · The stake

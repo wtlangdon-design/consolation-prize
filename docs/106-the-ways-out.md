@@ -42,7 +42,7 @@
 
 ## ROOM 11 · FANSHAWE'S OFFICE
 
-> **THE VAULT DOOR** — LOOK 1 "An iron cabinet painted with a landscape, roses and gilt. It is a vault door dressed for dinner." · 2 "The landscape on it is a valley with a river and not one claim stake in it. The only untouched country in the territory, and he keeps it on a safe." · 3 "It has stood in this office every time I've been in it. I took it for furniture. I think that was the idea." | LISTEN 1 "The iron ticking faintly as the room cools. Something that size is never entirely quiet." · 2 "A cold draft at the edge of it. There's a room behind it, colder than this one." · 3 "Nothing from inside. Money is very quiet when it has been stacked properly."
+> **THE VAULT DOOR** — LOOK 1 "It's got roses on it, and gilt, and a view. It's a vault door that's dressed for dinner." · 2 "It's a painting of a valley, and there isn't one claim stake in it. That's the only bit of country out here that he hasn't sold to anybody, and he's put it on a safe." · 3 "It's been standing here every time I've come in, and I thought it was furniture. I think I was meant to." | LISTEN 1 "It ticks, just barely, while the room cools. Something that big can't ever keep quite still." · 2 "There's a draft at the edge of it, and it's cold. That isn't a cupboard. That's a room." · 3 "It's very quiet back there. I'd like to know what all that quiet's for."
 
 ## ROOM 12 · THE MERCANTILE
 
@@ -94,7 +94,7 @@
 
 ## ROOM 29 · THE HIGH RIDGE
 
-> **THE PATH DOWN** — LOOK 1 "The path down past the cairn, to the laundry. It's steep, and the worst of it has been stepped with flat stones." · 2 "Every stone of the cairn was carried up this path by somebody. I'm going down it carrying nothing, which feels like cheating." · 3 "The town on one side, the diggings on the other, and this path between them, owned by nobody." | LISTEN 1 "The wind up here, with nothing to stop it for miles." · 2 "Loose stones going down the path ahead of me, one at a time." · 3 "Far below, very faint, a copper on the boil."
+> **THE PATH DOWN** — LOOK 1 "That's the way back down, past the cairn, to the laundry. It's steep, but somebody's put flat stones in the worst of it." · 2 "Somebody carried every one of those cairn stones up this path. I'm going down it with my hands in my pockets. I feel I ought to be bringing something." · 3 "The town's on one side, and the diggings are on the other, and this is in between. Nobody's claimed it! I checked for stakes." | LISTEN 1 "The wind. There's nothing up here to stop it, so it doesn't." · 2 "Loose stones, going down ahead of me, one at a time, to say I'm coming." · 3 "A long way down, very faint, a copper on the boil. That's a good sound to walk toward."
 
 ## ROOM 30 · MOTT'S SUPPOSED SITE
 

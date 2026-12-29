@@ -15,14 +15,14 @@
         "THE DOOR"
       ],
       "LOOK_AT": [
-        "A door from a city bank, freighted here whole. It cost more than everything it protects, which the Colonel would call an investment in impressions.",
-        "The bolts are as thick as my wrist, and there are eleven of them. Somebody counted his secrets and ordered a bolt for each.",
-        "It stands open. For a door this expensive, it looks very tired of the arrangement."
+        "It's off a bank, a proper city one, and they hauled it all the way out here. It cost more than what's in here! He'd call that an investment in impressions.",
+        "Eleven bolts, and they're as thick as my wrist. I think he counted up his secrets, and ordered one each.",
+        "It's standing open. It's a very big door, and I think it's tired."
       ],
       "LISTEN_TO": [
-        "The mechanism, oiled and huge. It breathes better than most residents.",
-        "The tumblers ticking faintly as the door settles on its hinges.",
-        "A long iron sigh when I lean on it. The most honest thing in the building is the weight of this door."
+        "It's huge, and it's oiled, and it breathes. I keep looking round.",
+        "The insides are ticking, while it settles on its hinges.",
+        "I leaned on it, and it gave a great long sigh. That's just how I feel."
       ]
     },
     {
@@ -31,104 +31,104 @@
         "THE REAL LEDGERS"
       ],
       "LOOK_AT": [
-        "The Company's books, bound in green, immaculate. Every year of the search, entered twice: once as it happened, once as it pays.",
-        "The Company's actual accounts. It has never once traded in gold. It trades in maps, permits, tools, filings, lots, lumber and hope, and it has been extraordinarily profitable.",
-        "The last page of the last book is ruled off neatly. Somebody knew this year might be the last and wanted the totals tidy."
+        "The Company's books, and they're perfect. Every year of the search is in here twice: how it went, and what it made.",
+        "These are the real accounts. They've never dealt in gold at all. It's maps, and permits, and tools, and lots, and lumber. He's sold everything there is, except a hole with something in it.",
+        "He's ruled off the last page of the last book, very neatly. He knew. He wanted it to add up."
       ],
       "LISTEN_TO": [
-        "Nothing. Double entries keep each other quiet.",
-        "Nothing.",
-        "The shelf creaks under twelve years of very profitable nothing."
+        "Two sets of books, not looking at each other.",
+        "All those numbers, and I can't hear one of them being ashamed.",
+        "The shelf's creaking. That's twelve years of nothing, and it's made him very comfortable."
       ]
     },
     {
       "name": "THE DEED BOXES",
       "LOOK_AT": [
-        "Tin boxes of deeds, labeled by street. The Company owns the fronts, the backs, the lots between, and the mortgage on most of what it doesn't. Consolation, in a filing system.",
-        "My hotel is in here. So is the Nugget, and the church roof, and the ground under the Clarion.",
-        "The box marked MAIN STREET is the heaviest. The town's spine, in tin."
+        "Tin boxes, one for every street. He's got the fronts, and the backs, and the bits between, and he's got the mortgage on the rest. That's not a filing system. That's Consolation.",
+        "The hotel's in here. The Nugget's in here. The church roof's in here! He's got first claim on heaven.",
+        "The heaviest one's MAIN STREET. They've all been paying him to stand there."
       ],
       "LISTEN_TO": [
-        "Tin, ticking with the temperature. The town, expanding and contracting.",
-        "A lid shifting as the vault cools.",
-        "Nothing. Property keeps very still when it is being looked at."
+        "The tin ticks when it gets cold. That's the whole town, shrinking.",
+        "One of the lids shifted. I think that was the bank.",
+        "You'd never know there were people in there."
       ]
     },
     {
       "name": "THE SEARCH FUND",
       "LOOK_AT": [
-        "The subscription book for the Mott Search Fund, twelve years of donations from three territories. The search is the Company's best property and it is very well maintained.",
-        "The donations get smaller every year and more numerous. The search is kept alive by the people who can least afford it.",
-        "The last entry is from Ohio, two dollars, with a note: FOR THE FINDING. It was entered in the same hand as all the others."
+        "The Mott Search Fund. Twelve years of people sending him money, from three territories, to look for a man he wasn't looking for.",
+        "Every year there are more names, and every year they send less. They're sending what they've got. He knew that. He wrote it all down.",
+        "The last one's from Ohio. Two dollars, and a note: FOR THE FINDING. He's copied that out as neatly as all the rest."
       ],
       "LISTEN_TO": [
-        "Banknotes settle differently than paper. Softer. Better fed.",
-        "Nothing. A book of other people's hope, closed.",
-        "The binding creaks as it opens. It is used to being opened by someone more interested in the totals."
+        "Banknotes make a softer sound than paper does. They've been held more.",
+        "It's only a book, with the cover shut. I shouldn't be able to hear them all.",
+        "It creaked when I opened it. It fell open at the totals."
       ]
     },
     {
       "name": "THE MAP, PRIVATE",
       "LOOK_AT": [
-        "Another map of the district — but this one has the Company's true holdings, and pins where the search is to be steered next. Away, always, from anything owned. It is a map of where gold must never be found.",
-        "Year by year the pins move outward. The search has been walking politely away from Claim One for twelve years.",
-        "It is beautifully drawn. It would be the best map in the territory, if it were trying to help anyone."
+        "It's the district again, only this one's true. The pins are where he's going to send them looking next, and it's always somewhere there isn't any. It's a map of where nobody must ever find gold.",
+        "You can follow the pins, year by year. Every year he walked them all a bit further away from Claim One. He was very polite about it.",
+        "It's the best map in the whole territory. If he'd ever shown it to anybody, he'd have been a hero."
       ],
       "LISTEN_TO": [
-        "Pins in cork. The quietest rigging imaginable.",
-        "A pin dropping out of the cork and ticking on the floor.",
-        "Nothing. The rigging has done its work."
+        "Pins, in cork. You'd never guess it was holding all that up.",
+        "One of the pins dropped out, and I heard it hit the floor. I didn't put it back.",
+        "It's done its job. It hasn't got to say anything now."
       ],
       "overrides": {
-        "USE": "A map of where gold must never be found. I checked one spot. My claim is not marked. Nobody ever thought to steer anyone away from Prosperity. Nobody ever had to."
+        "USE": "I looked for Prosperity. It isn't marked. He never bothered to steer anybody away from it. He never thought he'd have to!"
       }
     },
     {
       "name": "THE STRONGBOX",
       "LOOK_AT": [
-        "The actual money, in the actual box. Less than the town believes. The Company's fortune is mostly the town's belief, held at interest.",
-        "Coin, sorted by denomination, and a great deal of air between the stacks.",
-        "I'd expected to want it. I find I don't."
+        "So that's the money! That's all of it. There's a lot less than they all think. He's been running a whole town on what they all think.",
+        "It's all in neat piles, with a lot of room in between. He's spread it out, the way you'd do with a small dinner.",
+        "I came three thousand miles for a box of money, and there it is. I thought I'd want it more."
       ],
       "LISTEN_TO": [
-        "Coin, but thinly. An echo with good posture.",
-        "A coin turning over as I set the lid down. A small, embarrassed sound.",
-        "Nothing. Less money than the door suggests, and it knows it."
+        "There's an echo in there. You oughtn't to get an echo out of a full box.",
+        "One coin turned over when I let go of the lid. It sounded embarrassed.",
+        "That great big door, and this is what's behind it."
       ],
       "overrides": {
-        "PICK_UP": "Lighter than its reputation, which is the Company entire. I put it down before the metaphor could finish."
+        "PICK_UP": "It hardly weighs a thing! I put it back. I wouldn't want anybody to think that was what I came for."
       }
     },
     {
       "name": "FANSHAWE'S PRIVATE DRAWER",
       "LOOK_AT": [
-        "A drawer with its own lock, its own key, and its own smell of good tobacco. Whatever the Colonel keeps from the Company, he keeps here.",
-        "The key isn't here. The Colonel carries it, I imagine, next to the five versions of his war.",
-        "It's the one locked thing in the vault. Everything else he has kept for the Company. This he has kept for himself."
+        "This one's got its own lock, and its own key, and it smells of good tobacco. Whatever he's hiding from the Company, he's hiding it in there.",
+        "The key's not here. He'll have it on him. I expect it lives in a pocket with all five of his wars.",
+        "It's the only thing in here that's locked. The rest he was only keeping from us."
       ],
       "LISTEN_TO": [
-        "One paper, sliding when the drawer is tried. A single secret, loosely filed.",
-        "The paper inside sliding again, alone.",
-        "Nothing. Whatever is in there, he has kept it quiet longer than the gold."
+        "I tried it, and something slid. It's one sheet of paper.",
+        "There it goes again, back the other way, all on its own.",
+        "One sheet of paper. I'd love to know what a man like that can't say."
       ],
       "overrides": {
-        "PULL": "Locked, and the lock is better than the vault's. Whatever the Colonel keeps from the Company matters more to him than the money he keeps for it."
+        "PULL": "It's locked, and it's a better lock than the one on the vault. So whatever's in there, he'd sooner lose the money."
       }
     },
     {
       "name": "THE CHAMPAGNE",
       "LOOK_AT": [
-        "One bottle, dusty, laid down with a label in Fanshawe's hand: FOR THE DAY. He's never said which day. I begin to suspect the bottle is the point.",
-        "The dust on it is twelve years thick. I wrote nothing in it, which took some restraint.",
-        "FOR THE DAY. I begin to think he meant the day he'd no longer need to lie, and that he never once expected it to come."
+        "One bottle, and it's got a label in his own handwriting: FOR THE DAY. He's never told anybody which day. I don't think he's told himself.",
+        "That's twelve years of dust. I badly wanted to write something in it. I've put my hands in my pockets.",
+        "FOR THE DAY. I think he meant the day that he could stop. I don't believe he ever thought it'd come."
       ],
       "LISTEN_TO": [
-        "Nothing. Corked hope.",
-        "A tiny tick from the cork as the vault cools. Hope, pressing.",
-        "Nothing. It has waited this long. It can wait for somebody else's day."
+        "All that fizz, and it's had to sit there and keep it to itself.",
+        "The cork ticked. It'd still like to go.",
+        "It's waited all this time. It can wait for somebody else's day."
       ],
       "overrides": {
-        "OPEN": "FOR THE DAY, says the label. It isn't my day to declare. Though it is closer than the Colonel thinks."
+        "OPEN": "It says FOR THE DAY, and it isn't my day to say. It's a lot closer than the Colonel thinks, though."
       }
     },
     {
@@ -137,108 +137,108 @@
         "THE LAMP"
       ],
       "LOOK_AT": [
-        "A fixed lamp, plumbed for gas that does not exist within a thousand miles. Installed for how it looks unlit. The whole Company, in one fitting.",
-        "The mantle has never been lit. It's as white as the day it was unpacked.",
-        "There is an oil lamp on the floor beneath it, doing all the work."
+        "A gas lamp! There isn't any gas. There's no gas within a thousand miles. He put it in for how it looks when it's off.",
+        "It's never been lit. It's as clean as the day they unpacked it. I'm almost sorry for it.",
+        "There's a little oil lamp on the floor right under it, doing all the work. I know a few people like that. They live in this town."
       ],
       "LISTEN_TO": [
-        "A hollow pipe. It hums when the vault door moves, an organ note for an empty church.",
-        "The hum again, when the door moves.",
-        "Nothing. It's very good at being unlit."
+        "It's a hollow pipe, and it hums when the door moves. It could've been part of an organ. It's had a waste of a life.",
+        "There goes the hum again. It's a B flat. It's trying.",
+        "It's very good at being off."
       ],
       "overrides": {
-        "USE": "Plumbed for gas that does not exist within a thousand miles. I turned the key. Nothing, magnificently."
+        "USE": "I turned the key, in case. I don't know what I'd have done if it had lit."
       }
     },
     {
       "name": "THE VISITOR'S CHAIR",
       "LOOK_AT": [
-        "One chair, inside a vault, facing the boxes. Someone sits in here, with the money and the maps, and thinks. The upholstery says: often, and at length.",
-        "It faces the strongbox, not the maps. Whoever sits here sits looking at what he has, not at what he says.",
-        "On the floor beside it, a glass with a finger of whisky in it, untouched. He pours, even here, and doesn't drink."
+        "There's only the one chair, and it's facing the boxes. It's worn right through on the arms. He comes in here by himself, and sits.",
+        "It's not facing the maps. It's facing the money. That's him when there's nobody to be charming at.",
+        "There's a glass down beside it, with one finger of whisky in it, and he hasn't touched it. He even pours for himself, in here. He still won't have one."
       ],
       "LISTEN_TO": [
-        "Nothing. What gets thought in here doesn't leak.",
-        "Leather settling. It was sat in today.",
-        "Nothing. The thinking done in this chair has never been said aloud anywhere."
+        "If he ever said any of it out loud, he said it in here.",
+        "The leather's still settling. He was here today.",
+        "I didn't sit in it. I stood beside it for a bit."
       ]
     },
     {
       "name": "THE ORIGINAL SUBSCRIPTION",
       "LOOK_AT": [
-        "The subscription for the Mott expedition, Boston, 1846. Eleven names. The fourth is A. Fanshawe. He was not a colonel then either.",
-        "Eleven names, all signed in the same confident ink. Ten of them, I would guess, never saw this territory.",
-        "Fanshawe's signature is the smallest on the page. It is the only modest thing he has ever done, and it was the start of everything."
+        "Boston, 1846. It's the list of who paid for Mott's expedition, all framed up. There are eleven names, and the fourth one's A. Fanshawe. He's not a colonel. He's just a man with some money in.",
+        "Eleven of them, and they all signed as if they'd already found it. I don't think the other ten ever came out here to look.",
+        "His is the smallest one on the page. I wish I'd met him then."
       ],
       "LISTEN_TO": [
         "Nothing.",
-        "Nothing. Paper twelve years old, keeping the oldest secret in town.",
-        "The page lifting a little in the draft from the door, then lying back down."
+        "That's been hanging there all this time, with the whole secret on it, in a nice frame.",
+        "The frame's knocking on the wall, just a little, now that the door's been opened."
       ]
     },
     {
       "name": "THE MAPS",
       "LOOK_AT": [
-        "The originals of all eleven maps to Mott's strike. Same hand. Same paper. Same ink. They were drawn in an afternoon.",
-        "On every map the strike is somewhere else. On every map it is marked with exactly the same little cross.",
-        "There is a twelfth map, half drawn, the ink still bright. The Colonel was planning another edition."
+        "All eleven maps to Mott's strike! It's the same hand, and the same paper, and the same ink. He did the lot in an afternoon.",
+        "The strike's in a different place on every one, and it's always got exactly the same little cross. Men gave up years for that cross.",
+        "There's a twelfth one, only half finished, and the ink's still bright. He was going to do it again."
       ],
       "LISTEN_TO": [
         "Nothing.",
-        "Paper rustling as I lift one. Lighter than it should be, for what it cost the town.",
-        "Nothing. Eleven maps to nowhere, in perfect agreement."
+        "They're so light! For what they cost people, I thought they'd weigh more.",
+        "Eleven maps, all rolled up, and not one of them sorry."
       ]
     },
     {
       "name": "THE STOCK PORTRAIT BOXES",
       "LOOK_AT": [
-        "Four gross of portraits of a man in a good collar, purchased at wholesale in 1851. The Clarion has been printing him as Obadiah Mott for seven years.",
-        "Four gross, less however many the Clarion has used. The boxes are still nearly full. There is a great deal of Obadiah Mott left.",
-        "He has a kind face, the man in the collar. I hope he never learned what became of it."
+        "Four gross of pictures of a man in a good collar. He bought them wholesale, in 1851! The Clarion's been printing him as Obadiah Mott for seven years.",
+        "They've hardly made a dent in them. There's enough Obadiah Mott in here for another fifty years.",
+        "He's got such a kind face, the man in the collar. I hope nobody ever told him what they did with it."
       ],
       "LISTEN_TO": [
         "Nothing.",
-        "Card, packed tight, the way you pack anything bought by the gross.",
-        "Nothing. A great many copies of one man, and not one of them has anything to say."
+        "That's card, packed good and tight. It's how you'd pack buttons.",
+        "Hundreds of him, and he's never been asked."
       ]
     },
     {
       "name": "THE UNSOLD DEEDS",
       "LOOK_AT": [
-        "Two hundred claims, unsold, held quietly. All of them adjoining Claim One. Every piece of ground a man might dig near the strike belongs to the Company, and has for years.",
-        "Every one is drawn properly, right side up, with a boundary description. They kept the good paperwork for themselves.",
-        "Two hundred claims, and one gap in the ring around Claim One. The gap is mine."
+        "Two hundred claims, and he never sold one of them. They're all round Claim One. You couldn't have dug near it if you'd wanted to. He owned everywhere you'd have stood.",
+        "These are all drawn up properly. Right way up, with the boundaries in. So he did know how.",
+        "Two hundred claims, in a ring, and there's one gap in it. I know that gap. I sleep badly over that gap."
       ],
       "LISTEN_TO": [
         "Nothing.",
-        "Nothing. Two hundred claims nobody is allowed to dig, keeping very quiet about it.",
-        "The bundle shifting as I set it down. Paper, heavier than any of it is worth."
+        "Two hundred bits of ground that nobody was let dig, and nobody was told.",
+        "A thump, when I put them down. I didn't mean it to be that loud. I didn't mind, though."
       ]
     },
     {
       "name": "THE CORRESPONDENCE FILE",
       "LOOK_AT": [
-        "Letters to Boston. Nine years of them, copied out in his own hand, all saying the same thing in different words: that the search continues, that hopes are high, and that further funds would be timely.",
-        "Each letter is warmer than the last. By the ninth year he writes to Boston like a man writing home.",
-        "The replies aren't in the file. Either Boston stopped answering or he stopped keeping what it said."
+        "His letters to Boston, nine years of them. He's kept copies. They all say the same thing: the search goes on, hopes are high, and could they send a little more?",
+        "They get warmer as they go along. By the end, he's writing to them the way you'd write home. I don't think he noticed.",
+        "There aren't any answers. Either they stopped writing, or he stopped keeping them. I don't know which is sadder, and I'm cross with him, so I'd rather not think about it."
       ],
       "LISTEN_TO": [
-        "Nothing. A file of copies keeps its originals to itself.",
-        "Paper sliding inside the folder when I tilt it.",
-        "Nothing. Nine years of the same letter, and not one of them said aloud."
+        "Copies. He'll have sent the real ones off with a flourish.",
+        "The pages slid when I tipped it. There's an awful lot of 'yours sincerely' in there.",
+        "Nine years of the same letter. I'd have thought you'd run out of ways to say it."
       ]
     },
     {
       "name": "THE SHARE CERTIFICATES",
       "LOOK_AT": [
-        "Shares in the Consolation Improvement Company, beautifully engraved, with a sunrise over a gold field that does not exist.",
-        "These are unsigned. The Company kept its own shares and sold the town everything else.",
-        "Each one has a vignette of a miner holding up a nugget and smiling. He has the same face as Obadiah Mott."
+        "Shares in the Improvement Company, with a sunrise on them, coming up over a gold field. It's beautiful. There isn't one.",
+        "They're not signed. He sold the town everything else, and he kept these.",
+        "There's a miner on each one, holding up a nugget and smiling. It's the same face! It's that same poor man again, being Obadiah Mott."
       ],
       "LISTEN_TO": [
-        "Nothing. Engraved paper is very confident and very quiet.",
-        "A stack shifting, crisp, like cards being squared.",
-        "Nothing. The sunrise on them has been rising for twelve years without a sound."
+        "Good stiff paper. It sounds so honest.",
+        "They squared themselves up when I touched them, like a deck of cards.",
+        "That sun's been coming up for twelve years. It hasn't got anywhere, either."
       ]
     }
   ]

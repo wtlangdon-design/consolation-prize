@@ -98,15 +98,15 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 11 — FANSHAWE'S OFFICE
 
-**THE CHAIRS** · PUSH — "They're heavier than they look. Everything in this office is heavier than it looks."
+**THE CHAIRS** · PUSH — "They're a lot heavier than they look. So's everything, in here."
 **THE GLOBE** · USE — "I spun it. His thumb-mark is worn into it over the East. I stopped spinning it."
-**THE DECANTER** · OPEN — "It is always already open. Generosity, pre-loaded."
-**THE PORTRAIT** · TALK_TO — "The painted one listens exactly as well and commits to less. I prefer him slightly."
+**THE DECANTER** · OPEN — "It's open already. He got there first. He generally does."
+**THE PORTRAIT** · TALK_TO — "This one's a very good listener, and he doesn't offer me anything. I think I like him a little better."
 **THE CONTRACT DRAWER** · OPEN — "Locked. The only locked thing in a room full of open ones, which is the room's one honest sentence."
 **THE PEN (NO INK)** · USE — "Still no ink. The pen is not broken. The pen is policy."
 
 *New lines, errata 123 (Tyler, 2026-11-06, the permission of errata 113-114, for the rooms players click most):*
-**THE SABRE** · PICK_UP — "Never taken down, never sharpened. I'll honor both traditions."
+**THE SABRE** · PICK_UP — "I'd only want to swing it, and then there'd be a lamp to pay for."
 
 ## ROOM 14 — BOOT HILL
 
@@ -309,10 +309,10 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 29 — THE HIGH RIDGE
 
-**THE CAIRN** · PICK_UP — "You add. You do not subtract. I added."
-**THE SURVEY MARK** · PULL — "The one fixed point in the district. Prying at it felt like arguing with north."
-**THE VIEW** · USE — "I used it the way everyone uses it: I stood in the wind until my problems reached their correct size, and then I climbed back down to them."
-**THE ROCK SEAT** · TALK_TO — "I asked it what the others decided, all the ones before me. The quiet behind the rock kept every confidence. Good stone."
+**THE CAIRN** · PICK_UP — "You put them on. You don't take them off. I may not know much about the West, but I know that."
+**THE SURVEY MARK** · PULL — "You can't go pulling at that. The whole valley might slide."
+**THE VIEW** · USE — "I stood here until all my troubles were the right size, and then I had to go back down to where they weren't."
+**THE ROCK SEAT** · TALK_TO — "I asked it what all the others had decided. It wouldn't say. That's a good, trustworthy rock."
 
 ## ROOM 30 — MOTT'S SUPPOSED SITE
 
@@ -347,11 +347,11 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 35 — THE COMPANY VAULT
 
-**THE STRONGBOX** · PICK_UP — "Lighter than its reputation, which is the Company entire. I put it down before the metaphor could finish."
-**THE CHAMPAGNE** · OPEN — "FOR THE DAY, says the label. It isn't my day to declare. Though it is closer than the Colonel thinks."
-**THE PRIVATE MAP** · USE — "A map of where gold must never be found. I checked one spot. My claim is not marked. Nobody ever thought to steer anyone away from Prosperity. Nobody ever had to."
-**FANSHAWE'S DRAWER** · PULL — "Locked, and the lock is better than the vault's. Whatever the Colonel keeps from the Company matters more to him than the money he keeps for it."
-**THE GAS LAMP** · USE — "Plumbed for gas that does not exist within a thousand miles. I turned the key. Nothing, magnificently."
+**THE STRONGBOX** · PICK_UP — "It hardly weighs a thing! I put it back. I wouldn't want anybody to think that was what I came for."
+**THE CHAMPAGNE** · OPEN — "It says FOR THE DAY, and it isn't my day to say. It's a lot closer than the Colonel thinks, though."
+**THE PRIVATE MAP** · USE — "I looked for Prosperity. It isn't marked. He never bothered to steer anybody away from it. He never thought he'd have to!"
+**FANSHAWE'S DRAWER** · PULL — "It's locked, and it's a better lock than the one on the vault. So whatever's in there, he'd sooner lose the money."
+**THE GAS LAMP** · USE — "I turned the key, in case. I don't know what I'd have done if it had lit."
 
 ## ROOM 36 — MAIN STREET, DAWN
 
