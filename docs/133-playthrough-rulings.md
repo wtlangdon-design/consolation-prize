@@ -53,8 +53,8 @@ A patron sits at the upright and plays badly, with confidence. The figure needs 
 
 **Wired (the hand-back, `reference/nugget-pianist/handback.md`).** He sits on the stool at the upright, plays (his rest and his two playing frames), and now and then drinks from the glass on the lid. The piano's lines that said nobody touches it now say what is on the screen (doc 05; doc 16):
 - LOOK 1: "… Nobody here can play it, and one man is proving it nightly. I could make it worth playing. I'd only need asking."
-- LOOK 2: "He hasn't stopped playing since I came in. I count the wrong notes. I count more than is healthy."
-- LOOK 3: "Bottle rings on the lid. Several. His glass is making another, and I am being very calm about it."
+- LOOK 2: "He hasn't stopped since I came in. He's hit it all over. I don't think there's any malice in it."
+- LOOK 3: "There are rings all over the lid, from the glasses, and he's just made another one. I'm all right. I'm just going to face the wall for a bit."
 
 He stands within the piano's own hotspot, so a click on him is a click on the piano, and he says nothing of his own. The LISTEN lines (C-sharp flat) were always true of a piano somebody plays.
 
@@ -289,8 +289,7 @@ No new drawing: she already has a frame holding a pie out. Thad asks to try a li
 
 *Errata 342 (Tyler, 2026-11-15, approved). Two lines that are true in one state and not the other. Each is said in the state named; the line it stands beside is said in the other.*
 
-**THE ROAD TO THE CLAIMS** · *Main Street, once the deed is his*
-- LOOK — "Somewhere down there is forty feet of mud, and I'm the man fool enough to have bought it."
+*THE ROAD TO THE CLAIMS, once the deed is his, is in doc 134 since errata 404: all three of its looks change then.*
 
 **THE LETTER** · *used on anything, before he knows Mr. Pike is dead (doc 24's pool line is said after)*
 > *(until `T_PIKE_DEAD`)* "It's sealed, and it's addressed to Mr. Pike. I'm not opening it for this."

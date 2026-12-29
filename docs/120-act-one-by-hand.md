@@ -31,7 +31,7 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 ### I-1 · The dinner, played
 
 - He is seated as now, and FAN_A2 opens as now. Leaving the conversation no longer leaves the table: he stays in his chair until the dinner is over (`T_DINED`) or he goes to the door.
-- **The door, from the table:** the Colonel's own line for leaving ("Already? Then come back when you're hungry. The table will keep."), and he goes. The dinner starts again on the next entry, as now.
+- **The door, from the table:** the Colonel's own line for leaving ("Already? But you haven't looked under your cover! Come back when you're hungry. The table will keep."), and he goes. The dinner starts again on the next entry, as now.
 - **On the table, for the dinner only:** MY GLASS, THE BOTTLE, THE COVERED DISH.
 - OPEN the dish: the contract is under it (`T_CONTRACT_SERVED`). The dish is THE CONTRACT from then on.
 - **CLOSE the contract: the dinner ends.** Thad's own line ("I mean to work it myself."), the Colonel's ("Of course you do."), and doc 57 A10's beat 3, word for word: the glass, the handkerchief, `T_DINED`.
@@ -122,9 +122,9 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 
 **`FAN_A2` option 6**, *"It's a great deal to take in."* — **FANSHAWE:** "Take it in slowly, Mr. Grubb." **FANSHAWE:** "The fish will keep." *(second)* **FANSHAWE:** "Of course. Of course. Do try the fish."
 
-**`FAN_A2`, leaving the conversation** — **FANSHAWE:** "Eat, eat. I can talk enough for two, and frequently do."
+**`FAN_A2`, leaving the conversation** — **FANSHAWE:** "Eat, eat! There's something under that cover I had made up specially for you."
 
-**THE DOOR** *(from the table, before the dinner is over)* — doc 04's line for leaving, word for word: "Already? Then come back when you're hungry. The table will keep."
+**THE DOOR** *(from the table, before the dinner is over)* — doc 04's line for leaving, with the cover named (errata 404): "Already? But you haven't looked under your cover! Come back when you're hungry. The table will keep."
 
 ### I-3 · The boundary: the lines
 

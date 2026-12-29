@@ -1121,7 +1121,7 @@
             "T_BORDERS_MOTT": true,
             "T_DINED": false
           },
-          "say": "Already? Then come back when you're hungry. The table will keep.",
+          "say": "Already? But you haven't looked under your cover! Come back when you're hungry. The table will keep.",
           "by": "fanshawe",
           "sceneLine": "docs/120-act-one-by-hand.md::### I-1 · The dinner: the lines · THE DOOR"
         },

@@ -103,29 +103,26 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A hand of cards, face up, abandoned. A very good hand.",
+            "say": "Somebody's left his cards, and they're wonderful! He had all that, and he went outside.",
             "repeat": [
-              "Still there. Nobody's claimed it. Nobody's cleared it. Nobody's even looked at it, except me, a lot.",
-              "I have decided he is coming back. I have decided this several times, each time more firmly."
-            ],
-            "then": [
-              "Somebody walked away from it and went outside. I'd have stayed for a much worse one."
+              "They're still there, and nobody's laid a finger on them. I've told three people. They all said, 'Don't touch them.'",
+              "I think he's coming back for them. I thought so last time."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Quiet. Cards don't say much when nobody's holding them.",
+            "say": "Cards don't make a noise. It's the men holding them who do.",
             "repeat": [
-              "Not a whisper.",
-              "Nothing. Whoever he was, he isn't in the building."
+              "Not a whisper. That's what a good hand sounds like, I'm told.",
+              "A chair scraped, and I thought it was him. It wasn't him."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "It isn't my hand. If it were, I'd be a lot more cheerful.",
-        "USE": "I don't play. My father was very clear about that, and he was wrong about most things, so I've been meaning to start."
+        "PICK_UP": "It isn't my hand. I'd be home by now, if I had hands like that.",
+        "USE": "I don't play. My father was very firm about it. He'd lost a horse."
       },
       "walkTo": {
         "x": 873,
@@ -147,10 +144,10 @@
       "responses": {
         "LISTEN_TO": [
           {
-            "say": "Paper. It's been on this wall so long it's stopped being read.",
+            "say": "It lifts up a bit when the door goes. I think it's hoping for a reader.",
             "repeat": [
-              "Paper, lifting a little in the draft from the door. Still unread.",
-              "Silence. It has outlasted everyone who nailed it up."
+              "That's paper, on a nail. It's seen off three other bits of paper. You can see the corners.",
+              "It's gone flat again. Nobody came."
             ]
           }
         ],
@@ -158,8 +155,8 @@
           {
             "say": "RULES OF THE ASSAY.",
             "repeat": [
-              "Rule five forbids arithmetic. There's a story behind that, and I'd pay good money to hear it, if I could count it out.",
-              "Rule four: you may appeal the judges' decision to the same judges. Somebody thought that through, and nailed it up anyway."
+              "No arithmetic! What did he do? Who brought arithmetic?",
+              "If you don't like what the judges say, you can go and ask the same judges. I think I'd be good at this."
             ],
             "then": [
               "Being the Liar's Assay, held in the back room: two men, the taller tale wins.",
@@ -177,7 +174,7 @@
         ]
       },
       "overrides": {
-        "PICK_UP": "It's nailed on. Thoroughly. Somebody wanted the rules to stay up a great deal more than they wanted them read."
+        "PICK_UP": "They've put nine nails in it. I'd say somebody tried to appeal."
       },
       "walkTo": {
         "x": 343,
@@ -199,25 +196,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A spittoon, placed optimistically far from anyone sitting down.",
+            "say": "That's a spittoon, and it's a long way from everybody. I think it moved.",
             "repeat": [
-              "The floor around it tells the story of a town that has tried, and tried, and missed.",
-              "Brass. Somebody polished this once. I'd like to know what they'd done to deserve it."
+              "The bit of floor all round it's had a terrible time.",
+              "It's brass, and it's never been hit. You could give it to your mother."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Regrettably, yes.",
+            "say": "I'd rather not, thank you.",
             "repeat": [
-              "Yes. Again. There's a man at the bar with tremendous range and no aim.",
-              "I've stopped listening to the spittoon. Best decision I've made in the territory."
+              "There was a ting! and they all cheered. I cheered, too. You get swept up.",
+              "I've stopped listening to it. I haven't stopped hearing it."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "No."
+        "PICK_UP": "No. I've thought about it, and it's still no."
       },
       "walkTo": {
         "x": 1409,
@@ -239,22 +236,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A portrait of a man in a good collar, hung where the whole room has to look at him.",
+            "say": "There's a portrait of somebody important. You can tell from the collar.",
             "repeat": [
-              "A governor, a founder, and 'that's Bill's uncle.' Bill was not available to confirm.",
-              "It's a face that gets around. I have a feeling I'll meet that collar again in this town."
+              "He's a governor, or he's the founder, or he's Bill's uncle. I couldn't find Bill.",
+              "He looks at you wherever you go. I got right down behind the piano, and he looked at the piano."
             ],
             "then": [
-              "I asked three people who he is, and got three answers."
+              "I asked who he was, and I got three different answers."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Silent. He's keeping quiet about who he is.",
+            "say": "He isn't saying who he is. He knows we're all wondering.",
             "repeat": [
-              "Not a word. He has the collar for it.",
-              "Nothing. Whoever he is, nobody here is asking him."
+              "I said, 'Is it Bill's uncle?' I thought I saw something.",
+              "He won't be drawn. I expect he's used to it."
             ]
           }
         ]
@@ -289,26 +286,29 @@
             "say": "The stove, still lit. I've been buried since I last looked at it, and it's still the warmest thing in here."
           },
           {
-            "say": "A cast-iron stove, lit, in July. Nobody's said anything. I'm not going to be the first.",
+            "say": "There's a stove going, and it's July! Everybody's very hot, and nobody's saying so.",
             "repeat": [
-              "Still lit. The man beside it has his coat buttoned to the chin. I don't think the stove is there for him. I think he's there for the stove.",
-              "The warmest thing in Consolation, wasted on a room full of men who've already warmed themselves the other way."
+              "There's a man right up next to it, with all his buttons done up. I think he's winning something.",
+              "It's the hardest worker in the room. I don't like to tell it."
+            ],
+            "then": [
+              "I'm not going to be the first."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "It ticks. The one thing in this room doing honest work.",
+            "say": "It's ticking. That's either the iron or it's counting us.",
             "repeat": [
-              "Tick. Tick. Still working. Still the only one.",
-              "Nothing. It's gone out, and nobody has noticed."
+              "The fire's muttering away in there. I think it's asking for the window.",
+              "There's another log gone on! I don't know who's doing it. I don't think they know."
             ]
           }
         ]
       },
       "overrides": {
-        "OPEN": "It's lit. I'm not opening a lit stove in a wooden building full of drunk men. I've read how that story ends. Everyone has.",
-        "PULL": "Every man in the room is suddenly watching. The pipe stays. My reputation very nearly didn't."
+        "OPEN": "It's full of fire, and the room's full of whiskey. I'm going to leave a door between them.",
+        "PULL": "I touched the pipe, and the whole room stopped. I've taken my hand off. They've started again."
       },
       "walkTo": {
         "x": 1065,
@@ -351,10 +351,13 @@
             "say": "Tuned, and staying tuned. The room plays it softer now, like it knows what it cost."
           },
           {
-            "say": "An upright, hauled four hundred miles by mule at ten times what it's worth. Nobody here can play it, and one man is proving it nightly. I could make it worth playing. I'd only need asking.",
+            "say": "That's a good piano, that is, underneath!",
             "repeat": [
-              "He hasn't stopped playing since I came in. I count the wrong notes. I count more than is healthy.",
-              "Bottle rings on the lid. Several. His glass is making another, and I am being very calm about it."
+              "He hasn't stopped since I came in. He's hit it all over. I don't think there's any malice in it.",
+              "There are rings all over the lid, from the glasses, and he's just made another one. I'm all right. I'm just going to face the wall for a bit."
+            ],
+            "then": [
+              "It came four hundred miles on a mule, and you can hear every one of them."
             ]
           }
         ],
@@ -377,19 +380,22 @@
             "say": "A. Four hundred and forty. In this town, at last, that's not a foreign language."
           },
           {
-            "say": "C-sharp is a semitone flat, and nobody's noticed, which means it's been that way a long time. I've noticed. I've noticed several times.",
+            "say": "It's the C-sharp. It's a whole half step under, and they're all just sitting there!",
             "repeat": [
-              "C-sharp. Still flat. It's like a stone in my shoe, if my shoe were across the room.",
-              "I could put it right in a few minutes. I've started thinking about it at mealtimes."
+              "It's still the C-sharp. It's like a stone in your boot, and it's everybody's boot, and I'm the only one limping.",
+              "I could put that right before they'd finished their drinks. I've got the fork in my pocket. I've got my hand on it."
+            ],
+            "then": [
+              "They're smiling!"
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I could tune it. Nobody's asked. I'm not going to ask to be asked. I'm going to stand near it until somebody has the idea.",
-        "OPEN": "The lid comes up. Inside: a piano. Exactly what I expected, and somehow still a letdown.",
-        "PUSH": "I lean on it. It doesn't budge. It hasn't moved since it arrived, and the floor has grown round it like a tree round a nail.",
-        "TALK_TO": "Soon. We'll talk properly soon. Not in front of everyone."
+        "USE": "I can't just start. It's somebody's piano. I'm going to stand near it and look available.",
+        "OPEN": "I had a look under the lid. It's got all its strings, and there's a sandwich.",
+        "PUSH": "It won't budge. The floor's come up round its feet, like a tree. I think it lives here now.",
+        "TALK_TO": "'It's not your fault,' I told it. I said it quietly. He's sitting right there."
       },
       "walkTo": {
         "x": 512,
@@ -411,25 +417,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A window onto Main Street. The cleanest thing in the building, because it's the only thing in here anybody looks at.",
+            "say": "You can see all of Main Street from here. It looks a lot cleaner through a window.",
             "repeat": [
-              "From in here the street looks almost respectable. That's what windows are for.",
-              "Somebody's scratched a name into the pane. Not one I know. I checked it for mine anyway, out of habit."
+              "That's where I was standing! I was just out there, looking in here, wishing I was in here.",
+              "Somebody's scratched his name in the glass. I looked for a bit of room next to it."
+            ],
+            "then": [
+              "I expect I did."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The street, muffled. Two men arguing about a boundary.",
+            "say": "There are two men out there, arguing about where one of them stops.",
             "repeat": [
-              "The boundary again. Neither of them has given an inch.",
-              "The stage is in, all the way from Sacramento, and eleven new men who think they're early."
+              "They're still at it. It's about four inches, I think.",
+              "They've stopped. Either they've settled it or they've found a third one."
             ]
           }
         ]
       },
       "overrides": {
-        "OPEN": "Swollen shut. The street stays out there, and the smell of the Nugget stays in here, and both seem to prefer it."
+        "OPEN": "It's stuck fast. I don't think it's been opened since they invented the smell."
       },
       "walkTo": {
         "x": 431,
@@ -451,28 +460,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A chandelier. Underneath it, a dirt floor. The two have never been introduced.",
+            "say": "That's a real chandelier, all lit up, and the floor's made of dirt!",
             "repeat": [
-              "Brass, crystal, and a dirt floor. Somebody made a decision about priorities. I'd like to shake his hand, and then check my pockets.",
-              "Unlit, and still warm. Somebody had it burning for a better crowd than this one."
+              "It's got glass drops on it, and there's a little saloon in every one, upside down. They look as if they're having a nicer time.",
+              "That came over the mountains in a cart. I hope he got a drink for it."
+            ],
+            "then": [
+              "They've started at the top, and they're working down."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "It ticks as it cools.",
+            "say": "It tinkles, whenever anybody slams anything. So it's been tinkling.",
             "repeat": [
-              "Ticking, cooling, hanging over mud.",
-              "Nothing. All that money, and it has nothing to say for itself."
-            ],
-            "then": [
-              "The most expensive object in the territory, and it's hanging over mud."
+              "It's tinkling in A. It's the only thing in here that is! I could kiss it. It's nine feet up.",
+              "A drop of wax came down. I've moved my collar."
             ]
           }
         ]
       },
       "overrides": {
-        "PULL": "It's nine feet up and heavier than I am. I'll admire it from down here, like everyone else."
+        "PULL": "I can't reach it. I did a little jump. I'm hoping it passed for dancing."
       },
       "walkTo": {
         "x": 918,
@@ -494,25 +503,31 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Stairs, up to rooms I haven't been invited to. I'd go up, but I'd rather be asked.",
+            "say": "They go up to the rooms. I haven't been asked up.",
             "repeat": [
-              "I've decided the rooms up there are very fine. I've had to decide it from down here.",
-              "Eleven steps. I've counted them from down here, which is as far up as I've got. So far."
+              "There are eleven stairs. I've only counted them. You can't get into trouble for counting.",
+              "A lady looked down over the rail, and she looked at my boots, and she went away again."
+            ],
+            "then": [
+              "I'm just standing near them, in case."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Boards, overhead. Somebody pacing a room about the size of mine.",
+            "say": "Somebody's walking up and down, up there.",
             "repeat": [
-              "Four steps, turn. Four steps, turn. Definitely the size of mine.",
-              "He's stopped. Somehow that's worse."
+              "Four steps, and turn. He's trying to remember something, or he's trying not to.",
+              "He's stopped. I wish he hadn't. I was getting to like him."
+            ],
+            "then": [
+              "It's four steps, and then he turns round."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I haven't been invited up, and I'm not going to invite myself. I have been practicing looking like someone who might be."
+        "USE": "You've got to be asked. I tried looking like somebody who'd been asked, and the barman shook his head."
       },
       "walkTo": {
         "x": 1248,
@@ -544,13 +559,13 @@
             "say": "Men drinking to Mott's strike, who'll be up at dawn to dig for it. I could tell them. I'm not sure who that would help."
           },
           {
-            "say": "A table of men at cards, drinking like they've earned it.",
+            "say": "They're playing cards, and they've all got mud up to their knees! Those are miners!",
             "repeat": [
-              "Still the same game. Nobody seems to be winning, which in a card game is a kind of miracle.",
-              "Every so often one of them looks over at me, decides I'm not news, and looks back at his cards. I'd like to be news."
+              "It's the same game. I can't see that anybody's won. I think that's how they keep it friendly.",
+              "One of them looked over at me, and I looked as rough as I could. He asked if I was lost."
             ],
             "then": [
-              "From the mud on their boots, I'd say they have."
+              "Those are real ones!"
             ]
           }
         ],
@@ -566,17 +581,17 @@
             "say": "Talk, all at the same volume. I came up once, between a mule and the price of flour."
           },
           {
-            "say": "Talk. Lots of it, all at the same volume, none of it listened to.",
+            "say": "They're all talking, and nobody's listening. It's the happiest noise in the world.",
             "repeat": [
-              "A man in the corner has told the same story four times. It's grown twice. There's a bear in it now.",
-              "The word 'Mott' comes up about once a minute. I've timed it. It's once a minute."
+              "There's a man in the corner telling a story about a bear. He's stopped to make the bear bigger.",
+              "That was 'Mott.' And that was 'Mott' again. It gets about the room like a hiccup."
             ]
           }
         ]
       },
       "overrides": {
-        "TALK_TO": "They're friendly enough. They want to know what I know. I know nothing, and I watched it disappoint them.",
-        "PUSH": "Men who swing a pick for a living. I am going to push none of them, in any order."
+        "TALK_TO": "I pulled up a chair, and they asked me what I'd heard. I said I hadn't heard anything. You should've seen their faces.",
+        "PUSH": "They swing picks for a living. I've got a little fork. I've done the arithmetic, and that's against the rules in here."
       },
       "walkTo": {
         "x": 873,
@@ -619,28 +634,28 @@
             "say": "I look like a man who knows something the whole room doesn't. It's not a good look on me. I'm keeping it."
           },
           {
-            "say": "I look like a man about to make his fortune.",
+            "say": "There I am! I look exactly like a man who's about to make his fortune.",
             "repeat": [
-              "Still me. I'd hoped for some improvement. The coat is doing its best.",
-              "Give it a few weeks and I'll look like I belong here. The plan is to look like I own it."
+              "It's still me. I've tried it with the collar up.",
+              "I tried the look I'm going to have when I'm rich. The barman asked me if I felt all right."
             ],
             "then": [
-              "The mirror's seen a great many of those, and it's still here."
+              "There's a whole row of us."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Quiet. Mirrors never say anything. It's the only restraint they show.",
+            "say": "Mirrors don't say anything. It's very kind of them.",
             "repeat": [
-              "Still quiet. I keep expecting it to say something about the coat.",
-              "Nothing. I keep checking. It keeps not."
+              "I keep waiting for it to bring up the coat.",
+              "Nothing. I did see my lips move."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I check my teeth. All present. In this room that is worth a toast, and somebody is already proposing one."
+        "USE": "I had a look at my teeth. They're all there. In here, that makes me a bit of a show-off."
       },
       "walkTo": {
         "x": 1610,
@@ -672,13 +687,13 @@
             "say": "They drank to my memory the other night. I was there. I'm told I was spoken of very warmly, briefly, between rounds."
           },
           {
-            "say": "Mahogany! Genuine mahogany. Now that's a bar a man could do business at.",
+            "say": "That's mahogany! That's real mahogany, end to end!",
             "repeat": [
-              "Mahogany, four hundred miles from the nearest tree that could have grown it. I'd like to meet the mule.",
-              "The best-kept surface in town, and it's a bar. I don't think that's an accident."
+              "There isn't a tree like that for a thousand miles. Somebody had to carry it, and it wasn't the tree's idea.",
+              "He never stops wiping it. I think he's in love with it. I would be."
             ],
             "then": [
-              "Somebody spent real money on the one surface everybody leans on."
+              "They've got a dirt floor, and they lean on that!"
             ]
           }
         ],
@@ -694,21 +709,18 @@
             "say": "My name — one of its spellings — in a toast. It's a strange vintage, being remembered at cost price."
           },
           {
-            "say": "Glasses. Talk.",
+            "say": "It's all glasses, and everybody's oldest story.",
             "repeat": [
-              "Glasses. Talk. The bear is now eleven feet tall and has a grievance.",
-              "Somebody's being served ahead of somebody else, and it's being noticed."
-            ],
-            "then": [
-              "The story in the corner is on its fifth telling, and the bear has a name now."
+              "They've given the bear a name. It's Harold.",
+              "Somebody's been served out of turn. Nobody's said anything. It's gone very, very quiet about the elbows."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "That would cost money, and I'm saving mine to make more of it.",
-        "PUSH": "It doesn't move. It's the only thing in town built to stay.",
-        "OPEN": "The barman watches me consider it. We both put the idea down gently."
+        "USE": "I'd have to buy something, and then I'd have to drink it, in front of people.",
+        "PUSH": "I leaned on it, the way they do. My elbow went in something.",
+        "OPEN": "I put my hand on the flap, and the barman put his eyebrow up. I've taken my hand off the flap."
       },
       "walkTo": {
         "x": 1540,
@@ -732,19 +744,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Batwing doors, from the inside. They swing both ways. From in here, that reads as a warning.",
+            "say": "Those are the doors, from the inside. I came in through those! I didn't fall over or anything.",
             "repeat": [
-              "The street, past them. Somehow it's a surprise every time.",
-              "Six inches of boardwalk and then the mud. I know exactly how far now. My boots know it better."
+              "There's the street, out there, over the top and underneath. They've only bothered with the middle.",
+              "They swing for quite a while after you. You could make an entrance, and go and sit down, and it'd still be going on."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The street. It sounds busier from in here than it is.",
+            "say": "There are boots on the boardwalk. He's thinking about it. He's coming in! He's gone past.",
             "repeat": [
-              "Boots on the boardwalk. Somebody deciding whether to come in. Deciding no.",
-              "Nothing. Everyone who's coming in is in."
+              "That's the hinge. It's got two notes, and one of them's hello.",
+              "There's a horse out there, waiting for somebody. I hope he's nearly finished."
             ]
           }
         ]
@@ -765,25 +777,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A door behind the bar, shut. There's a room back there where things get settled. One day I'll be the one settling them.",
+            "say": "There's a door behind the bar, and that's where they hold the Liar's Assay. They'll be saying my name in there, one day.",
             "repeat": [
-              "Shut. It's been shut every time I've looked. That isn't the same as locked, and I've thought about the difference a lot.",
-              "Shut in a way that's been decided, not just closed. I didn't know doors could do that. This one can."
+              "It's shut. I've seen it shut four times now, and I get a bit of a shiver every time.",
+              "It isn't just closed, it's shut. I'd like to be let in by that door more than by any door I've ever seen."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Whatever happens back there happens quietly, and then everyone agrees about it.",
+            "say": "They're all holding their breath in there. Somebody's telling a big one.",
             "repeat": [
-              "A pencil. Somebody is writing something down.",
-              "Two men going in. A while later, two men coming out, and one of them pleased."
+              "That's a pencil. They're writing it down! They're writing it all down!",
+              "Two men went in, and then two men came out, and I couldn't for the life of me tell you which one was lying."
             ]
           }
         ]
       },
       "overrides": {
-        "PUSH": "It gives half an inch and stops. There's a chair against it. I apologize to the chair."
+        "PUSH": "It gave half an inch, and then a voice said, 'No.' I said, 'Sorry!' I expect it was a chair."
       },
       "defaultVerb": "OPEN",
       "transitScene": [

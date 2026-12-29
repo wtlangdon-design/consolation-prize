@@ -209,7 +209,20 @@
           "id": "pie_woman7",
           "text": "I'll take a pie.",
           "tag": "COMIC",
-          "say": "Course you will.",
+          "exchange": [
+            {
+              "speaker": "pie_woman",
+              "line": "Course you will. Nickel."
+            },
+            {
+              "speaker": "thad",
+              "line": "I'll owe you."
+            },
+            {
+              "speaker": "pie_woman",
+              "line": "No."
+            }
+          ],
           "afterUse": "remove"
         },
         {

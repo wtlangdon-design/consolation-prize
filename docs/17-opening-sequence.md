@@ -136,16 +136,16 @@ Six hotspots from doc 05, now with variants, overrides and the exit.
 ## THE TOWN SIGN
 **Reordered — supersedes doc 05's Room 1 sign entry.** **And corrected against the lettering as drawn:** variants 2 and 3 said the old numbers were painted over and showing through *underneath*. The sign that was made shows them STRUCK OUT AND LEFT IN A ROW — 200, 500, 1000, 1500 each crossed through, with 2,000 standing. The lines now describe the sign the player is looking at. Variant 1 must read the sign; the original opened on repainting before the player had been told what was painted.
 
-**LOOK** 1 "CONSOLATION — POP. 2,000 AND CLIMBING. The 'and climbing' is in a different hand, and was added later." · 2 "The number's been crossed out and written again four times. The old ones are all still there in a row. Each of them was true once." · 3 "The first one is two hundred, with a line through it. Somebody was very pleased with two hundred once. I'd be pleased with two hundred. Dollars."
-**LISTEN** 1 "It creaks. It would like to be taken down." · 2 "Still creaking. It isn't going to stop asking." · 3 "Silence. The wind's dropped, and the sign has stopped complaining. For now."
+**LOOK** 1 "CONSOLATION. POP. 2,000 AND CLIMBING. Somebody came back later and put in the 'and climbing.' I like him already." · 2 "They've crossed the number out and written it in again, four times. They kept on having to make it bigger!" · 3 "The first one says two hundred, with a line through it. Imagine thinking two hundred wasn't enough. I'd take two hundred. I'd take it in dollars."
+**LISTEN** 1 "It creaks. I think it wants to sit down." · 2 "It's still creaking. I've said I can't help it." · 3 "It's stopped. I feel a bit rude now."
 
 ## THE MUD
-**LOOK** 2 "It's come over the tops of my boots. In the first minute. I didn't know mud could be so ambitious." · 3 "Mud. I've been in this territory ninety seconds, and I've formed a view."
-**LISTEN** 2 "A small wet sound when I shift my weight. That's the mud, winning." · 3 "Nothing. I'm going to stop asking it things. Neither of us is enjoying this."
+**LOOK** 2 "It's come in over the top of my boots! I've only just met it." · 3 "I've been here no time at all, and I'm already six inches into the community."
+**LISTEN** 2 "I moved my foot, and it made a noise. I'd rather not say what the noise was like." · 3 "I'm going to stop asking it things. I don't think it's good for either of us."
 
 ## THE COACH
-**LOOK** 2 *(after departure)* "Gone. It made very good time on the way out. Better than on the way in." · 3 "The next coach out is days away. I've asked twice. The answer didn't improve."
-**LISTEN** 2 "The near axle, squealing away east. It'll fail on somebody else's stretch now. I wish them well. Mostly." · 3 "Nothing. It is a long way off now."
+**LOOK** 2 *(after departure)* "It's gone. It went a lot faster going than it did coming." · 3 "There won't be another one for days. I asked him twice, in case it changed."
+**LISTEN** 2 "That's the axle, squealing off into the dark. It's going to break down on somebody else. I do wish them well." · 3 "Nothing. It is a long way off now."
 
 ## HIS CASE — **two states, and the game's first PICK UP**
 
@@ -157,47 +157,47 @@ Six hotspots from doc 05, now with variants, overrides and the exit.
 > PICK UP — "It is eight feet up and it is not mine to reach for yet."
 
 **State B — in the mud, from beat 6**
-**LOOK** 1 "My case, face down in the mud. Not the start I'd planned, but it's a start." · 2 "Everything I own. It isn't heavy, and that's the whole difficulty." · 3 "My father packed it. He put the tuning fork in first, which tells you what he thought of the rest."
-**LISTEN** 1 "Nothing." · 2 "The tuning fork, against the clasp. A. Four hundred and forty, and the only thing for a hundred miles that's in tune." · 3 "Nothing. I've stopped shaking it to hear that. It's a low thing to be caught doing, and I was nearly caught."
+**LOOK** 1 "That's my case, standing in the mud. It got here before I did. I'm choosing to be proud of it." · 2 "It's everything I own. I can lift it with one hand, and I do try not to think about that." · 3 "My father packed it. He put the tuning fork in first, and then he had a think about shirts."
+**LISTEN** 1 "Nothing. It's sulking." · 2 "That's the tuning fork, tapping on the clasp. It's an A, and it's the only thing for a hundred miles that is." · 3 "I've stopped shaking it. I was nearly seen."
 > **PICK UP — takes it.** *"I have it."* **This is the first PICK UP in the game and it teaches the verb.**
-> OPEN — "A shirt, a razor, three letters, and a tuning fork. I've checked it four times since Sacramento. The contents have been admirably consistent."
+> OPEN — "There's a shirt, and a razor, and three letters, and a tuning fork. I keep checking. I keep hoping there'll be more."
 
 **State C — carried.** The hotspot is gone and the case is inventory. **It has no LOOK or LISTEN lines of its own** — an object that does not exist cannot answer. Its inventory lines are doc 23's.
-**LISTEN** 2 "The tuning fork, against the clasp. A. Four hundred and forty, and the only thing for a hundred miles that's in tune." · 3 "Nothing. I've stopped shaking it to hear it. It's a low thing to be caught doing, and I was nearly caught."
+**LISTEN** 2 "That's the tuning fork, tapping on the clasp. It's an A, and it's the only thing for a hundred miles that is." · 3 "I've stopped shaking it. I was nearly seen."
 
 ## THE WATCHMAN'S LAMP
 **LOOK** 2 "Still going. He has not once looked at me and I have been standing here in a good coat." · 3 "The only lit thing on this road. He is carrying the whole street around with him."
 **LISTEN** 2 "Even footsteps. Still counting." · 3 "He has not broken stride once. Not once, in the whole length of the street."
 
 ## THE ROAD EAST
-**LOOK** 2 "Three thousand miles. I've just come along it, and it didn't feel optional at the time." · 3 "Home is that way, and I won't see it again until I've something to show them. That's three looks. That's enough looking."
+**LOOK** 2 "I've just come the whole length of that. I'm still the shape of the seat." · 3 "I'm not going back till I've something to show them. That's three looks. That's plenty."
 **LISTEN** 2 "Nothing coming." · 3 "Nothing coming."
 
 ---
 
 # PART THREE — OVERRIDES
 
-> **THE SIGN** · PULL — "It's nailed to a post, in the ground, at the edge of a town. I've only just got here and I'm already vandalizing the place."
-> **THE SIGN** · TALK TO — "Good evening! Thaddeus Grubb, lately of Providence. You may make it two thousand and one, and climbing." *(Nothing happens. It is a sign.)*
-> **THE MUD** · PICK UP — "I've got plenty on my boots. I'm already carrying a fair amount of this town."
-> **THE COACH** · USE — "It's going. It's going with real enthusiasm."
-> **THE COACH** · PULL — "I've considered running after it. I'd like that on the record, and nowhere else."
-> **HIS CASE** · OPEN — "A shirt, a razor, three letters, and a tuning fork. I've checked it four times since Sacramento. The contents have been admirably consistent."
+> **THE SIGN** · PULL — "It's nailed to a post, and I've only just got here. I'd like to be known for something nicer."
+> **THE SIGN** · TALK TO — "Good evening! Thaddeus Grubb, of Providence. You can make that two thousand and one." *(Nothing happens. It is a sign.)*
+> **THE MUD** · PICK UP — "I've got plenty. I'm taking most of it into town with me."
+> **THE COACH** · USE — "It's leaving, and I've never seen a coach so happy."
+> **THE COACH** · PULL — "I did think about running after it. I'd like that kept between us."
+> **HIS CASE** · OPEN — "There's a shirt, and a razor, and three letters, and a tuning fork. I keep checking. I keep hoping there'll be more."
 > **HIS CASE** · PICK UP — "I have it. I have had it the entire time."
 > **THE LAMP** · TALK TO — *(only before beat 8)* "He's walking. I'll let him walk. He seems to know where he's going, which makes one of us."
-> **THE ROAD EAST** · USE — "That would be a decision, and I've only just made one."
-> **THE ROAD EAST** · PICK UP — "It's a road. I've got enough to carry."
+> **THE ROAD EAST** · USE — "I'd have to go home and say so. I'd sooner walk into the dark."
+> **THE ROAD EAST** · PICK UP — "It's a road, and I've got a case to carry."
 
 ## THE ROAD WEST → Room 2 *(exit)*
-**LOOK** 1 "Consolation! There are lamps on in about a third of it. I'll take a third, to start with." · 2 "Somebody's still awake down there, and somebody's playing a piano badly. Those are two separate facts, and only one of them is my business." · 3 "Two hundred yards. The shortest part of the journey, and the only part that counts."
-**LISTEN** 1 "A town at night, half of it asleep. A piano, flat, some distance off. I could fix that." · 2 "Still flat. Whoever's playing it isn't the problem. The piano is the problem." · 3 "Somebody laughing. The first cheerful sound I've heard since Sacramento."
+**LOOK** 1 "Consolation! There are lamps down both sides! One of those is going to be mine." · 2 "Somebody's still up, and he's playing the piano. He's playing it very badly, and I've never been so happy to hear anything." · 3 "It's only two hundred yards. I've done three thousand miles, and now my legs have gone."
+**LISTEN** 1 "There's a piano, a long way off, and it's flat. They need me!" · 2 "It's still flat. It isn't him. I'd like to stick up for him. It's the piano." · 3 "Somebody's laughing! It isn't at me. I'm not close enough yet."
 
 ## THE ROAD WEST, BEFORE THE CASE *(hotspot road_west_blocked — the same place, while the case is still in the mud)*
 *Errata 100: these lines were written straight into the extractor when the case became required, and no document carried them. They live here now, rewritten under doc 59. He will not leave without the case.*
 
-**WALK TO** 1 "Not without my case. Everything I own is in it. It isn't much, but it's all of it." · 2 "It's still in the mud, and it's still everything I own." · 3 "I'd rather arrive poor than arrive poor and without luggage."
-**LOOK** 1 "Consolation. And behind me, my case, still in the mud." · 2 "The lamps won't wait up on my account. Not yet. Give them a week." · 3 "Two hundred yards. One errand first. A small, muddy errand."
-**LISTEN** 1 "Not much from down there. A town, mostly gone in for the night." · 2 "A town at this hour is mostly lamps." · 3 "The wind. And, if I'm honest, my own delay."
+**WALK TO** 1 "Not without my case! Everything I own's in it. It isn't much, but it's all of it." · 2 "It's still in the mud, and it's still everything I own." · 3 "I don't mind turning up poor. I'd just like to turn up poor with luggage."
+**LOOK** 1 "That's Consolation, down there! And that's my case, over here, in the mud." · 2 "The lamps are still lit. They can't have been told I was coming." · 3 "It's only two hundred yards. I've just got to go and get my case. It's always something."
+**LISTEN** 1 "It's all hushed, down there. I expect they're getting ready." · 2 "There's a door banging. That might be for me." · 3 "That's the wind. It's going round me."
 **ANY OTHER VERB** 1 "That can wait until I'm carrying my own belongings." · 2 "Not before the case. The case is everything." · 3 "There's an order to these things, and the case is first in it."
 
 ---
@@ -210,4 +210,4 @@ Six hotspots from doc 05, now with variants, overrides and the exit.
 1. **"Wouldn't stand there" is not a hint.** There is nothing wrong with where Thad is standing. Hob says it because Hob has been watching this street for twelve years and says small true-sounding things to strangers. A player who moves has lost nothing; a player who stays has lost nothing.
 2. **The road west's first LISTEN is the flat piano** — heard before the player has entered a building, before the saloon exists to them, and about eleven hours before Thad tunes it for a filing fee.
 3. **The road east's LISTEN variants 2 and 3 are identical**, and both are identical to the line at the high ridge in Act IV. Three uses of "Nothing coming," a hundred yards and fifteen hours apart. Do not vary them.
-4. **The case's third LOOK** — "He put the fork in first, which tells you what he thought of the rest" — is the only mention of Thad's father in Act I. The second is in Room 34, forty feet underground, in Act IV.
+4. **The case's third LOOK** — "He put the tuning fork in first, and then he had a think about shirts" — is the only mention of Thad's father in Act I. The second is in Room 34, forty feet underground, in Act IV.

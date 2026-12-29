@@ -1447,6 +1447,12 @@
    "date": "2026-12-29",
    "kind": "loosened",
    "why": "One named exception: the abandoned row's blank marker, whose repeated \"Nothing.\" doc 08 designs and tests/still-to-write.test.mjs already allows. The rest of its room is still held to one. It also misread \"Nothing I can name\" as a bare \"Nothing.\", for the capital I; the word must now stop there, and a test holds it to that."
+  },
+  {
+   "check": "tests/act-one-story.test.mjs",
+   "date": "2026-12-29",
+   "kind": "loosened",
+   "why": "The road to the claims from Main Street. The test held its looks before and after the deed to one changed line, the third, in November's words. Tyler approved three new looks for each (errata 404), so it now holds what matters: before the deed he owns nothing, after it he does, and once he has seen the claim he no longer says he hasn't. That third state is new."
   }
  ]
 }

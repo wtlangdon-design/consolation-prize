@@ -28,12 +28,12 @@
 
 ## ROOM 1 — STAGE ROAD
 
-**THE TOWN SIGN** · PUSH — "It leans. It rights itself. The sign has survived worse than me."
+**THE TOWN SIGN** · PUSH — "I leaned on it, and it leaned back. That's the friendliest anybody's been so far."
 **THE TOWN SIGN** · TALK_TO — "'Two thousand and climbing.' We are neither of us fooling anyone."
 **THE MUD** · PICK_UP — "I own forty feet of this elsewhere. Collecting samples would be gloating."
-**THE MUD** · USE — "I have already used the mud. The mud has already used me. We are even."
+**THE MUD** · USE — "I'm standing in it. I think that's all it's for."
 **HIS CASE** · OPEN — "Not in the road. Everything I own would be everything I owned."
-**THE ROAD EAST** · TALK_TO — "Goodbye, road. Tell the East I said nothing."
+**THE ROAD EAST** · TALK_TO — "Goodbye, road! If anybody asks, I looked very determined."
 
 ## ROOM 2 — MAIN STREET
 
@@ -41,24 +41,24 @@
 repeat variants), and is marked verbatim. This section contributes only what doc 13 lacks;
 where the two conflicted, the better line won and is noted in doc 13.
 
-**THE FALSE FRONTS** · OPEN — "The front is the part that doesn't open. That is its entire function and its entire biography."
-**THE CHURCH STEEPLE** · USE — "A steeple's whole use is being seen from everywhere, and it's managing splendidly without me."
-**THE WATER TROUGH** · USE — "I drank from it once, in a spirit of adventure. The “once” is doing a great deal of work in that sentence." *(supersedes doc 13's trough USE — funnier, and it implies history)*
-**THE BOARDWALK** · PULL — "The loose board declines to come up. It is loose recreationally, not professionally." *(supersedes doc 13's PULL; its PUSH stands)*
+**THE FALSE FRONTS** · OPEN — "That's a painted window. I knocked on it first, and there's a man over there who saw me."
+**THE CHURCH STEEPLE** · USE — "I'm using it now. That's north. I think that's north."
+**THE WATER TROUGH** · USE — "I had a drink out of it. I'm not going to have another one." *(supersedes doc 13's trough USE — funnier, and it implies history)*
+**THE BOARDWALK** · PULL — "It comes up about an inch, and then it thinks better of it." *(supersedes doc 13's PULL; its PUSH stands)*
 
 ## ROOM 3 — THE BOUNTIFUL NUGGET
 
-**THE PIANO** · PUSH — "I lean on it. It doesn't budge. It hasn't moved since it arrived, and the floor has grown round it like a tree round a nail."
-**THE PIANO** · TALK_TO — "Soon. We'll talk properly soon. Not in front of everyone."
-**THE BAR** · OPEN — "The barman watches me consider it. We both put the idea down gently."
-**THE STOVE PIPE** · PULL — "Every man in the room is suddenly watching. The pipe stays. My reputation very nearly didn't."
+**THE PIANO** · PUSH — "It won't budge. The floor's come up round its feet, like a tree. I think it lives here now."
+**THE PIANO** · TALK_TO — "'It's not your fault,' I told it. I said it quietly. He's sitting right there."
+**THE BAR** · OPEN — "I put my hand on the flap, and the barman put his eyebrow up. I've taken my hand off the flap."
+**THE STOVE PIPE** · PULL — "I touched the pipe, and the whole room stopped. I've taken my hand off. They've started again."
 **THE RACCOON** · TALK_TO — "He knows his name now. He answers to it the way the town answers to 'prosperous' — inconsistently, and only for food."
 **THE RACCOON** · PICK_UP — "He permits it for exactly four seconds. I have learned the number precisely."
 
 *New lines, errata 123 (Tyler, 2026-11-06, the permission of errata 113-114, for the rooms players click most):*
-**THE MIRROR** · USE — "I check my teeth. All present. In this room that is worth a toast, and somebody is already proposing one."
-**THE WINDOW** · OPEN — "Swollen shut. The street stays out there, and the smell of the Nugget stays in here, and both seem to prefer it."
-**THE PATRONS** · PUSH — "Men who swing a pick for a living. I am going to push none of them, in any order."
+**THE MIRROR** · USE — "I had a look at my teeth. They're all there. In here, that makes me a bit of a show-off."
+**THE WINDOW** · OPEN — "It's stuck fast. I don't think it's been opened since they invented the smell."
+**THE PATRONS** · PUSH — "They swing picks for a living. I've got a little fork. I've done the arithmetic, and that's against the rules in here."
 
 ## ROOM 5 — ASSAY OFFICE, FRONT
 

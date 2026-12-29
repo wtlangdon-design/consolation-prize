@@ -53,47 +53,47 @@ Used when no object-specific line exists. Rotate within a pool; never repeat con
 Where a specific line exists it takes precedence over the pool.
 
 **THE FALSE FRONTS**
-> PUSH — "I give the front of a building a friendly push. It doesn't fall over. I'm honestly a little surprised, and rather proud of it."
-> PULL — "If I pull hard enough, the whole town comes down. I haven't decided how I feel about that."
+> PUSH — "I gave one a push, only a little one. It's still up! I walked away quite fast."
+> PULL — "I'd have it over, and then I'd have to say how."
 
 **THE IMPROVEMENT COMPANY SIGN**
-> PULL — "It's screwed on, thoroughly, by somebody who was paid extra to be thorough. I respect a man who earns his money."
-> TALK TO — "Talking to a sign is beneath a man of business. I'll talk to the man inside, the moment he'll see me."
+> PULL — "It's on there with sixteen screws. You'd think somebody'd tried it."
+> TALK TO — "I introduced myself to it. I felt as if I ought to've had an appointment."
 
 **THE WATER TROUGH**
-> USE — "I drank from it once, in a spirit of adventure. The “once” is doing a great deal of work in that sentence." *(doc 49 supersedes the original line here)*
-> OPEN — "It's a trough. It's as open as a thing can be, and I admire that in a trough."
+> USE — "I had a drink out of it. I'm not going to have another one." *(doc 49 supersedes the original line here)*
+> OPEN — "It hasn't got a lid. I think that's how the thing got in."
 
 **THE BOARDWALK**
-> PULL — "The loose board declines to come up. It is loose recreationally, not professionally." *(doc 49 supersedes)*
-> PUSH — "Third from the end. Up an inch, down an inch! I did that four more times than I needed to, and enjoyed every one."
+> PULL — "It comes up about an inch, and then it thinks better of it." *(doc 49 supersedes)*
+> PUSH — "I stood on it, and the other end came up. So I went and stood on the other end."
 
 **POSTED NOTICES**
-> PICK UP — "I wouldn't dream of it. They belong to the town. Though I've read them four times now, which makes me practically a shareholder."
-> OPEN — "They're facing out already, bless them. Showing everything to everybody is a notice's whole career."
+> PICK UP — "They aren't mine. I've read every one of them, though, and I'm very invested."
+> OPEN — "They're notices. They couldn't be any more open if they shouted."
 
 **THE CHURCH STEEPLE**
-> PICK UP — "It's four hundred yards away and forty feet tall. I have big plans, but not that big."
-> TALK TO — "I'm not going to shout at a church from the street. I was raised better than that. Slightly."
+> PICK UP — "It's a church. I could get one arm round it."
+> TALK TO — "You don't shout at a church. You go in, and you sit down, and you wish you'd worn the other shirt."
 
 **A DOG**
-> TALK TO — "How do you do? Thaddeus Grubb, tuner of pianos, soon to be a man of considerable means. He's taken the news very calmly." *(The dog does not respond. It is the most dignified exchange I have had in Consolation.)*
+> TALK TO — "How do you do? Thaddeus Grubb. I'm a piano tuner, and I'm going to be rich. He took it very well." *(The dog does not respond. It is the most dignified exchange I have had in Consolation.)*
 > PICK UP — "I couldn't possibly. We haven't been properly introduced."
-> PUSH — "Push him? Look at that face. I'd sooner push the church."
+> PUSH — "Push him? He'd have to notice, and I'd have to live with it."
 
 **THE MUD**
-> PICK UP — "I pick up some mud. I am now a man holding mud, in a street, at night. I put it back."
-> USE — "Use it on what? I'm open to suggestions, but not to mud."
+> PICK UP — "I picked some up. I can't think why. I've put it back where I got it, and nobody'll know."
+> USE — "I don't need to. It does all the work."
 
 **THE HORSES**
-> PICK UP — "Three horses. I could not lift one leg of one horse, and I have their full attention."
-> TALK TO — "How do you do. The palomino has decided I am not hay, and returned to the hay."
-> USE — "I'd ride one, if one were mine, and if I could ride."
+> PICK UP — "I couldn't pick up one leg. I looked at the leg for some time."
+> TALK TO — "'How do you do?' I said. The pale one checked to see if I was hay."
+> USE — "I'd love to. I'd get on, and we'd both see how long that lasted."
 
 **THE HILLS**
-> PICK UP — "They're hills. I'm ambitious, but I'm not unreasonable."
-> TALK TO — "No."
-> USE — "I wouldn't know where to begin, and neither would they."
+> PICK UP — "I'd only want the one."
+> TALK TO — "'Which one of you is it?' I said. They all kept a straight face."
+> USE — "You use them with a shovel. I haven't got a shovel. I've got a fork."
 
 ---
 
@@ -102,47 +102,47 @@ Where a specific line exists it takes precedence over the pool.
 First selection, then second, then third. Third repeats indefinitely thereafter.
 
 ## THE FALSE FRONTS
-**LOOK** — 1 *(existing)* · 2 "Still two stories of front and nothing behind. I keep hoping the back will turn up. It'd be such a nice surprise for everyone." · 3 "I've counted. Six fronts, six sheds, one town."
-**LISTEN** — 1 *(existing)* · 2 "The same nothing. It's a very consistent nothing." · 3 "Nothing. I've stopped expecting otherwise, and I'm the better for it."
+**LOOK** — 1 *(existing)* · 2 "I went behind one, to see. I wish I hadn't. It's like seeing somebody's hat come off." · 3 "I don't call it a lie. They've put up what they want, and they'll fill in the rest when it comes. It's what I'm doing."
+**LISTEN** — 1 *(existing)* · 2 "That's a window, rattling, upstairs. There isn't an upstairs." · 3 "They've stopped creaking. I expect they're holding their stomachs in."
 
 ## THE IMPROVEMENT COMPANY SIGN
-**LOOK** — 2 "Gilt! Real gilt, in a town where the road is more of a suggestion. That's a company that's going places, and I'd like to go with it." · 3 "Painted twice, and the second time by a far better man. When I've a sign of my own, I'll have him do it."
-**LISTEN** — 2 "Still quiet. Still full." · 3 "Whatever they do in there, they do it without raising their voices."
+**LOOK** — 2 "That's real gilt, that is. There isn't a paving stone in the whole town, and they've gilded the 't.'" · 3 "It's been painted twice, and nobody else's has been painted all the way through once."
+**LISTEN** — 2 "Not a sound. It's the best-behaved sign I've ever stood under." · 3 "I can hear people going in. I can't hear anybody arguing. That's what money sounds like."
 
 ## THE WATER TROUGH
-**LOOK** — 2 "The water hasn't improved. I keep hoping, for both our sakes." · 3 "Three inches exactly. I measured it with a stick, which makes it the most scientific thing anyone's done in Consolation this year. Put that in the Clarion."
-**LISTEN** — 2 "It's still in there. It's moved." · 3 "We have reached an understanding."
+**LOOK** — 2 "I can see myself in it. I look all right! It might be the ripples." · 3 "There's a leaf, going round. I gave it a push. We've all got to start somewhere."
+**LISTEN** — 2 "There it goes again. It's bigger than I thought." · 3 "It's stopped, and I think it's looking at me."
 
 ## THE BOARDWALK
-**LOOK** — 2 "Six inches! I've never in my life been so grateful for six inches." · 3 "Good, honest boards. Somebody spent real money on the one thing that keeps a man out of the road. God bless him, whoever he was."
-**LISTEN** — 2 "Third from the end. Still loose." · 3 "It has a note. B flat, roughly. I've decided not to tell anyone."
+**LOOK** — 2 "It's six inches off the ground. You wouldn't believe what six inches does for a man." · 3 "They've gone and built one of these before they built a road. I'd have done it in that order, too."
+**LISTEN** — 2 "It's the third from the end. I stepped over it, too. You'd have thought I lived here." · 3 "That loose board's a B flat. There are four of those at home, and none of them trip you up."
 
 ## POSTED NOTICES
-**LOOK** — 2 "The lost-dog notice has been up six weeks, poor soul. And there's a dog lying right here on this street, looking entirely unlost." · 3 "Four claims for sale! Somebody's going to get a bargain, and I'd like it to be me."
-**LISTEN** — 2 "Paper. Still a great deal of it." · 3 "One corner has come loose and is knocking. It'll do that until somebody dies."
+**LOOK** — 2 "There's a dog asleep in the street, about ten feet away. I don't like to say anything. It might be a different one." · 3 "A man here'll write your letters home, if you can't. I can. I just can't think what to put."
+**LISTEN** — 2 "One corner's come loose, and it's knocking. I've pressed it back down. It's knocking again." · 3 "It goes quiet when you read it. I expect that's manners."
 
 ## THE CHURCH STEEPLE
-**LOOK** — 2 "Still the only honest building on the horizon. I find I'm terribly fond of it." · 3 "Somebody built that properly, with a level and everything! I'd love to shake their hand. I suspect they've left."
-**LISTEN** — 2 "Half a step. Every time." · 3 "I've started hearing it in tune, in my head, before it rings. That's the first sign of something."
+**LOOK** — 2 "You can see it from anywhere. I've been using it to find out where I am." · 3 "It's dead straight, too. Somebody brought a level out here, all that way, just for that."
+**LISTEN** — 2 "It's still flat. I've been hoping it was the wind." · 3 "I've started singing it back at him, in tune. I don't think he can hear me. I'm going to keep it up."
 
 ## A DOG
-**LOOK** — 2 "He hasn't moved an inch. He has the air of a creature politely waiting for the town to finish." · 3 "He's looking at me. I've nothing to offer him yet. Yet, I said. He's welcome to wait."
-**LISTEN** — 2 "Still contented. Still solvent." · 3 "Quiet. He's gone to sleep in the middle of my attention."
+**LOOK** — 2 "He hasn't moved. I've looked for the breathing, and there's the breathing." · 3 "He opened one eye, and it was me, and he shut it again. I'm trying not to mind."
+**LISTEN** — 2 "His foot's going. He's chasing something, and I hope he gets it." · 3 "He's stopped snoring, so that he can listen to me listening."
 
 ## THE MUD
 **Reordered — supersedes doc 05's Room 2 mud entry.** The original variant 1 opened "The same mud" and "Nothing new", both of which assume a prior look. Doc 17's stand-alone rule applies.
 
-**LOOK** — 1 "Mud, the full width of the street and six inches deep! The boardwalk is six inches high. Somebody worked that out, and I'd like to buy him a drink." · 2 "The same mud. I've started to recognize individual portions of it, and nod to them." · 3 "That portion there, I've named. I won't be sharing the name."
-**LISTEN** — 1 "Nothing. It's mud, being mud." · 2 "Nothing new." · 3 "Nothing new. I want that understood."
+**LOOK** — 1 "It's the mud again! It's followed me in from the road." · 2 "There's a hat out there in the middle, just the hat. I'm nearly sure it's just the hat." · 3 "They've all got a way across. They go stone, plank, plank, and jump. I went mud, mud, mud."
+**LISTEN** — 1 "It's not saying anything. It's only breathing in." · 2 "That was a boot, coming out. And that was a man, going back for it." · 3 "Nothing. I think it's full."
 
 ## THE HORSES
 *Errata 320 (Tyler, 2026-11-14: "I want them clickable"). Variant 1 is doc 05's.*
-**LOOK** — 2 "The black has been watching me since I came up the street. He knows a man with no horse when he sees one." · 3 "Whoever owns the paint keeps his saddle polished and his horse waiting. Out here that is the nearest thing to a plan."
-**LISTEN** — 2 "A long, low snort from the black, aimed at nobody, or possibly at me." · 3 "A hoof shifting in the mud, and the creak of the rail as somebody leans on it."
+**LOOK** — 2 "The black's been watching me ever since I came. He knows I haven't got a horse. They can tell." · 3 "The pale one hasn't looked up from her hay. I've never enjoyed anything that much."
+**LISTEN** — 2 "The black one snorted. I've looked behind me, and there's nobody there." · 3 "One of them leaned on the rail, and the rail said something about it."
 
 ## THE HILLS
-**LOOK** — 2 "Still gold country, and still, so far as anyone can say, no gold. Early days." · 3 "The same hills as before. I check every time, in case they've changed their minds about me."
-**LISTEN** — 2 "Still large. Still quiet." · 3 "Nothing. I'd be alarmed if there were."
+**LOOK** — 2 "You can see lanterns, right up at the top. They're still digging! Nobody's told them it's night." · 3 "I've picked out my hill. It's that one. I've no reason. It's just got a nice face."
+**LISTEN** — 2 "Not a word. I suppose if they told you, it wouldn't be worth anything." · 3 "That was a pick, a long way up. And then that was a man, saying what he thought of it."
 
 ---
 

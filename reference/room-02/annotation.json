@@ -793,19 +793,6 @@
    }
   },
   {
-   "hotspot": "to_claims_road",
-   "verbs": [
-    "LOOK_AT"
-   ],
-   "ref": "docs/133-playthrough-rulings.md::## THE ACT ONE REVIEW: TRUE WHEN SAID",
-   "head": "**THE ROAD TO THE CLAIMS**",
-   "bullet": "- LOOK",
-   "when": {
-    "T_SWINDLED": true
-   },
-   "endsChain": true
-  },
-  {
    "person": "pie_woman",
    "verbs": [
     "LOOK_AT"
