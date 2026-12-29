@@ -198,6 +198,8 @@ export interface Interactable {
    * the Nugget's mirror, where he must stand facing it to see himself in it.
    */
   inFrontWhy?: string;
+  /** Worked on from in front with these items in his hand (errata 403): he tunes a piano at its keys, not beside it. */
+  inFrontWith?: string[];
   /**
    * WHAT THAT TARGET NEEDS IN HAND to be there at all, by item id: true, held;
    * false, not held. Doc 57 A4: "Room 22 offers the way to it, only while Thad
@@ -2241,6 +2243,11 @@ export interface DialogueOption {
    * section nineteen follows the petition (option 1) or the séance's front page (row 1‴), whichever the player brought.
    */
   afterAny?: string[];
+  /**
+   * WITHDRAWN ONCE ANY OF THESE HAS BEEN ASKED (errata 403): two ways of saying the same thing that hand over the same
+   * thing. Having named his claim he cannot go on to say he'd rather not. Written by the extractor, from `gives`.
+   */
+  notAfter?: string[];
   /**
    * The option's response is a SCENE, not a line, and the scene is not built.
    *

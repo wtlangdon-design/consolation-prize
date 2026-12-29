@@ -1091,6 +1091,7 @@ built.hotspots = [...byId.entries()].map(([id, entry]) => {
     // WHY HE STANDS IN FRONT OF IT TO LOOK (errata 330): by default he examines from beside a thing; one the
     // annotation names in `inFront` keeps its stand, with the reason.
     ...(ann.inFront?.[id] ? { inFrontWhy: ann.inFront[id] } : {}),
+    ...(ann.inFrontWith?.[id] ? { inFrontWith: ann.inFrontWith[id] } : {}),
     // ACT VARIANTS THAT REPAINT SOMETHING ARE OBJECT STATES, NOT CONDITIONS.
     // presentation() picks a state from objectStates or the declared default
     // and nothing evaluates a `when` there -- and errata 60 is why that is

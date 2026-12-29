@@ -23,8 +23,10 @@
           "when": {
             "T_TUNES_PIANOS": true
           },
-          "say": "There. It is the most honest work done in this building in some time.",
+          "say": "Thad sounds the fork at the keyboard and leans in over the hotel piano's pins, one after another.",
+          "direction": true,
           "then": [
+            "There. It is the most honest work done in this building in some time.",
             {
               "speaker": "hotel_clerk",
               "line": "Top of the stairs, second door. The key sticks. You have to want it."
@@ -116,7 +118,11 @@
           "set": {
             "T_NUGGET_PIANO_TUNED": true
           },
-          "say": "In tune again. He still owes me for the last time, so this one is a gesture of good faith."
+          "say": "Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.",
+          "direction": true,
+          "then": [
+            "In tune again. He still owes me for the last time, so this one is a gesture of good faith."
+          ]
         },
         {
           "case": "already holding THE FILING FEE",
@@ -126,7 +132,11 @@
           "set": {
             "T_NUGGET_PIANO_TUNED": true
           },
-          "say": "I have tuned it again, for nothing. The barman did not pay and I did not ask. It is a matter of principle, and I am not sure whose."
+          "say": "Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.",
+          "direction": true,
+          "then": [
+            "I have tuned it again, for nothing. The barman did not pay and I did not ask. It is a matter of principle, and I am not sure whose."
+          ]
         },
         {
           "case": "first time",
@@ -137,8 +147,10 @@
             "T_NUGGET_PIANO_TUNED": true,
             "T_PIANO_OWED": true
           },
-          "say": "C-sharp has come home, and nobody in this room has looked up.",
+          "say": "Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.",
+          "direction": true,
           "then": [
+            "C-sharp has come home, and nobody in this room has looked up.",
             "Except the barman. He has."
           ]
         },
@@ -151,7 +163,11 @@
             "T_NUGGET_PIANO_TUNED": true,
             "T_PIANO_OWED": true
           },
-          "say": "Flat again. A man at the bar says the right note was making him nervous. The barman has seen it done. We have a routine."
+          "say": "Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.",
+          "direction": true,
+          "then": [
+            "Flat again. A man at the bar says the right note was making him nervous. The barman has seen it done. We have a routine."
+          ]
         },
         {
           "case": "third time and after",
@@ -164,7 +180,11 @@
             "T_NUGGET_PIANO_TUNED": true,
             "T_PIANO_OWED": true
           },
-          "say": "C-sharp, home again. The barman is already reaching under the bar. I am, by the narrowest definition, employed."
+          "say": "Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.",
+          "direction": true,
+          "then": [
+            "C-sharp, home again. The barman is already reaching under the bar. I am, by the narrowest definition, employed."
+          ]
         }
       ]
     },

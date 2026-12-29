@@ -41,11 +41,29 @@
     3,
     72,
     79
+   ],
+   [
+    2,
+    84,
+    338,
+    258
+   ],
+   [
+    342,
+    84,
+    338,
+    258
+   ],
+   [
+    682,
+    84,
+    338,
+    258
    ]
   ],
   "rate": 1.0,
   "phase": 0.2,
-  "frameNote": "0 rest · 1 breath · 2 his head turned to look left · 3 eating. A break every `breakEvery` seconds (errata 77).",
+  "frameNote": "0 rest · 1 breath · 2 his head turned to look left · 3 eating. A break every `breakEvery` seconds (errata 77). 4 to 6 are only acted (doc 95 row 78, errata 403; tools/art/blanket-over-hole.py): the blanket over the hole · his nose out under it · him before it, looking.",
   "provenance": "art/staging/room-23/raccoon/raccoon.json",
   "plays": [
    3,

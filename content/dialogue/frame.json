@@ -337,6 +337,9 @@
           },
           "gives": [
             "clarion"
+          ],
+          "notAfter": [
+            "frame2"
           ]
         },
         {
@@ -378,6 +381,9 @@
           },
           "gives": [
             "clarion"
+          ],
+          "notAfter": [
+            "frame1"
           ]
         },
         {

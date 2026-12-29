@@ -59,7 +59,7 @@ Built as doc 17 v3 and doc 27 have it: the stage driver sends Thad to the undert
 3. USE THE TUNING FORK on the piano.
 
 > **THE PARLOR PIANO** · USE THE TUNING FORK, *before `T_TUNES_PIANOS`* — "Tuning a hotel's piano without being asked is how a man ends up in the street, holding a fork and an explanation."
-> **THE PARLOR PIANO** · USE THE TUNING FORK, *after `T_TUNES_PIANOS`* — doc 24's line ("There. It is the most honest work done in this building in some time."), then **CLERK:** "Top of the stairs, second door. The key sticks. You have to want it." → **A2**. *(The room is the reward; there is no key item. Room 19 opens.)*
+> **THE PARLOR PIANO** · USE THE TUNING FORK, *after `T_TUNES_PIANOS`* — *(Thad sounds the fork at the keyboard and leans in over the hotel piano's pins, one after another.)* doc 24's line ("There. It is the most honest work done in this building in some time."), then **CLERK:** "Top of the stairs, second door. The key sticks. You have to want it." → **A2**. *(The room is the reward; there is no key item. Room 19 opens.)*
 > **THE PARLOR PIANO** · USE THE TUNING FORK, *after A2* — "In tune. I keep checking. It keeps being."
 > **THE STAIRS** · USE or walk up, *before A2* — **CLERK:** "The stairs come with a room, sir. They are not sold separately."
 
@@ -117,11 +117,11 @@ When option 6's exchange settles *(now written into doc 27's option 6, which is 
 
 > **THE PIANO** · USE THE TUNING FORK, *already tuned this visit* — "It is still in tune. Nobody has had time to undo it."
 > **THE PIANO** · USE THE TUNING FORK, *before the barman's offer* — "Not without asking whose it is. A man who tunes a stranger's piano unasked has adopted it."
-> **THE PIANO** · USE THE TUNING FORK, *still owed for the last* — "In tune again. He still owes me for the last time, so this one is a gesture of good faith."
-> **THE PIANO** · USE THE TUNING FORK, *already holding THE FILING FEE* — "I have tuned it again, for nothing. The barman did not pay and I did not ask. It is a matter of principle, and I am not sure whose."
-> **THE PIANO** · USE THE TUNING FORK, *first time* — doc 24's line ("C-sharp has come home, and nobody in this room has looked up."), then "Except the barman. He has."
-> **THE PIANO** · USE THE TUNING FORK, *second time* — "Flat again. A man at the bar says the right note was making him nervous. The barman has seen it done. We have a routine."
-> **THE PIANO** · USE THE TUNING FORK, *third time and after* — "C-sharp, home again. The barman is already reaching under the bar. I am, by the narrowest definition, employed."
+> **THE PIANO** · USE THE TUNING FORK, *still owed for the last* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* "In tune again. He still owes me for the last time, so this one is a gesture of good faith."
+> **THE PIANO** · USE THE TUNING FORK, *already holding THE FILING FEE* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* "I have tuned it again, for nothing. The barman did not pay and I did not ask. It is a matter of principle, and I am not sure whose."
+> **THE PIANO** · USE THE TUNING FORK, *first time* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* doc 24's line ("C-sharp has come home, and nobody in this room has looked up."), then "Except the barman. He has."
+> **THE PIANO** · USE THE TUNING FORK, *second time* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* "Flat again. A man at the bar says the right note was making him nervous. The barman has seen it done. We have a routine."
+> **THE PIANO** · USE THE TUNING FORK, *third time and after* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* "C-sharp, home again. The barman is already reaching under the bar. I am, by the narrowest definition, employed."
 
 *The fork pays nothing itself. Every case but the first two tunes the piano for this visit, and the last three leave the barman owing. Payment is his row 3, which gives THE FILING FEE and, the first time, completes **A8**.*
 

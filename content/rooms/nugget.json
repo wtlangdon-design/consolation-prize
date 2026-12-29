@@ -327,6 +327,9 @@
       ],
       "colour": 105,
       "defaultVerb": "LOOK_AT",
+      "inFrontWith": [
+        "tuning_fork"
+      ],
       "responses": {
         "LOOK_AT": [
           {
@@ -389,8 +392,8 @@
         "TALK_TO": "Soon. We'll talk properly soon. Not in front of everyone."
       },
       "walkTo": {
-        "x": 620,
-        "y": 694,
+        "x": 512,
+        "y": 606,
         "facing": "back"
       }
     },

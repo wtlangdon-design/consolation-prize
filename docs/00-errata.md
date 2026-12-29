@@ -9141,3 +9141,15 @@ Lesson: `tests/legs-under-the-table.test.mjs`, which fails on main.
 Errata 401 made the lower half of his apron by repeating a strip of cloth, and it was a box. Everything below his waist now comes from the first full-length drawing of him (`art/staging/room-13/undertaker-01/sheet.png`): the apron with its own folds and shading, brown trousers, brown shoes. The color is matched to his bib, the waist runs into the skirt, and his legs are in the table's shade. No image operation.
 
 Lesson: doc 55 §8, "A missing piece of a figure comes from a drawing of him, never from filled cells."
+
+## 403 · What the first-time player found, the parts that need no new words (Tyler, 2026-12-29: "first-time player", then "Go")
+
+Act I was played as someone who had never seen it (project, `claude/first-time-player-act1-2026-12-29.md`). These are the finds that change nothing said; the new lines go to Tyler first.
+
+- **The way into the Lane has a signpost,** THE LANE, with a lit lantern, at Main Street's west end. Three people send you down the Lane, and its way in was a dark strip at the edge. The post and the lantern are the street's own, cut from its plate; at dawn the lantern is out (`tools/art/lane-signpost.py`). No image operation. Errata 161 stands: the map does not carry it.
+- **Both pianos are tuned on screen.** He goes to the keys, sounds the fork and leans in at the pins, over the tuning that was already heard, and then he speaks (doc 57 A2, A8; doc 95 rows 177, 178). He stood beside the piano for it, as errata 330 has him stand for a look; with the fork in his hand he now stands at it (`inFrontWith`).
+- **The blanket is seen over the hole** (doc 95 row 78): Thad holds up its corners, it hangs there, the raccoon comes out under it and looks at him. Drawn by `tools/art/blanket-over-hole.py` in the blanket's own colors.
+- **The Colonel gives his map once.** "I'd rather not say" is no longer offered to a man who has just said. Frame's two stories, which buy the same paper, are held to the same rule (`notAfter`, written by the extractor).
+- **Left alone:** "It's warmer than the day" at the hole. It is one of invariant 3's three.
+
+Lesson: `tests/first-time-player.test.mjs`, which fails on main in all four parts.
