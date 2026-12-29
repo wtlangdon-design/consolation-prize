@@ -225,6 +225,6 @@
 ## Notes
 
 1. **The letter's second state is the only inventory item in Act I with a 19a state change**, and the third LOOK — "My father didn't know. I keep coming back to that" — is the only moment in the act where Thad is not being funny. Do not add a joke to it.
-2. **"I have written Prosperity across the top myself, in pencil"** — Thad names the claim; the deed does not. Anything implying Vessel sold him a claim already called Prosperity is wrong.
+2. **"I've written PROSPERITY across the top. It's in pencil"** — Thad names the claim; the deed does not. Anything implying Vessel sold him a claim already called Prosperity is wrong.
 3. **The map's second LOOK is the Fanshawe rule** stated by a man who does not yet know it is a rule. He came away with a map, and something on it was already circled.
 4. **The fork's third LOOK and Room 1's case LOOK are the only two mentions of Thad's father in Act I.** The third and last is in Room 34, forty feet underground, in Act IV.
