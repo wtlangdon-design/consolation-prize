@@ -774,7 +774,13 @@
       "note": "The oil lamp hung over the viewing table. A slow, low breath (invariant 9)."
     }
   ],
-  "occlusionPlanes": [],
+  "occlusionPlanes": [
+    {
+      "level": 1,
+      "mask": "art/masks/room-13-plane-1.png",
+      "note": "The viewing table's top and front rail where he stands behind it, and nothing under the rail: his legs show there. Only the undertaker is drawn through it."
+    }
+  ],
   "occlusionBands": [
     "mud_far",
     "mud_mid",
