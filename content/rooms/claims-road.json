@@ -59,29 +59,26 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "One boot, upright, beside the road, weathered to stone. Everyone knows it.",
+            "say": "It's a boot. It's standing up by the side of the road, and it's been out in the weather so long that it's nearly stone. They all walk round it. I walked round it, too.",
             "repeat": [
-              "It is laced. Whoever left it took the time to lace it first.",
-              "Somebody has put a wildflower in it, and somebody else has taken it out. The boot is a matter of local controversy."
-            ],
-            "then": [
-              "Nobody moves it. It is the district's smallest monument."
+              "It's laced up! He took it off, and he left it here, and he did it up first.",
+              "Somebody put a wildflower in it, and somebody else took it out. I gather there are two sides to it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. It has said its piece.",
+            "say": "It's said its piece, I think.",
             "repeat": [
-              "Wind across its mouth, a low note, a little flat.",
-              "Nothing. Whatever it saw, it is not telling."
+              "The wind's got into the top of it. It's a low note, and it's just a bit flat. I took my hat off anyway.",
+              "Whatever it saw, it isn't telling me."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "You do not move the boot. I knew that before anyone told me. Some monuments explain themselves.",
-        "TALK_TO": "I asked it whose it was. The wind went through the eyelets. Take from that what you will; the district does."
+        "PICK_UP": "You don't move the boot. I knew that, and nobody'd even told me.",
+        "TALK_TO": "I asked it whose it was. The wind went through the eyelets. I said I was sorry to hear it."
       },
       "walkTo": {
         "x": 575,
@@ -102,28 +99,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A post with distances: THE CLAIMS 1 MI. TOWN 1 MI.",
+            "say": "THE CLAIMS, 1 MI. TOWN, 1 MI. So I'm exactly in the middle of nowhere!",
             "repeat": [
-              "The paint is fresh on the CLAIMS side and peeling on the TOWN side. The post knows which way the money walks.",
-              "Somebody has carved an arrow under TOWN pointing at the claims, and somebody else an arrow under CLAIMS pointing at town. The argument continues in pocketknife."
+              "The paint's fresh on the side that says CLAIMS, and it's peeling on the side that says TOWN. They only ever do the one.",
+              "Somebody's cut an arrow under TOWN, and it's pointing at the claims. Then somebody's cut one under CLAIMS, pointing at town. I'd have liked to hear that conversation."
             ],
             "then": [
-              "Both sides written by men certain the other direction was the mistake."
+              "It's nice to have it confirmed."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "It knocks in the wind. A slow, patient count.",
+            "say": "It knocks in the wind. It's counting something, very patiently.",
             "repeat": [
-              "Nothing.",
-              "The knock, slower now. The wind is tired, or the post is."
+              "The wind's dropped. It's lost its place.",
+              "There it goes again, slower. I think it's starting over from one."
             ]
           }
         ]
       },
       "overrides": {
-        "PUSH": "It leans toward town. Push it and it leans toward the diggings. The post is the district's mood, on a stick."
+        "PUSH": "It leans toward town. I pushed it, and now it leans toward the diggings. I don't think it minds which. It only likes to lean."
       },
       "walkTo": {
         "x": 510,
@@ -153,19 +150,19 @@
             "say": "From here Consolation is painted fronts under a church spire. Two thousand people living inside a story, and from up here it's lovely."
           },
           {
-            "say": "From here Consolation is a shelf of painted fronts under a church spire, like crockery that argues.",
+            "say": "That's Consolation! It's all lined up along there with its lights on, like china on a shelf. You'd never know it argued.",
             "repeat": [
-              "From this distance you cannot see that the fronts are false. It is the distance the town was built to be seen from.",
-              "A thread of smoke from the Nugget's chimney, straight up. Even the smoke goes there first."
+              "You can't tell from here that it's all front. I think they built it to be looked at from about where I'm standing.",
+              "There's smoke going up from the Nugget, dead straight. Even the smoke's in a hurry to get there."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The town, reduced to its bell and its hammering.",
+            "say": "It's shrunk right down to a bell and a hammer.",
             "repeat": [
-              "The bell, and a hammer that keeps a little behind it.",
-              "A dog, very small with distance, objecting to something on principle."
+              "That's the bell. The hammer's a bit behind it. I keep waiting for him to catch up.",
+              "There's a dog, about as big as a pea, and he's telling somebody off."
             ]
           }
         ]
@@ -194,19 +191,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The road climbs on into the diggings, splitting and splitting again. Every fork is somebody's forty feet.",
+            "say": "It goes on up into the diggings, and it splits, and it splits, and it splits. There's forty feet of somebody's at the end of every one.",
             "repeat": [
-              "Wheel ruts up the middle and boot paths up the sides. The carts go to the claims that pay; the boots go to the rest.",
-              "Somewhere up there is every claim in the district, and a man on each one who is sure."
+              "There are wheel ruts up the middle, and boot tracks up the sides. If you've struck something, you get a cart.",
+              "They're all up there, every claim in the district, and there's a man sitting on each one who's sure. I can't wait!"
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind coming down off the diggings, and somewhere up there a bucket swinging on its rope.",
+            "say": "The wind's coming down off the diggings. There's a bucket up there somewhere, swinging on its rope.",
             "repeat": [
-              "Far up, a pick, struck once, as though somebody had remembered something.",
-              "The road, quiet. It does all its talking first thing in the morning."
+              "One pick, a long way up. Only the once. He must've had a thought.",
+              "The road's quiet. It does all its talking in the mornings."
             ]
           }
         ],
@@ -246,22 +243,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Men walking out with tools over their shoulders, early and brisk. They are talking.",
+            "say": "Look at them all! They've got their picks on their shoulders, and they're off up the hill, and they're all talking at once.",
             "repeat": [
-              "Every one of them is carrying something he bought at the Mercantile. The Mercantile is the only claim in the district that pays.",
-              "They walk fast. Optimism has a pace, and it is brisk. I keep up easily."
-            ],
-            "then": [
-              "Several of them are talking at once."
+              "They've every one of them got something he bought at the Mercantile. I've worked out which claim it is that pays.",
+              "My, but they walk fast! I fell in with them for a bit. You can't help it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Talk. A great deal of it, all at the same volume, none of it listened to. It's cheerful.",
+            "say": "It's all talk, and they're all as loud as each other, and there isn't one of them listening. It's wonderful!",
             "repeat": [
-              "Plans, mostly. Each man is explaining to the man beside him what he will do with it.",
-              "A whistle somewhere in the middle, out of tune and cheerful about it."
+              "It's plans, mostly. Each of them's telling the next man what he's going to spend it on.",
+              "Somebody's whistling, right in the middle of them. He's out of tune, and he couldn't be happier. I let it go."
             ]
           }
         ]
@@ -285,19 +279,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The same men, walking in, as the light goes. Same tools. Same road.",
+            "say": "It's the same men, and they've got the same picks, and it's the same road.",
             "repeat": [
-              "Nobody is carrying anything he did not take out.",
-              "They walk slower than they walked out, and all at the same pace, without anyone having agreed to it."
+              "They've each got just what they took out with them. I counted the shovels. I don't know why. I wanted one of them to have two.",
+              "They're a lot slower than they were, and they're all in step. I don't think they know."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Two dozen men on a road and not one of them is saying anything.",
+            "say": "Nothing. There are two dozen men on this road, and not one of them's saying a word.",
             "repeat": [
-              "Boots. Only boots. Nobody even swears.",
-              "Nothing. Tomorrow they will talk again on the way out. This is the part nobody talks about."
+              "Boots. It's only boots.",
+              "They'll all be talking again tomorrow, on the way out. Nobody talks about this bit."
             ]
           }
         ]
@@ -321,19 +315,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Sage and greasewood, gray-green and low, holding the hillside together out of habit.",
+            "say": "It's sage, mostly.",
             "repeat": [
-              "Something lives in it. I've seen it move with nobody near.",
-              "It was here before the road and will be here after. It has never needed the gold, or anything else."
+              "There's something living in there. It moved, and I hadn't.",
+              "It was here before the road was. It's never wanted any gold. I felt a bit foolish, standing there with my hands in my pockets."
+            ],
+            "then": [
+              "It's holding the whole hillside together, and I don't believe it's been thanked."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Dry leaves, rattling like a gourd.",
+            "say": "Dry leaves. They rattle like seeds in a gourd.",
             "repeat": [
-              "A rustle, then stillness. Whatever it is, it heard me first.",
-              "Wind through it, a long hiss. The hillside, breathing out."
+              "A rustle. And then it stopped, and I stopped, and we both waited.",
+              "The wind's going through it, in one long hiss. I think the hill's just sat down."
             ]
           }
         ]
@@ -352,22 +349,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The hills, opened up in a hundred places, brown wounds in green hide.",
+            "say": "That's the diggings! They've opened up those hills in a hundred places.",
             "repeat": [
-              "From here every claim looks promising. Distance is an optimist.",
-              "Above it all, a bare ridge. Nobody digs up there. Nobody has a reason to."
+              "They all look like good ones from here. I'd take any of them.",
+              "There's a bare ridge, up over the top of it all. They don't dig up there. I suppose they'd have to carry it."
             ],
             "then": [
-              "Somewhere in that is everyone's fortune, still playing hard to get."
+              "There's a fortune up there somewhere, and it's playing hard to get."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Picks. Always, somewhere, picks.",
+            "say": "Picks. There are always picks, somewhere.",
             "repeat": [
-              "Picks, and between the picks a man swearing in a steady, careful rhythm, like a hymn.",
-              "Picks, still. Somebody up there is always certain it is the next swing."
+              "Picks, and in between them there's a man swearing, nice and steady. He's got a real feeling for the beat.",
+              "They're still at it. There's always one who's sure it's the next swing."
             ]
           }
         ]
@@ -391,22 +388,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Rutted a foot deep by everything the diggings ever needed.",
+            "say": "It's rutted a foot deep. The whole town goes up this in the morning, and the whole town comes down it again at night.",
             "repeat": [
-              "Worn a foot deep in twelve years. This much dirt was moved by boots, not by digging, and it is more than anybody has moved on purpose.",
-              "I've walked it enough times now to have a favorite rut. It's the one that doesn't fill with water."
-            ],
-            "then": [
-              "The town pours up this road each morning and drains back each night."
+              "Boots did that. They've shifted more dirt walking up and down here than they ever have on purpose.",
+              "I've picked out a favorite rut. It's that one. It doesn't fill up with water."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind in the ruts. The road hums when it's empty, like a bottle.",
+            "say": "The wind gets down in the ruts, and the whole road hums, like a man blowing on a bottle.",
             "repeat": [
-              "Boots far up the road, coming or going. From here you cannot tell which, and often neither can they.",
-              "The hum again, low. The road sounds best when nobody is on it."
+              "Boots, a long way up. I can't tell if they're coming or going. I don't suppose they always can.",
+              "There's that hum, down low. It's at its best when there's nobody on it."
             ]
           }
         ]
@@ -428,19 +422,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The road climbs on into the diggings, splitting and splitting again. Every fork is somebody's forty feet.",
+            "say": "It goes on up into the diggings, and it splits, and it splits, and it splits. There's forty feet of somebody's at the end of every one.",
             "repeat": [
-              "Wheel ruts up the middle and boot paths up the sides. The carts go to the claims that pay; the boots go to the rest.",
-              "Somewhere up there is every claim in the district, and a man on each one who is sure."
+              "There are wheel ruts up the middle, and boot tracks up the sides. If you've struck something, you get a cart.",
+              "They're all up there, every claim in the district, and there's a man sitting on each one who's sure. I can't wait!"
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind coming down off the diggings, and somewhere up there a bucket swinging on its rope.",
+            "say": "The wind's coming down off the diggings. There's a bucket up there somewhere, swinging on its rope.",
             "repeat": [
-              "Far up, a pick, struck once, as though somebody had remembered something.",
-              "The road, quiet. It does all its talking first thing in the morning."
+              "One pick, a long way up. Only the once. He must've had a thought.",
+              "The road's quiet. It does all its talking in the mornings."
             ]
           }
         ]
@@ -471,19 +465,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The way back down into town. The church steeple is the first thing you see and the last thing you get to.",
+            "say": "That's the way back down to town. You see the steeple first, and you get to it last.",
             "repeat": [
-              "Lights in the windows. From up here every one of them looks like it's expecting me.",
-              "The road down is the same road as the road up. It feels shorter, which it never is."
+              "There's a light in every window. From up here, I could believe they'd all been left on for me.",
+              "It's the same road going down as it was coming up. I'd swear it's shorter."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The town, very small: a door, a dog, somebody laughing at something.",
+            "say": "The town, ever so small. A door, and a dog, and somebody laughing at something. I hurried up a bit.",
             "repeat": [
-              "Wind in the scrub between here and the first roofs.",
-              "A cart on the road, coming up or going down. From here I can't tell, and neither, I suspect, can the driver."
+              "There's only the wind, from here to the first roof.",
+              "There's a cart on the road. I can't tell which way it's going. I waved, in case."
             ]
           }
         ]

@@ -107,19 +107,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Brass, dented, honest. It has held buttons, promissory notes, and once, famously, a nugget nobody would afterward claim.",
+            "say": "It's a brass plate, and it's had some knocks. They've had buttons in it, and promises, and once, they say, a nugget! Nobody'd own up to the nugget.",
             "repeat": [
-              "Empty, and polished. It has been polished a great deal more than it has been filled.",
-              "Somebody has scratched a small cross on the rim and somebody else a small dollar sign, and both have been polished over equally."
+              "It's empty, and it's had a lovely polish. I think it gets more polish than it gets anything else.",
+              "Somebody's scratched a little cross on the rim, and somebody's scratched a little dollar sign. The Reverend's polished over them both just the same."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A ring when set down. It sounds fuller than it is, which is a kindness.",
+            "say": "It's got a ring to it that's fuller than what's in it. I call that kind.",
             "repeat": [
-              "Silence, while it hangs empty. It only speaks when somebody gives it something, which is a policy I respect.",
-              "A last ring as the plate settles on its bolt. Fuller than it is, again."
+              "It doesn't say anything till you give it something. I've known people like that.",
+              "That's the bolt, ticking. Yes, it's bolted."
             ]
           }
         ],
@@ -168,19 +168,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The hymnal, one copy per pew, tuned to whatever key the congregation reaches by verse two. There are pencil corrections in mine. They are wrong, but devout.",
+            "say": "There's one for every pew. Somebody's been through mine with a pencil, correcting it.",
             "repeat": [
-              "Somebody has pressed a flower in Hymn 41. It has outlasted whoever meant it.",
-              "Every hymn has its key printed at the top. Not one of them is the key this town sings in."
+              "There's a flower pressed in Hymn 41. It's lasted longer than the hand that pressed it.",
+              "It's got the right key printed at the top of every hymn. I've a feeling nobody consults it."
+            ],
+            "then": [
+              "He's got every one of them wrong, and you can tell he prayed over it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Pages. A soft chord of paper.",
+            "say": "The pages came down together, all in one soft chord.",
             "repeat": [
-              "Nothing. Nobody opens it. They sing what they remember, and they remember it wrong, and they remember it wrong together, which is nearly as good.",
-              "Nothing. It's waiting for Sunday, when it'll be overruled."
+              "They don't open it. They sing what they remember, and they remember it wrong, and they all remember it wrong together. It's nearly as good as right.",
+              "It's waiting for Sunday. It'll be overruled."
             ]
           }
         ],
@@ -208,7 +211,7 @@
         ]
       },
       "overrides": {
-        "USE": "I corrected the penciled corrections. Somebody has since corrected mine. The hymnal is now a debate."
+        "USE": "I corrected the corrections. The next time I looked, somebody'd corrected mine. I think we're becoming friends."
       },
       "walkTo": {
         "x": 933,
@@ -229,19 +232,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "You can't see it from here. You can see where the ceiling knows about it.",
+            "say": "There it is, up through the ceiling! I've been wanting to have a word with you.",
             "repeat": [
-              "A dark ring on the ceiling boards around the hole, where years of ringing have shaken the dust loose.",
-              "I've never seen it, and I could draw you its crack."
+              "There's a dark ring on the boards all round it, where it's shaken the dust off the ceiling. It isn't only me, then. The building minds, too.",
+              "There's a crack in it, just there. I'd worked out where it was before I ever saw it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A half-step flat, even in memory.",
+            "say": "It isn't even ringing, and it's a half step flat.",
             "repeat": [
-              "Nothing at the moment, and I can still hear exactly how wrong it is.",
-              "The beam it hangs from ticks in the heat. The bell is saving its error for the morning."
+              "It's hanging perfectly still, and I can hear exactly how wrong it's going to be.",
+              "The beam creaked. It's saving itself for the morning. I wish it wouldn't."
             ]
           }
         ]
@@ -265,19 +268,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Who paid for what. The Colonel paid for the roof, the windows, the bell, and the stove, and his name is on all four in gilt.",
+            "say": "It says who paid for what. The Colonel paid for the roof, and the windows, and the bell, and the stove. He's in gold for every one of them.",
             "repeat": [
-              "The Colonel's name is in gilt four times. Everyone else's is in ink once, and some have been crossed out and written in again, smaller.",
-              "At the bottom, in pencil: ORGAN FUND — $3.15. It has been $3.15 for some years. When I'm rich, I'm putting in the rest. Then I'm tuning it."
+              "He's up there four times, in gold. The rest of them are in there once, in ink, and some have been crossed out and put in again for less.",
+              "Down at the bottom, in pencil: ORGAN FUND, $3.15. It's said that for years. When I'm rich I'm going to put in the rest, and then I'm going to tune it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing.",
+            "say": "That's a lot of gratitude, all in one frame.",
             "repeat": [
-              "Nothing. Gratitude, framed and hung, makes no sound.",
-              "The frame tapping the wall when the door goes. The Colonel, knocking politely."
+              "You'd think all that gold would hum.",
+              "The frame knocked on the wall when the door moved. That'll be the Colonel, being polite."
             ]
           }
         ]
@@ -311,19 +314,22 @@
             "say": "SERVICES SUNDAY. FUNERALS AS REQUIRED. I was required. I've never felt so needed by a notice."
           },
           {
-            "say": "SERVICES SUNDAY. FUNERALS AS REQUIRED. A schedule of fees below, in a smaller hand.",
+            "say": "SERVICES SUNDAY. FUNERALS AS REQUIRED.",
             "repeat": [
-              "The fees are by the word, and the longer words cost more.",
-              "WEDDINGS has been painted out. There is room under it for something new, and nothing has been put there."
+              "He charges by the word, and the long words are extra. I'd be all right. I'd ask for 'nice.'",
+              "They've painted out WEDDINGS. There's a gap there, and they haven't thought of anything to put in it."
+            ],
+            "then": [
+              "And then there's what it costs, in much smaller writing."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Paper, pinned flat.",
+            "say": "Paper, pinned down flat.",
             "repeat": [
-              "The pin rattling in the draft from the door.",
-              "Nothing. A schedule with one fixed day has very little to say."
+              "The pin's rattling. There's a draft from the door.",
+              "It's only got the one day in it. It's made its announcement."
             ]
           }
         ]
@@ -350,28 +356,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The rope drops through a hole in the ceiling from the church's own bell.",
+            "say": "That's the rope, and it goes straight up to the bell. It's all frayed at one height.",
             "repeat": [
-              "A rope, going up through a hole in the ceiling to the flattest bell in the territory.",
-              "A second knot is tied higher up, for a taller ringer. Nobody has needed it since Sowerby came."
+              "It's a perfectly good rope. It isn't the rope's fault what's on the other end.",
+              "There's another knot up there, for a taller man. They haven't needed that one since the Reverend came."
             ],
             "then": [
-              "Frayed at pulling height by six years of Reverend Sowerby's mornings."
+              "That's six years of the Reverend, first thing in the morning."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The rope creaks against the beam. The bell above holds its breath.",
+            "say": "The rope creaked on the beam. I held my breath. So did the bell, I think.",
             "repeat": [
-              "Nothing, at rest. It is the only time it is bearable.",
-              "A faint hum down the rope from above. The bell is never entirely silent; it is only flat quietly."
+              "It's hanging still. I like it best like this.",
+              "There's a hum coming down it, ever so faint. It never quite stops. It's just being flat under its breath."
             ]
           }
         ]
       },
       "overrides": {
-        "PULL": "The whole town orders its morning by that flat note, and it was not morning. Sowerby appeared before the echo died. We have agreed it was the wind."
+        "PULL": "The whole town gets up by that bell, and it wasn't time to get up. The Reverend was there before it had finished. We've agreed that it was the wind."
       },
       "walkTo": {
         "x": 515,
@@ -392,28 +398,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Built tall by a carpenter who admired authority.",
+            "say": "What a pulpit! You could review troops from that. The Reverend stands beside it.",
             "repeat": [
-              "There is a step behind it for a shorter preacher. Sowerby uses neither.",
-              "On the shelf inside, a sermon in Sowerby's hand, priced in the margin."
+              "There's a step up, for a shorter man. He doesn't use that, either.",
+              "There's a sermon on the shelf in there, in his own hand, and he's put the prices in the margin."
             ],
             "then": [
-              "Sowerby preaches from beside it, which the carpenter would have taken hard."
+              "I don't think anybody's told the carpenter."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. It keeps the sermons it was promised.",
+            "say": "It's still got every sermon that it was promised.",
             "repeat": [
-              "The boards behind it creak when the door opens, as though someone were about to begin.",
-              "Nothing. A pulpit nobody climbs is the quietest furniture in town."
+              "The boards creaked behind it, as if somebody were about to start.",
+              "It's only a very tall piece of furniture until somebody gets up in it."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I stood at it a moment while the hall was empty. It faces a room of chairs the way my claim faces the future: expectantly, on faith."
+        "USE": "I stood up in it for a minute, while there was nobody here. You look out at all those empty seats, and you feel you ought to promise them something."
       },
       "walkTo": {
         "x": 1330,
@@ -434,19 +440,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Plain glass, no colors. The territory does its own stained glass at dawn and dusk, and the church accepts the donation.",
+            "say": "It's plain glass. It hasn't got any colors in it.",
             "repeat": [
-              "Real glass, freighted four hundred miles. The single most expensive object in Consolation, and it looks out at mud.",
-              "There is a bubble in one pane, low in the corner. The whole street bends around it a little, like a congregation around a stranger."
+              "That's real glass, and it's come four hundred miles. It's the most expensive thing in town, and what you can see through it's mud.",
+              "There's a bubble in that pane, down in the corner, and the whole street has to go round it. I've met men like that."
+            ],
+            "then": [
+              "They get the sunset free, and I think that's very sensible."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind. The glass thins it into something nearly sung.",
+            "say": "That's only the wind. The glass gets hold of it, though, and it's very nearly singing.",
             "repeat": [
-              "A fly against the inside of the pane, trying to leave by the light.",
-              "The wind again, nearly sung. It never quite reaches the note."
+              "There's a fly in here, and he's trying to get out by the light. I showed him the door. He's a window man.",
+              "There it is again! Up, and up, and it never quite gets there. I could've wept."
             ]
           }
         ]
@@ -470,28 +479,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A stove that heats the near half of the room.",
+            "say": "It's a big stove, for a church, and it still only heats the front half.",
             "repeat": [
-              "Gilt letters on the door: GIVEN BY COL. A. FANSHAWE. Even the stove is grateful in public.",
-              "The front pews have their paint blistered from it and the back pews have frost in January. Theology, by distance."
+              "There's gold lettering on the door: GIVEN BY COL. A. FANSHAWE. You can't even get warm in here without thanking him.",
+              "The paint's blistered on the front pew, and there's frost on the back one in January. That's the whole of religion, that is, if you sit in the right order."
             ],
             "then": [
-              "Salvation, like heat, reaches the back pews late."
+              "If you're late, you're cold. I think that's on purpose."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Ticking iron. It preaches in the cold months.",
+            "say": "Iron, ticking. It's preaching away in there, and it doesn't charge.",
             "repeat": [
-              "A slow tick as it cools, like a clock with nothing to count.",
-              "Nothing. Cold iron, waiting for the cold months to give it something to say."
+              "A coal dropped. I sat up straight.",
+              "It's settling down in there. It's a very comfortable sort of sermon."
             ]
           }
         ]
       },
       "overrides": {
-        "TALK_TO": "I asked it to extend its range to the back pews. It ticked noncommittally, like everything else in this building with a congregation."
+        "TALK_TO": "I asked it if it could do a bit more for the back pews. It ticked. I don't think it was a yes."
       },
       "walkTo": {
         "x": 1193,
@@ -512,19 +521,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Eight pews, benched close. On Sundays the whole town fits in here, which tells you something about the size of the town and something about Sundays.",
+            "say": "They're packed in close, and the whole town gets in here on a Sunday.",
             "repeat": [
-              "Pews built from the crates the piano came in. The third one still reads PROVIDENCE R I, which is where I'm from. I've sat down. I'm staying a minute.",
-              "The back pew is worn smoother than the front. The town's devotion is strongest nearest the door."
+              "They made these out of the crates that the piano came in. That one still says PROVIDENCE R I. That's where I'm from! I've sat down. I'm only staying a minute.",
+              "The back one's worn a lot smoother than the front one. They're at their most devout just by the door."
+            ],
+            "then": [
+              "I'd thought it was a bigger town."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wood, easing. Six days of quiet with one loud one coming.",
+            "say": "Wood, easing. It gets all week off, and then it gets the Reverend.",
             "repeat": [
-              "A knot in the end of one pew, ticking as the wood dries out.",
-              "A pew creaking under nobody. Old wood remembering a Sunday."
+              "There's a knot ticking, in the end of that one. It's a long way from home, too.",
+              "One of them creaked, and there's nobody in it. It's only remembering Sunday."
             ]
           }
         ]
@@ -548,19 +560,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Boards, laid properly, tongued and grooved. Somebody built this building to last and every other building on this street to sell.",
+            "say": "These boards are laid properly, tongue and groove. Every other building on this street was put up to sell. Somebody put this one up to stay.",
             "repeat": [
-              "A worn path runs from the door to the stove and another from the stove to the door. The pews are mostly decorative.",
-              "Not a nail head standing proud in the whole floor. Whoever laid it believed in something."
+              "There's a path worn from the door to the stove, and there's another one back. They don't seem to have needed the pews.",
+              "There isn't one nail sticking up. I went all the way along, looking. Whoever laid that floor believed in something."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Solid underfoot. Not a creak in it, which in this town is a kind of miracle.",
+            "say": "It doesn't creak! It's the only floor in Consolation that hasn't got a comment.",
             "repeat": [
-              "My own footsteps, sounding more certain than I feel.",
-              "Nothing. It was built to be quiet, and it is."
+              "That's me, walking. I sound as if I know where I'm going.",
+              "It was built to be quiet, and it's quiet. I wish more things were like that."
             ]
           }
         ]
@@ -584,19 +596,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The hall's other life: a long table where the town votes on things it has already decided at the Nugget.",
+            "say": "It's a town hall as well, when it isn't a church.",
             "repeat": [
-              "Rings from coffee cups at one end and from whiskey glasses at the other. The town divides along the table.",
-              "The minutes book lies open at the last meeting. Item one: the Company's proposal. Carried. Item two: nothing."
+              "It's coffee rings down this end, and whiskey rings down that one. You can see where everybody stands.",
+              "The minutes are lying open. Item one, the Company's proposal. Carried. Item two. And then it stops."
+            ],
+            "then": [
+              "This is where they all come and vote on whatever they decided at the Nugget."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A wobble in one leg. Democracy, structurally.",
+            "say": "One leg wobbles. I expect that's democracy.",
             "repeat": [
-              "The wobble again when I lean on it. The motion is seconded.",
-              "Nothing. The town isn't in session."
+              "It wobbled again. I think that's seconded.",
+              "They're not in session. You'd know. You'd hear it from the livery."
             ]
           }
         ]
@@ -618,19 +633,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "No lock on a church door, Sowerby says, and no hinge oiled either — so the door announces every sinner at full volume.",
+            "say": "The Reverend won't have a lock on a church door, and he won't have the hinge oiled, either. So you can always get in, and everybody always knows.",
             "repeat": [
-              "The hinge pin has been tapped half out and tapped back in. Somebody tried to oil it and was overruled.",
-              "It stands open more than it is shut. Sowerby says a church should be easy to enter. He says nothing about leaving."
+              "Somebody's had that hinge pin half out, and it's been banged back in again. He was only trying to help. I'd have done it myself.",
+              "It's nearly always open. He says a church ought to be easy to get into. He hasn't mentioned getting out."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The hinge, rehearsing.",
+            "say": "The hinge, practicing.",
             "repeat": [
-              "The hinge, as I pass. It has my name ready.",
-              "The street through the gap, and the hinge waiting to comment on whoever comes next."
+              "It did it as I went by! It might as well have said my name.",
+              "That's the street, in the gap, and that's the hinge, waiting for the next one."
             ]
           }
         ]

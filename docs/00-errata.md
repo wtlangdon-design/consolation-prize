@@ -9027,3 +9027,20 @@ The next three of the room descriptions (errata 386, 388 to 391), approved as dr
 Four retired quotations in docs 05, 09, 26 and 110 join `proofs/written-not-built.json` with their reasons: words they shared with the old lines had hidden them.
 
 Lesson: `tests/shack-silence.test.mjs`; `tests/one-nothing.test.mjs` holds the undertaker's and the archive.
+
+## 393 · The last five rooms in Thad's voice: the Mercantile, the church, Thad's room, the claims road, Prosperity (Tyler, 2026-12-28: "Approve")
+
+The last of the room descriptions (errata 386, 388 to 392), approved as drafted (project, `claude/room-lines-last-five-rooms-draft.md`) and in the game word for word. With this every room's looks and listens have had the pass that errata 343 sampled in the hotel lobby.
+
+- **The hole's LISTEN on Prosperity is untouched** (invariant 3), and what sits near it is kept as plain as it is.
+- **The letters home and his mother's letters are untouched** (invariant 10), so Thad's room is not held to one "Nothing."
+- The raccoon's and Mr. Pratt's scenes, what goes on his account, and every line gated on a state are untouched.
+
+**Old lines that were wrong, corrected in the approved words:**
+- The Mercantile's counter had forty years of coins in a town of twelve; its lamp oil is in cans, not a drum with a tap; its stove is lit; the plate has no window by the calico and no magnet by the nails.
+- The church's bell is in plain view and he could not see it; its stove is lit and was cold; the pulpit's USE spoke of his claim, and the church is open before he has one.
+- The wardrobe has no drawer. The road's favorite rut was chosen "by now" on his first walk.
+
+Four retired quotations join `proofs/written-not-built.json` with their reasons.
+
+Lesson: `tests/first-night.test.ts` reads what a wrong verb gets as well as looks and listens; `tests/one-nothing.test.mjs` holds four of the five.

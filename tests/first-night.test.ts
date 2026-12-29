@@ -23,6 +23,10 @@ test('no ungated line in a room open before the swindle assumes it has happened'
       { id: string; hotspots?: { id: string; when?: unknown; responses?: Record<string, Rule | Rule[]> }[]; exits?: { id: string; when?: unknown; responses?: Record<string, Rule | Rule[]> }[] };
     for (const target of [...(room.hotspots ?? []), ...(room.exits ?? [])]) {
       if (target.when) continue;
+      // What a wrong verb gets is read on the first night too (errata 393: the church's pulpit spoke of his claim).
+      for (const [verb, line] of Object.entries((target as { overrides?: Record<string, unknown> }).overrides ?? {})) {
+        if (typeof line === 'string' && SPENT.test(line)) faults.push(`${room.id}/${target.id} ${verb}: ${line}`);
+      }
       for (const [verb, rules] of Object.entries(target.responses ?? {})) {
         for (const rule of Array.isArray(rules) ? rules : [rules]) {
           if (!rule || typeof rule !== 'object' || rule.when) continue;

@@ -159,31 +159,31 @@
 *Ten hotspots. The tallest building in town and the only one as deep as it is tall.*
 
 **THE PEWS**
-> **LOOK:** "Pews built from the crates the piano came in. The third one still reads PROVIDENCE R I, which is where I'm from. I've sat down. I'm staying a minute."
+> **LOOK:** "They made these out of the crates that the piano came in. That one still says PROVIDENCE R I. That's where I'm from! I've sat down. I'm only staying a minute."
 > **LISTEN:** "Nothing."
 
 **THE HYMNAL**
 > **LOOK:** "One hymnal, on the lectern, for a congregation of two hundred."
-> **LISTEN:** "Nothing. Nobody opens it. They sing what they remember, and they remember it wrong, and they remember it wrong *together*, which is nearly as good."
+> **LISTEN:** "They don't open it. They sing what they remember, and they remember it wrong, and they all remember it wrong together. It's nearly as good as right."
 
 **THE BELL ROPE**
-> **LOOK:** "A rope, going up through a hole in the ceiling to the flattest bell in the territory."
-> **LISTEN:** "Nothing, at rest. It is the only time it is bearable."
+> **LOOK:** "It's a perfectly good rope. It isn't the rope's fault what's on the other end."
+> **LISTEN:** "It's hanging still. I like it best like this."
 
 **THE SUBSCRIPTION LIST**
-> **LOOK:** "Who paid for what. The Colonel paid for the roof, the windows, the bell, and the stove, and his name is on all four in gilt."
-> **LISTEN:** "Nothing."
+> **LOOK:** "It says who paid for what. The Colonel paid for the roof, and the windows, and the bell, and the stove. He's in gold for every one of them."
+> **LISTEN:** "That's a lot of gratitude, all in one frame."
 
 **THE WINDOW**
-> **LOOK:** "Real glass, freighted four hundred miles. The single most expensive object in Consolation, and it looks out at mud."
+> **LOOK:** "That's real glass, and it's come four hundred miles. It's the most expensive thing in town, and what you can see through it's mud."
 > **LISTEN:** "Nothing."
 
 **THE COLLECTION PLATE**
-> **LOOK:** "Empty, and polished. It has been polished a great deal more than it has been filled."
+> **LOOK:** "It's empty, and it's had a lovely polish. I think it gets more polish than it gets anything else."
 > **LISTEN:** "Nothing."
 
 **THE PULPIT** · **THE STOVE** · **THE FLOOR** · **THE NOTICE OF SERVICES**
-> *(The floor — **LOOK:** "Boards, laid properly, tongued and grooved. Somebody built this building to last and every other building on this street to sell.")*
+> *(The floor — **LOOK:** "These boards are laid properly, tongue and groove. Every other building on this street was put up to sell. Somebody put this one up to stay.")*
 
 ---
 

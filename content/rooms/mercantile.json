@@ -24,22 +24,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Forty pages of buttons, ribbon, and collars.",
+            "say": "Forty pages of buttons, and ribbon, and collars.",
             "repeat": [
-              "Someone has ticked a pair of gloves in pencil, crossed the tick out, and ticked it again.",
-              "The prices are in Chicago dollars. Out here a Chicago dollar buys about a third of a ribbon."
+              "Somebody's ticked a pair of gloves, and crossed it out, and ticked it again. I'm on her side.",
+              "The prices are in Chicago dollars. A Chicago dollar out here gets you about a third of a ribbon."
             ],
             "then": [
-              "Someone has folded a corner down, and I hope they get their collar."
+              "Somebody's folded a corner down. I hope she gets her collar."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Longing is silent.",
+            "say": "A lot of wishing, done quietly.",
             "repeat": [
-              "A pin dropping somewhere in the store. Nothing to do with the page.",
-              "A page lifting and falling back. Somebody's wish, reconsidered."
+              "A pin dropped, somewhere in the store. I heard it! I'd always wondered.",
+              "One page lifted up, and fell back. She's thinking it over."
             ]
           }
         ]
@@ -63,22 +63,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Machines for washing, for churning, and for the improvement of posture.",
+            "say": "There's a machine for washing, and one for churning, and one for improving your posture, and they've all been endorsed by a clergyman!",
             "repeat": [
-              "A machine for peeling, coring and slicing an apple at once. There is not an apple within two hundred miles.",
-              "The Improved Posture Brace is endorsed by a bishop. The bishop, in the engraving, is stooping."
-            ],
-            "then": [
-              "Every one endorsed by clergy."
+              "This one peels an apple, and cores it, and slices it, all at once. There isn't an apple within two hundred miles. I want one badly.",
+              "The Improved Posture Brace. A bishop swears by it. There's a picture of the bishop, and he's stooping."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing, and it's trying.",
+            "say": "You'd think you'd hear one of them.",
             "repeat": [
-              "Nothing. On paper they are all very quiet machines.",
-              "Nothing, and it is trying even harder."
+              "They're all wonderfully quiet, on paper. I'll bet that's how they sell them.",
+              "I tried making the noise for them. The storekeeper looked up."
             ]
           }
         ]
@@ -102,25 +99,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Two pages of revolvers, between the hymnals and the hair oil, which is about where they sit in life as well.",
+            "say": "Two pages of revolvers, in between the hymnals and the hair oil.",
             "repeat": [
-              "Someone has drawn a mustache on the man demonstrating the revolver. It suits him.",
-              "The cheapest revolver costs less than the cheapest hymnal. I draw no conclusion. The territory does."
+              "Somebody's drawn a mustache on the man showing you how to hold it. It suits him.",
+              "The cheapest revolver's less than the cheapest hymnal. I'm not going to say anything about that in front of the Reverend."
+            ],
+            "then": [
+              "I suppose that's about the order you'd need them."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Paper guns. The safest kind.",
+            "say": "A paper gun's the only kind I like.",
             "repeat": [
-              "Nothing. Paper guns go off very quietly.",
-              "Nothing. The safest page in the book, and the most read after the pianos."
+              "They go off very quietly, in here.",
+              "That page has been turned a lot. Only the pianos are more worn, and that was me."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I order nothing. A piano tuner has never needed a revolver. Only patience, which ships free."
+        "USE": "I'm not ordering one. I've never met a piano that needed it."
       },
       "walkTo": {
         "x": 1359,
@@ -141,19 +141,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A parlor organ, freight paid, four months out. There is also an upright piano. I have read its description many times. It is spelled correctly and tuned by definition.",
+            "say": "There's a parlor organ, and it'd take four months. And there's an upright!",
             "repeat": [
-              "Uprights, from ninety dollars. Delivery not available west of St. Louis.",
-              "In the corner of the page, a tuning fork, eleven cents. Mine cost my father considerably more, and was worth it."
+              "Upright pianos, from ninety dollars! They don't deliver past St. Louis. I read that bit again, in case it had changed.",
+              "There's a tuning fork down in the corner, for eleven cents. My father paid a lot more for mine. He was right to."
+            ],
+            "then": [
+              "I've read what it says about that upright so often that I could sing it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "I can nearly hear it. That is not the same as hearing it.",
+            "say": "I can very nearly hear it.",
             "repeat": [
-              "Nothing. It's a picture of a piano. I'm aware I'm doing this.",
-              "Nothing. I have stopped pretending otherwise."
+              "It's a picture of a piano. I know what I'm doing. I'm doing it anyway.",
+              "If I hum the A, I can pretend it started it."
             ]
           }
         ]
@@ -177,22 +180,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Parlor suites. Somebody has turned down the corner of this page. Several somebodies.",
+            "say": "Parlor suites. Somebody's turned that corner down. A lot of people have.",
             "repeat": [
-              "A parlor suite in red plush, freight extra. The freight is more than the suite.",
-              "Somebody has penciled a small man sitting on the settee. He looks very comfortable. He is the only comfortable man in Consolation."
+              "A whole parlor, in red plush! The freight's more than the parlor is.",
+              "There's a little man penciled in on the settee. He looks so comfortable. He's the only man in Consolation who is."
             ],
             "then": [
-              "The corner is soft."
+              "It's gone as soft as a handkerchief."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing.",
+            "say": "It's a very soft page to be so quiet about it.",
             "repeat": [
-              "Nothing. Soft furniture, on paper, is softer still.",
-              "Nothing. The page is too worn to rustle."
+              "A sigh. That was me.",
+              "It's been turned so many times that it's stopped rustling."
             ]
           }
         ]
@@ -216,22 +219,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The order form, in triplicate. One day I'll fill one in, and send it, and pay.",
+            "say": "The order form. You fill it in three times over, and you send it off, and it comes!",
             "repeat": [
-              "Under ITEM someone has written PIANO, under QUANTITY, ONE, and under PAYMENT, nothing at all.",
-              "Delivery in six to ten weeks, it promises. It does not say from when."
+              "Somebody's started one. ITEM: PIANO. QUANTITY: ONE. PAYMENT, and then he's stopped. I know that man, whoever he is.",
+              "Six to ten weeks, it says. It doesn't say six to ten weeks from what."
             ],
             "then": [
-              "Consolation's real currency is the promise of goods from elsewhere."
+              "One day I'm going to do that, and I'm going to pay for it, too."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Carbon paper, whispering everything twice.",
+            "say": "That's carbon paper. It whispers everything twice.",
             "repeat": [
-              "The carbon, faintly, as the page settles: everything said twice, quietly.",
-              "Nothing. An order not sent is very patient."
+              "The carbon again, as the page went down. The carbon again.",
+              "It's never been sent. It doesn't seem to mind."
             ]
           }
         ]
@@ -255,28 +258,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Eleven hundred pages of the East, delivered to the edge of nowhere twice a year.",
+            "say": "Eleven hundred pages of everything there is! They send it out here twice a year.",
             "repeat": [
-              "The spine has been mended with flour paste and a strip of the Clarion. It holds.",
-              "Every page is thumbed at the bottom corner except the page on trusses, which is thumbed at the top, quickly."
+              "The back's been mended with flour paste and a strip of the Clarion. It's holding. It's the most use I've seen that paper put to.",
+              "They've thumbed every page at the bottom corner, except for the one with the trusses. They've thumbed that at the top, and fast."
             ],
             "then": [
-              "The most-read book in the territory, scripture included."
+              "It's the most-read book in the territory, and I'm counting the Bible."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Pages easing. It exhales civilization.",
+            "say": "The pages, breathing out. It smells of somewhere with sidewalks.",
             "repeat": [
-              "The binding groaning on the counter. Eleven hundred pages, and it carries every one of them personally.",
-              "Pages riffling when the door opens. Civilization, in a draft."
+              "It groaned when I leaned on it. It's got a lot to carry.",
+              "The doors swung, and the pages all riffled. That's the whole East, in a draft."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "The store copy stays. The store copy always stays. It is the town's one shared scripture and this is its altar."
+        "PICK_UP": "That one stays on the counter. Everybody in town's got a share in it. They'd come after me with the buttons page."
       },
       "walkTo": {
         "x": 1310,
@@ -297,28 +300,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Polished bright! The most honest-looking thing in the store.",
+            "say": "How they shine! That's the most honest-looking thing in the store. They're honest about gold dust, and they're not so honest about flour. That's what they say at the Nugget.",
             "repeat": [
-              "A little dish of lead shot sits beside them, for adjustments. The adjustments are made out of sight.",
-              "They are the brightest object in the store. Something that busy keeps its shine."
-            ],
-            "then": [
-              "They weigh dust honest and flour otherwise, or so the men at the Nugget say."
+              "There's a little dish of lead shot beside them, for putting them right. I've only known him put them right in one direction.",
+              "They're the brightest thing in here. You don't get a shine like that standing idle."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A faint tick as they settle. Always to the same side.",
+            "say": "A little tick, while they settle. It's always the same side.",
             "repeat": [
-              "The pan settling, still to the same side.",
-              "Nothing. They are between customers, and between opinions."
+              "The pan's come down. It's the same side.",
+              "They're between customers. They're having a rest from being fair."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I weighed my four dollars. The scales say three-eighty. I've decided not to argue with furniture."
+        "USE": "I weighed my four dollars, and it came to three-eighty. You can't argue with a scale. I had a try."
       },
       "walkTo": {
         "x": 1205,
@@ -349,22 +349,19 @@
             "say": "My account is ruled off and marked DECEASED. Cleanest my finances have ever looked."
           },
           {
-            "say": "Names, sums, and a column of small marks I decline to interpret.",
+            "say": "It's everybody's name, and what they owe, and then some little marks that I don't like the look of. Half the town's in here. I don't think anybody's got out.",
             "repeat": [
-              "Every man in town, and a number beside him. The numbers only go one way. He isn't worried. They can't leave until they pay, and they can't pay.",
-              "The ink changes color halfway down the page, where he ran out and carried on in whatever was nearest."
-            ],
-            "then": [
-              "Half the town is in this book, and none of it gets out."
+              "There's a number beside every man, and it only ever goes the one way. He isn't worried. They can't leave till they've paid, and they can't pay.",
+              "The ink changes halfway down the page. He ran out, and he couldn't bear to stop."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Debt is quiet until it isn't.",
+            "say": "It's very quiet, owing money, right up till it isn't.",
             "repeat": [
-              "The cover easing open by itself, the way a book does when it is opened too often.",
-              "A page turning back on itself, as if it would rather not look forward."
+              "The cover came open by itself. It knows its page.",
+              "A page turned back. I think it liked it better before."
             ]
           }
         ]
@@ -398,19 +395,19 @@
             "say": "Pickled eggs, the brine still working. It's outlasted me, officially. I suspect it'll outlast everyone."
           },
           {
-            "say": "Pickled eggs in a jar the size of a christening font. The brine has opinions.",
+            "say": "Pickled eggs! The jar's as big as a font, and I believe the brine's looking at me.",
             "repeat": [
-              "A wooden spoon hangs beside it on a string, for fishing. The string is short and the jar is deep. It is a test of character.",
-              "The eggs have been in brine so long they have the color of old ivory and the confidence of old money."
+              "There's a wooden spoon on a string, to fish them out with. It's a short string, and it's a deep jar. I think they do it for the entertainment.",
+              "They've been in there so long that they've gone the color of piano keys. I can't tell you how much I wish I hadn't noticed that."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The brine, working. I am not reassured.",
+            "say": "The brine's working on something.",
             "repeat": [
-              "A slow bubble rising through the brine and arriving with nothing to say.",
-              "Nothing. The eggs are waiting, and they have time."
+              "One bubble. It came all that way up, and it had nothing to add.",
+              "They're only waiting. They've got all the time in the world."
             ]
           }
         ],
@@ -439,7 +436,7 @@
       },
       "overrides": {
         "PICK_UP": "One jar, on my account. I have an account now! I'm told that makes me a resident.",
-        "OPEN": "The brine and I regarded each other. I resealed the arrangement."
+        "OPEN": "I had the lid off for a moment. The brine and I looked at each other, and I put it back."
       }
     },
     {
@@ -455,19 +452,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Flour, twelve dollars the barrel. In Providence it is two. I have read this list four times looking for the error and the error is that I came here.",
+            "say": "Flour's twelve dollars a barrel. In Providence it's two! I've been down this list four times, looking for the mistake. I think it was coming here.",
             "repeat": [
-              "Coffee, a dollar the pound. I have stopped converting. Converting only makes it worse.",
-              "At the bottom: CREDIT EXTENDED TO ESTABLISHED CUSTOMERS. In this town that is everyone."
+              "Coffee's a dollar a pound. I used to work out what that'd be at home. I've stopped. It was spoiling the coffee.",
+              "CREDIT EXTENDED TO ESTABLISHED CUSTOMERS, it says at the bottom. I asked how you get established. You go into debt."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. It's entirely comfortable with itself.",
+            "say": "It's perfectly comfortable with itself.",
             "repeat": [
-              "The board ticking against the wall when the door goes.",
-              "Nothing. Prices this high have no need to raise their voices."
+              "It flaps a bit when the doors swing. Go on, it says. Look again.",
+              "A price like that doesn't have to shout."
             ]
           }
         ]
@@ -491,22 +488,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A dozen assayer's scales, still in their paper.",
+            "say": "There's a dozen assayer's scales up there, still in their paper.",
             "repeat": [
-              "The paper on them has yellowed and the scales underneath are still new. It is a strange kind of age.",
-              "He has never marked them down. He is still waiting for the men who would need to weigh things."
+              "The paper's gone yellow, and I'll bet the scales are still like new. That's a sad way to stay young.",
+              "He's never marked them down. I think if he did, he'd have to say why."
             ],
             "then": [
-              "He ordered them in the first year, for all the men who would need to weigh things."
+              "He got them in the first year, for all the men who were going to need to weigh something."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. They've never been out of the paper.",
+            "say": "They haven't been out of the paper since they came.",
             "repeat": [
-              "Nothing. A dozen scales, perfectly balanced, with nothing to weigh.",
-              "The paper crackling as I lean on the shelf. That is as close as they have come to being used."
+              "There are twelve of them up there, all perfectly balanced, and no takers.",
+              "The paper crackled when I leaned on the shelf. I felt I'd got their hopes up."
             ]
           }
         ]
@@ -530,28 +527,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Boots in pairs, tied together by the laces and hung on a nail.",
+            "say": "Boots, tied together in pairs. They're the only two of anything in this town that you can count on to leave together.",
             "repeat": [
-              "The leather is good and the price is better than the leather. That is not a compliment.",
-              "One boot without a partner, marked down to half. I know a monument on the claims road it would suit."
-            ],
-            "then": [
-              "The only things in town guaranteed to go everywhere together."
+              "It's good leather, and it's a better price. I mean better for him.",
+              "There's one on its own, marked down to half. I'd like to hear how that happened. I'd like to hear it from the man."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Leather creaking as the pairs turn on their nail.",
+            "say": "They creak a bit, going round on the nail.",
             "repeat": [
-              "Nothing. New boots have not been anywhere to talk about.",
-              "The laces tapping together, like two people agreeing quietly."
+              "New boots. They haven't been anywhere to talk about.",
+              "The laces are tapping together, like two people agreeing under their breath."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "Tied in pairs, so nobody walks off in one. Somebody here was robbed exactly that way, once."
+        "PICK_UP": "He ties them in pairs, so that you can't walk off in one. I'd have thought you'd have to be very determined."
       },
       "walkTo": {
         "x": 360,
@@ -581,25 +575,28 @@
             "say": "Still beside the stove. The town has survived twelve years of lies and one crate of dynamite, and I no longer know which is the greater miracle."
           },
           {
-            "say": "Dynamite, stored beside the stove, which tells you everything about the proprietor's understanding of the product.",
+            "say": "That's dynamite, and that's the stove. I looked from one to the other for a while.",
             "repeat": [
-              "The lid is open, and a newspaper is laid over the sticks. The newspaper is the Clarion. It seems an appropriate use.",
-              "Somebody has chalked FRAGILE on it, and somebody else has added, smaller, BUT FINE."
+              "It's got no lid. He's laid a newspaper over it. It's the Clarion. I don't think that's going to be enough.",
+              "Somebody's chalked FRAGILE on it. Somebody else has put BUT FINE."
+            ],
+            "then": [
+              "He just smiled."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. It is either perfectly safe or saving itself.",
+            "say": "Either it's perfectly safe, or it's saving itself up.",
             "repeat": [
-              "…No. I'd rather not.",
-              "Nothing. I've listened as long as I'm prepared to."
+              "No. I'd rather not.",
+              "I've listened as long as I'm going to."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "The proprietor says it's perfectly safe. The proprietor stores it by the stove. I decline both the product and the reasoning."
+        "USE": "He says it's perfectly safe. He keeps it next to the stove. I'm going to look at the eggs."
       },
       "walkTo": {
         "x": 595,
@@ -620,19 +617,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Picks, new. Heads tight, hafts bright. Optimism by the dozen, at a dollar ten.",
+            "say": "Picks! New ones, with tight heads and bright handles.",
             "repeat": [
-              "A pickaxe with a loose head, marked down accordingly. It is the only honest transaction available in this building.",
-              "The handles are numbered in chalk. Somebody is keeping count of how much optimism has left the store."
+              "There's one with a loose head, so he's marked it down, and he's told you why. I think that's the only time he's ever done it.",
+              "The handles are numbered, in chalk. He likes to know how many hopes he's sold."
+            ],
+            "then": [
+              "That's a dollar ten, for a brand-new start."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing yet. A pick only learns to speak underground.",
+            "say": "They're new. They haven't hit anything yet.",
             "repeat": [
-              "The head, shifting. It has an opinion about being carried.",
-              "The loose one again, clicking on its haft. It is the only one of them that has ever told the truth."
+              "That's the loose one, shifting. It'd sooner stay here.",
+              "There it goes again, clicking. You always know where you are with that one."
             ]
           }
         ],
@@ -681,22 +681,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Restorative Bile Tonic. Restores bile, presumably.",
+            "say": "Restorative Bile Tonic. I suppose it restores your bile.",
             "repeat": [
-              "The label shows Dr. Purvis himself, bearded and benevolent. The same beard is on the hair restorer, the cough syrup and the horse liniment.",
-              "Ingredients: 'Restorative Principles.' I'd like to meet the chemist who isolated them."
+              "That's Dr. Purvis on the label, with the beard. He's on the hair restorer, too, and the cough syrup, and the horse liniment. He's a very busy man.",
+              "It's made of 'Restorative Principles.' I turned it round to see which. That's the whole list."
             ],
             "then": [
-              "The testimonials on the label are all in the same hand."
+              "There are nine testimonials on the label, and they've all got the same handwriting."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "It settles. Something in it is still deciding.",
+            "say": "It's settling. Part of it is.",
             "repeat": [
-              "A faint fizz against the glass when I tilt the shelf.",
-              "Nothing, which is somehow worse."
+              "It fizzed at me when I tilted it.",
+              "It's stopped. I liked it better when it was fizzing."
             ]
           }
         ],
@@ -745,22 +745,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Nails by the pound in a keg, every size mixed.",
+            "say": "It's a keg of nails, a dollar a pound, with all the sizes mixed up together.",
             "repeat": [
-              "Most of the town is held together with nails from this keg, and the town shows it.",
-              "A magnet on a string hangs by the keg, for fishing out the size you want. It is the best tool in the store, and it is not for sale."
+              "Most of the town's held together with nails out of this keg. I've leaned on most of the town. You can tell.",
+              "There's a scoop, but nobody uses it. They all want to put their hands in. I did, and I don't recommend it."
             ],
             "then": [
-              "You buy them and sort them yourself, at no extra charge."
+              "You sort them out yourself, and he doesn't charge you for that."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A small metallic shifting when the floor moves.",
+            "say": "They shift about when the floor does.",
             "repeat": [
-              "Nothing. Nails keep their points to themselves.",
-              "The magnet clicking against the keg's rim as it sways."
+              "Nails. They're keeping their points to themselves.",
+              "One of them slid all the way down to the bottom. It'll be there for years."
             ]
           }
         ],
@@ -804,25 +804,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Forty shovels. There are two thousand men in Consolation and forty shovels, and somehow this has never become a problem, which tells you something about the men.",
+            "say": "He keeps forty shovels, and there are two thousand men in this town, and he's never once run short. I did that sum twice, and then I looked at the men.",
             "repeat": [
-              "Each has a price tag on a string, and the strings have been retied as the price went up.",
-              "Somebody scratched his initials into one handle before buying it, and has not come back for it."
+              "They've all got a price on a string. The string's been untied and tied again, every time it went up.",
+              "Somebody's scratched his initials in that handle, and he hasn't been back for it. I hope that's because he's rich."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The blades, ringing very faintly when a wagon passes in the street.",
+            "say": "The blades ring, very faintly, when a wagon goes by.",
             "repeat": [
-              "Nothing. Forty shovels, standing at ease.",
-              "A faint scrape as one leans into another."
+              "They're standing easy. They're not expecting to be called on.",
+              "A scrape. One of them's leaned on another."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "Forty shovels, two thousand men. I'm not going to be the one who starts that arithmetic."
+        "PICK_UP": "If I take one, that's thirty-nine for two thousand. I don't want to be there when they work it out."
       },
       "walkTo": {
         "x": 370,
@@ -852,19 +852,22 @@
             "say": "Gold pans to the ceiling. He's never had to reorder. I know why now, and I wish I didn't."
           },
           {
-            "say": "Gold pans, stacked to the ceiling. He has never had to reorder.",
+            "say": "Gold pans, right up to the ceiling! He says he's never had to order any more.",
             "repeat": [
-              "The top pan has a dent in the middle the shape of a fist. Somebody returned it.",
-              "They nest perfectly, one inside the next, all the way to the ceiling. It is the most orderly hope in the district."
+              "There's a dent in the top one, about the shape of a fist. Somebody's brought that back.",
+              "They all fit, one inside the other, all the way up. I've never seen hope stacked so neatly."
+            ],
+            "then": [
+              "I thought that was good news."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "They ring, faintly, when the door opens. Tin. Flat, obviously.",
+            "say": "They ring when the doors go. It's tin, so it's flat.",
             "repeat": [
-              "The ring again, a little flat, when a wagon passes.",
-              "Nothing between wagons. Tin, waiting to be disappointed."
+              "That was a wagon, and that was the pans, poor things.",
+              "A lull. There'll be another wagon."
             ]
           }
         ]
@@ -888,22 +891,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Tins from the East. The labels show harvests of implausible color.",
+            "say": "Tins, all the way from the East, with pictures on. I've never seen a pea that color.",
             "repeat": [
-              "Peaches, from Baltimore, at a dollar the tin. Men here look at those as if they were gold.",
-              "Every tin is dented in the same place at the same height. They came over the same mountain in the same crate."
+              "Peaches, from Baltimore. They're a dollar a tin. I've seen men come in here only to look at them.",
+              "They've all got the same dent in the same place. They must've all come over the same mountain, and hit the same bump."
             ],
             "then": [
-              "One is marked simply MEAT, with confidence."
+              "And there's one that just says MEAT! It doesn't say any more than that."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "One of them, very faintly, fizzes.",
+            "say": "One of these is fizzing.",
             "repeat": [
-              "The fizz again, from the tin marked MEAT. I am moving away from it.",
-              "Nothing from the peaches. They are above all this."
+              "It's the one that says MEAT. I'm going to stand over here.",
+              "Not a sound out of the peaches. They're above all this."
             ]
           }
         ]
@@ -927,28 +930,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Lamp oil in a drum with a tap, a funnel, and a sign saying NO LIGHTS.",
+            "say": "It's lamp oil, shelves of it, and there's a card saying NO LIGHTS.",
             "repeat": [
-              "The tap drips. A thin dark ring on the floor records every drop since the drum arrived.",
-              "The town runs on this after dark. It is the only thing in Consolation that keeps the lights on, and it is sold by the pint."
+              "One of the cans has a drip. There's a ring under it, and then a ring round that ring. It's been dripping since it came.",
+              "The whole town runs on this after dark. Somebody's got to keep the lights on in Consolation, and he does it by the pint."
             ],
             "then": [
-              "The stove is four feet away."
+              "The stove's about four feet away. The lamp's nearer."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A drip, slow and oily, into the tray.",
+            "say": "A drip. It's slow, and it's oily, and it's landing on something.",
             "repeat": [
-              "Nothing. Oil is in no hurry.",
-              "The drip again. Somebody should tighten that tap, and somebody never does."
+              "Oil doesn't rush.",
+              "There's that drip. Somebody ought to see to it. Everybody says so."
             ]
           }
         ]
       },
       "overrides": {
-        "OPEN": "NO LIGHTS, says the sign. Opening it would be the first half of a very short story."
+        "OPEN": "NO LIGHTS, it says. If I opened it, that'd be the start of a very short story."
       }
     },
     {
@@ -964,28 +967,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A bolt of calico in a print called Prosperity. Small blue flowers.",
+            "say": "It's calico, with little blue flowers on it, and the pattern's called Prosperity!",
             "repeat": [
-              "A card is pinned to the bolt: PROSPERITY, 12¢ THE YARD. It is the cheapest prosperity in town, and nobody is buying.",
-              "The blue flowers have faded on the outside of the bolt, where the window light reaches. Even Prosperity fades in public."
+              "There's a card pinned to it. PROSPERITY, 12¢ THE YARD. You won't get it cheaper than that, and nobody's touched it.",
+              "The blue's all faded on the outside of the roll. It's still bright further in. You'd just have to keep going."
             ],
             "then": [
-              "Nobody in this town has bought a dress in a year."
+              "I'd buy the lot, if I knew anybody who wanted a dress."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Cloth. A held breath of a sound.",
+            "say": "Cloth. It's like a breath that somebody's holding.",
             "repeat": [
-              "Nothing. It's the softest thing within two hundred miles, and nobody in here has touched it.",
-              "A thread catching on my sleeve and letting go."
+              "That's the softest thing for two hundred miles, and it's been left on a shelf.",
+              "A thread caught on my sleeve, and dropped off again. I nearly said something to it."
             ]
           }
         ]
       },
       "overrides": {
-        "PULL": "Forty yards would come off that bolt at a tug, and the proprietor knows the sound a tug makes."
+        "PULL": "Forty yards would come off that roll in one go, and he knows the sound. I saw him look up when I thought of it."
       },
       "walkTo": {
         "x": 1000,
@@ -1016,13 +1019,13 @@
             "say": "The stove where the town's opinions are formed. This week the opinion is me, and it's very generous, considering."
           },
           {
-            "say": "The stove around which the town's opinions are formed each evening.",
+            "say": "This is where the town makes up its mind. They all come and sit round it every evening.",
             "repeat": [
-              "A ring of chairs around it, each claimed by habit. Nobody has ever asked who sits where; everybody knows.",
-              "A coffee pot on the back has never been washed, on principle. It is said to improve."
+              "They've each got their own chair. There aren't any names on them. I sat in one, and the whole store went very polite.",
+              "That coffee pot's never been washed. It's a rule. They say it's getting better."
             ],
             "then": [
-              "Stand close and you can feel yesterday's arguments."
+              "If you stand close, you can still feel yesterday's argument."
             ]
           }
         ],
@@ -1038,16 +1041,19 @@
             "say": "Iron ticking, and my name, said kindly."
           },
           {
-            "say": "Iron, ticking as it cools. It talks most after everyone has gone.",
+            "say": "The fire's muttering.",
             "repeat": [
-              "A log settling in the firebox, and the chairs going quiet, as if someone important had come in.",
-              "Iron ticking. Yesterday's opinions, cooling."
+              "A log dropped, and I'd swear the chairs sat up.",
+              "Iron, ticking. That'll be last night's opinions, warming through."
+            ],
+            "then": [
+              "It's been listening to them for twelve years, and I think it's picked it up."
             ]
           }
         ]
       },
       "overrides": {
-        "TALK_TO": "I addressed it as the true mayor of Consolation. It warmed to the subject."
+        "TALK_TO": "I addressed it as the real mayor of Consolation. It warmed to me."
       },
       "walkTo": {
         "x": 700,
@@ -1068,19 +1074,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Scarred by forty years of coins pushed across it, most of them reluctantly.",
+            "say": "That's twelve years of money going across there, and you can see from the scratches that most of it didn't want to.",
             "repeat": [
-              "There is a groove worn in it where coins slide, exactly the width of a dollar.",
-              "A brass rule is let into the edge for measuring cloth. It is the only straight thing in the building."
+              "There's a groove worn in the top, exactly as wide as a dollar.",
+              "He's let a brass rule into the edge, for measuring the cloth. It's the only straight thing in the building."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wood. It has absorbed a great deal of haggling and repeats none of it.",
+            "say": "It's heard every hard-luck story in the district, and it's never passed one on.",
             "repeat": [
-              "A coin, somewhere, being set down very firmly.",
-              "Nothing. Wood that has heard every argument about price has stopped taking sides."
+              "A coin went down, hard. He'd rather have kept it.",
+              "It's stopped taking sides. It's the storekeeper's counter. I suppose it never did."
             ]
           }
         ]
@@ -1107,19 +1113,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Swinging doors, like the Nugget's, so the store can't be accused of being any less welcoming.",
+            "say": "They're swinging doors, just like the Nugget's. He didn't want anybody to feel there was a difference.",
             "repeat": [
-              "Boots hanging over the door by their laces, a pair at a time, for men who came in wearing one.",
-              "The street through the slats, in stripes."
+              "There are boots hanging up by the door, in pairs, for anybody who comes in with only the one.",
+              "I can see the street through the slats, in stripes. It looks thinner."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The doors still swinging a little from whoever came in last. They take a long time to settle.",
+            "say": "The doors haven't stopped yet, from whoever came in before me. They like to be sure.",
             "repeat": [
-              "The street through the slats, in pieces, as if the doors were only letting some of it in.",
-              "The hinges squeaking in two different keys, a half step apart. I could fix that. I won't be asked."
+              "It's the street, a slice at a time.",
+              "There are two hinges, and they're squeaking a half step apart! I could put that right in a minute. I'm going to stand here and not offer."
             ]
           }
         ]

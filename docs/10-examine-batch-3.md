@@ -9,19 +9,19 @@
 *Five hotspots. Traversed dozens of times. The two crowd hotspots are the whole room.*
 
 **THE MEN GOING OUT**
-> **LOOK:** "Men walking out with tools over their shoulders, early and brisk. They are talking. Several of them are talking at once."
-> **LISTEN:** "Talk. A great deal of it, all at the same volume, none of it listened to. It's cheerful."
+> **LOOK:** "Look at them all! They've got their picks on their shoulders, and they're off up the hill, and they're all talking at once."
+> **LISTEN:** "It's all talk, and they're all as loud as each other, and there isn't one of them listening. It's wonderful!"
 
 **THE MEN COMING BACK**
-> **LOOK:** "The same men, walking in, as the light goes. Same tools. Same road."
-> **LISTEN:** "Nothing. Two dozen men on a road and not one of them is saying anything."
+> **LOOK:** "It's the same men, and they've got the same picks, and it's the same road."
+> **LISTEN:** "Nothing. There are two dozen men on this road, and not one of them's saying a word."
 
 **THE MILEPOST**
 > **LOOK:** "CLAIMS — 2 MI. Somebody has scratched a great many other numbers underneath, none of which agree."
-> **LISTEN:** "Nothing."
+> **LISTEN:** "The wind's dropped. It's lost its place."
 
 **THE ROAD** · **THE SCRUB**
-> *(The road — **LOOK:** "Worn a foot deep in twelve years. This much dirt was moved by boots, not by digging, and it is more than anybody has moved on purpose.")*
+> *(The road — **LOOK:** "Boots did that. They've shifted more dirt walking up and down here than they ever have on purpose.")*
 
 ---
 

@@ -103,19 +103,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Velvet-lined, and worth more than the fork. My father's idea of a sensible investment.",
+            "say": "It's velvet inside, and it cost more than the fork did. That was my father.",
             "repeat": [
-              "Velvet-lined, and worth more than the fork it was made for.",
-              "It is the most cared-for object I own and it is a box."
+              "I've kept it nicer than I've kept myself.",
+              "It's only a box, and I'd go back into a fire for it."
+            ],
+            "then": [
+              "He thought a thing ought to have somewhere to live."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing, closed. It is a very good case.",
+            "say": "It's shut. It shuts beautifully.",
             "repeat": [
-              "Nothing, closed.",
-              "The hinge, which squeaks in no key at all. My father never tuned the hinges."
+              "If you put your ear right down on it, there's still an A in there. It might be me.",
+              "The hinge squeaks, and it isn't in any key at all. My father never thought of the hinge."
             ]
           }
         ]
@@ -274,19 +277,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Trimmed low by management. Light is billed separately in spirit, if not on paper.",
+            "say": "They've turned it down for me. They don't charge you for the light, exactly.",
             "repeat": [
-              "A notice is tacked beside it: GUESTS WILL KINDLY NOT TURN UP THE WICK. Kindly is underlined.",
-              "I turned it up a quarter inch. Nobody came. I turned it back down anyway."
+              "There's a notice. GUESTS WILL KINDLY NOT TURN UP THE WICK. They've underlined 'kindly.'",
+              "I turned it up, just a hair. Nobody came. I turned it down again anyway."
+            ],
+            "then": [
+              "They only mention it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The flame eats quietly. Good manners, in a fire.",
+            "say": "It's got very nice manners, for a fire.",
             "repeat": [
-              "A small flutter when the door opens. It does not like visitors either.",
-              "Nothing. It burns at the volume management prefers."
+              "It fluttered when the door opened. It isn't used to company.",
+              "It's burning just as loud as it's allowed to."
             ]
           }
         ],
@@ -310,7 +316,7 @@
         ]
       },
       "overrides": {
-        "TALK_TO": "I bade it goodnight. It didn't flicker. Management has trained it well."
+        "TALK_TO": "I bade it good night. It didn't so much as flicker. They've trained it."
       },
       "walkTo": {
         "x": 781,
@@ -341,29 +347,29 @@
             "say": "My good coat. It has been in a grave."
           },
           {
-            "say": "My good coat.",
+            "say": "That's my good coat.",
             "repeat": [
-              "It hangs straighter on the nail than it does on me.",
-              "It has mud to the knee, and I've stopped attending to it.",
-              "Providence made this coat for a man walking to an office."
+              "It hangs better on that hook than it does on me. I try not to stand next to it.",
+              "It's got mud up to the knee, and I've stopped brushing it off. It only encourages the mud.",
+              "They made that coat in Providence, for a man who walks to an office. I haven't told it yet."
             ],
             "then": [
-              "It is the only thing I own that suggests I was once somebody's son with prospects."
+              "It's the one thing I've got that looks as if I'm going to amount to something."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The hook, complaining a little under the weight of it.",
+            "say": "The hook's complaining. It's a heavy coat.",
             "repeat": [
-              "Wool, brushing the door when the hallway draft gets under it.",
-              "A button, tapping the wood. It has been loose for a year and declines to fall off."
+              "The wool brushes on the door, when there's a draft from the hall.",
+              "There's a button tapping. It's been loose for a year, and it won't fall off. I admire that."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "It's my only good coat. It stays on the hook until there's an occasion."
+        "PICK_UP": "It's my only good one. It stays up there until there's an occasion. I'm expecting an occasion."
       },
       "walkTo": {
         "x": 210,
@@ -384,25 +390,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Gaps generous enough to bank coins in, which I'd consider if I had coins to a degree worth hiding.",
+            "say": "You could keep your savings down those gaps.",
             "repeat": [
-              "One board is newer than the others, and nailed down harder.",
-              "At night the lobby lamp shines up through the gaps, and the floor glows in stripes, like a cell, or a keyboard."
+              "That board's newer than the others, and they've nailed it down a lot harder. I've put my bed on this side.",
+              "At night the lamp in the lobby comes up through the cracks, and I get a floor in stripes. If I squint, it's a keyboard! I've been walking on the black notes."
+            ],
+            "then": [
+              "I'd do it, only I'd want to have some first."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The lobby, in outline. Mostly the bell.",
+            "say": "You can hear the lobby, right down through the floor. It's mostly the bell.",
             "repeat": [
-              "The clerk below, turning a page.",
-              "Somebody crossing the lobby slowly and stopping at the foot of the stairs. Then going on."
+              "That's the clerk, turning over a page.",
+              "Somebody's crossing the lobby. He's stopped at the bottom of the stairs. No. He's gone on."
             ]
           }
         ]
       },
       "overrides": {
-        "PULL": "The gap by the window lifts. Beneath: dust, a button, and one playing card. The eight of diamonds. Some other tenant's whole story, in three items."
+        "PULL": "This one lifts! There's some dust, and a button, and one playing card. It's the eight of diamonds. That's somebody's whole story, and I've only got the ending."
       },
       "walkTo": {
         "x": 940,
@@ -423,10 +432,13 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Boards, papered once, and the paper has given up in two corners.",
+            "say": "It's been papered, once. The paper's coming away at two of the corners.",
             "repeat": [
-              "Somebody before me wrote a number on the wall beside the bed and crossed it out.",
-              "The number was two hundred. I have not worked out what it was counting and I have stopped trying."
+              "Somebody's written a number on the wall, there by the bed, and then he's crossed it out.",
+              "It was two hundred. I lay there half the night trying to think what you'd have two hundred of."
+            ],
+            "then": [
+              "It's done its best."
             ]
           }
         ],
@@ -441,20 +453,17 @@
             "say": "Next door, two men still sure where Mott's strike is."
           },
           {
-            "say": "Two men, next door, discussing where Mott's strike is. They are very sure.",
+            "say": "There are two men in the next room, and they can both tell you just where Mott's strike is! It's in two different places.",
             "repeat": [
-              "They've each drawn it on something. I can hear the pencils.",
-              "Still sure. Still different.",
-              "One of them has gone to sleep mid-sentence. The other has not noticed."
-            ],
-            "then": [
-              "They are sure in completely different directions."
+              "They've each got a map out now. I can hear the pencils.",
+              "They're still certain. They're still not certain of the same thing.",
+              "One of them's fallen asleep in the middle of a sentence, and the other one hasn't noticed."
             ]
           }
         ]
       },
       "overrides": {
-        "PUSH": "It gives. I am going to stop pushing it."
+        "PUSH": "It gave. I'm going to stop pushing it."
       },
       "walkTo": {
         "x": 1835,
@@ -484,23 +493,26 @@
             "say": "The alley. The cat has gone. The barrels are the same."
           },
           {
-            "say": "The alley.",
+            "say": "I've got a view! It's the alley.",
             "repeat": [
-              "The cat has the barrels. The barrels have the alley. Nobody has contested either.",
-              "One story, from here. From the street it's three. I've checked from both."
+              "The cat's got the barrels, and the barrels have got the alley. They seem to have it all worked out.",
+              "It's one story up on this side, and it's three from the street. I went and counted them both ways. I still don't see it."
             ],
             "then": [
-              "A cat, some barrels, and a view of the back of the Improvement Company."
+              "There's a cat, and some barrels, and the back end of the Improvement Company."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The town. All of it. The wall between us is a formality.",
+            "say": "That's the town, and I mean all of it.",
             "repeat": [
-              "Somebody unloading, two streets over. It goes on all night. I've stopped minding it, which worries me.",
-              "The cat is on the barrels again. She gets up there and then reconsiders.",
-              "Nothing. Whoever was unloading has stopped, and the quiet is worse."
+              "Somebody's unloading, out there in the dark. He goes on till morning. I've got so I can sleep through it, and I don't know that I like that.",
+              "The cat's got up on the barrels again. She does that, and then she has second thoughts.",
+              "He's stopped unloading. It's too quiet now."
+            ],
+            "then": [
+              "There's a wall in between, but I don't think it's trying."
             ]
           }
         ]
@@ -534,30 +546,30 @@
             "say": "A basin and a pitcher. I've washed the grave off twice. The pitcher feels once was plenty."
           },
           {
-            "say": "A basin, a pitcher, and a bar of soap worn to a wafer.",
+            "say": "There's a basin, and a pitcher, and a bit of soap that you could read through.",
             "repeat": [
-              "A washstand, a jug, a basin, and a piece of mirror the size of my hand.",
-              "The water is brought up cold at six and is cold at six.",
-              "I shave in a piece of mirror the size of my hand, and I'm beginning to take a view about it."
+              "They've given me a mirror about as big as my hand. I can do my face in four goes.",
+              "They bring up the hot water at six. It's cold at six.",
+              "I've been shaving in that mirror for a while now. I'm beginning to think that's all there is of me."
             ],
             "then": [
-              "Washing in the territory is devotional: brief, and mostly symbolic."
+              "You don't wash, out here. You make a gesture."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A drip that keeps no rhythm. I've tried tuning it. It resists.",
+            "say": "It's got a drip, and it won't keep time. I've tried counting it in.",
             "repeat": [
-              "Nothing. Water, when I move it.",
-              "The pitcher's lip, singing very faintly when somebody climbs the stairs.",
-              "The drip again, a beat behind where I'd put it."
+              "Water, if I move it.",
+              "When somebody comes up the stairs, the pitcher sings. It's very faint. I haven't told anybody. I think it's just for me.",
+              "There's that drip, a beat behind where I'd have put it."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I muffled it with a sock. It transposed. The drip has range."
+        "USE": "I put a sock under the drip. It went down a third. That's a very gifted drip."
       },
       "walkTo": {
         "x": 1200,
@@ -587,22 +599,22 @@
             "say": "One short leg, propped on a claim notice. It's the only claim in town I'm sure is doing any good."
           },
           {
-            "say": "One short leg, corrected with a folded claim notice.",
+            "say": "It's got one short leg, and they've propped it up with a claim notice.",
             "repeat": [
-              "A desk, a chair, and a window facing an alley. For five dollars a week, I'd expected a slightly worse alley.",
-              "The chair does not match the desk. Neither matches the room."
+              "I've got a desk, and a chair, and an alley to look out on. It's five dollars a week! I'd thought that'd run to a better alley.",
+              "The chair doesn't go with the desk, and neither of them goes with the room. I feel quite at home."
             ],
             "then": [
-              "The most useful work a claim notice has done all year."
+              "That's the most good I've seen one of those do."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. The drama is all in what gets written at it.",
+            "say": "It's a very quiet desk. It all goes on in what you write.",
             "repeat": [
-              "Nothing. It is the only place in Consolation where nobody is talking.",
-              "The short leg, rocking on the claim notice when I lean. The only claim in town that pushes back."
+              "It's the only spot in Consolation where I can't hear anybody talking. I gave it a minute, and then I missed them.",
+              "It rocked under my elbow. That's the claim notice, pushing back."
             ]
           }
         ]
@@ -626,28 +638,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A wardrobe for a man with wardrobe ambitions.",
+            "say": "That's a wardrobe for a man with a great many clothes!",
             "repeat": [
-              "The bottom drawer sticks. I don't have anything to put in it, so we've come to an accommodation.",
-              "Somebody left a single glove on the top shelf. Nobody in Consolation owns gloves, so it was a visitor, and he lost the other one too."
+              "The door won't stay shut. I think it's hoping I'll buy something.",
+              "Somebody's left one glove, up on the shelf. I've put it where he'd see it, in case he comes back with the other one."
             ],
             "then": [
-              "My second shirt hangs in it with room to spread out."
+              "I've hung my other shirt in it, right in the middle, so it'd look like a choice."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Empty hangers, touching. A small cold applause.",
+            "say": "The hangers, touching. It's a small, cold round of applause.",
             "repeat": [
-              "The door drifting on its hinge, a long, thin creak.",
-              "Nothing. My second shirt has nothing to say for itself."
+              "The door's drifting open again. It takes its time over it.",
+              "That's my other shirt in there. It's never had much to say."
             ]
           }
         ]
       },
       "overrides": {
-        "CLOSE": "The door drifts open again in the night, at the same slow speed each time, like it's checking on me."
+        "CLOSE": "It opens again, in the night, and always at just the same speed. I think it's looking in on me."
       },
       "walkTo": {
         "x": 368,
@@ -678,31 +690,31 @@
             "say": "A bed with a valley in it. After a coffin, it's the finest bed in the territory."
           },
           {
-            "say": "A bed with a valley in it, shaped by predecessors.",
+            "say": "It's got a valley down the middle, where they've all slept before me.",
             "repeat": [
-              "A bed, made, narrow, and the sheets are clean. I hadn't expected the sheets to be clean.",
-              "It is the only thing in Consolation that has exceeded my expectations.",
-              "Five dollars a week. I have decided the sheets are most of it."
+              "It's narrow, and it's been made, and the sheets are clean! I hadn't expected clean sheets. I stood and looked at them.",
+              "It's the only thing in this town that's turned out better than I hoped. I told it so.",
+              "It's five dollars a week, for the room. I think I'm mostly paying for the sheets."
             ],
             "then": [
-              "I sleep on one slope or the other."
+              "I pick a hill, and I say good night, and I wake up in the valley."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Springs. They report every intention before I have finished forming it.",
+            "say": "That's the springs. They tell everybody what I'm going to do before I've done it.",
             "repeat": [
-              "The frame, creaking as the building settles round it.",
-              "One spring, still letting go of the shape of somebody, slowly.",
-              "Nothing. It is a bed and it is waiting, which is what they do."
+              "The frame creaked. The whole building's just shifted over in its sleep.",
+              "There's one spring that's still letting go of whoever was here before me.",
+              "It's waiting. That's all a bed's got to do, and it's very good at it."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "Not now. A man doesn't make his fortune lying down.",
-        "PUSH": "I moved it off the valley. I woke in the valley. The bed and the floor have seniority."
+        "USE": "Not now! You don't make your fortune lying down. I've looked into it.",
+        "PUSH": "I pushed it up out of the valley, and I woke up in the valley. The floor and that bed go back a long way."
       },
       "walkTo": {
         "x": 1615,
@@ -726,21 +738,21 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The lock takes the key, considers it, and admits anyone regardless. It is ceremonial, like most security.",
+            "say": "You put the key in, and it thinks it over, and then it lets in anybody at all. It's more of a ceremony than a lock.",
             "repeat": [
-              "The door down to the lobby. Number nineteen, in brass, hung slightly crooked.",
-              "Nineteen. The nine has been on and off more than once.",
-              "It locks. It's the only door I've ever had that locks, and I don't lock it."
+              "That's the way down to the lobby. I'm number nineteen, in brass, on a bit of a slant.",
+              "Nineteen. The nine's been off and on a few times. I might've been a six.",
+              "It locks! I've never had a door that locked before. I leave it open. I like to know I could."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The hallway. A man passes twice an hour, slower each time.",
+            "say": "That's the hall. There's a man who goes by about twice an hour, and he's slower every time.",
             "repeat": [
-              "The lobby. A clock, and somebody on the landing.",
-              "Still the clock.",
-              "The key, turning a fraction in the lock by itself. It has its own ideas about security."
+              "That's the lobby. There's a clock, and there's somebody on the landing.",
+              "It's only the clock now.",
+              "The key just turned in the lock, a tiny bit, with nobody near it. I expect it was stretching."
             ]
           }
         ]

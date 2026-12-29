@@ -24,7 +24,7 @@ This is why the protagonist is a piano tuner, why the score is flat, and why the
 1. **LISTEN never lies.** Not once, in ~520 lines. This is the contract that makes Act IV work.
 2. **LISTEN is shorter than LOOK.** Usually much shorter. Often a fragment. Sometimes one word.
 3. **Never explain the joke across the pair.** LISTEN is not the punchline to LOOK. They are two different registers looking at the same object.
-4. **Silence is a valid response and should be used often** — but the *phrasing* of nothing must vary. "Nothing." / "Nothing at all." / "Nothing, and it's trying." / "Not a thing. Not even the wind bothers."
+4. **Silence is a valid response and should be used often** — but the *phrasing* of nothing must vary. "Nothing." / "Nothing at all." / "You'd think you'd hear one of them." / "Not a thing. Not even the wind bothers."
 5. **The three load-bearing LISTEN lines must be indistinguishable in tone from the five hundred that aren't.** No emphasis, no music sting, no highlighting. If the player can tell which lines matter, the entire design collapses.
 6. **The town cannot spell Thad's name, and only the town gets to misspell it.** Canonical is **Thaddeus Grubb** everywhere in his own voice, narration, and system text. Diegetic documents — the hotel register, the *Clarion*, forms, signage — misspell it **differently every time, never twice the same** (the bible's Frame gag, extended to all in-world paper). The game about paperwork ends with one document filed correctly, and thirty-five rooms of wrong spellings are what make it land.
 
@@ -236,24 +236,24 @@ Twelve rooms, fully written. These include every load-bearing room and every spe
 *Seven hotspots. Contains the game's answer, in Act I.*
 
 **THE CLAIM MARKER**
-> **LOOK:** "A stake with a number on it, and the number is mine! My first property, my first anything. Beyond it, forty feet of land that is legally, indisputably mine."
-> **LISTEN:** "Wind. It is not impressed either."
+> **LOOK:** "It's a stake, and it's got a number on it, and the number's mine! I've never owned any land before. I've never owned any anything. That's forty feet, and it's all mine, right down to the bottom."
+> **LISTEN:** "Wind."
 
 **THE MUD**
-> **LOOK:** "Approximately forty percent mud, thirty percent rock, and thirty percent a substance I haven't yet identified."
-> **LISTEN:** "Wet. Working at it."
+> **LOOK:** "I'd say that's four parts mud, and three parts rock, and three parts I couldn't tell you. I'm calling it potential."
+> **LISTEN:** "It's wet, and it's working at it."
 
 **THE HOLE** — ***the line the entire game rests on***
-> **LOOK:** "A hole. Forty feet of my property goes down into it and does not come back."
+> **LOOK:** "My property goes down that, and I don't know how far."
 > **LISTEN:** "Air. Moving. It's warmer than the day."
 
 **THE RACCOON**
-> **LOOK:** *(varies by naming choice)* "He is in my hole. He was in my hole before it was my hole, which he clearly regards as decisive."
-> **LISTEN:** "Breathing. Slowly. In a way I would describe as editorial."
+> **LOOK:** *(varies by naming choice)* "He's in my hole! He says it was his hole first. He hasn't said it. You can tell."
+> **LISTEN:** "He's breathing at me. It's slow, and it's got an opinion in it."
 
 **CLAIM ONE'S BOUNDARY** *(after A9)*
-> **LOOK:** "Somewhere past that stake is the most famous piece of ground in the territory. It looks exactly like this piece of ground."
-> **LISTEN:** "The same. Exactly the same."
+> **LOOK:** "The most famous bit of ground in the whole territory starts right there, on the other side of that stake! It looks exactly like my bit."
+> **LISTEN:** "It's the same. It's exactly the same."
 
 **THE CREEK** · **THE RIDGE** — *(working script)*
 
@@ -405,40 +405,40 @@ The only prose line in the entire room, on the correct spot:
 *Act I onward. Nine hotspots. The letters home live here — their text is doc 04's; these are only the looking.*
 
 **THE BED**
-> **LOOK:** "A bed with a valley in it, shaped by predecessors. I sleep on one slope or the other."
-> **LISTEN:** "Springs. They report every intention before I have finished forming it."
+> **LOOK:** "It's got a valley down the middle, where they've all slept before me. I pick a hill, and I say good night, and I wake up in the valley."
+> **LISTEN:** "That's the springs. They tell everybody what I'm going to do before I've done it."
 
 **THE WASHSTAND**
-> **LOOK:** "A basin, a pitcher, and a bar of soap worn to a wafer. Washing in the territory is devotional: brief, and mostly symbolic."
-> **LISTEN:** "A drip that keeps no rhythm. I've tried tuning it. It resists."
+> **LOOK:** "There's a basin, and a pitcher, and a bit of soap that you could read through. You don't wash, out here. You make a gesture."
+> **LISTEN:** "It's got a drip, and it won't keep time. I've tried counting it in."
 
 **THE WINDOW**
 > **LOOK:** "It faces the street, which faces back. In the morning the false fronts glow like scenery, which is honest of the light."
-> **LISTEN:** "The town. All of it. The wall between us is a formality."
+> **LISTEN:** "That's the town, and I mean all of it. There's a wall in between, but I don't think it's trying."
 
 **THE DESK**
-> **LOOK:** "One short leg, corrected with a folded claim notice. The most useful work a claim notice has done all year."
-> **LISTEN:** "Nothing. The drama is all in what gets written at it."
+> **LOOK:** "It's got one short leg, and they've propped it up with a claim notice. That's the most good I've seen one of those do."
+> **LISTEN:** "It's a very quiet desk. It all goes on in what you write."
 
 **THE LETTERS HOME**
 > **LOOK:** "My letters, in draft. True in the way maps are true — accurate about everything except how it feels to stand here."
 > **LISTEN:** "Paper. It holds whatever you tell it. That is the entire trouble with paper."
 
 **THE WARDROBE**
-> **LOOK:** "A wardrobe for a man with wardrobe ambitions. My second shirt hangs in it with room to spread out."
-> **LISTEN:** "Empty hangers, touching. A small cold applause."
+> **LOOK:** "That's a wardrobe for a man with a great many clothes! I've hung my other shirt in it, right in the middle, so it'd look like a choice."
+> **LISTEN:** "The hangers, touching. It's a small, cold round of applause."
 
 **THE LAMP**
-> **LOOK:** "Trimmed low by management. Light is billed separately in spirit, if not on paper."
-> **LISTEN:** "The flame eats quietly. Good manners, in a fire."
+> **LOOK:** "They've turned it down for me. They don't charge you for the light, exactly. They only mention it."
+> **LISTEN:** "It's got very nice manners, for a fire."
 
 **THE FLOORBOARDS**
-> **LOOK:** "Gaps generous enough to bank coins in, which I'd consider if I had coins to a degree worth hiding."
-> **LISTEN:** "The lobby, in outline. Mostly the bell."
+> **LOOK:** "You could keep your savings down those gaps. I'd do it, only I'd want to have some first."
+> **LISTEN:** "You can hear the lobby, right down through the floor. It's mostly the bell."
 
 **THE DOOR**
-> **LOOK:** "The lock takes the key, considers it, and admits anyone regardless. It is ceremonial, like most security."
-> **LISTEN:** "The hallway. A man passes twice an hour, slower each time."
+> **LOOK:** "You put the key in, and it thinks it over, and then it lets in anybody at all. It's more of a ceremony than a lock."
+> **LISTEN:** "That's the hall. There's a man who goes by about twice an hour, and he's slower every time."
 
 ---
 
@@ -447,68 +447,68 @@ The only prose line in the entire room, on the correct spot:
 *Act I onward. Sixteen hotspots — the highest count in the game. The catalogue alone is six.*
 
 **THE COUNTER**
-> **LOOK:** "Scarred by forty years of coins pushed across it, most of them reluctantly."
-> **LISTEN:** "Wood. It has absorbed a great deal of haggling and repeats none of it."
+> **LOOK:** "That's twelve years of money going across there, and you can see from the scratches that most of it didn't want to."
+> **LISTEN:** "It's heard every hard-luck story in the district, and it's never passed one on."
 
 **THE SCALES**
-> **LOOK:** "Polished bright! The most honest-looking thing in the store. They weigh dust honest and flour otherwise, or so the men at the Nugget say."
-> **LISTEN:** "A faint tick as they settle. Always to the same side."
+> **LOOK:** "How they shine! That's the most honest-looking thing in the store. They're honest about gold dust, and they're not so honest about flour. That's what they say at the Nugget."
+> **LISTEN:** "A little tick, while they settle. It's always the same side."
 
 **THE CREDIT LEDGER**
-> **LOOK:** "Names, sums, and a column of small marks I decline to interpret. Half the town is in this book, and none of it gets out."
-> **LISTEN:** "Nothing. Debt is quiet until it isn't."
+> **LOOK:** "It's everybody's name, and what they owe, and then some little marks that I don't like the look of. Half the town's in here. I don't think anybody's got out."
+> **LISTEN:** "It's very quiet, owing money, right up till it isn't."
 
 **TINNED GOODS**
-> **LOOK:** "Tins from the East. The labels show harvests of implausible color. One is marked simply MEAT, with confidence."
-> **LISTEN:** "One of them, very faintly, fizzes."
+> **LOOK:** "Tins, all the way from the East, with pictures on. I've never seen a pea that color. And there's one that just says MEAT! It doesn't say any more than that."
+> **LISTEN:** "One of these is fizzing."
 
 **THE PICKLE JAR**
-> **LOOK:** "Pickled eggs in a jar the size of a christening font. The brine has opinions."
-> **LISTEN:** "The brine, working. I am not reassured."
+> **LOOK:** "Pickled eggs! The jar's as big as a font, and I believe the brine's looking at me."
+> **LISTEN:** "The brine's working on something."
 
 **DR. PURVIS'S TONIC**
-> **LOOK:** "Restorative Bile Tonic. Restores bile, presumably. The testimonials on the label are all in the same hand."
-> **LISTEN:** "It settles. Something in it is still deciding."
+> **LOOK:** "Restorative Bile Tonic. I suppose it restores your bile. There are nine testimonials on the label, and they've all got the same handwriting."
+> **LISTEN:** "It's settling. Part of it is."
 
 **THE PICKAXES**
-> **LOOK:** "Picks, new. Heads tight, hafts bright. Optimism by the dozen, at a dollar ten."
-> **LISTEN:** "Nothing yet. A pick only learns to speak underground."
+> **LOOK:** "Picks! New ones, with tight heads and bright handles. That's a dollar ten, for a brand-new start."
+> **LISTEN:** "They're new. They haven't hit anything yet."
 
 **THE DYNAMITE CRATE**
-> **LOOK:** "Dynamite, stored beside the stove, which tells you everything about the proprietor's understanding of the product."
-> **LISTEN:** "Nothing. It is either perfectly safe or saving itself."
+> **LOOK:** "That's dynamite, and that's the stove. I looked from one to the other for a while. He just smiled."
+> **LISTEN:** "Either it's perfectly safe, or it's saving itself up."
 
 **THE STOVE**
-> **LOOK:** "The stove around which the town's opinions are formed each evening. Stand close and you can feel yesterday's arguments."
-> **LISTEN:** "Iron, ticking as it cools. It talks most after everyone has gone."
+> **LOOK:** "This is where the town makes up its mind. They all come and sit round it every evening. If you stand close, you can still feel yesterday's argument."
+> **LISTEN:** "The fire's muttering. It's been listening to them for twelve years, and I think it's picked it up."
 
 **THE CALICO**
-> **LOOK:** "A bolt of calico in a print called Prosperity. Small blue flowers. Nobody in this town has bought a dress in a year."
-> **LISTEN:** "Cloth. A held breath of a sound."
+> **LOOK:** "It's calico, with little blue flowers on it, and the pattern's called Prosperity! I'd buy the lot, if I knew anybody who wanted a dress."
+> **LISTEN:** "Cloth. It's like a breath that somebody's holding."
 
 **THE CATALOGUE**
-> **LOOK:** "Eleven hundred pages of the East, delivered to the edge of nowhere twice a year. The most-read book in the territory, scripture included."
-> **LISTEN:** "Pages easing. It exhales civilization."
+> **LOOK:** "Eleven hundred pages of everything there is! They send it out here twice a year. It's the most-read book in the territory, and I'm counting the Bible."
+> **LISTEN:** "The pages, breathing out. It smells of somewhere with sidewalks."
 
 **THE CATALOGUE — LADIES' NOTIONS**
-> **LOOK:** "Forty pages of buttons, ribbon, and collars. Someone has folded a corner down, and I hope they get their collar."
-> **LISTEN:** "Nothing. Longing is silent."
+> **LOOK:** "Forty pages of buttons, and ribbon, and collars. Somebody's folded a corner down. I hope she gets her collar."
+> **LISTEN:** "A lot of wishing, done quietly."
 
 **THE CATALOGUE — PATENT MACHINES**
-> **LOOK:** "Machines for washing, for churning, and for the improvement of posture. Every one endorsed by clergy."
-> **LISTEN:** "Nothing, and it's trying."
+> **LOOK:** "There's a machine for washing, and one for churning, and one for improving your posture, and they've all been endorsed by a clergyman!"
+> **LISTEN:** "You'd think you'd hear one of them."
 
 **THE CATALOGUE — FIREARMS**
-> **LOOK:** "Two pages of revolvers, between the hymnals and the hair oil, which is about where they sit in life as well."
-> **LISTEN:** "Nothing. Paper guns. The safest kind."
+> **LOOK:** "Two pages of revolvers, in between the hymnals and the hair oil. I suppose that's about the order you'd need them."
+> **LISTEN:** "A paper gun's the only kind I like."
 
 **THE CATALOGUE — MUSICAL INSTRUMENTS**
-> **LOOK:** "A parlor organ, freight paid, four months out. There is also an upright piano. I have read its description many times. It is spelled correctly and tuned by definition."
-> **LISTEN:** "I can nearly hear it. That is not the same as hearing it."
+> **LOOK:** "There's a parlor organ, and it'd take four months. And there's an upright! I've read what it says about that upright so often that I could sing it."
+> **LISTEN:** "I can very nearly hear it."
 
 **THE CATALOGUE — ORDER FORM**
-> **LOOK:** "The order form, in triplicate. One day I'll fill one in, and send it, and pay. Consolation's real currency is the promise of goods from elsewhere."
-> **LISTEN:** "Carbon paper, whispering everything twice."
+> **LOOK:** "The order form. You fill it in three times over, and you send it off, and it comes! One day I'm going to do that, and I'm going to pay for it, too."
+> **LISTEN:** "That's carbon paper. It whispers everything twice."
 
 ---
 
@@ -825,44 +825,44 @@ The only prose line in the entire room, on the correct spot:
 *Ten hotspots. The bell rope. The hymnal.*
 
 **THE BELL ROPE**
-> **LOOK:** "The rope drops through a hole in the ceiling from the church's own bell. Frayed at pulling height by six years of Reverend Sowerby's mornings."
-> **LISTEN:** "The rope creaks against the beam. The bell above holds its breath."
+> **LOOK:** "That's the rope, and it goes straight up to the bell. It's all frayed at one height. That's six years of the Reverend, first thing in the morning."
+> **LISTEN:** "The rope creaked on the beam. I held my breath. So did the bell, I think."
 
 **THE BELL** *(heard, not seen)*
-> **LOOK:** "You can't see it from here. You can see where the ceiling knows about it."
-> **LISTEN:** "A half-step flat, even in memory."
+> **LOOK:** "There it is, up through the ceiling! I've been wanting to have a word with you."
+> **LISTEN:** "It isn't even ringing, and it's a half step flat."
 
 **THE PEWS**
-> **LOOK:** "Eight pews, benched close. On Sundays the whole town fits in here, which tells you something about the size of the town and something about Sundays."
-> **LISTEN:** "Wood, easing. Six days of quiet with one loud one coming."
+> **LOOK:** "They're packed in close, and the whole town gets in here on a Sunday. I'd thought it was a bigger town."
+> **LISTEN:** "Wood, easing. It gets all week off, and then it gets the Reverend."
 
 **THE HYMNAL**
-> **LOOK:** "The hymnal, one copy per pew, tuned to whatever key the congregation reaches by verse two. There are pencil corrections in mine. They are wrong, but devout."
-> **LISTEN:** "Pages. A soft chord of paper."
+> **LOOK:** "There's one for every pew. Somebody's been through mine with a pencil, correcting it. He's got every one of them wrong, and you can tell he prayed over it."
+> **LISTEN:** "The pages came down together, all in one soft chord."
 
 **THE PULPIT**
-> **LOOK:** "Built tall by a carpenter who admired authority. Sowerby preaches from beside it, which the carpenter would have taken hard."
-> **LISTEN:** "Nothing. It keeps the sermons it was promised."
+> **LOOK:** "What a pulpit! You could review troops from that. The Reverend stands beside it. I don't think anybody's told the carpenter."
+> **LISTEN:** "It's still got every sermon that it was promised."
 
 **THE MEETING TABLE**
-> **LOOK:** "The hall's other life: a long table where the town votes on things it has already decided at the Nugget."
-> **LISTEN:** "A wobble in one leg. Democracy, structurally."
+> **LOOK:** "It's a town hall as well, when it isn't a church. This is where they all come and vote on whatever they decided at the Nugget."
+> **LISTEN:** "One leg wobbles. I expect that's democracy."
 
 **THE STOVE, CHURCH-SIZED**
-> **LOOK:** "A stove that heats the near half of the room. Salvation, like heat, reaches the back pews late."
-> **LISTEN:** "Ticking iron. It preaches in the cold months."
+> **LOOK:** "It's a big stove, for a church, and it still only heats the front half. If you're late, you're cold. I think that's on purpose."
+> **LISTEN:** "Iron, ticking. It's preaching away in there, and it doesn't charge."
 
 **THE WINDOW GLASS**
-> **LOOK:** "Plain glass, no colors. The territory does its own stained glass at dawn and dusk, and the church accepts the donation."
-> **LISTEN:** "Wind. The glass thins it into something nearly sung."
+> **LOOK:** "It's plain glass. It hasn't got any colors in it. They get the sunset free, and I think that's very sensible."
+> **LISTEN:** "That's only the wind. The glass gets hold of it, though, and it's very nearly singing."
 
 **THE COLLECTION PLATE**
-> **LOOK:** "Brass, dented, honest. It has held buttons, promissory notes, and once, famously, a nugget nobody would afterward claim."
-> **LISTEN:** "A ring when set down. It sounds fuller than it is, which is a kindness."
+> **LOOK:** "It's a brass plate, and it's had some knocks. They've had buttons in it, and promises, and once, they say, a nugget! Nobody'd own up to the nugget."
+> **LISTEN:** "It's got a ring to it that's fuller than what's in it. I call that kind."
 
 **THE DOOR, ALWAYS UNLOCKED**
-> **LOOK:** "No lock on a church door, Sowerby says, and no hinge oiled either — so the door announces every sinner at full volume."
-> **LISTEN:** "The hinge, rehearsing."
+> **LOOK:** "The Reverend won't have a lock on a church door, and he won't have the hinge oiled, either. So you can always get in, and everybody always knows."
+> **LISTEN:** "The hinge, practicing."
 
 ---
 
@@ -899,24 +899,24 @@ The only prose line in the entire room, on the correct spot:
 *Five hotspots.*
 
 **THE ROAD**
-> **LOOK:** "Rutted a foot deep by everything the diggings ever needed. The town pours up this road each morning and drains back each night."
-> **LISTEN:** "Wind in the ruts. The road hums when it's empty, like a bottle."
+> **LOOK:** "It's rutted a foot deep. The whole town goes up this in the morning, and the whole town comes down it again at night."
+> **LISTEN:** "The wind gets down in the ruts, and the whole road hums, like a man blowing on a bottle."
 
 **THE MILE POST**
-> **LOOK:** "A post with distances: THE CLAIMS 1 MI. TOWN 1 MI. Both sides written by men certain the other direction was the mistake."
-> **LISTEN:** "It knocks in the wind. A slow, patient count."
+> **LOOK:** "THE CLAIMS, 1 MI. TOWN, 1 MI. So I'm exactly in the middle of nowhere! It's nice to have it confirmed."
+> **LISTEN:** "It knocks in the wind. It's counting something, very patiently."
 
 **THE BOOT** *(abandoned)*
-> **LOOK:** "One boot, upright, beside the road, weathered to stone. Everyone knows it. Nobody moves it. It is the district's smallest monument."
-> **LISTEN:** "Nothing. It has said its piece."
+> **LOOK:** "It's a boot. It's standing up by the side of the road, and it's been out in the weather so long that it's nearly stone. They all walk round it. I walked round it, too."
+> **LISTEN:** "It's said its piece, I think."
 
 **THE VIEW BACK AT TOWN**
-> **LOOK:** "From here Consolation is a shelf of painted fronts under a church spire, like crockery that argues."
-> **LISTEN:** "The town, reduced to its bell and its hammering."
+> **LOOK:** "That's Consolation! It's all lined up along there with its lights on, like china on a shelf. You'd never know it argued."
+> **LISTEN:** "It's shrunk right down to a bell and a hammer."
 
 **THE VIEW AHEAD**
-> **LOOK:** "The hills, opened up in a hundred places, brown wounds in green hide. Somewhere in that is everyone's fortune, still playing hard to get."
-> **LISTEN:** "Picks. Always, somewhere, picks."
+> **LOOK:** "That's the diggings! They've opened up those hills in a hundred places. There's a fortune up there somewhere, and it's playing hard to get."
+> **LISTEN:** "Picks. There are always picks, somewhere."
 
 ---
 
