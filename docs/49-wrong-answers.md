@@ -85,16 +85,16 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 9 — THE CLARION OFFICE
 
-**THE PRESS** · USE — "Frame offered to let me. Then he described the last man's sleeve. I withdrew the request and he printed that I had."
-**THE PRESS** · TALK_TO — "It has told more of this town's story than anyone alive, most of it invented. I keep my remarks neutral."
-**THE TYPE CASE** · PICK_UP — "The letter B, I notice, is nearly worn out. My name has been spending it."
-**BACK ISSUES** · PULL — "The stack is structural. Frame's filing system is masonry."
-**THE HEADLINE BOARD** · CLOSE — "Tomorrow's headline is chalked and facing the street. There is no closing the news. I have asked."
+**THE PRESS** · USE — "He did offer. Then he told me what it did to somebody's sleeve, and I said another day, and he wrote that down."
+**THE PRESS** · TALK_TO — "It's told more of this town's story than anyone alive, and made up most of it. I said it was looking well, and left it there."
+**THE TYPE CASE** · PICK_UP — "The B's just about worn out. It's my name that's been spending it."
+**BACK ISSUES** · PULL — "I think that pile's holding the wall up. He doesn't file them so much as build with them."
+**THE HEADLINE BOARD** · CLOSE — "That's tomorrow's headline, chalked up and facing the street. You can't close the news. I asked."
 
 *New lines, errata 123 (Tyler, 2026-11-06, the permission of errata 113-114, for the rooms players click most):*
-**THE INK** · USE — "It'd be on my hands for a week. Frame's had it on his for twelve years and calls it a tan."
-**THE SPIKE** · PICK_UP — "Stories that didn't run. I'm leaving them. At least two of them are probably about me."
-**FRAME'S DESK** · OPEN — "There's no drawer. There's only more desk, further down."
+**THE INK** · USE — "It'd be on my hands for a week. It's been on Mr. Frame's for twelve years. He says it's a tan."
+**THE SPIKE** · PICK_UP — "They didn't run, and I'm going to let them rest. At least two of them are probably about me."
+**FRAME'S DESK** · OPEN — "I went in up to the elbow, and there isn't a drawer. There's only more desk."
 
 ## ROOM 11 — FANSHAWE'S OFFICE
 
@@ -192,11 +192,11 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 15 — THE LIVERY STABLE
 
-**GRIEVANCE** · USE — "I don't use Grievance. I am, if she consents, briefly adjacent to her purposes."
-**GRIEVANCE** · PUSH — "I've pushed buildings with more give."
-**GRIEVANCE'S BLANKET** · PICK_UP — "She turned her head one inch. I returned the blanket two inches. We understand each other."
-**THE ANVIL** · PICK_UP — "It occurred to me. It stopped occurring to me almost immediately."
-**THE HAY LOFT** · USE — "The ladder is worn bright by men sleeping off their optimism. I've got a room. For now. I insist on the distinction."
+**GRIEVANCE** · USE — "You don't use Grievance. If she's willing, you get to be going the same way."
+**GRIEVANCE** · PUSH — "I've pushed buildings, and felt more give."
+**GRIEVANCE'S BLANKET** · PICK_UP — "She turned her head an inch. I put it back where it was, and then a bit further back than that. I feel we understand each other."
+**THE ANVIL** · PICK_UP — "It crossed my mind. It kept going."
+**THE HAY LOFT** · USE — "That's for men who are sleeping off their hopes. I've got a room! At the moment. I'd like that remembered."
 
 ## ROOM 16 — OZYMANDIA'S TENT
 
@@ -316,10 +316,10 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 30 — MOTT'S SUPPOSED SITE
 
-**THE BEDROCK** · USE — "Ten thousand men, with brushes. There is nothing left to do to this stone except apologize."
-**THE SURVEY STAKE** · PICK_UP — "Whichever replica it is, taking it would make me the fourth thief of a fake of a lie. There are depths, and I have a claim in them already."
-**THE INITIALS** · USE — "There is no room left to carve. The proof is fully subscribed."
-**THE SITE ENTIRE** · TALK_TO — "'You could have been anywhere,' I told the famous nothing. The wind moved a sieve. I chose to hear an apology; nothing here corrects you."
+**THE BEDROCK** · USE — "There isn't anything left to do to this rock, unless somebody wants to say sorry to it."
+**THE SURVEY STAKE** · PICK_UP — "I'd be the fourth man to steal a fake of a thing that wasn't true to begin with. Even I can see that's a poor investment."
+**THE INITIALS** · USE — "There isn't room for a T. I could've managed a small G, but then nobody would've known it was me."
+**THE SITE ENTIRE** · TALK_TO — "'You could've been anywhere,' I said. A sieve fell over. I took it as an apology."
 
 ## ROOM 31 — THE FUNERAL
 

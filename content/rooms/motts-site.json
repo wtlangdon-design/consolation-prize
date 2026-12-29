@@ -24,22 +24,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Coins, pressed into the dirt at the center. Men have been leaving money here.",
+            "say": "There's money pressed into the dirt, right in the middle.",
             "repeat": [
-              "Pennies, mostly. A dime. A brass button. A gold tooth, which I regard as a serious commitment.",
-              "Nobody takes them. In a town that would pick a nail out of the road, nobody takes them."
+              "It's mostly pennies. A dime. A brass button. And a gold tooth! Whoever that was, he meant it.",
+              "Not a coin's been taken. In this town they'd have a nail out of the road before it stopped rolling, and they've left this alone. I find I like them for it."
             ],
             "then": [
-              "I don't know what for, and I don't think they do."
+              "People have been leaving it here. I don't know what for. I don't think they do, either."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind across the coins, a thin tin whisper, like change in a pocket a long way off.",
+            "say": "The wind, going over the coins. A little tin whisper, like change in a pocket a long way off.",
             "repeat": [
-              "A coin settling as the dirt dries around it.",
-              "Nothing. Whatever they paid for has not been delivered."
+              "One of them's settling as the dirt dries. It's making itself at home.",
+              "No answer yet. They paid in advance, too."
             ]
           }
         ]
@@ -63,25 +63,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The original stake from Mott's filing, or the fourth replica of it — the first three were stolen by admirers. The town cannot agree which this is, and guards it either way.",
+            "say": "The very stake that Mott drove! Or else it's the fourth copy.",
             "repeat": [
-              "It is painted, which no survey stake is. Admirers paint it every spring.",
-              "A small brass plaque at its foot reads ORIGINAL. The plaque has been replaced twice."
+              "It's been painted. You don't paint a survey stake. They do it fresh every spring, like a fence.",
+              "There's a tiny brass plaque that says ORIGINAL. They've had to replace the plaque twice."
+            ],
+            "then": [
+              "Admirers stole the first three. They guard this one just the same, in case."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "It hums when the wind crosses the shaft. The site's one note, played on a lie.",
+            "say": "It hums, when the wind crosses the shaft! One note. I wish it were a better one.",
             "repeat": [
-              "The hum again, over the shaft: one note, a little sharp, held for as long as there is wind.",
-              "Nothing, in the lull. A lie at rest sounds exactly like the truth at rest."
+              "The same note again, just a little sharp. It'll hold it as long as the wind does.",
+              "A lull. I stood there with my ear against a copy of a stake, waiting. I expect it gets that a lot."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "Whichever replica it is, taking it would make me the fourth thief of a fake of a lie. There are depths, and I have a claim in them already."
+        "PICK_UP": "I'd be the fourth man to steal a fake of a thing that wasn't true to begin with. Even I can see that's a poor investment."
       }
     },
     {
@@ -97,28 +100,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Carved into the one standing post: initials, dozens deep, overwritten into a texture.",
+            "say": "Initials, dozens deep, cut right over the top of one another.",
             "repeat": [
-              "Dates too. The oldest are eleven years old and the newest is this week. Proof, it turns out, needs constant renewal.",
-              "There is no room left to carve, and somebody has started on the back of the post."
+              "There are dates. The first is eleven years back, and the last one's this week! You'd think word would get round.",
+              "The front's full, so they've started on the back. I looked for a gap. I'm not proud of it."
             ],
             "then": [
-              "Every man who ever proved the site empty signed the proof."
+              "They all came to prove there was nothing here, and then every one of them signed it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. The names have said their piece.",
+            "say": "All those men, and they've all finished talking.",
             "repeat": [
-              "Nothing. Dozens of men, all done talking.",
-              "Wood ticking in the sun. The post is drying out, one name at a time."
+              "A good strong post, with a little less post in it all the time.",
+              "The wood's drying out, with a tick, a name at a time."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "There is no room left to carve. The proof is fully subscribed."
+        "USE": "There isn't room for a T. I could've managed a small G, but then nobody would've known it was me."
       }
     },
     {
@@ -134,22 +137,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A stone, with MOTT cut into it by somebody who cared. It is not a claim marker.",
+            "say": "MOTT, it says. That's all. It isn't a claim marker, and it isn't a grave.",
             "repeat": [
-              "The letters are cut deep and straight. Whoever did it had time, a good chisel and no particular reason.",
-              "There are dried flowers at its foot. Somebody comes here to remember a man nobody can describe."
+              "Those letters are cut good and deep, and dead straight. He had a fine chisel, and all afternoon.",
+              "I took my hat off to it. I don't know why. There's nobody under it. Everyone else seems to, so I didn't like to be the one who didn't."
             ],
             "then": [
-              "It is not anything. Somebody carved it because there was nothing here to look at."
+              "I think there was nothing here to look at, and somebody couldn't stand it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A beetle, walking the groove of a letter. It takes the O very slowly.",
+            "say": "A beetle, walking round inside the letters. It's taking its time over the O.",
             "repeat": [
-              "Nothing. Stone, with a name in it, keeping it.",
-              "Wind across the letters, a faint whistle in the M."
+              "Stone, holding on to a name for somebody.",
+              "The wind, whistling a little in the M. That's a very low M."
             ]
           }
         ]
@@ -173,22 +176,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A windlass over the deepest shaft, rope long gone.",
+            "say": "A windlass, over the deepest shaft of the lot.",
             "repeat": [
-              "The crank is worn to the shape of a hand. Several hands. The same shape.",
-              "The shaft below it is boarded over. Somebody fell in once, I am told, and found nothing there either."
+              "The crank's worn to the shape of a hand. It must've been a hundred different hands. It's only the one shape.",
+              "The bucket's still on the rope. Somebody hung it up ready for the next man. That was thoughtful, or else it was mean."
             ],
             "then": [
-              "It lowered a decade of hope down a hole and hauled up gravel."
+              "They let men down it for ten years, full of hope, and wound up gravel."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The frame moans in the wind. It has earned it.",
+            "say": "It moaned! That was the wind, in the frame. I said 'I know' before I could stop myself.",
             "repeat": [
-              "A slow creak as the wind turns the drum half an inch and lets it go.",
-              "The moan again, longer. The frame and the wind have been at this for years."
+              "A creak. The wind's turned the drum half an inch, and thought better of it.",
+              "The rope, turning on itself. It's been up and down that hole for ten years, and it's come up empty, too."
             ]
           }
         ]
@@ -212,19 +215,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Fresh. Somebody was here this week, and dug, in ground that has been dug four hundred times, and went home.",
+            "say": "This one's fresh! Somebody's been out here this week, and dug, in the most dug-up ground in the territory, and gone home.",
             "repeat": [
-              "Neat work, square corners. He took care, digging in ground he must have known was empty.",
-              "The spoil is heaped on the side facing town, so nobody would see him from there."
+              "It's lovely work. Square corners. He took his time over it, and he must've known.",
+              "He's heaped the dirt on the side facing town, so they couldn't see him at it. I won't say anything."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing.",
+            "say": "Dirt, still finding its place.",
             "repeat": [
-              "Nothing. He has gone home.",
-              "Dirt crumbling at the edge. The ground is filling it back in, patiently, as it does."
+              "Whoever he is, he's gone home. I hope there's supper.",
+              "The edge is crumbling. It'll have filled itself in by the time the next one comes."
             ]
           }
         ]
@@ -248,19 +251,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "From here the town is a smudge of chimney smoke and one bright steeple, keeping an eye on the place.",
+            "say": "A row of little lights, and one tall steeple, keeping an eye on me.",
             "repeat": [
-              "The road between is worn by pilgrims, going out hopeful and coming back the same, which is a kind of faith.",
-              "From the famous nothing, Consolation looks like something. It is the best view of it in the district."
+              "The path between's been worn flat. They come out hopeful, and they go back, and then they come out again. I suppose that's faith.",
+              "If you stand in the middle of nothing, Consolation looks like something! I've never seen it look better."
+            ],
+            "then": [
+              "I've only just got here, and I'm already pleased to see it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The bell, very thin, carried on the wind.",
+            "say": "The bell, very thin, when the wind's right. I can't help marking it.",
             "repeat": [
-              "Hammering, small and far. Somebody is building something on top of all this.",
-              "Nothing for a moment, then the bell again, as though the town had remembered itself."
+              "Hammering, a long way off. They're still building it.",
+              "A bit of a hush, and then the bell again, as if the town had just remembered itself."
             ]
           }
         ]
@@ -279,19 +285,30 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "From the famous nothing, you can just see my worthless something — one ridge over, unregarded, mine. Nobody has ever dug there twice.",
+            "when": {
+              "T_SWINDLED": true
+            },
+            "sceneLine": true,
+            "say": "If I stand on my toes I can just see my claim! One ridge over, not much to look at, and mine. Nobody's bothered to dig there twice.",
             "repeat": [
-              "From here it looks exactly like every piece of ground in between, which is its own kind of camouflage.",
-              "I can see my marker from here if I squint, leaning the way it leans."
+              "You couldn't pick it out from here if you didn't know. I know, though.",
+              "That's my marker, if I squint. It's leaning. I'd know that lean anywhere."
+            ]
+          },
+          {
+            "say": "There's a bare little hill, one ridge over, with a post in it. Nobody's bothered to dig there twice. After this place, that's practically a recommendation.",
+            "repeat": [
+              "It looks like every other bit of ground between here and there. I don't know what made me pick it out.",
+              "That post's leaning. I'd straighten it, if it were mine."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Quiet, from that direction. It has never had anything to say. I find I like it for that.",
+            "say": "All quiet over there. I like that in a hill.",
             "repeat": [
-              "Still quiet from over there. It is very good at it.",
-              "Nothing from that direction. It is the most restful thing I own."
+              "Still quiet. It's very good at it.",
+              "I waved. It's possible I'm getting too fond of it."
             ]
           }
         ]
@@ -315,22 +332,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Broken sieves and worn pans, discarded where the last hopeful stood.",
+            "say": "Broken sieves, and pans worn out, right where the last hopeful man was standing.",
             "repeat": [
-              "A pan with its bottom worn clean through. Somebody swirled until there was nothing left to swirl with.",
-              "The meshes get finer toward the top of the pile. The hopes got smaller and so did the holes."
+              "This pan's got no bottom left! He went on swirling until there was nothing to swirl with.",
+              "The sieves get finer toward the top of the pile. The hopes were getting smaller, so they made the holes smaller, too."
             ],
             "then": [
-              "The tools give up before the men, but not by much."
+              "The tools gave up before he did. Only just, I think."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Mesh, buzzing faintly in the gusts. The pile still sifts the wind.",
+            "say": "The wind's in the mesh. It's still sifting.",
             "repeat": [
-              "A rattle as a gust goes through: tin, wire and patience, all past use.",
-              "Nothing between gusts. The pile waits for the wind like everything else here."
+              "A gust, and the whole pile rattles. It's got a bit of life in it yet.",
+              "They've stopped. They're waiting for the wind, like the rest of us out here."
             ]
           }
         ]
@@ -354,25 +371,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Scraped clean as a plate. Men have gone over this stone with brushes. With brushes.",
+            "say": "You could eat off that. They've gone over it with brushes! I mean it. Brushes.",
             "repeat": [
-              "There are scratches in it from every tool the Mercantile has ever sold, in roughly the order it sold them.",
-              "It is the cleanest rock in the district and the least interesting. I've looked at it longer than it deserves, in honor of everyone else who did."
+              "It's got a scratch from every tool the Mercantile's ever sold. You could read them off in order, like a receipt.",
+              "It's the cleanest rock I've ever seen, and there's not one interesting thing about it. I gave it a good long look anyway. Everybody else has."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Stone that has answered the same question ten thousand times.",
+            "say": "Nothing. It's been asked before.",
             "repeat": [
-              "Nothing. It has had nothing to hide for twelve years, and has said so, under brushes.",
-              "Nothing. Brushed by ten thousand men, it has nothing left to confide."
+              "I tapped it. It gave me the same answer it gave the others.",
+              "Stone. It's told the truth for twelve years, and they keep coming back with brushes."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "Ten thousand men, with brushes. There is nothing left to do to this stone except apologize."
+        "USE": "There isn't anything left to do to this rock, unless somebody wants to say sorry to it."
       },
       "walkTo": {
         "x": 950,
@@ -393,22 +410,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Spoil heaps, grown into small hills of their own.",
+            "say": "They've dug out so much dirt that it's turned into hills!",
             "repeat": [
-              "Grass has started on the oldest heap. Even nature has stopped waiting for a result.",
-              "Somebody has sifted the heaps too, and heaped the siftings. It is heaps all the way down."
+              "There's grass coming up on the oldest one. It got tired of waiting to see how things turned out.",
+              "Somebody's been through the heaps with a sieve, and put what came out of it in a heap."
             ],
             "then": [
-              "The site has produced a new landscape and no gold."
+              "They've made a whole new landscape here, and not a cent."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Gravel trickling down a slope: a small, dry, continual surrender.",
+            "say": "Gravel, trickling down the side. It's a very small giving up, over and over.",
             "repeat": [
-              "A scrabble on the warm side. A lizard, probably, minding the property.",
-              "Nothing. Dirt that has been looked through has nothing left to say."
+              "A scrabble, down low. Something lives here! I'm glad somebody's got some use out of it.",
+              "Dirt that's been looked through twice. It's got no secrets left."
             ]
           }
         ]
@@ -442,10 +459,10 @@
             "say": "The famous nothing, resting. The pilgrims have stopped coming — the gold has an address now, and it was never this one. The moon can have its claim back."
           },
           {
-            "say": "The most famous forty feet in the territory, excavated to bedrock and below by twelve years of certainty. It looks like the moon, if the moon had been disappointed in.",
+            "say": "So this is it! The most famous forty feet in the territory, dug down to the rock and then a bit further. It looks like the moon, if the moon had let everybody down.",
             "repeat": [
-              "Turned over so many times that it is no longer ground so much as an opinion about where ground used to be.",
-              "There is a bench at the edge for pilgrims. It faces the diggings the way pews face an altar."
+              "It's been turned over so often that I don't think it's ground any more. It's more of an argument.",
+              "I came out here to laugh at it. I got as far as the edge. They were all so sure."
             ]
           }
         ],
@@ -461,16 +478,19 @@
             "say": "Wind in the workings, same as ever. It sounds different when it is no longer lying to anyone."
           },
           {
-            "say": "Wind in the workings. A hollow instrument, played badly.",
+            "say": "Wind in the workings.",
             "repeat": [
-              "Nothing. Nothing whatsoever. It's the emptiest sound I've heard since I arrived.",
-              "The wind, and under it, faint and far off, somebody's pick. Even here, somebody is still checking."
+              "I've never heard so much nothing in one place. I tried humming, and it didn't care for it.",
+              "The wind, and under that, a long way off, somebody's pick. Even now!"
+            ],
+            "then": [
+              "It's a big hollow instrument, and nobody's ever taught it a tune."
             ]
           }
         ]
       },
       "overrides": {
-        "TALK_TO": "'You could have been anywhere,' I told the famous nothing. The wind moved a sieve. I chose to hear an apology; nothing here corrects you."
+        "TALK_TO": "'You could've been anywhere,' I said. A sieve fell over. I took it as an apology."
       }
     },
     {
@@ -486,19 +506,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Perhaps four hundred separate diggings, overlapping. Ten thousand men have come here, individually, each certain that the others had looked in the wrong place.",
+            "say": "There must be four hundred holes here! Ten thousand men came, one at a time, and every one of them thought the others had been looking in the wrong place.",
             "repeat": [
-              "They overlap so completely that nobody can say where one man's hope ended and the next began.",
-              "One pit still has a ladder in it. The man who climbed out did not come back for it."
+              "They run into each other. You couldn't say where one man's hole stops and the next man's starts. They probably couldn't, either.",
+              "One's a bit deeper than all the rest, and then it stops, halfway through a shovelful. I hope that was good news from home."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind dropping into the nearest pit and coming out of another, farther off.",
+            "say": "The wind goes down this one, and it comes up out of that one.",
             "repeat": [
-              "Loose dirt sliding back into a pit, slowly refilling what was emptied.",
-              "Nothing. Four hundred holes, every one keeping the same secret, which is that there isn't one."
+              "Loose dirt, sliding back in. It isn't in any hurry. It's got all of them to do.",
+              "Four hundred holes, all keeping the same secret. There isn't one."
             ]
           }
         ]
@@ -525,19 +545,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The way back to the road. Behind me, the most dug-over ground in the territory. Ahead, a road nobody has ever bothered to dig.",
+            "say": "The way back. It's the most dug-over ground in the territory, and then there's a road, and not one of them ever thought to try the road.",
             "repeat": [
-              "Pans left at the edge, where men set them down for the walk back and never picked them up again.",
-              "Every man who has walked out this way was sure of something on the way in."
+              "They put their pans down here, at the edge, for the walk back. Then they leave them. I'd have thought you'd want your pan.",
+              "Everybody who ever came in this way was certain of something."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind across all those holes behind me. It sounds like a church organ that has given up.",
+            "say": "The wind, over all those holes. It's a church organ that's lost its place.",
             "repeat": [
-              "The road, out of sight, and empty.",
-              "A pan shifting on the stones as the night cools it."
+              "The road, just over the rise, with nobody on it.",
+              "A pan, shifting on the stones as the night cools it."
             ]
           }
         ]

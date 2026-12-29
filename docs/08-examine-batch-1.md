@@ -202,23 +202,23 @@
 *Seven hotspots. The most-dug ground in the territory. Nothing has ever been in it.*
 
 **THE GROUND**
-> **LOOK:** "Turned over so many times that it is no longer ground so much as an opinion about where ground used to be."
-> **LISTEN:** "Nothing. Nothing whatsoever. It's the emptiest sound I've heard since I arrived."
+> **LOOK:** "It's been turned over so often that I don't think it's ground any more. It's more of an argument."
+> **LISTEN:** "I've never heard so much nothing in one place. I tried humming, and it didn't care for it."
 
 **THE PITS**
-> **LOOK:** "Perhaps four hundred separate diggings, overlapping. Ten thousand men have come here, individually, each certain that the others had looked in the wrong place."
+> **LOOK:** "There must be four hundred holes here! Ten thousand men came, one at a time, and every one of them thought the others had been looking in the wrong place."
 > **LISTEN:** "Nothing."
 
 **THE OFFERINGS**
-> **LOOK:** "Coins, pressed into the dirt at the center. Men have been leaving money here. I don't know what for, and I don't think they do."
+> **LOOK:** "There's money pressed into the dirt, right in the middle. People have been leaving it here. I don't know what for. I don't think they do, either."
 > **LISTEN:** "Nothing."
 
 **A NEW DIGGING**
-> **LOOK:** "Fresh. Somebody was here this week, and dug, in ground that has been dug four hundred times, and went home."
-> **LISTEN:** "Nothing."
+> **LOOK:** "This one's fresh! Somebody's been out here this week, and dug, in the most dug-up ground in the territory, and gone home."
+> **LISTEN:** "Dirt, still finding its place."
 
 **THE VIEW BACK TO TOWN** · **THE SPOIL HEAPS** · **THE MARKER STONE**
-> *(The marker stone — **LOOK:** "A stone, with MOTT cut into it by somebody who cared. It is not a claim marker. It is not anything. Somebody carved it because there was nothing here to look at." **LISTEN:** "Nothing.")*
+> *(The marker stone — **LOOK:** "MOTT, it says. That's all. It isn't a claim marker, and it isn't a grave. I think there was nothing here to look at, and somebody couldn't stand it." **LISTEN:** "Nothing.")*
 
 ---
 

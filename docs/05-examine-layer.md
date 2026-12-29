@@ -314,20 +314,20 @@ Twelve rooms, fully written. These include every load-bearing room and every spe
 *Nine hotspots.*
 
 **THE TYPE CASE**
-> **LOOK:** "Lead type in wooden trays. The B is worn nearly flat."
-> **LISTEN:** "Nothing. It's lead, and it has nothing to add."
+> **LOOK:** "All the letters, in trays, in lead. The B's nearly worn flat. I'd like to think that's me!"
+> **LISTEN:** "Lead. It'll say anything you like, but you've got to ask it."
 
 **THE PRESS**
-> **LOOK:** "A flatbed press of considerable age, operated by a man of considerable enthusiasm."
-> **LISTEN:** "It knocks on the return stroke. It has been knocking for years and it will not be attended to."
+> **LOOK:** "What a machine! It's a good deal older than Mr. Frame, and it's got nearly as much energy."
+> **LISTEN:** "There's a knock in it, on the way back. It's been there for years, and he won't have it seen to."
 
 **BACK EDITIONS**
-> **LOOK:** "Twelve years of the *Clarion*. The Mott story runs on the front page of one issue in three, and has for twelve years, with nothing new in it."
-> **LISTEN:** "Paper. Rather a lot of it."
+> **LOOK:** "Twelve years of the Clarion! Mott's on the front of every third one, and there's nothing new in any of them."
+> **LISTEN:** "That's a lot of paper to be keeping so quiet."
 
 **THE MOTT PHOTOGRAPH**
-> **LOOK:** "The only known likeness of Obadiah Mott. It has the look of a photograph that has done other work."
-> **LISTEN:** "Nothing. A photograph keeps its own counsel."
+> **LOOK:** "That's Obadiah Mott! It's the only picture of him there is. It's got the look of a photograph that's had other jobs."
+> **LISTEN:** "He's keeping it to himself, whatever it is."
 
 **FRAME'S DESK** · **THE INK** · **THE SPIKE** · **THE WINDOW** · **THE SCHEDULE BOARD** — *(working script)*
 
@@ -735,36 +735,36 @@ The only prose line in the entire room, on the correct spot:
 *Eight hotspots. Grievance is three of them.*
 
 **GRIEVANCE**
-> **LOOK:** "A mule of settled convictions. I like her enormously. It isn't mutual yet. She has looked at me once, fully, and reached a verdict she sees no reason to revisit."
-> **LISTEN:** "Breathing, slow and deliberate. She is not asleep. She is declining to participate."
+> **LOOK:** "A mule with firm opinions, and I like her enormously! It isn't mutual yet. She's looked at me once, all the way up and all the way down, and she doesn't need to do it again."
+> **LISTEN:** "She's breathing, slow and steady. She isn't asleep. She's just not taking part."
 
 **GRIEVANCE'S BLANKET**
-> **LOOK:** "Her blanket, striped, older than the stable. It's hers. I've been told so, and she's confirmed it with a look."
-> **LISTEN:** "Wool and straw. A warm quiet."
+> **LOOK:** "That's her blanket, the striped one. It's older than the stable. He told me it was hers, and then she looked at me, and told me again."
+> **LISTEN:** "Wool, and straw, and a good warm hush."
 
 **GRIEVANCE'S FEED BIN**
-> **LOOK:** "Oats, at a level she monitors precisely. The livery man says she can count. He says it without smiling."
-> **LISTEN:** "A shift of grain. She heard me look."
+> **LOOK:** "Oats, and she knows how many, to the oat. The livery man says she can count. I laughed. He didn't."
+> **LISTEN:** "The grain shifted. She heard me look."
 
 **THE STALLS**
-> **LOOK:** "Six stalls, one occupied. The others hold hay, a broken sulky, and the general storage of a town that keeps everything."
-> **LISTEN:** "Boards, warm and creaking. The building digests."
+> **LOOK:** "Six stalls, and one mule who matters. The rest have got hay in them, and a broken sulky, and whatever the town can't quite throw out."
+> **LISTEN:** "Warm boards, creaking. I think the building's just had its dinner."
 
 **THE TACK WALL**
-> **LOOK:** "Harness, bridles, and collars, hung by size. A history of horses this town no longer has."
-> **LISTEN:** "Leather straps, touching in the draft. A dry conversation."
+> **LOOK:** "Bridles, and harness, and collars, all hung up by size. There used to be a lot more horses in this town. You can count them off the hooks."
+> **LISTEN:** "The straps, touching each other in the draft. It's a dry sort of chat."
 
 **THE ANVIL**
-> **LOOK:** "A shoeing anvil, cold more days than not. The ring of it, they say, used to be the town's clock."
-> **LISTEN:** "Nothing. It is saving its one note."
+> **LOOK:** "A shoeing anvil, stone cold. They say the whole town used to set its clocks by it. I'd have loved that."
+> **LISTEN:** "It's saving it up. It's only got the one note."
 
 **THE HAY LOFT**
-> **LOOK:** "Hay above, and a loft ladder worn brighter than any pew in the church."
-> **LISTEN:** "Straw settling, and something small making a home in it."
+> **LOOK:** "There's a hayloft, and a ladder up to it, and that ladder's been polished by more hands than any pew in the church."
+> **LISTEN:** "The straw's settling, and something very small's moving in."
 
 **THE STABLE DOORS**
-> **LOOK:** "Doors wide enough for a coach, opened to a gap wide enough for a man. The territory in one hinge."
-> **LISTEN:** "Wind through the gap, asking to come in. The doors hold their line."
+> **LOOK:** "They're wide enough for a coach, and he's got them open just wide enough for me. I try not to take it as advice."
+> **LISTEN:** "The wind's at the gap, asking if it can come in."
 
 ---
 
@@ -1123,32 +1123,32 @@ The only prose line in the entire room, on the correct spot:
 *Seven hotspots. Dug over by ten thousand men. Nothing there. Never was.*
 
 **THE SITE**
-> **LOOK:** "The most famous forty feet in the territory, excavated to bedrock and below by twelve years of certainty. It looks like the moon, if the moon had been disappointed in."
-> **LISTEN:** "Wind in the workings. A hollow instrument, played badly."
+> **LOOK:** "So this is it! The most famous forty feet in the territory, dug down to the rock and then a bit further. It looks like the moon, if the moon had let everybody down."
+> **LISTEN:** "Wind in the workings. It's a big hollow instrument, and nobody's ever taught it a tune."
 
 **THE BEDROCK**
-> **LOOK:** "Scraped clean as a plate. Men have gone over this stone with brushes. With brushes."
-> **LISTEN:** "Nothing. Stone that has answered the same question ten thousand times."
+> **LOOK:** "You could eat off that. They've gone over it with brushes! I mean it. Brushes."
+> **LISTEN:** "Nothing. It's been asked before."
 
 **THE OLD WINDLASS**
-> **LOOK:** "A windlass over the deepest shaft, rope long gone. It lowered a decade of hope down a hole and hauled up gravel."
-> **LISTEN:** "The frame moans in the wind. It has earned it."
+> **LOOK:** "A windlass, over the deepest shaft of the lot. They let men down it for ten years, full of hope, and wound up gravel."
+> **LISTEN:** "It moaned! That was the wind, in the frame. I said 'I know' before I could stop myself."
 
 **THE SIEVE PILE**
-> **LOOK:** "Broken sieves and worn pans, discarded where the last hopeful stood. The tools give up before the men, but not by much."
-> **LISTEN:** "Mesh, buzzing faintly in the gusts. The pile still sifts the wind."
+> **LOOK:** "Broken sieves, and pans worn out, right where the last hopeful man was standing. The tools gave up before he did. Only just, I think."
+> **LISTEN:** "The wind's in the mesh. It's still sifting."
 
 **THE INITIALS**
-> **LOOK:** "Carved into the one standing post: initials, dozens deep, overwritten into a texture. Every man who ever proved the site empty signed the proof."
-> **LISTEN:** "Nothing. The names have said their piece."
+> **LOOK:** "Initials, dozens deep, cut right over the top of one another. They all came to prove there was nothing here, and then every one of them signed it."
+> **LISTEN:** "All those men, and they've all finished talking."
 
 **THE SURVEY STAKE, ORIGINAL**
-> **LOOK:** "The original stake from Mott's filing, or the fourth replica of it — the first three were stolen by admirers. The town cannot agree which this is, and guards it either way."
-> **LISTEN:** "It hums when the wind crosses the shaft. The site's one note, played on a lie."
+> **LOOK:** "The very stake that Mott drove! Or else it's the fourth copy. Admirers stole the first three. They guard this one just the same, in case."
+> **LISTEN:** "It hums, when the wind crosses the shaft! One note. I wish it were a better one."
 
 **THE VIEW OF PROSPERITY**
-> **LOOK:** "From the famous nothing, you can just see my worthless something — one ridge over, unregarded, mine. Nobody has ever dug there twice."
-> **LISTEN:** "Quiet, from that direction. It has never had anything to say. I find I like it for that."
+> **LOOK:** "There's a bare little hill, one ridge over, with a post in it. Nobody's bothered to dig there twice. After this place, that's practically a recommendation."
+> **LISTEN:** "All quiet over there. I like that in a hill."
 
 ---
 

@@ -30,4 +30,7 @@
 **THE COLLARS** · *in Act I*
 - LOOK, *third* — "There's no box with my name on it. I give it a month."
 
+**THE VIEW OF PROSPERITY** · *from Mott's site, once he has bought it (errata 390)*
+- LOOK — "If I stand on my toes I can just see my claim! One ridge over, not much to look at, and mine. Nobody's bothered to dig there twice." · "You couldn't pick it out from here if you didn't know. I know, though." · "That's my marker, if I squint. It's leaning. I'd know that lean anywhere."
+
 **THE SIDEBOARD DRAWER** · *what the drawer in Fanshawe's office is called until Thad has seen what is in it.*

@@ -100,26 +100,26 @@
 
 **GRIEVANCE**
 > **LOOK:** "A mule. She has looked at me once, at length, and has not felt the need to do it again."
-> **LISTEN:** "Nothing. She is holding her breath. I am almost certain she is holding her breath."
+> **LISTEN:** "I think she's holding her breath. She's holding her breath until I go!"
 
 **GRIEVANCE'S STALL**
-> **LOOK:** "Her name is burned into the post. The other stalls are numbered. Somebody, at some point, decided this animal warranted a name."
-> **LISTEN:** "Nothing."
+> **LOOK:** "The others have got numbers, and she's got her name, burned right into the post! Somebody decided she'd earned it. I'd like to have been there."
+> **LISTEN:** "Straw, being stood on, very firmly."
 
 **GRIEVANCE'S BLANKET**
-> **LOOK:** "A blanket, folded, considerably better than the blanket on my bed."
+> **LOOK:** "It's folded, it's thick, and it's warm. It's a much better blanket than anybody's offered me! I've tried not to dwell on it."
 > **LISTEN:** "Nothing."
 
 **THE OTHER MULES**
-> **LOOK:** "Two mules, numbered, entirely willing to work. They are looking at Grievance the way a work crew looks at a man who has got away with something."
-> **LISTEN:** "Contented. They have no idea."
+> **LOOK:** "Two mules, with numbers, and they'll do anything you ask. They're both looking at Grievance as if they'd never realized you could just say no."
+> **LISTEN:** "Perfectly happy, the pair of them. I'm almost jealous."
 
 **THE TACK**
-> **LOOK:** "Harness, in good repair, hung in order. Whoever runs this stable is better at their trade than anybody else in town is at theirs."
-> **LISTEN:** "Leather. Nothing."
+> **LOOK:** "It's all mended, and it's all in order. I think I've found the best-run place in Consolation, and it's a stable."
+> **LISTEN:** "Leather, hanging about."
 
 **THE HAY** · **THE LIVERY MAN'S CHAIR** · **THE BOARD OF NAMES**
-> *(The board — **LOOK:** "Who has hired what, going back years. Twelve years ago somebody hired Grievance for four days and did not write down where they were going." **LISTEN:** "Nothing.")*
+> *(The board — **LOOK:** "Everybody who's hired an animal, going back for years. Twelve years ago somebody took Grievance for four days, and they never wrote down where they were going!" **LISTEN:** "Nothing.")*
 
 ---
 

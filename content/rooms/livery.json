@@ -120,19 +120,19 @@
             "say": "The chair, tipped back at the angle of a man who's seen everything once. Now he's seen me twice."
           },
           {
-            "say": "A kitchen chair tipped back against the wall at the exact angle of a man who has seen everything once.",
+            "say": "A kitchen chair, tipped against the wall. That's the angle of a man who's seen everything once, and wasn't in a hurry the first time.",
             "repeat": [
-              "The back legs are worn short. He has tipped it for so many years the chair has adapted.",
-              "It faces Grievance's stall. He sits where he can see her. I've yet to see her return the courtesy."
+              "He's tipped it for so many years that the back legs have worn short. It doesn't sit straight any more. It's found its calling.",
+              "It's facing Grievance's stall, so he can keep an eye on her. I've never seen her keep one on him."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A creak as it settles back onto four legs.",
+            "say": "A creak, and then it's back down on all four feet.",
             "repeat": [
-              "Nothing. It's waiting for him, and it can wait.",
-              "The chair ticks against the wall in the draft, as if he were still in it, rocking."
+              "It's waiting for him. It's a very patient chair.",
+              "It's rocking, very slightly, in the draft. I think he left it to mind the place."
             ]
           }
         ]
@@ -156,10 +156,10 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Who has hired what, going back years. Twelve years ago somebody hired Grievance for four days and did not write down where they were going.",
+            "say": "Everybody who's hired an animal, going back for years. Twelve years ago somebody took Grievance for four days, and they never wrote down where they were going!",
             "repeat": [
-              "Names, dates and animals, in a hand that gets more patient every year.",
-              "Some names have a line through them and the word PAID. Some have a line and the word GONE."
+              "Names, and dates, and animals. The handwriting gets more patient as it goes along.",
+              "Some of these are crossed off, and it says PAID. Some are crossed off, and it says GONE. I didn't like to ask."
             ],
             "set": {
               "T_BOARD_GRIEVANCE": true
@@ -168,10 +168,10 @@
         ],
         "LISTEN_TO": [
           {
-            "say": "A loose card, tapping at its pin. Somebody's hire, still trying to leave.",
+            "say": "One card's come loose, and it's tapping at its pin. It still wants to go somewhere.",
             "repeat": [
-              "Nothing. Paper pinned to wood, keeping accounts.",
-              "The pin rattles in the draft. Twelve years of comings and goings, held up by one nail."
+              "Card and pins. It's all written down. They don't need to talk about it.",
+              "The pin's rattling in the draft. That's a lot of coming and going to hang on one nail."
             ]
           }
         ]
@@ -198,22 +198,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Her blanket, striped, older than the stable. It's hers.",
+            "say": "That's her blanket, the striped one. It's older than the stable.",
             "repeat": [
-              "A blanket, folded, considerably better than the blanket on my bed.",
-              "It smells of mule, and of something older, like a coat kept in a cedar chest."
+              "It's folded, it's thick, and it's warm. It's a much better blanket than anybody's offered me! I've tried not to dwell on it.",
+              "It smells of mule, and something older. Cedar, I think. Somebody kept it nicely once."
             ],
             "then": [
-              "I've been told so, and she's confirmed it with a look."
+              "He told me it was hers, and then she looked at me, and told me again."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wool and straw. A warm quiet.",
+            "say": "Wool, and straw, and a good warm hush.",
             "repeat": [
-              "Straw, sifting out of the weave, one stalk at a time.",
-              "Nothing. It is the quietest thing in the stable, and it knows its worth."
+              "A bit of straw, working its way out of the weave.",
+              "It's the quietest thing in the stable, and I think that's what it cost."
             ]
           }
         ],
@@ -239,7 +239,7 @@
         ]
       },
       "overrides": {
-        "PICK_UP": "She turned her head one inch. I returned the blanket two inches. We understand each other."
+        "PICK_UP": "She turned her head an inch. I put it back where it was, and then a bit further back than that. I feel we understand each other."
       },
       "walkTo": {
         "x": 1328,
@@ -260,22 +260,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Oats, at a level she monitors precisely. The livery man says she can count.",
+            "say": "Oats, and she knows how many, to the oat. The livery man says she can count. I laughed.",
             "repeat": [
-              "The lid has a latch she has learned to work and a second latch she has decided not to, as a courtesy.",
-              "The level hasn't gone down while I've been here. She's watching me watch it."
+              "There are two latches on the lid. She's worked out the first one. She's worked out the second one as well, he says, but she leaves it alone, out of manners.",
+              "It hasn't gone down at all while I've been standing here. She's watching me watch it."
             ],
             "then": [
-              "He says it without smiling."
+              "He didn't."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A shift of grain. She heard me look.",
+            "say": "The grain shifted. She heard me look.",
             "repeat": [
-              "Grain settling, then a snort from the stall to let me know it was noted.",
-              "Nothing. She has stopped listening for me, which I take as a promotion."
+              "A rustle in the bin, and a snort from the stall. She'd like me to know that was noticed.",
+              "She's stopped listening for me! I think I've been promoted."
             ]
           }
         ],
@@ -321,28 +321,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A shoeing anvil, cold more days than not.",
+            "say": "A shoeing anvil, stone cold. They say the whole town used to set its clocks by it.",
             "repeat": [
-              "The face is worn into a shallow dish by forty years of hammering. It has outlasted every horse it shod.",
-              "A horseshoe hangs on the horn, half made. The smith left in the middle of a sentence."
+              "The top's been hammered into a dish. It's outlasted every horse it ever shod. It doesn't look smug about it, either.",
+              "There's half a horseshoe hanging on the end. The smith must've stopped for lunch, some years ago."
             ],
             "then": [
-              "The ring of it, they say, used to be the town's clock."
+              "I'd have loved that."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. It is saving its one note.",
+            "say": "It's saving it up. It's only got the one note.",
             "repeat": [
-              "Nothing, though I can hear it anyway: a high clean A, if it's any good. I'm not going to strike it to find out. I want to.",
-              "Nothing. An anvil at rest is the quietest iron there is."
+              "I'll bet that's an A. A high clean one! I'm not going to hit it and find out. I'd like it known that I want to.",
+              "Cold iron. Oh, I do want to hit it."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "It occurred to me. It stopped occurring to me almost immediately."
+        "PICK_UP": "It crossed my mind. It kept going."
       },
       "walkTo": {
         "x": 360,
@@ -363,22 +363,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Her name is burned into the post. The other stalls are numbered.",
+            "say": "The others have got numbers, and she's got her name, burned right into the post!",
             "repeat": [
-              "Her stall is swept and the others are not. The livery man has priorities, and they are a mule.",
-              "There are tooth marks along the top board. She has been working on it for years, without hurry."
+              "He's swept this one, and he hasn't swept the rest. A man's got to have priorities, and his is a mule.",
+              "There are teeth marks all along the top board. She's been at it for years. She isn't in a rush. She's going to win."
             ],
             "then": [
-              "Somebody, at some point, decided this animal warranted a name."
+              "Somebody decided she'd earned it. I'd like to have been there."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing.",
+            "say": "Straw, being stood on, very firmly.",
             "repeat": [
-              "Her tail swishing, at a tempo she sets.",
-              "Nothing. She is standing very still, which is how she listens."
+              "Her tail, swishing. She sets the time in here, and we all keep to it.",
+              "She's gone perfectly still. That's how she listens. I tried to stand up straighter."
             ]
           }
         ]
@@ -402,25 +402,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A mule of settled convictions. I like her enormously. It isn't mutual yet.",
+            "say": "A mule with firm opinions, and I like her enormously! It isn't mutual yet. She's looked at me once, all the way up and all the way down, and she doesn't need to do it again.",
             "repeat": [
-              "Her ears follow me round the stable. The rest of her does not consider me worth turning for.",
-              "She is the color of a wet saddle, and she is wearing her own opinion of me."
-            ],
-            "then": [
-              "She has looked at me once, fully, and reached a verdict she sees no reason to revisit."
+              "Her ears follow me all round the stable. The rest of her's waiting for a better reason.",
+              "She's the color of a wet saddle, and she's got lovely eyelashes. I told her so. I'd do it differently now."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Breathing, slow and deliberate. She is not asleep.",
+            "say": "She's breathing, slow and steady. She isn't asleep. She's just not taking part.",
             "repeat": [
-              "Nothing. She is holding her breath. I am almost certain she is holding her breath.",
-              "A long breath out through the nose. It is the most eloquent opinion anyone in this town has given me."
-            ],
-            "then": [
-              "She is declining to participate."
+              "I think she's holding her breath. She's holding her breath until I go!",
+              "A long breath, out through the nose. I've been insulted by experts, and that was the best yet."
             ]
           }
         ],
@@ -444,8 +438,8 @@
         ]
       },
       "overrides": {
-        "USE": "I don't use Grievance. I am, if she consents, briefly adjacent to her purposes.",
-        "PUSH": "I've pushed buildings with more give."
+        "USE": "You don't use Grievance. If she's willing, you get to be going the same way.",
+        "PUSH": "I've pushed buildings, and felt more give."
       },
       "walkTo": {
         "x": 1123,
@@ -466,19 +460,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Two mules, numbered, entirely willing to work. They are looking at Grievance the way a work crew looks at a man who has got away with something.",
+            "say": "Two mules, with numbers, and they'll do anything you ask. They're both looking at Grievance as if they'd never realized you could just say no.",
             "repeat": [
-              "Number Two is asleep standing up. Number One is pretending to be.",
-              "They are good mules. Nobody will ever name them."
+              "Number Two's asleep on his feet. Number One's only pretending, so as not to be sent anywhere.",
+              "They're good mules, and they've only got numbers. I call them Franz and Ludwig. I haven't told anyone."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Contented. They have no idea.",
+            "say": "Perfectly happy, the pair of them. I'm almost jealous.",
             "repeat": [
-              "Chewing, in two slightly different rhythms.",
-              "One of them sighs. It is a working sigh, and it means nothing by it."
+              "They're chewing in two different times. If one of them would only slow down a hair, it'd be a waltz.",
+              "One of them sighed. It wasn't about anything. It was only the end of a day."
             ]
           }
         ]
@@ -502,22 +496,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Harness, bridles, and collars, hung by size.",
+            "say": "Bridles, and harness, and collars, all hung up by size.",
             "repeat": [
-              "Harness, in good repair, hung in order. Whoever runs this stable is better at their trade than anybody else in town is at theirs.",
-              "One collar is enormous. It belonged to a horse the livery man still talks about, and nobody has oiled it since."
+              "It's all mended, and it's all in order. I think I've found the best-run place in Consolation, and it's a stable.",
+              "That collar's enormous! It belonged to a horse he still talks about. It's the only one up there that he hasn't oiled. I don't think he can."
             ],
             "then": [
-              "A history of horses this town no longer has."
+              "There used to be a lot more horses in this town. You can count them off the hooks."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Leather straps, touching in the draft. A dry conversation.",
+            "say": "The straps, touching each other in the draft. It's a dry sort of chat.",
             "repeat": [
-              "Leather. Nothing.",
-              "A buckle tapping in the draft, keeping a slow time of its own."
+              "Leather, hanging about.",
+              "There's a buckle tapping, nice and slow. I set my foot going with it before I noticed."
             ]
           }
         ]
@@ -541,25 +535,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Hay above, and a loft ladder worn brighter than any pew in the church.",
+            "say": "There's a hayloft, and a ladder up to it, and that ladder's been polished by more hands than any pew in the church.",
             "repeat": [
-              "Men sleep up there, by the look of the ladder, and the livery man does not ask.",
-              "Hay, and dust in the light, and the smell of a summer that happened somewhere else."
+              "Men sleep up there, from the look of the ladder. The livery man doesn't ask. I thought that was good of him.",
+              "It smells like a summer that happened to somebody else. I could stay under here all day."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Straw settling, and something small making a home in it.",
+            "say": "The straw's settling, and something very small's moving in.",
             "repeat": [
-              "A rustle, a squeak, and a silence that is pretending to be hay.",
-              "Nothing up there now. Whoever sleeps in it is out working, or trying to."
+              "A rustle. A squeak. And then somebody pretending to be hay.",
+              "Nobody home. Whoever sleeps up there's out looking for a fortune. I hope he leaves me some."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "The ladder is worn bright by men sleeping off their optimism. I've got a room. For now. I insist on the distinction."
+        "USE": "That's for men who are sleeping off their hopes. I've got a room! At the moment. I'd like that remembered."
       },
       "walkTo": {
         "x": 1220,
@@ -589,19 +583,19 @@
             "say": "Six stalls, one occupied, and the town's whole history in the others. I know which parts of it were true now. Not many."
           },
           {
-            "say": "Six stalls, one occupied. The others hold hay, a broken sulky, and the general storage of a town that keeps everything.",
+            "say": "Six stalls, and one mule who matters. The rest have got hay in them, and a broken sulky, and whatever the town can't quite throw out.",
             "repeat": [
-              "The broken sulky has a seat for one and a wheel for nobody.",
-              "One stall is stacked with folding chairs, which the town keeps here against the next funeral."
+              "That sulky's got one seat, and one wheel. You'd go round in a very comfortable circle.",
+              "This one's stacked with folding chairs. They keep them here for funerals. There's one with a cushion. I've got my eye on it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Boards, warm and creaking. The building digests.",
+            "say": "Warm boards, creaking. I think the building's just had its dinner.",
             "repeat": [
-              "A mouse in the empty stalls, taking inventory.",
-              "The boards again, warm and slow. The stable sounds like a big animal at rest."
+              "There's a mouse going through the empty ones, taking stock.",
+              "The boards again. It's like standing inside a big sleepy animal."
             ]
           }
         ]
@@ -628,19 +622,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Doors wide enough for a coach, opened to a gap wide enough for a man. The territory in one hinge.",
+            "say": "They're wide enough for a coach, and he's got them open just wide enough for me. I try not to take it as advice.",
             "repeat": [
-              "The hinges are new and the doors are not. Somebody repairs what moves and leaves what doesn't.",
-              "Grievance can see out through the gap from her stall. I suspect that is why it is that wide and no wider."
+              "New hinges, on very old doors. He mends what moves, and he lets the rest alone. I ought to live like that.",
+              "She can see the street through that gap, from her stall. I think that's why it's just that wide."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind through the gap, asking to come in. The doors hold their line.",
+            "say": "The wind's at the gap, asking if it can come in.",
             "repeat": [
-              "Main Street, narrowed to the width of the gap.",
-              "The wind, still asking. The doors, still saying no."
+              "Main Street, about two feet of it.",
+              "It's still asking. The doors are still thinking it over."
             ]
           }
         ]

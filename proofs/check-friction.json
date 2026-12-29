@@ -1417,6 +1417,12 @@
    "date": "2026-12-28",
    "kind": "reviewed",
    "why": "Tuned. The check never misfired; it was edited each time a room joined its list, which reads as a loosening. The list is now tests/data/voice-passed-rooms.json, and the check fails if a room comes off it."
+  },
+  {
+   "check": "tests/room-30.test.ts",
+   "date": "2026-12-28",
+   "kind": "loosened",
+   "why": "Not loosened: the view of Prosperity's lines for after the claim is bought are written in doc 134 (errata 390), so the test reads that document too. Every line must still be written in one."
   }
  ]
 }
