@@ -1446,7 +1446,7 @@
    "check": "tests/one-nothing.test.mjs",
    "date": "2026-12-29",
    "kind": "loosened",
-   "why": "One named exception: the abandoned row's blank marker, whose repeated \"Nothing.\" doc 08 designs and tests/still-to-write.test.mjs already allows. The rest of its room is still held to one."
+   "why": "One named exception: the abandoned row's blank marker, whose repeated \"Nothing.\" doc 08 designs and tests/still-to-write.test.mjs already allows. The rest of its room is still held to one. It also misread \"Nothing I can name\" as a bare \"Nothing.\", for the capital I; the word must now stop there, and a test holds it to that."
   }
  ]
 }
