@@ -71,17 +71,17 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 7 — CLAIMS REGISTRAR
 
-**THE CHAINED PEN** · PULL — "The chain is rated for stronger feelings than mine."
+**THE CHAINED PEN** · PULL — "I gave it a tug. They've had stronger feelings than mine on the end of that."
 **THE CHAINED PEN** · PICK_UP — "It comes exactly eleven inches, which is the length of an honest signature and not one flourish more."
-**FORM 12-C (THE STACK)** · PICK_UP — "One per applicant. Sump counted the stack this morning. Sump will count it tonight."
-**THE COUNTER BELL** · USE — "Sump appears before the ring finishes. I suspect he lives in the counter."
-**THE STATUTE BOOK** · OPEN — "It opens to the page about who may open it."
-**THE PARTITION** · PUSH — "The public side is this side. The partition exists so that fact needs no discussing."
+**FORM 12-C (THE STACK)** · PICK_UP — "It's one each. Mr. Sump counts them in the morning, and then he counts them at night, and I don't want to be the difference."
+**THE COUNTER BELL** · USE — "Mr. Sump was there before it had finished ringing. I think he lives in the counter."
+**THE STATUTE BOOK** · OPEN — "It opened at the page about who's allowed to open it."
+**THE PARTITION** · PUSH — "This is my side. I pushed it, to see, and it's still my side."
 
 *New lines, errata 123 (Tyler, 2026-11-06, the permission of errata 113-114, for the rooms players click most):*
-**THE BENCH** · USE — "I sit. The bench seats nine and was built expecting all of them. That's a lot of expectation for one man."
-**THE COUNTER** · TALK_TO — "I clear my throat at the counter. The counter refers me to the appropriate line."
-**THE TWO LINES** · USE — "I stand in INQUIRIES, then in FILING. I am the entire queue in both, and I'm still not at the front."
+**THE BENCH** · USE — "I sat down. It'll take nine, and it was ready for all of us. I felt I'd let it down."
+**THE COUNTER** · TALK_TO — "I cleared my throat at the counter. I believe it told me I was in the wrong line."
+**THE TWO LINES** · USE — "I stood in INQUIRIES, and then I stood in FILING. I'm the whole line, in both of them, and I'm still not at the front."
 
 ## ROOM 9 — THE CLARION OFFICE
 
@@ -99,7 +99,7 @@ where the two conflicted, the better line won and is noted in doc 13.
 ## ROOM 11 — FANSHAWE'S OFFICE
 
 **THE CHAIRS** · PUSH — "They're a lot heavier than they look. So's everything, in here."
-**THE GLOBE** · USE — "I spun it. His thumb-mark is worn into it over the East. I stopped spinning it."
+**THE GLOBE** · USE — "I tried to give the globe a spin, to see what he's got his thumb on. It's a painting. I did know that."
 **THE DECANTER** · OPEN — "It's open already. He got there first. He generally does."
 **THE PORTRAIT** · TALK_TO — "This one's a very good listener, and he doesn't offer me anything. I think I like him a little better."
 **THE CONTRACT DRAWER** · OPEN — "Locked. The only locked thing in a room full of open ones, which is the room's one honest sentence."
@@ -158,13 +158,13 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 10 — IMPROVEMENT COMPANY LOBBY
 
-**THE CHAIRS** · USE — "I sat, and time evaporated. These chairs are how the Company buys time — literally, in bulk, from visitors."
-**THE CLOCK** · USE — "Setting it right would be an act of vandalism against a working system."
+**THE CHAIRS** · USE — "I sat down for a minute. I don't know what time it is now. I don't think that clock's going to help me."
+**THE CLOCK** · USE — "I could put it right. I've got a feeling that it'd break something."
 **THE PROSPECTUS RACK** · PICK_UP — "‘Free,’ says the clerk. Nothing in this building is free. I took one. We'll see what it cost."
-**THE PORTRAIT** · PUSH — "Straightened it. It was straight. It is now very slightly crooked and I feel I have accomplished something."
-**THE CARPET** · PULL — "It runs under the desk, under the door, and — for all I know — under the town."
-**THE CLERK** · PICK_UP — "He is fixed to that stool by a sense of duty. I would need a crowbar, and a better reason."
-**THE CLERK** · USE — "I leaned on his desk, in a familiar way. He waited until I stopped."
+**THE PORTRAIT** · PUSH — "I straightened it. It'd been straight. It's a bit crooked now, and I've got to live with that."
+**THE CARPET** · PULL — "It goes in under the desk, and then it goes in under the door. For all I know, we're all of us standing on it."
+**THE CLERK** · PICK_UP — "He's stuck to that stool by a sense of duty. I'd need a crowbar, and I'd need an appointment."
+**THE CLERK** · USE — "I leaned on his desk, in a friendly sort of way. He waited until it was over."
 
 ## ROOM 12 — THE MERCANTILE
 
@@ -236,15 +236,15 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 20 — THE BACK ALLEY
 
-**THE CAT** · PICK_UP — "The cat has a firm policy, administered through claws."
-**THE CAT** · TALK_TO — "I explained my circumstances. The cat found them ordinary. It was, strange to say, the most comforting response I have collected."
-**THE RAIN BARREL** · USE — "Whatever lives in it surfaced to watch me reconsider."
-**THE CRATES** · PUSH — "The stack is load-bearing for at least one wall and possibly one business."
-**THE WASH LINE** · PULL — "The long underwear waved. I waved back before I could stop myself."
+**THE CAT** · PICK_UP — "She's got a firm policy about that. It's got claws in it."
+**THE CAT** · TALK_TO — "I told her how things stood with me, from the beginning. She'd heard worse. I can't tell you how much better I felt."
+**THE RAIN BARREL** · USE — "I put my hand out, and something came up to see what I'd do. I didn't do it."
+**THE CRATES** · PUSH — "I gave it a bit of a shove, and the wall moved. I've put it back."
+**THE WASH LINE** · PULL — "The long underwear waved at me. I'd waved back before I'd thought about it."
 
 *New lines, errata 123 (Tyler, 2026-11-06, the permission of errata 113-114, for the rooms players click most):*
-**THE BARRELS** · PUSH — "Forty empty barrels, stacked very carefully. I will not be the man who un-stacks them."
-**THE BACK DOORS** · OPEN — "Bolted, every one. The town keeps its second mouth shut."
+**THE BARRELS** · PUSH — "Somebody stacked those up so carefully. If I pushed one, I'd have to meet the other eight."
+**THE BACK DOORS** · OPEN — "They're all bolted, except for the Nugget's, and that one's only open in the one direction."
 
 ## ROOM 43 — LOWER STREET
 

@@ -39,8 +39,8 @@ The audit found a genuine writing contradiction: THE TWO LINES needs two occupie
 
 **THE TWO LINES is rewritten and needs no figures:**
 
-> **LOOK** 1 "Two roped lines, two signs. FILING and INQUIRIES. There is nobody in either of them and the ropes are up regardless." · 2 "The ropes have been up long enough to have worn the paint off the posts." · 3 "I've stood in both, to be sure. It made no difference to anything."
-> **LISTEN** 1 "Nothing. Two empty queues are quieter than one." · 2 "Nothing." · 3 "Nothing at all. There is a clock, and there is a man, and that is the whole of it."
+> **LOOK** 1 "There are two lines, with ropes. One's for FILING, and one's for INQUIRIES. There's nobody in either of them, and they've still got the ropes up." · 2 "The ropes have been up for so long that they've worn the shine off the posts. That's a lot of nobody." · 3 "I've stood in both of them, to be fair. I didn't get anywhere in either, but I did it twice as fast."
+> **LISTEN** 1 "You'd think two empty lines would sound the same as one. They're quieter." · 2 "A rope creaked. I think somebody's just not turned up." · 3 "There's a clock, and there's a man, and that's everybody."
 
 ---
 

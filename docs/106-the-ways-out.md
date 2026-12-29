@@ -38,7 +38,7 @@
 
 ## ROOM 10 · IMPROVEMENT COMPANY LOBBY
 
-> **MAIN STREET** — LOOK 1 "The door to the street, with a blind on the glass so the street can't see in. The Company prefers to be seen arriving, not waiting." · 2 "The brass handle shines on this side. People leave this lobby in more of a hurry than they come in." · 3 "From in here, the street looks like a picture the Company has hung." | LISTEN 1 "The street, muffled. Everything in this room is muffled. They paid extra." · 2 "The stove beside the door, ticking. It's the only thing in the lobby allowed to speak first." · 3 "Boots on the boardwalk outside, slowing at the door, and walking on."
+> **MAIN STREET** — LOOK 1 "That's the way out. There's a blind on the glass, so that nobody can look in and see you waiting. I call that thoughtful." · 2 "The handle's a lot shinier on this side. They must go out faster than they come in." · 3 "The street looks like a picture, from in here. It looks as if they'd bought it." | LISTEN 1 "You can hardly hear the street. You can hardly hear anything. I think that's what they paid for." · 2 "The stove, ticking. Nobody else in here'll speak to you first." · 3 "There were some boots out there. They slowed right down, outside the door. And then they went on."
 
 ## ROOM 11 · FANSHAWE'S OFFICE
 
@@ -54,9 +54,9 @@
 
 ## ROOM 20 · THE BACK ALLEY
 
-> **LOWER STREET** — LOOK 1 "A gap between two buildings with a lantern hung in it, and Lower Street at the end. It's the alley's one concession to being found." · 2 "The lantern lights the gap and none of the alley. Whoever hung it wanted people to leave." · 3 "Mud all the way through, and wide enough for one man, or two who agree about something." | LISTEN 1 "Lower Street, funneled down the gap: a door, a horse, somebody's opinion." · 2 "The lantern's flame fluttering in the draft the gap makes." · 3 "A dog somewhere on Lower Street, answered by a dog somewhere else."
+> **LOWER STREET** — LOOK 1 "There's a gap there, with a lantern in it, and that's Lower Street down at the end. It's as near as this alley gets to a welcome." · 2 "That lantern lights up the way out, and it doesn't light up anything else. It's not a subtle lantern." · 3 "It's mud all the way along, and it's just wide enough for one. Or for two, if they're fond of each other." | LISTEN 1 "It all comes down that gap at once. There's a door, and there's a horse, and there's somebody's opinion." · 2 "The lantern's fluttering. There's always a draft in a gap." · 3 "A dog said something, down on Lower Street, and another dog said something back. I think they've had this one before."
 
-> **THE WATCHMAN'S SHACK** — LOOK 1 "Past the barrels the alley goes on, to a shack at the very end of it." · 2 "Somebody keeps the way to it swept, which in this alley is practically a sign." · 3 "It has the look of a place lived in by one man, very regularly." | LISTEN 1 "Nothing from the shack. Whoever lives there is out, or isn't the kind to make a noise about it." · 2 "The barrels creaking as the night cools them, and past them, nothing." · 3 "My own boots, and then the quiet the shack keeps around itself."
+> **THE WATCHMAN'S SHACK** — LOOK 1 "The alley goes on, past the barrels, and there's a little shack, right down at the very end." · 2 "Somebody keeps the way to it swept. Back here, that's as good as a sign." · 3 "It's got a very settled look. I'd say that's one man, and I'd say he's got his ways." | LISTEN 1 "There's not a sound from the shack. He's out, or else he's not the kind who'd let you know." · 2 "The barrels creak a bit in the cool. And then, past the barrels, it stops." · 3 "My boots. And then I stopped, and it was very quiet, and I found I was standing up straight."
 
 ## ROOM 21 · THE WATCHMAN'S SHACK
 

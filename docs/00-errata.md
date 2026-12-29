@@ -9045,3 +9045,16 @@ The last of the room descriptions (errata 386, 388 to 392), approved as drafted 
 Four retired quotations join `proofs/written-not-built.json` with their reasons.
 
 Lesson: `tests/first-night.test.ts` reads what a wrong verb gets as well as looks and listens; `tests/one-nothing.test.mjs` holds four of the five.
+
+## 394 · The Company lobby, the back alley and the claims registrar in Thad's voice (Tyler, 2026-12-28: "Approve")
+
+Errata 393 called the room descriptions finished. A count of stiff phrasing found three rooms the list had missed; Tyler was told, and said "Next". Approved as drafted (project, `claude/room-lines-lobby-alley-registrar-draft.md`) and in the game word for word.
+
+**Old lines that were wrong, corrected in the approved words:**
+- The lobby: Thad spun a globe that is painted into the Colonel's portrait; the subscription book had a pencil on a string in one line and has a pen; the chairs are not counted now (the plate draws five and the line said six).
+- The alley: forty barrels are nine, as drawn; the back doors were all bolted, and the Nugget's is propped open with a brick; the Company's side door had no handle, and one is drawn.
+- The registrar: the archive was "the only locked door in Consolation" and is not; the forms rack's slots are not counted now.
+
+The statute still names three persons who may pass, the scrap in the ash pile still reads BOSTON, and every line gated on a state is untouched. Three retired quotations join `proofs/written-not-built.json` with their reasons.
+
+Lesson: `tests/contractions.test.mjs`: a room on the voice-passed list says "it's". It fails on all three as they were. The hotel lobby, approved as written, is not held to it.

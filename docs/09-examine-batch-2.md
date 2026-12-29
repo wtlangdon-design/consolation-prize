@@ -39,31 +39,31 @@
 *Ten hotspots. Every one of them is generous.*
 
 **THE MODEL**
-> **LOOK:** "A scale model of Consolation as it will be. A bank, an opera house, a second church, a park. It is beautifully made. By the dust, it has been beautifully made for years."
-> **LISTEN:** "Nothing."
+> **LOOK:** "It's Consolation, only finished! There's a bank, and an opera house, and another church, and a park. It's beautiful work. From the dust, it's been beautiful for some time."
+> **LISTEN:** "Nothing. It must be a Sunday in there."
 
 **THE CHAIRS**
 > **LOOK:** "Six chairs, all of them better than any chair I have sat in since Providence. A man could wait here a long time and not mind."
-> **LISTEN:** "Leather, settling. That is the sound of somebody deciding to stay a bit longer."
+> **LISTEN:** "Leather. That's somebody deciding that he'll stay a bit longer."
 
 **THE MAP WALL**
-> **LOOK:** "Maps to Mott's strike, framed, for sale. Eleven different maps, all of them authoritative, all of them different."
+> **LOOK:** "They'll sell you a map to Mott's strike! They'll sell you eleven. They're all quite sure where it is, and it's in eleven places."
 > **LISTEN:** "Nothing."
 
 **THE TESTIMONIALS**
-> **LOOK:** "Framed letters of thanks from satisfied claimholders. Four of them. I've read the dates. They're all from the first two years."
+> **LOOK:** "Letters of thanks, in frames! There are four of them, and every one's from a man who struck something. I had a look at the dates. It was all quite early on."
 > **LISTEN:** "Nothing."
 
 **THE SUBSCRIPTION BOOK**
-> **LOOK:** "Shares in the Company, at a dollar. A long list of names, and beside each a small number, and the numbers were larger nearer the top of the page."
+> **LOOK:** "You can buy shares in the Company, at a dollar each. It's all names, and how many they took. The numbers were a lot bigger up at the top."
 > **LISTEN:** "Nothing."
 
 **THE STOVE**
-> **LOOK:** "A stove, lit, in a lobby, in July. Nobody who comes in here is ever cold."
-> **LISTEN:** "Burning. Paper, I think, rather than wood."
+> **LOOK:** "They've got the stove lit, and it's July! You'd never be cold in here. You'd never be let."
+> **LISTEN:** "It's burning. I'd say that was paper, and not wood. It's in more of a hurry."
 
 **THE CLERK'S DESK** · **THE RUG** · **THE WINDOW** · **THE INNER DOOR**
-> *(The rug — **LOOK:** "Turkish, or claiming to be. The only floor covering in Consolation, and it goes right up to the mud at the threshold.")*
+> *(The rug — **LOOK:** "It's Turkish, or it's been told to say so. It goes right up to the door, and then there's the mud. They're not speaking.")*
 
 ---
 
@@ -215,23 +215,23 @@
 *Six hotspots. The most informative screen in Act II, and nobody will come here.*
 
 **THE BACK OF THE IMPROVEMENT COMPANY**
-> **LOOK:** "One story. From Main Street it's three. I've walked around it twice to be sure."
-> **LISTEN:** "Nothing. It is the quietest building in Consolation from every side."
+> **LOOK:** "It's one story high! It's three, from the street. I've been round it twice, and it keeps on happening."
+> **LISTEN:** "It's a very quiet building. It's quiet from here, too."
 
 **THE ASH PILE**
-> **LOOK:** "Ash, swept out of the Company's back door. A good deal of it, for one stove. Some of it is paper that did not entirely burn. One corner reads BOSTON."
+> **LOOK:** "That's all come out of the Company's back door. It's a lot of ash, for one stove! Some of it was paper, and it hasn't all burned. There's a corner there that says BOSTON."
 > **LISTEN:** "Nothing."
 
 **THE BARRELS**
-> **LOOK:** "Empty barrels, stenciled for flour, stacked behind a company that does not sell flour."
-> **LISTEN:** "Empty. All of them. Somebody has stacked forty empty barrels very carefully."
+> **LOOK:** "These are flour barrels, and they're empty, and they're behind a company that doesn't sell any flour. I'm only saying what I see."
+> **LISTEN:** "They're all empty. I tried every one that I could reach."
 
 **THE CAT**
-> **LOOK:** "A cat, in an alley, entirely uninterested in the gold rush."
-> **LISTEN:** "Nothing. She has heard everything that has ever been said back here and has drawn no conclusions."
+> **LOOK:** "There's a gold rush on, and she couldn't care less. I tried to see it her way, and it was very restful."
+> **LISTEN:** "She's heard everything that's ever been said back here, and she hasn't let any of it bother her."
 
 **THE MUD** · **THE SIDE DOOR**
-> *(The side door — **LOOK:** "A door in the back of the Improvement Company that does not appear on the front of it." **LISTEN:** "Nothing.")*
+> *(The side door — **LOOK:** "The Improvement Company's got a back door! There isn't one word about it on the front." **LISTEN:** "Nothing.")*
 
 ---
 
