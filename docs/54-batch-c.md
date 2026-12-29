@@ -49,11 +49,11 @@
 
 ## Repeat variants for doc 05's three
 
-**THE MEASURING WALL** — LOOK 2 "Each mark has a name and a date beside it. The dates are all endings." · 3 "The tallest mark is a foot above my head and reads BIG SWEDE. He stooped through that door for years, and then he did not have to." | LISTEN 2 "Nothing. Pencil does not carry." · 3 "Nothing. It learns one thing about each man, and it is in no hurry to learn mine."
+**THE MEASURING WALL** — LOOK 2 "They've each got a name and a date. I thought the dates were birthdays. They're not birthdays." · 3 "The top one's a foot over my head, and it says BIG SWEDE. He must've ducked through that door for years, and then he didn't have to." | LISTEN 2 "Pencil. It doesn't carry." · 3 "It only wants to know one thing about you, and it can wait."
 
-**THE FLOWERS, WAXED** — LOOK 2 "Dusted so often the wax has worn thin at the tips. Even the permanent arrangements are wearing out." · 3 "Somebody has painted a dewdrop on one petal. It is the only tear the arrangement has ever shed, and it is paint." | LISTEN 2 "A faint click when the vase is touched. Wax petals, settling against each other." · 3 "Nothing. No bee has been fooled, and no bee has tried."
+**THE FLOWERS, WAXED** — LOOK 2 "He's dusted them so often that the tips have worn thin. Even the everlasting ones don't." · 3 "Somebody's painted a dewdrop on that one. It's very good. It's been about to fall for years." | LISTEN 2 "One petal, clicking on another, when I touched the vase. I said sorry." · 3 "No bees. I don't think a bee's ever fallen for it."
 
-**THE HEARSE HARNESS** — LOOK 2 "The brass fittings are blacked over. Even the buckles are in mourning." · 3 "It is cut for Grievance and nobody else. She knows the road to Boot Hill, he says, and does not stop at the gate unless asked." | LISTEN 2 "A buckle ticking against the wall, patient as a mule." · 3 "Nothing. It is not a working day, and the harness can tell."
+**THE HEARSE HARNESS** — LOOK 2 "He's blacked all the brass. Even the buckles are in mourning." · 3 "It's cut to fit Grievance, and nobody else. She knows her own way up to Boot Hill. I hope I never do." | LISTEN 2 "There's a buckle tapping on the wall, very patiently. That'll be the mule in it." · 3 "It isn't a working day, and I think the harness knows."
 
 ## Merge decisions *(errata 68 H)*
 
@@ -63,9 +63,9 @@
 - **THE LEDGER OF ACCOUNTS, LOOK.** Doc 26's lines 2 and 3 restate doc 09's line 1. **Decided:** kept — they are its continuation (eleven pages → most of them left), not a repetition of doc 05's credit joke.
 - **THE PRICE BOARD.** **Decided:** chalked and nailed up; no contradiction.
 
-**THE GOOD SUIT** — LOOK 3 "It hangs better than most of the men who wore it. The suit, at least, has kept its shape." 
+**THE GOOD SUIT** — LOOK 3 "Half the men on Boot Hill had their picture taken in that suit. It's met more people than I have! Give me a month." 
 
-**THE VIEWING TABLE** — LOOK 3 "There is a block at one end for the head. It is padded. Somebody thought of that, and I am grateful to him on behalf of strangers."
+**THE VIEWING TABLE** — LOOK 3 "The corners have all been rounded off, by hand. I can't think who'd bump into them. He thought of it, though."
 
 ---
 
@@ -73,17 +73,17 @@
 
 *One pass only (doc 05). Doc 05's own note governs every line below: "Six hotspots, five of which LISTEN as 'Nothing.' In a game where LISTEN never lies, the truest room in Consolation is the one that makes no sound." The repeats keep five of the six silent, each silence phrased differently, and none of them points at whose room this is. They are written to read as a lonely man's room in Act I and as Mott's in Act IV, and to say nothing in between.*
 
-**THE COT** — LOOK 2 "The blanket is folded square, with corners you could rule a ledger by. Somebody learned that a long way from here." · 3 "There is no dent in the pillow. A man who works nights must sleep days, and he does not do it here." | LISTEN 2 "Nothing. Not a rope under it has been asked to take a weight in years." · 3 "Nothing. A cot that has never been slept in has never learned to creak."
+**THE COT** — LOOK 2 "That blanket's folded so square that you could rule a line by it. Somebody taught him that, a long way from here." · 3 "There's no dent in the pillow. If you work nights, you've got to sleep days. He doesn't do it here." | LISTEN 2 "Nothing. Not a rope under it has been asked to take a weight in years." · 3 "Nothing. A cot that has never been slept in has never learned to creak."
 
-**THE TALLY MARKS** — LOOK 2 "In fives, the fifth stroke always across. Every group is finished except the last, which is today's." · 3 "The oldest are at the height of a standing man's eye and gone soft with handling. The newest are down by the floor. He has run out of wall." | LISTEN 2 "Nothing. The knife that made these is not here, and neither is the man." · 3 "I put my ear to the boards. Wood, and the street beyond it. Nobody is counting out loud."
+**THE TALLY MARKS** — LOOK 2 "They're all in fives, with the last one across. They're all finished, except for one. That one's today." · 3 "The old ones have gone soft. People have put their hands on them. Or one person has." | LISTEN 2 "Nothing. The knife's not here, and he isn't, either." · 3 "I put my ear to the boards. There's the wood, and then there's the street. Nobody's counting out loud."
 
-**THE LAMP** — LOOK 2 "The wick is trimmed square, and the glass is polished on the inside, which is the side that matters and the side nobody checks." · 3 "The brass is worn bright in one place, where a hand lifts it the same way every evening." | LISTEN 2 "Nothing. It is waiting for dark, and it is good at waiting." · 3 "Not a sound. It is the only thing in this room that expects to be needed tonight."
+**THE LAMP** — LOOK 2 "The wick's been cut square, and he's polished the inside of the glass. That's the side that matters, and nobody'd ever check." · 3 "The brass is worn bright in the one spot. He picks it up by the same place every night." | LISTEN 2 "Nothing. It's good at waiting." · 3 "Not a sound. Nothing else in here's expecting anybody."
 
-**THE COAT ON THE NAIL** — LOOK 2 "The lining is silk, worn through at one pocket, where something heavy was carried for a long time." · 3 "It has been brushed recently and not worn in years. Somebody looks after it for no reason I can see." | LISTEN 2 "Nothing. Good wool keeps quiet on principle." · 3 "Nothing. It hangs exactly straight. Even the draft has been asked to leave it alone."
+**THE COAT ON THE NAIL** — LOOK 2 "The lining's silk! It's worn through at the one pocket. He carried something heavy in there, for a long time." · 3 "It's been brushed, not long ago, and it hasn't been worn in years. I don't know why you'd do that. I hung it up again just as it was." | LISTEN 2 "Nothing. Good wool keeps quiet on principle." · 3 "Nothing. It hangs exactly straight. Even the draft has been asked to leave it alone."
 
-**THE WINDOW** — LOOK 2 "The glass has been cleaned in one square only, at the height of a man on a stool. The rest of the window may do as it likes." · 3 "From here you can see every door on Main Street, and the Company's twice. I don't know what you'd be watching for. I suspect he does." | LISTEN 2 "Main Street, at the distance a watchman would choose: near enough to hear a door, far enough not to be asked anything." · 3 "The Company's door, opening and closing. From in here it is the loudest thing in town."
+**THE WINDOW** — LOOK 2 "He's cleaned just the one pane, about as high as a man sitting down. The rest can do as they like." · 3 "You can see every door on Main Street from here. I don't know what you'd be watching for. I expect he does." | LISTEN 2 "That's Main Street, as far off as a watchman would want it. You'd hear a door. Nobody'd ask you anything." · 3 "That's the Company's door, opening and shutting. It's the loudest thing in town, from in here."
 
-**THE STOVE** — LOOK 2 "Swept out, and the ash bucket empty. A cold stove that someone still cleans." · 3 "There is kindling laid in it, dry, and from the dust on it, laid a long time ago." | LISTEN 2 "Nothing. Iron, at the temperature of the room, which is the temperature of outside." · 3 "Nothing. A stove that has given up on this season and possibly the next."
+**THE STOVE** — LOOK 2 "He's swept it out, and he's emptied the bucket. It's a cold stove, and he still cleans it." · 3 "There's kindling in there, all laid ready, and there's dust on it. I nearly lit it for him." | LISTEN 2 "Nothing. Iron, at the temperature of the room, which is the temperature of outside." · 3 "Nothing. A stove that has given up on this season and possibly the next."
 
 ## Overrides
 
@@ -928,33 +928,33 @@
 
 ## Repeats
 
-**THE STACKS** — LOOK 3 "The boxes for the first year are the thinnest. It took the town a year to start lying in quantity." | LISTEN 3 "A box settling on a high shelf. The archive, turning over in its sleep."
+**THE STACKS** — LOOK 3 "The first year's boxes are the thinnest. It must've taken them a while to get the hang of lying." | LISTEN 3 "A box, high up, moving over a bit. I think it's dreaming."
 
-**THE FILING LADDER** — LOOK 2 "The rungs are worn smooth in the middle, the way rungs are." · 3 "From the top rung you can touch the ceiling and the oldest box in the district at once." | LISTEN 2 "A wheel squeaking a quarter turn as I lean on it." · 3 "Nothing. It has been put back exactly where it was, which is to say, used."
+**THE FILING LADDER** — LOOK 2 "The rungs are all worn down in the middle, and I don't suppose Mr. Sump weighs much." · 3 "From the top you can put one hand on the ceiling, and the other one on the oldest box in the district. I did. I felt very well read." | LISTEN 2 "A wheel squeaked when I leaned on it. Only a quarter turn." · 3 "It's right back where it belongs. Somebody puts it away after."
 
-**THE MOTT FILE** — LOOK 3 "It's shorter than my letter to my mother. It's done considerably more." | LISTEN 3 "Nothing. Twelve years under glass, and still nothing to add."
+**THE MOTT FILE** — LOOK 3 "I wrote my mother a longer letter than that, and all it did was worry her." | LISTEN 3 "Twelve years in there, and it hasn't thought of anything to add."
 
-**THE TIMESHEET** — LOOK 3 "Bundled with string and labeled by year. The archive keeps everything, including what nobody asked it to keep." | LISTEN 3 "Paper. Same hand as the filing."
+**THE TIMESHEET** — LOOK 3 "It's all tied up with string, with the years on. They keep everything in here, even the things nobody asked them to." | LISTEN 3 "Paper. Same hand as the filing."
 
-**THE COUNTY SEAL** — LOOK 2 "The handle is wrapped in chamois so it will not mark. Even the seal is handled with care." · 3 "Around the rim, CONSOLATION COUNTY; in the middle, a pickaxe crossed with a quill. That is the whole economy, and it is accurate." | LISTEN 2 "Nothing. It's resting between truths." · 3 "A faint ring when I set it down. Brass, agreeing with itself."
+**THE COUNTY SEAL** — LOOK 2 "He's wrapped the handle in chamois, so it won't get marked. I've known babies handled with less care." · 3 "It says CONSOLATION COUNTY round the edge, and in the middle there's a pickaxe crossed with a pen. I'd have put the pen on top. It's always on top." | LISTEN 2 "It's resting. It must be tiring, being right." · 3 "It rang when I set it down. It's a clean note. It would be."
 
-**THE UNCLAIMED CORRESPONDENCE** — LOOK 2 "One is addressed to Ezra Pike. Six years waiting. I carried its twin three thousand miles." · 3 "Some envelopes have been readdressed three times, each to a camp further west. The last is addressed to nowhere at all, and was delivered here." | LISTEN 2 "A soft slither as one envelope leans into another." · 3 "Nothing. Letters keep very quiet when nobody is coming for them."
+**THE UNCLAIMED CORRESPONDENCE** — LOOK 2 "There's one here for Ezra Pike! It's been waiting six years. I've got one for him, too. They'd have a lot to talk about." · 3 "This one's been sent on three times, always to a camp a bit further west. Somebody kept trying. I hope he knows that." | LISTEN 2 "One slid over and leaned on its neighbor. I'd have done the same." · 3 "A letter's a very quiet thing, when nobody's coming for it."
 
-**THE DAMP CORNER** — LOOK 2 "A bucket under the worst of it, half full, and a second bucket under the first bucket's overflow." · 3 "Whatever was filed in 1851 is legible only as a color now: a soft brown peace." | LISTEN 2 "A single drop, at last, into the bucket. It had been thinking about it for some time." · 3 "Nothing. The roof is saving up."
+**THE DAMP CORNER** — LOOK 2 "There's a bucket for the drip, and then there's a bucket for the bucket. I admire that. That's planning." · 3 "You can't read any of it. It's only a color now. It's rather a nice brown. I hope 1851 was a nice year." | LISTEN 2 "There it goes! One drop. It'd been working up to that." · 3 "It's saving up for another."
 
-**THE CLERK'S DESK** — LOOK 2 "A blotter, a pen and a stamp pad, all squared to the edge. Sump's archive desk is Sump in furniture." · 3 "One drawer has a brass label: PENDING. It is empty. Nothing in Sump's charge is pending for long." | LISTEN 2 "The drawer that will not quite shut, ticking when the floor moves." · 3 "Sump's desk is quiet even when he isn't at it."
+**THE CLERK'S DESK** — LOOK 2 "A blotter, and a pen, and a stamp pad, all squared up to the edge. If you made a man out of furniture, you'd get Mr. Sump." · 3 "There's a brass label on that drawer, and it says PENDING. It's empty! I'd like to shake his hand." | LISTEN 2 "That's the drawer again, ticking when the floor moves." · 3 "It's a very quiet desk. It's learned it from him."
 
-**THE LAMP BRACKET** — LOOK 2 "The wall above it is scorched in a neat oval, the shape of a lamp held at that height for a long time." · 3 "It is the only light allowed in here, and it is allowed only as far as the door." | LISTEN 2 "The bracket creaking as the door swings." · 3 "Nothing. The lamp is down, and the bracket is waiting for it."
+**THE LAMP BRACKET** — LOOK 2 "The wall's scorched above it, in a neat oval. It's been burning in that same spot a long time." · 3 "They're right to be careful. It's all paper in here. I've stopped breathing out so hard." | LISTEN 2 "A creak, when the door moves." · 3 "A small, steady flame, minding what it's near."
 
-**CLAIM ONE'S BOX** — LOOK 2 "It has a brass corner piece, which none of the others has. Somebody felt the most famous box deserved a little armor." · 3 "The label is in Sump's hand, and has been relabeled once, in Sump's hand, more neatly." | LISTEN 2 "Nothing. A box holding one sheet makes the same sound as an empty one." · 3 "Nothing. Famous, and quiet about it."
+**CLAIM ONE'S BOX** — LOOK 2 "It's got brass corners, and none of the others have. Somebody thought it ought to have a bit of armor." · 3 "The label's in Mr. Sump's writing, and then it's been done again, in Mr. Sump's writing, neater." | LISTEN 2 "There's one sheet in there. It sounds just the same as none." · 3 "It's very famous, and it's very quiet about it."
 
-**THE EXECUTORS' LEDGER** — LOOK 2 "The ink of the last entry before mine is years old. Nobody's been dead enough to come in here for a long time." · 3 "I signed it. Under occupation I wrote 'deceased', because it seemed the honest thing." | LISTEN 2 "Nothing. A book of visitors, none of whom is visiting." · 3 "The page settling as I close it. Twenty names now, and one of them still breathing."
+**THE EXECUTORS' LEDGER** — LOOK 2 "The one before me's from years ago. It's a very exclusive room. Nobody's been dead enough." · 3 "I signed it. Where it said 'occupation,' I put 'deceased.' I didn't like to lie, in a book like that." | LISTEN 2 "A visitors' book. They've all gone home." · 3 "The page, settling. That's twenty names, and one of them's still breathing."
 
-**THE BARRED WINDOW** — LOOK 2 "The bars are set in mortar on the inside of the frame. Somebody built a room to keep paper from escaping." · 3 "Through the bars, a slice of Main Street: one hitching rail, one horse, one man looking at neither." | LISTEN 2 "A wagon passing, reduced to a rumor." · 3 "Somebody laughing outside. In here it sounds like a story about someone else."
+**THE BARRED WINDOW** — LOOK 2 "They've set them right into the mortar. That's a lot of trouble to go to, so that paper can't get out." · 3 "There's a slice of the town through there, with its lamps lit. It looks like a nice place. I ought to go there sometime." | LISTEN 2 "A wagon. By the time it's got through the bars, it's only a rumor." · 3 "Somebody laughed out there. It sounded like a story about somebody I used to know."
 
-**THE DUST** — LOOK 2 "It lies on everything else like a sheet over the furniture in a closed house." · 3 "My own prints are in it now. It will remember me longer than the town does." | LISTEN 2 "Nothing. Dust is very good at being undisturbed." · 3 "Nothing. I sneezed once. It's the loudest thing this room has heard in a year, and I apologized to it."
+**THE DUST** — LOOK 2 "It's lying on everything else like the sheets in a shut-up house." · 3 "I've left my handprint in it. That's the first mark I've made on this county, and I'd better not tell Mr. Sump." | LISTEN 2 "Dust. It isn't one for conversation." · 3 "I sneezed. I think that's the loudest thing that's happened in here all year. I said sorry to the shelves."
 
-**THE CHAIR** — LOOK 2 "A plain chair with a cushion worn flat in the shape of one particular person." · 3 "I didn't sit in it. It felt like someone else's." | LISTEN 2 "A creak as the cushion lets go of the last shape it held." · 3 "Nothing. It's waiting for whoever it waits for."
+**THE CHAIR** — LOOK 2 "The seat's worn down flat, in the shape of one particular person." · 3 "I didn't sit in it. It felt like somebody else's." | LISTEN 2 "A creak. It's still getting over the last time." · 3 "It's waiting for whoever it waits for."
 
 ---
 

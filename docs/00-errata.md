@@ -9011,3 +9011,19 @@ The next three of the room descriptions (errata 386, 388 to 390), approved as dr
 Doc 09's one hymnal on the lectern, dropped by errata 68 H, joins `proofs/written-not-built.json` with that reason: words it shared with a vault line had hidden it from the check.
 
 Lesson: `tests/first-night.test.ts` catches a claim of his own said the ridge's three ways; `tests/one-nothing.test.mjs` holds the three rooms.
+
+## 392 · The undertaker's, the archive and the watchman's shack in Thad's voice (Tyler, 2026-12-28: "Approve")
+
+The next three of the room descriptions (errata 386, 388 to 391), approved as drafted (project, `claude/room-lines-undertaker-archive-shack-draft.md`) and in the game word for word.
+
+- **The shack keeps its silence.** Doc 05: "the truest room in Consolation is the one that makes no sound." Its LISTENs are "Nothing." by design and it is not held to one; only the lamp's second and third, the wall's and the door's lines were loosened.
+- **The timesheet's LISTEN is untouched** (invariant 3).
+
+**Old lines that were wrong, corrected in the approved words:**
+- The undertaker's: the coffins stand along the wall, not on trestles; the bench has no cushion, the window no blind, the table no padded block; the tools are chisels.
+- The archive's lamp is lit, and one line had it down. The ladder's rail was rusted at 1846 in its LOOK and well used there in its PUSH; it is well used there in both (Tyler was told this hints a little more plainly at who has been visiting, and approved it).
+- The shack's lamp is lit, and was waiting for dark.
+
+Four retired quotations in docs 05, 09, 26 and 110 join `proofs/written-not-built.json` with their reasons: words they shared with the old lines had hidden them.
+
+Lesson: `tests/shack-silence.test.mjs`; `tests/one-nothing.test.mjs` holds the undertaker's and the archive.

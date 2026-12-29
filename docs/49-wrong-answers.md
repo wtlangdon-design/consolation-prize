@@ -118,11 +118,11 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 21 — THE WATCHMAN'S SHACK
 
-**THE COT** · USE — "It has been made, military-fashion, every day for years, and slept in — by the look of it — almost never."
+**THE COT** · USE — "It's been made every day for years, corners and all, and I don't think he's ever once got in it."
 **THE LAMP RESERVE** · PICK_UP — "Rows of full lamps, trimmed and ready. A man prepared for many more nights than one life holds."
 **THE WALL CALENDAR** · PULL — "It is years old and the days are all crossed off, every one, in even strokes. I put it back exactly as it hung."
 **THE STOOL BY THE WINDOW** · PUSH — "It is placed where it is placed. The window it faces is the one that sees the whole street, and the wear on the sill says: nightly."
-**THE DOOR** · CLOSE — "It doesn't latch from outside. A watchman's door. Nothing of his was ever protected but the town."
+**THE DOOR** · CLOSE — "It doesn't latch from the outside. That's a watchman for you. He locks up everyone's door in town, and he never thought of his own."
 
 ## ROOM 23 & 24 — PROSPERITY, AND THE HOLE
 
@@ -150,11 +150,11 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 8 — REGISTRAR'S ARCHIVE
 
-**THE STACKS** · PULL — "One folder is never one folder. The stacks are an ecosystem and I am not licensed to hunt in it."
-**THE COUNTY SEAL** · USE — "I lifted it an inch. The weight of it is a legal argument. I set it down persuaded."
-**THE MOTT FILE** · OPEN — "Under glass, and the glass is under Sump, and Sump is under statute. It is the best-defended document in the territory."
-**THE FILING LADDER** · PUSH — "It rolls to 1846 and stops of its own accord, like a horse that knows the route."
-**THE UNCLAIMED CORRESPONDENCE** · PICK_UP — "Other men's letters. I've got one of my own, addressed to a dead man. I know how they feel about being held."
+**THE STACKS** · PULL — "I know how that goes. You pull out one, and there's another one behind it, and they find you in the spring."
+**THE COUNTY SEAL** · USE — "I lifted it an inch. You wouldn't believe the weight! I put it down again before I made anything official."
+**THE MOTT FILE** · OPEN — "It's under glass, and the glass is under Mr. Sump, and Mr. Sump's under statute. I don't think there's a better guarded bit of paper in the West."
+**THE FILING LADDER** · PUSH — "It rolled along to 1846, and stopped there all by itself, like a horse that knows the way."
+**THE UNCLAIMED CORRESPONDENCE** · PICK_UP — "They're other people's. I've got one of my own, and it's for a dead man. I know just how they feel."
 
 ## ROOM 10 — IMPROVEMENT COMPANY LOBBY
 
@@ -185,10 +185,10 @@ where the two conflicted, the better line won and is noted in doc 13.
 ## ROOM 13 — THE UNDERTAKER'S
 
 **THE TEETH** · PICK_UP — "No."
-**THE TEETH** · USE — "I have teeth. They're among my few unencumbered assets."
-**THE GOOD SUIT** · USE — "Renting it while alive is, I'm told, 'irregular but not unprecedented.' I did not ask about the precedent."
+**THE TEETH** · USE — "I've got teeth. They're one of the few things I own outright."
+**THE GOOD SUIT** · USE — "You can hire it when you're alive. He says it's 'irregular but not unprecedented.' I didn't ask who."
 **THE COFFINS** · USE — "Trying one for size is free. I know because I asked, which tells you what this town has done to my sense of thrift."
-**THE MEASURING WALL** · TALK_TO — "I congratulated the wall on its discretion. It has the measure of everyone and repeats nothing."
+**THE MEASURING WALL** · TALK_TO — "I told it I admired its discretion. It's got everybody's measure, and it's never told a soul. I suppose they're the only ones it could tell."
 
 ## ROOM 15 — THE LIVERY STABLE
 

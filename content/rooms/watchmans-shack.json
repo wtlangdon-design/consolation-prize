@@ -59,13 +59,13 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Trimmed, filled, and ready.",
+            "say": "It's trimmed, and it's filled, and he's left it lit.",
             "repeat": [
-              "The wick is trimmed square, and the glass is polished on the inside, which is the side that matters and the side nobody checks.",
-              "The brass is worn bright in one place, where a hand lifts it the same way every evening."
+              "The wick's been cut square, and he's polished the inside of the glass. That's the side that matters, and nobody'd ever check.",
+              "The brass is worn bright in the one spot. He picks it up by the same place every night."
             ],
             "then": [
-              "It's the only well-maintained object I've seen in Consolation."
+              "It's the best-kept thing I've seen in Consolation."
             ]
           }
         ],
@@ -73,8 +73,8 @@
           {
             "say": "Nothing yet.",
             "repeat": [
-              "Nothing. It is waiting for dark, and it is good at waiting.",
-              "Not a sound. It is the only thing in this room that expects to be needed tonight."
+              "Nothing. It's good at waiting.",
+              "Not a sound. Nothing else in here's expecting anybody."
             ]
           }
         ]
@@ -98,10 +98,10 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A coat. Eastern cut, twelve or thirteen years out of fashion, and far too good for a night watchman.",
+            "say": "It's a coat. It's from back East, and it's twelve or thirteen years out of fashion, and it's much too good for a night watchman.",
             "repeat": [
-              "The lining is silk, worn through at one pocket, where something heavy was carried for a long time.",
-              "It has been brushed recently and not worn in years. Somebody looks after it for no reason I can see."
+              "The lining's silk! It's worn through at the one pocket. He carried something heavy in there, for a long time.",
+              "It's been brushed, not long ago, and it hasn't been worn in years. I don't know why you'd do that. I hung it up again just as it was."
             ]
           }
         ],
@@ -145,11 +145,11 @@
           {
             "say": "It faces Main Street. It faces the Improvement Company.",
             "repeat": [
-              "The glass has been cleaned in one square only, at the height of a man on a stool. The rest of the window may do as it likes.",
-              "From here you can see every door on Main Street, and the Company's twice. I don't know what you'd be watching for. I suspect he does."
+              "He's cleaned just the one pane, about as high as a man sitting down. The rest can do as they like.",
+              "You can see every door on Main Street from here. I don't know what you'd be watching for. I expect he does."
             ],
             "then": [
-              "Whoever put this window in wanted to see one particular building."
+              "Whoever put that window there wanted to see that one building."
             ]
           }
         ],
@@ -157,8 +157,8 @@
           {
             "say": "The street. All of it.",
             "repeat": [
-              "Main Street, at the distance a watchman would choose: near enough to hear a door, far enough not to be asked anything.",
-              "The Company's door, opening and closing. From in here it is the loudest thing in town."
+              "That's Main Street, as far off as a watchman would want it. You'd hear a door. Nobody'd ask you anything.",
+              "That's the Company's door, opening and shutting. It's the loudest thing in town, from in here."
             ]
           }
         ]
@@ -182,10 +182,10 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Cold. It has not been lit this season.",
+            "say": "It's cold. It hasn't been lit all season.",
             "repeat": [
-              "Swept out, and the ash bucket empty. A cold stove that someone still cleans.",
-              "There is kindling laid in it, dry, and from the dust on it, laid a long time ago."
+              "He's swept it out, and he's emptied the bucket. It's a cold stove, and he still cleans it.",
+              "There's kindling in there, all laid ready, and there's dust on it. I nearly lit it for him."
             ]
           }
         ],
@@ -218,10 +218,10 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A cot. It has never been slept in.",
+            "say": "It's a cot. It's never been slept in.",
             "repeat": [
-              "The blanket is folded square, with corners you could rule a ledger by. Somebody learned that a long way from here.",
-              "There is no dent in the pillow. A man who works nights must sleep days, and he does not do it here."
+              "That blanket's folded so square that you could rule a line by it. Somebody taught him that, a long way from here.",
+              "There's no dent in the pillow. If you work nights, you've got to sleep days. He doesn't do it here."
             ]
           }
         ],
@@ -236,7 +236,7 @@
         ]
       },
       "overrides": {
-        "USE": "It has been made, military-fashion, every day for years, and slept in — by the look of it — almost never."
+        "USE": "It's been made every day for years, corners and all, and I don't think he's ever once got in it."
       },
       "walkTo": {
         "x": 1595,
@@ -257,13 +257,13 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Marks cut into the wall. Thousands of them.",
+            "say": "There are marks cut in the wall. There are thousands of them.",
             "repeat": [
-              "In fives, the fifth stroke always across. Every group is finished except the last, which is today's.",
-              "The oldest are at the height of a standing man's eye and gone soft with handling. The newest are down by the floor. He has run out of wall."
+              "They're all in fives, with the last one across. They're all finished, except for one. That one's today.",
+              "The old ones have gone soft. People have put their hands on them. Or one person has."
             ],
             "then": [
-              "Someone has been counting something here for a very long time and has not stopped."
+              "He's been counting something, for a very long time, and he hasn't stopped."
             ]
           }
         ],
@@ -271,8 +271,8 @@
           {
             "say": "Nothing. Somebody did this quietly.",
             "repeat": [
-              "Nothing. The knife that made these is not here, and neither is the man.",
-              "I put my ear to the boards. Wood, and the street beyond it. Nobody is counting out loud."
+              "Nothing. The knife's not here, and he isn't, either.",
+              "I put my ear to the boards. There's the wood, and then there's the street. Nobody's counting out loud."
             ]
           }
         ]
@@ -299,25 +299,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A plank door with a brace across it, hung true. It's the best-hung door in Consolation, on the smallest house.",
+            "say": "It's a plank door, with a brace across it, and it hangs dead true. It's the smallest house in Consolation, and it's got the best door.",
             "repeat": [
-              "There's no lock. A man who watches the whole town every night doesn't need one on his own door.",
-              "A strip of the alley shows at the hinge side. He can see out without opening it."
+              "There's no lock on it. I suppose if you watch everybody else's all night, you don't think about your own.",
+              "There's a bit of the alley showing, down the hinge side. He can look out, and he doesn't have to open it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The alley outside: barrels, the cat, nothing that needs watching.",
+            "say": "The alley. Barrels, and a cat, and nothing that wants watching.",
             "repeat": [
-              "The wind trying the door, and the door not interested.",
-              "The stove behind me, and past the door, the town, a long way off."
+              "The wind's trying the door. The door isn't interested.",
+              "It's very quiet behind me, and the town's a long way off."
             ]
           }
         ]
       },
       "overrides": {
-        "CLOSE": "It doesn't latch from outside. A watchman's door. Nothing of his was ever protected but the town."
+        "CLOSE": "It doesn't latch from the outside. That's a watchman for you. He locks up everyone's door in town, and he never thought of his own."
       },
       "fallback": [],
       "defaultVerb": "WALK_TO",

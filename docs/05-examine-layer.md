@@ -263,27 +263,27 @@ Twelve rooms, fully written. These include every load-bearing room and every spe
 *Six hotspots. Enterable in Act I. Retroactively the most devastating room in the game.*
 
 **THE COT**
-> **LOOK:** "A cot. It has never been slept in."
+> **LOOK:** "It's a cot. It's never been slept in."
 > **LISTEN:** "Nothing."
 
 **THE TALLY MARKS**
-> **LOOK:** "Marks cut into the wall. Thousands of them. Someone has been counting something here for a very long time and has not stopped."
+> **LOOK:** "There are marks cut in the wall. There are thousands of them. He's been counting something, for a very long time, and he hasn't stopped."
 > **LISTEN:** "Nothing. Somebody did this quietly."
 
 **THE LAMP**
-> **LOOK:** "Trimmed, filled, and ready. It's the only well-maintained object I've seen in Consolation."
+> **LOOK:** "It's trimmed, and it's filled, and he's left it lit. It's the best-kept thing I've seen in Consolation."
 > **LISTEN:** "Nothing yet."
 
 **THE COAT ON THE NAIL**
-> **LOOK:** "A coat. Eastern cut, twelve or thirteen years out of fashion, and far too good for a night watchman."
+> **LOOK:** "It's a coat. It's from back East, and it's twelve or thirteen years out of fashion, and it's much too good for a night watchman."
 > **LISTEN:** "Nothing."
 
 **THE WINDOW**
-> **LOOK:** "It faces Main Street. It faces the Improvement Company. Whoever put this window in wanted to see one particular building."
+> **LOOK:** "It faces Main Street. It faces the Improvement Company. Whoever put that window there wanted to see that one building."
 > **LISTEN:** "The street. All of it."
 
 **THE STOVE**
-> **LOOK:** "Cold. It has not been lit this season."
+> **LOOK:** "It's cold. It hasn't been lit all season."
 > **LISTEN:** "Nothing."
 
 *Six hotspots, five of which LISTEN as "Nothing." In a game where LISTEN never lies, the truest room in Consolation is the one that makes no sound.*
@@ -603,40 +603,40 @@ The only prose line in the entire room, on the correct spot:
 *Nine hotspots. The timesheet is here.*
 
 **THE STACKS**
-> **LOOK:** "Shelves to the ceiling, every claim and quarrel in the district folded into brown paper. The town's entire memory, filed under mostly the wrong letters."
-> **LISTEN:** "Settling. An archive breathes about once an hour."
+> **LOOK:** "Shelves right up to the ceiling, and every claim and every quarrel in the district, done up in brown paper. The whole town's memory's in here. I think most of it's under the wrong letter."
+> **LISTEN:** "It's settling. I'd say it breathes about once an hour."
 
 **THE FILING LADDER**
-> **LOOK:** "A ladder on a rail, for reaching the years nobody asks about. The wheels are rusted at 1846 and shine at the present."
-> **LISTEN:** "The rail, ticking as the building cools."
+> **LOOK:** "A ladder on a rail, for getting at the years that nobody asks about. The rail's gone rusty most of the way along. It hasn't at 1846."
+> **LISTEN:** "The rail, ticking, now that the building's cooling off."
 
 **THE MOTT FILE**
-> **LOOK:** "The famous filing. The original declaration of the strike, under glass now, because people kept touching it. The signature is confident. The rest is brief."
-> **LISTEN:** "Nothing. It has said what it has to say for twelve years."
+> **LOOK:** "That's the famous filing! They had to put glass over it, because people would keep touching it. The signature's very sure of itself. There's hardly anything else."
+> **LISTEN:** "It's said the same thing for twelve years, and they've all taken its word for it."
 
 **THE TIMESHEET**
-> **LOOK:** "The watch rota for the year of the strike, kept for no reason anyone remembers. Names, nights, initials."
+> **LOOK:** "It's who was on watch, the year of the strike. Names, and nights, and initials. I don't think anybody knows why they've kept it."
 > **LISTEN:** "Paper. Same hand as the filing."
 
 **THE COUNTY SEAL**
-> **LOOK:** "The seal that makes paper true. A pound of brass with the weight of scripture. Sump cleans it more often than it needs."
-> **LISTEN:** "Nothing. It speaks only when pressed."
+> **LOOK:** "That's the county seal! It's a pound of brass, and whatever it's pressed on turns true. Mr. Sump keeps it cleaner than it needs. I would, too."
+> **LISTEN:** "Brass. It only speaks when it's pressed."
 
 **THE UNCLAIMED CORRESPONDENCE**
-> **LOOK:** "A pigeonhole of letters addressed to men the territory has misplaced. Some have waited years. The postage is a small museum."
-> **LISTEN:** "Envelopes. Patience, in paper form."
+> **LOOK:** "These are all letters for men the territory's mislaid. Some have been here for years. You could start a museum with the stamps."
+> **LISTEN:** "Envelopes."
 
 **THE DAMP CORNER**
-> **LOOK:** "The roof lets go here in the wet months, and the records of 1851 have paid for it. The town's third year is a soft gray brick."
-> **LISTEN:** "A drip, in season. Today it is only thinking about it."
+> **LOOK:** "The roof lets go here, in the wet months, and it's 1851 that's paid for it. That's a whole year of this town, and it's turned into a sort of gray brick."
+> **LISTEN:** "It's thinking about dripping."
 
 **THE CLERK'S DESK**
-> **LOOK:** "Sump's desk in the archive, angled so he can see the door and the door cannot see what he is reading."
-> **LISTEN:** "A drawer that does not quite shut. It holds something read often."
+> **LOOK:** "Mr. Sump's other desk. He's put it so that he can see the door, and the door can't see what he's reading."
+> **LISTEN:** "That drawer doesn't quite shut. There's something in it that gets read a lot."
 
 **THE LAMP BRACKET**
-> **LOOK:** "No open flame in the archive; the lamp lives in a bracket by the door, and the deep stacks stay dark. What the archive knows, it knows in the dark."
-> **LISTEN:** "The bracket rocks a little. Someone takes the lamp down more than Sump admits."
+> **LOOK:** "That's the only light they'll let in here, and it isn't let past the door. So all the really old papers are sitting back there in the dark."
+> **LISTEN:** "The bracket rocks a bit. Somebody takes that lamp down more than Mr. Sump lets on."
 
 ---
 
@@ -693,40 +693,40 @@ The only prose line in the entire room, on the correct spot:
 *Nine hotspots. The teeth.*
 
 **THE GOOD SUIT**
-> **LOOK:** "One good suit, in three sizes, rented for viewings and returned after. Half the men in Boot Hill were photographed in it. It has more friends than I do. Give me a month."
-> **LISTEN:** "Wool, on a hanger, at rest. It has heard every eulogy in town and improved none of them."
+> **LOOK:** "One good suit, in three sizes. You hire it for the viewing, and then he has it back. I'd wondered how it stayed so new."
+> **LISTEN:** "Good wool, on a hanger. It's sat through every eulogy in town, and it's never once laughed."
 
 **THE COFFINS**
-> **LOOK:** "Three on trestles: pine, pine with handles, and pine with handles and a name plate. The tiers of Consolation, laid out plainly for once."
-> **LISTEN:** "Empty wood. A patient sound."
+> **LOOK:** "They're all lined up along the wall, big to small, like a family having its picture taken. I took my hat off. I didn't know who to."
+> **LISTEN:** "Empty wood. It's a very patient sound."
 
 **THE TEETH**
-> **LOOK:** "A jar of teeth. I asked whose. He said, and I am quoting, 'various.'"
-> **LISTEN:** "They shift when the floor does. I wish they wouldn't."
+> **LOOK:** "That's a jar of teeth! I asked him whose. He said, 'Various.'"
+> **LISTEN:** "They shift about when the floor does. I wish they wouldn't."
 
 **THE MEASURING WALL**
-> **LOOK:** "Heights penciled on the door frame, like a family kitchen, except for what the measurements are for. I am between two men I never met."
-> **LISTEN:** "Nothing. The wall takes your measure and keeps it."
+> **LOOK:** "There are heights penciled up the door frame, the way you'd do with children in a kitchen. It isn't that. I come in between two men I never met."
+> **LISTEN:** "It's got your measure, and it doesn't say a word about it."
 
 **THE VIEWING TABLE**
-> **LOOK:** "Scrubbed oak, scrubbed often. The cleanest surface in the territory, for the least demanding clients."
-> **LISTEN:** "Nothing at all. Not even the wind bothers."
+> **LOOK:** "That's oak, and it's been scrubbed and scrubbed. It's the cleanest table I've seen since I got off the coach. I'm not going to eat off it."
+> **LISTEN:** "There isn't a sound out of it. I'm not complaining."
 
 **THE LEDGER OF ACCOUNTS**
-> **LOOK:** "Burials on credit. The undertaker is owed by more of Boot Hill than the bank is, and he collects with more patience."
-> **LISTEN:** "A page lifts and lies back down. Somebody's balance."
+> **LOOK:** "Funerals, on credit! Boot Hill owes him more than the town owes the bank, and he's a lot nicer about it."
+> **LISTEN:** "A page lifted up, and lay down again. That's somebody's balance."
 
 **THE FLOWERS, WAXED**
-> **LOOK:** "Wax lilies, used at every service and dusted between them. Real flowers die, which is considered to be in poor taste here."
-> **LISTEN:** "Nothing. They are beyond all that."
+> **LOOK:** "Wax lilies. They do every service, and he dusts them in between. Real ones die, and he thinks that's bad manners at a funeral."
+> **LISTEN:** "Wax. They've got past all that."
 
 **THE HEARSE HARNESS**
-> **LOOK:** "Black harness on a peg, kept supple. The undertaker has no horse of his own; he borrows Grievance, who wears black well and knows the route."
-> **LISTEN:** "Leather, easing on the peg. Working clothes between shifts."
+> **LOOK:** "Black harness, kept beautifully soft. He hasn't got a horse, so he borrows a mule from the livery. She's called Grievance. He says she looks well in black."
+> **LISTEN:** "Leather, easing on its peg. It's off duty."
 
 **THE PRICE BOARD**
-> **LOOK:** "Prices, chalked: the suit, the plate, the words said over you at three grades of sincerity. The top grade is surprisingly reasonable."
-> **LISTEN:** "Chalk dust. Commerce, at its most certain."
+> **LOOK:** "It's all here in chalk: the suit, and the plate, and what gets said over you, in three grades of sincerity. The top one's very reasonable!"
+> **LISTEN:** "Chalk, coming off in crumbs. It's the one business that's never short of customers."
 
 ---
 

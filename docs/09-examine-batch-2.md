@@ -71,19 +71,19 @@
 *Nine hotspots. Nothing here is wasted.*
 
 **THE COFFINS**
-> **LOOK:** "Coffins, stacked by size. There are a great many in the smallest size, which I have decided to attribute to storage efficiency."
-> **LISTEN:** "Nothing. Naturally nothing. I don't know what I expected."
+> **LOOK:** "They go down a long way in size. I've decided the little ones are for practice. I'd be obliged if nobody told me different."
+> **LISTEN:** "I knocked on one. I don't know what I'd have done if I'd been answered."
 
 **THE JAR OF TEETH**
-> **LOOK:** "A jar of teeth. He sells them on to the barber, who fits them to the living. Nothing in this establishment is wasted."
-> **LISTEN:** "Nothing. Obviously nothing. I checked, and I regret it."
+> **LOOK:** "He sells them to the barber, and the barber puts them back in people. Nothing gets wasted here. I've shut my mouth."
+> **LISTEN:** "I put my ear to it. I don't know what I thought they'd say."
 
 **THE GOOD SUIT**
 > **LOOK:** "One good suit, in three sizes, rented for viewings and returned afterwards. Half the men in Boot Hill were buried in their own clothes and viewed in this."
 > **LISTEN:** "Nothing."
 
 **THE LEDGER**
-> **LOOK:** "Every burial in Consolation. Eleven pages. Two thousand people have lived here for twelve years and it is eleven pages, which means most of them left."
+> **LOOK:** "It's everybody who's ever been buried here, and it's only eleven pages. There've been two thousand people through this town in twelve years. So most of them just left. I find that very cheering."
 > **LISTEN:** "Nothing."
 
 **THE TABLE**
@@ -91,7 +91,7 @@
 > **LISTEN:** "Nothing."
 
 **THE PRICE LIST** · **THE TOOLS** · **THE WAITING BENCH** · **THE WINDOW**
-> *(The price list — **LOOK:** "Plain, Respectable, and Handsome. The Handsome is four times the Plain and the difference is a handle.")*
+> *(The price list — **LOOK:** "Plain, Respectable, or Handsome. Handsome's four times as much as Plain, and what you get's a handle.")*
 
 ---
 

@@ -114,48 +114,48 @@
 ## Newly written
 
 ### THE PRICE LIST
-**LOOK** 1 "Plain, Respectable, and Handsome. The Handsome is four times the Plain and the difference is a handle." · 2 "There is a fourth line, scratched out, that began with the word Gratis." · 3 "Nobody's ever asked me which I'd want, and I've decided that's a courtesy."
+**LOOK** 1 "Plain, Respectable, or Handsome. Handsome's four times as much as Plain, and what you get's a handle." · 2 "There's a fourth one, scratched out. It started with 'Gratis.' I think he had a good week once, and thought better of it." · 3 "He hasn't asked which one I'd like. I'm taking that as a compliment."
 **LISTEN** 1 "Nothing." · 2 "Nothing." · 3 "Nothing."
 
 ### THE TOOLS
-**LOOK** 1 "A saw, a plane, a brace, and a mallet, hung level and clean. This is a carpenter's shop that has specialized." · 2 "The plane has been used this morning. There are shavings and they are pale." · 3 "He makes them himself. I'd assumed they came from somewhere."
-**LISTEN** 1 "Nothing." · 2 "Nothing." · 3 "Nothing. He isn't working while I'm standing here."
+**LOOK** 1 "Chisels, all hung dead level, and all of them clean. It's a proper carpenter's shop. He's only got the one line." · 2 "There's a curl of wood on that one, and it's still pale. He's been at it today. I'd rather not know who's ordered." · 3 "He makes them all himself! I'd thought they came from somewhere."
+**LISTEN** 1 "Nothing." · 2 "Nothing." · 3 "He doesn't work while I'm standing here. I think it's tact."
 
 ### THE WAITING BENCH
-**LOOK** 1 "A bench by the door, for those come to arrange things. It has a cushion." · 2 "Somebody put a cushion on a bench in an undertaker's. I'd like to know who, and I'm not going to ask." · 3 "It is worn in the middle, which is the opposite of the Registrar's."
-**LISTEN** 1 "Nothing." · 2 "Nothing." · 3 "Nothing. It is the quietest bench in the territory and it has earned it."
+**LOOK** 1 "It's a bench by the door, for people who've come to arrange things. It's right by the door. That's very understanding." · 2 "The arms are worn, and the seat isn't. They don't sit back. They hold on." · 3 "It's a better bench than the Registrar's. They make you wait there, too, but you've got a chance of coming out with something."
+**LISTEN** 1 "Nothing." · 2 "Nothing." · 3 "It's the quietest bench in the territory. I think it's being kind."
 
 ### THE WINDOW
-**LOOK** 1 "North light, and a blind half down. He works by it and he does not want watching." · 2 "The glass is clean. Everything in here is clean." · 3 "Boot Hill is that way, up the rise. You can see the markers from this window and he has left the blind so you can."
-**LISTEN** 1 "Nothing. The street, a long way off, and not much of it." · 2 "Nothing." · 3 "Nothing at all."
+**LOOK** 1 "It gives him good, even light to work by. It gives everybody else a good look at him working, so they mostly cross over." · 2 "That glass is spotless. Everything's spotless in here. It's making me feel I ought to have washed." · 3 "Boot Hill's that way, up behind the roofs. He can keep an eye on them from here. I think he does."
+**LISTEN** 1 "The street, a long way off, and not very much of it." · 2 "Somebody whistling. He stopped when he got level with us." · 3 "Nothing at all."
 
 ## Repeat variants for doc 09's five
 
-**THE COFFINS** — LOOK 2 "Stacked by size, and there are a great many in the smallest." · 3 "Six months of work, standing ready. He is not expecting a quiet year." | LISTEN 2 "Nothing." · 3 "Nothing. Naturally nothing."
+**THE COFFINS** — LOOK 2 "Stacked by size, and there are a great many in the smallest." · 3 "That's half a year's work, all finished and waiting. He isn't expecting it to be quiet." | LISTEN 2 "Nothing." · 3 "Still empty. I'm glad we've cleared that up."
 
-**THE JAR OF TEETH** — LOOK 2 "Still there. I've decided to think of it as inventory." · 3 "There are more than there were last time I looked. I'm not going to develop this thought." *(Rewritten — the old variant 3 was the back half of doc 09's variant 1.)* | LISTEN 2 "Nothing." · 3 "Nothing. I've satisfied myself, and I'd like that to be the end of it." *(Corrected — "I have stopped." belongs to the Nugget's spittoon and must not be shared.)*
+**THE JAR OF TEETH** — LOOK 2 "They're still there. I've decided to think of them as stock." · 3 "There are more of them than there were. I'm going to go and look at the flowers." *(Rewritten — the old variant 3 was the back half of doc 09's variant 1.)* | LISTEN 2 "Nothing." · 3 "Not a sound. I'm perfectly satisfied, and I'd like to stop now." *(Corrected — "I have stopped." belongs to the Nugget's spittoon and must not be shared.)*
 
-**THE GOOD SUIT** — LOOK 2 "Three sizes, on one hanger, and all three have been let out at the waist." · 3 "Half the men on Boot Hill were viewed in this and buried in their own clothes." | LISTEN 2 "Nothing." · 3 "Nothing."
+**THE GOOD SUIT** — LOOK 2 "All three have been let out at the waist. They fed them up well out here, once." · 3 "Half the men on Boot Hill were viewed in this and buried in their own clothes." | LISTEN 2 "Nothing." · 3 "Nothing."
 
-**THE LEDGER** — LOOK 2 "One hand, start to finish. The same pen, and the same price for the box." · 3 "Eleven pages, and room at the back. He's ruled the next one already." | LISTEN 2 "Nothing." · 3 "Nothing."
+**THE LEDGER** — LOOK 2 "It's one hand all the way through, and one pen, and he's never once put the price of the box up." · 3 "There's room at the back. He's ruled the next page already. He's got a very straight hand." | LISTEN 2 "Nothing." · 3 "Nothing."
 
-**THE TABLE** — LOOK 2 "Scrubbed to the grain, and scrubbed again since." · 3 "It is the cleanest surface in the territory and I would rather look at the ceiling." | LISTEN 2 "Nothing." · 3 "Nothing."
+**THE TABLE** — LOOK 2 "He's scrubbed it down to the grain, and then he's gone on." · 3 "It is the cleanest surface in the territory and I would rather look at the ceiling." | LISTEN 2 "Nothing." · 3 "Nothing."
 
 ## Overrides
 
 > **THE COFFINS** · USE — "Not yet." *(This line does not change in Act III. Do not add a variant.)*
-> **THE COFFINS** · OPEN — "There's nothing in it. I've checked, which I regret."
+> **THE COFFINS** · OPEN — "There's nobody in it. I checked, and I'd give a lot not to have."
 > **THE JAR OF TEETH** · PICK UP — "No."
-> **THE GOOD SUIT** · PICK UP — "It's rented, and I'm not the size."
-> **THE TOOLS** · PICK UP — "They're hung level. I'm not the man who unhangs them."
-> **THE PRICE LIST** · PICK UP — "It is nailed up, and I would rather not be seen taking it."
-> **THE WAITING BENCH** · USE — "I've sat down. It's a very good cushion, and that's somehow the worst part."
+> **THE GOOD SUIT** · PICK UP — "It's for hire, and I'm not the size. I'm not the condition, either."
+> **THE TOOLS** · PICK UP — "He's got them all level, and I haven't got the eye to put one back."
+> **THE PRICE LIST** · PICK UP — "It's nailed up. And you don't want to be seen walking off with one of those."
+> **THE WAITING BENCH** · USE — "I sat down, just to be polite. I got up again quite soon."
 
 ## Exit
 
 **THE STREET DOOR → the map**
-**LOOK** 1 "The door out. There is no bell, and I understand the decision." · 2 "It opens onto a lane rather than the street. He is not on Main Street and he is not hiding either." · 3 "The step is scrubbed. Of course the step is scrubbed."
-**LISTEN** 1 "The town, at a distance." · 2 "Nothing." · 3 "Nothing."
+**LOOK** 1 "The way out. There's no bell on it. I think that was the right decision." · 2 "It gives on the lane, not the street. He isn't on Main Street, and he isn't hiding, either. You'll find him when you want him." · 3 "Even the step's been scrubbed. I came in on tiptoe, and I hadn't noticed till now."
+**LISTEN** 1 "The town, over the way, being alive." · 2 "Nothing." · 3 "Nothing."
 
 ---
 
