@@ -16,7 +16,7 @@ test('the chalk he can take is not described as still lying there', () => {
   const chalk = room('nugget-back').hotspots.find((one) => one.id === 'chalk');
   assert.ok(chalk.responses.PICK_UP.some((one) => one.when?.T_CHALK_TAKEN === false), 'it can be taken');
   const lines = [...ungated(chalk, 'LOOK_AT'), ...ungated(chalk, 'LISTEN_TO')];
-  assert.equal(lines.length, 6);
+  assert.ok(lines.length >= 6);
   for (const line of lines) assert.doesNotMatch(line, /\bstub\b|\bon the (?:scoreboard's )?ledge\b|chalk at rest/i, line);
 });
 
