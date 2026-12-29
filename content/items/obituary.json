@@ -7,25 +7,25 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "The Clarion's obituary of THADEUS GRUBBE, piano tuner, 'the only man in town who fixed anything.' Two errors in the name. None in the rest.",
+        "say": "It's my obituary! THADEUS GRUBBE, piano tuner, 'the only man in town who fixed anything.' He got my name wrong twice. He got the rest right.",
         "repeat": [
-          "He has spelled it wrong in a new way, and done it carefully. It is the best one yet, and I find I mind it least.",
-          "Page one, above the fold, beside an advertisement for coffins. Frame has a sense of order I had not credited."
+          "That's a new way of spelling it. I think he was saving it for something nice.",
+          "I'm on page one, next to the coffins. Somebody gave that some thought."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Newsprint.",
+        "say": "That's newspaper, rustling. It's me, rustling.",
         "repeat": [
-          "Nothing.",
-          "Nothing. It is the only thing Frame has ever printed that I believe."
+          "I read it out loud, very quietly, to see how it went. I think I'd have liked him.",
+          "It's the only thing he's ever printed that I'd swear to."
         ]
       }
     ],
     "OPEN": [
       {
-        "say": "I have read my own obituary. Once was moving. Twice would be vanity."
+        "say": "I've read it once. If I read it twice, I'll start to believe it."
       }
     ]
   }

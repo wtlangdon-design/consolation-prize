@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "Deke Vessel's sworn affidavit that he sold me a claim under false pretenses. Document A.",
+        "say": "It's Document A. Deke Vessel's sworn, in writing, that he cheated me! I've never been so pleased with a man.",
         "repeat": [
-          "He has signed it with a flourish so large it runs into the margin and some way down it. He is proud of this too.",
-          "Under oath, Deke Vessel has told the truth. I have it in writing, which is the only place out here it would survive."
+          "He's signed it so big that it's gone off the edge and come back. He's proud of that, too.",
+          "He told the truth, and I've got it written down, because nobody's going to believe me."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Paper.",
+        "say": "That's the truth, rustling. It isn't used to being out.",
         "repeat": [
-          "Nothing.",
-          "Nothing. It is the quietest thing Deke Vessel has ever produced."
+          "It's very well behaved. You'd never know it was his.",
+          "I keep expecting it to ask me what I've got in my pockets."
         ]
       }
     ]

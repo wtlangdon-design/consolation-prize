@@ -10,41 +10,41 @@
 Used when no object-specific line exists. Rotate within a pool; never repeat consecutively.
 
 **PICK UP**
-> "I gave it a good try. It stays where it is."
-> "I'd better not. It's part of the town, and I'm hoping the town will like me."
+> "I gave it a good try, and it's still there. We've both learned something."
+> "I'd better not. I'd like this town to like me."
 
 *Errata 168 (Tyler, 2026-11-07, on picking up the trough's water: "it says it has opinions??? That doesn't even make sense"): "I have tried. It has views." and "That is not mine, and more to the point it will not come." are retired. This pool answers 347 things, among them water, mud, the sky and whole buildings, and those two lines fit only a solid object that could resist. The two that stay are true of anything.*
 
 **USE**
-> "I've no plan for it yet. Give me time; I'm full of plans."
-> "Not usefully. Not yet."
-> "I'd need to want something from it first, and for once I don't."
-> "That would want a purpose, and I'm saving mine for the big things."
+> "I haven't got a plan for that yet. I've got plans for nearly everything else."
+> "I had a go. I don't think that's what it's for."
+> "I'd have to know what I wanted first."
+> "I'm sure it's good for something. I'm just not the man it's waiting for."
 
 **OPEN**
-> "It doesn't open. Very little here does, but I live in hope."
-> "There's no way into it. I checked, thoroughly and with optimism."
-> "It isn't that kind of thing, more's the pity."
+> "It doesn't open. I keep hoping, though, with most things."
+> "I looked all round it for the way in. There isn't one."
+> "It's not that sort of thing. It'd be lovely if it was."
 
 **CLOSE**
-> "It's already as closed as it means to be."
-> "It isn't open. I'd have noticed. I notice things."
-> "There's nothing to close. I'm almost disappointed."
+> "It's as closed as it's ever going to be."
+> "It isn't open! I'd have noticed. I notice things."
+> "There's nothing to shut. I just stood there with my hand out."
 
 **PUSH**
-> "It doesn't move. I've committed to this now, and it still doesn't move."
-> "Nothing. And I put my back into it, too."
-> "It stays. I'll give it this: it knows its own mind."
+> "It won't move. I've started now, and people have seen me, and it still won't move."
+> "I put my back into that. My back's come out again."
+> "It's staying where it is. I do admire that."
 
 **PULL**
-> "It stays where it is, and I look like a man pulling at a thing."
-> "No. Not for want of trying."
-> "It isn't coming. I can respect a thing that knows where it belongs."
+> "It's staying there, and I'm a man holding on to it."
+> "No. It wasn't for want of pulling."
+> "It isn't coming. It likes it here. So do I, as it happens."
 
 **TALK TO** *(non-persons)*
-> "I've decided against it. I'll save my charm for something that can answer."
-> "It's said nothing, I've said nothing, and we're both perfectly content."
-> "I'd like it on record that I considered it."
+> "I'd only run out of things to say, and it wouldn't help."
+> "I kept quiet, and it kept quiet. It's going very well."
+> "I cleared my throat. That's as far as it got."
 
 ---
 

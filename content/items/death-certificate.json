@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "A certificate of death for Thaddeus Grubb, piano tuner, signed by the Acting Territorial Assayer. Cause: 'Certified.'",
+        "say": "It's my death certificate, and Miss Ledger's signed it. Under 'cause' she's put 'Certified.' You can't argue with that.",
         "repeat": [
-          "She has signed it in the same hand as everything else she signs. She did not make an exception for me.",
-          "I have read my own death certificate several times. It is very well written. There is nothing in it I would argue with."
+          "It's the same writing she uses for rocks. She didn't do anything special for me.",
+          "I've read it all the way through. It's very well put. I couldn't find anything wrong with it."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Paper.",
+        "say": "It's only paper. I'd thought there'd be a chill.",
         "repeat": [
-          "Nothing.",
-          "Nothing. I keep expecting it to say something, as the subject."
+          "I held my breath, to hear it better. I've stopped doing that.",
+          "I keep waiting for it to say something. I suppose I'm the one who's meant to have stopped."
         ]
       }
     ]

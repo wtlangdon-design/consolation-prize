@@ -82,18 +82,18 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 **LISTEN** 1 "One small, clear note, when the bottle touches the rim. That's an E. He plays it beautifully." · 2 "Wine, going in. It doesn't glug. I don't think he'd have it in the house if it glugged." · 3 "A full glass doesn't ring. He'll never let me hear this one."
 
 **THE GLASS, TRIED**
-- USE — "It was full again before I had set it down." "One glass, by my count. By the glass's count, none." *(second)* "Two. I am keeping the tally on my fingers, under the table, where he cannot refill them." "I have stopped counting. The glass never started."
-- PICK UP — "I have it. So has he, in every way that signifies."
-- PUSH — "I moved it away. He moved it back, with the air of a man returning my hat."
+- USE — "I put it down, and it was full again." "I've had one glass. The glass says I haven't had any." *(second)* "That's two. I'm counting on my fingers, under the table, where he can't top them up." "I've lost count. The glass never started."
+- PICK UP — "I've got hold of it. So's he. He's better at it."
+- PUSH — "I moved it away, and he moved it back, ever so kindly, as if I'd dropped my hat."
 
 **THE BOTTLE**
 **LOOK** 1 "The label's in French. I can't read French, so I'm nodding at it. I think it's gone well so far." · 2 "It never gets any emptier. I'm beginning to think there are two of them, taking turns." · 3 "There's a château on the label. It's got more windows than the whole of Consolation."
 **LISTEN** 1 "It's just standing there, waiting for him to need it." · 2 "A cork, somewhere down under the table, being dealt with." · 3 "The glass, starting to ring a little. It knows what's coming."
 
 **THE BOTTLE, TRIED**
-- PICK UP — "He has it before I do. He has had it since before I thought of it."
+- PICK UP — "I went to get it, and he'd already got it. I don't know how he does it."
 - USE — "I don't pour at this table. I've looked for the chance."
-- CLOSE — "It has no cork that I can find. I do not believe he has ever needed one."
+- CLOSE — "I can't find a cork. I don't believe he's ever needed one."
 
 **THE COVERED DISH**
 **LOOK** 1 "There's a silver cover on it the size of a saddle! Whatever's under there, somebody's been keeping it warm for me." · 2 "I can see the whole table in it, all bent, with the Colonel where it bends most. I'm down at the edge, waving." · 3 "He's offered me everything on this table twice. He hasn't said one word about that."
@@ -101,8 +101,8 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 
 **THE DISH, TRIED**
 - OPEN — "Under the cover, on a warmed plate, with a sprig of parsley: a contract." **FANSHAWE:** "Ah! You've found the fish. Take your time with it, Mr. Grubb. I never hurry a man at his fish." → `T_CONTRACT_SERVED`
-- PICK UP — "It is the size of a saddle and it is his. I should need a horse and a reason."
-- PUSH — "It does not slide. It has been set down by a man who meant it to stay."
+- PICK UP — "It's as big as a saddle, and it's his. I'd need a horse."
+- PUSH — "It won't slide. He put that down and meant it."
 - CLOSE — "It's closed. That's the difficulty with it."
 
 **THE CONTRACT**
@@ -110,9 +110,9 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 **LISTEN** 1 "Paper, settling down on hot china. It sounds very comfortable there." · 2 "It's said all it wants to say, in very small type." · 3 "The Colonel's not mentioning it. He's doing it so loudly that I can't taste the soup."
 
 **THE CONTRACT, TRIED**
-- USE — "He has not asked me to sign. He has only made it extremely convenient."
-- PUSH — "I pushed it an inch away. He passed me the salt, and now it is two inches nearer." "It is nearer than when I began. I shall stop helping."
-- OPEN — "It is one page. There is nothing to open. It took him one page."
+- USE — "He hasn't asked me to sign it. There's just a pen, wherever I look."
+- PUSH — "I pushed it away a bit. He passed me the salt, and now it's closer." "It's closer than when I started. I'm going to stop helping."
+- OPEN — "It's only the one page. It's amazing what you can lose in one page."
 - CLOSE — "I mean to work it myself." **FANSHAWE:** "Of course you do." → doc 57 A10, beat 3; `T_DINED`
 
 *(PICK UP on the contract is doc 121's: the parsley.)*
@@ -133,7 +133,7 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 **MADAME OZYMANDIA** · USE THE COMPANY MAP, *once she is paid* — doc 57 A7's direction as far as "The rod does not move.", then:
 > **OZYMANDIA:** "Claim Two. Somebody has circled it already. How thoughtful." *(beat)* "Mmmmmmmmmmm." *(long pause)*
 > **OZYMANDIA:** "The earth is shy today, darling. Take the rod. It only wants walking round the property."
-> **THAD:** "I am to do the divining."
+> **THAD:** "So I'm doing the divining."
 > **OZYMANDIA:** "You are to hold the stick. I shall do the divining. Commence."
 
 **THE MAP, AGAIN**
@@ -199,7 +199,7 @@ Nothing here touches a load-bearing line, HOB_C1, the letters home, or the endin
 - USE DR. PURVIS'S TONIC — "A drop of Dr. Purvis." *(beat)* "The brine has gone the color of a bruise. The eggs have been restored. I could not say to what, and I notice the label does not either." → the eggs, improved; the tonic is not spent.
 
 **THE HOLE** · USE THE PICKLED EGGS, *improved, with the raccoon in*
-- USE THE PICKLED EGGS, *improved* — "An egg at the entrance, with Dr. Purvis's compliments." *(beat)* *(Thad ducks.)* "He has sent it back, at speed. I did not know they could throw."
+- USE THE PICKLED EGGS, *improved* — "An egg at the entrance, with Dr. Purvis's compliments." *(beat)* *(Thad ducks.)* "He's sent it back, at speed! I didn't know they could throw."
 
 ### The card
 

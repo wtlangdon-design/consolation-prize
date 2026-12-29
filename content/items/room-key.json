@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "The key to number three, on a brass tag the size of a saucer, so that no guest may forget whose it is.",
+        "say": "It's the key to number three, on a brass tag as big as a saucer. You couldn't steal it. You could hardly carry it.",
         "repeat": [
-          "It would open any door in the hotel. I tried it in the wrong one, by accident, and it was delighted.",
-          "A key, to a room, with my things in it. I had not expected to find that affecting."
+          "I tried it in the wrong door, by mistake, and the door opened! It fits all of them. I haven't told a soul.",
+          "It's my key, to my room, with my things in it. I didn't think a key could do that to a man."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "It swings against its tag. A small, landed sound.",
+        "say": "It knocks on its tag when I walk. I sound expected.",
         "repeat": [
-          "Nothing. Brass keeps its counsel.",
-          "A chime against the tuning fork. Flat, naturally."
+          "Clunk. That's me, that is. That's the man in number three.",
+          "It rings, if you tap it with the fork. It's flat. It's still my favorite."
         ]
       }
     ]

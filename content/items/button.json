@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "A black bone button, out of the church's plate. Somebody gave it in place of a dime and felt every bit as generous.",
+        "say": "It's a black button, out of the church plate. It went in instead of a dime, and I expect the man looked just as holy.",
         "repeat": [
-          "Four holes and no coat. It has been in and out of that plate for years, I should think, like a deacon.",
-          "In a poor light the Reverend would have banked it. In this town it very nearly is money."
+          "It's got all its holes, and it hasn't got a coat. I should think it's been in and out of that plate for years.",
+          "In a bad light, you'd take it for money. That's what he was hoping."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Nothing. A button says what it has to say by being missing from somewhere.",
+        "say": "It won't say whose it is. It's being very good about it.",
         "repeat": [
-          "A click against the tuning fork. Bone.",
-          "Nothing. It is waiting for a coat."
+          "It goes click, on the fork. That's bone.",
+          "Somewhere there's a man holding his coat shut."
         ]
       }
     ]

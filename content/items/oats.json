@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "Grievance's oats, a handful, loose in my pocket with everything else I owe for.",
+        "say": "It's a handful of Grievance's oats. I've got them loose in my pocket, like a horse would.",
         "repeat": [
-          "Good oats. She eats better than the hotel serves, and with less comment.",
-          "Fewer than there were. My pocket has a hole in it, and so, I begin to think, has my character."
+          "They're very good oats. She eats better than I do, and she still complains.",
+          "There were more of these. I've got a hole in my pocket, and I've left a bit of a trail."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "A dry whisper, like a jury.",
+        "say": "They whisper, when I walk. I think they're talking about me.",
         "repeat": [
-          "Nothing. Oats are patient. It is the mule who is not.",
-          "A trickle, down the lining of my coat."
+          "I gave my pocket a pat, and it pattered. I'm raining, inside.",
+          "There's a few gone down the lining. They live there now."
         ]
       }
     ]

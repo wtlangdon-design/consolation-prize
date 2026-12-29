@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "A piece of the rock from under Prosperity, about the size of a bishop's fist. It is very heavy for its size.",
+        "say": "It's a bit of the rock from under Prosperity. It's only as big as my fist, and I've had to change hands.",
         "repeat": [
-          "Yellow, where the lamp catches it. All autumn I have been told what gold looks like by men who have never seen any. This is what it looks like.",
-          "I have not told anyone yet. I have not decided whom to tell first, and I suspect the answer is a form."
+          "It's yellow, where the lamp gets it. Everybody's told me what gold looks like, and they'd none of them seen any. It looks like this.",
+          "I haven't told anybody. I can't think who to tell first. I think there's a form."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Nothing. It is too dense to ring.",
+        "say": "I tapped it with the fork. It doesn't ring. It's too full.",
         "repeat": [
-          "Nothing.",
-          "Nothing. It has kept quiet for a very long time and sees no reason to start now."
+          "It's gone very quiet. I can hear my heart, though.",
+          "It's kept that to itself for a very long time. I don't think I could've."
         ]
       }
     ]

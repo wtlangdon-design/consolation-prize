@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "Nickel Pratt's sworn attestation that I have occupied Claim Two for ninety days. Document D. I have occupied it since the day I bought it.",
+        "say": "It's Document D. Nickel Pratt's sworn that I've been on my claim for ninety days. He said it with a perfectly straight face. He's only got the one.",
         "repeat": [
-          "He has signed with an X and then, underneath, his name in full, in case the X was misunderstood.",
-          "Notarized, stamped, accepted. It is false in every particular, and it is the soundest document I own."
+          "He's put an X, and then he's written his whole name out underneath, in case you couldn't read the X.",
+          "It's been stamped, and it's been witnessed, and there isn't a true word in it. It's the best document I've got."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Paper, with a stamp pressed into it.",
+        "say": "You can feel the stamp, if you rub it. It isn't sorry.",
         "repeat": [
-          "Nothing.",
-          "Nothing. Perjury is very quiet once it has been notarized."
+          "I thought a lie would crackle more.",
+          "It won't talk. It gets that from Mr. Pratt."
         ]
       }
     ]

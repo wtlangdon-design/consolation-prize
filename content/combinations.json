@@ -16,7 +16,7 @@
           "when": {
             "T_ROOM_GRANTED": true
           },
-          "say": "In tune. I keep checking. It keeps being."
+          "say": "It's in tune. I keep checking, and it keeps being in tune. I could do this all day."
         },
         {
           "case": "after T_TUNES_PIANOS",
@@ -42,7 +42,7 @@
           "when": {
             "T_TUNES_PIANOS": false
           },
-          "say": "Tuning a hotel's piano without being asked is how a man ends up in the street, holding a fork and an explanation."
+          "say": "You can't just tune a man's piano. You'd end up out in the street, holding a fork and trying to explain."
         }
       ]
     },
@@ -51,7 +51,7 @@
       "room": "prosperity",
       "target": "hole",
       "puzzle": "A5",
-      "say": "The blanket, over the mouth of the hole.",
+      "say": "There we are. That's one blanket, over one hole.",
       "note": "Doc 54 A5 (errata 68 A): the blanket over the hole turns it cold and the raccoon leaves at a walk; Thad takes the blanket back. Doc 54's success line governs doc 24's.",
       "rules": [
         {
@@ -59,21 +59,21 @@
           "when": {
             "T_FUMES": true
           },
-          "say": "Not until the air clears. Possibly not until the season does."
+          "say": "I've got to wait till the air clears. That might be spring."
         },
         {
           "case": "after",
           "when": {
             "T_WARM_HOLE": true
           },
-          "say": "It has done its work. I will not insult the hole twice."
+          "say": "It's done what it came for. I'm not going to rub it in."
         },
         {
           "case": "with the raccoon in",
           "when": {
             "T_WARM_HOLE": false
           },
-          "say": "The blanket, over the mouth of the hole.",
+          "say": "There we are. That's one blanket, over one hole.",
           "then": [
             {
               "speaker": "thad",
@@ -101,14 +101,14 @@
           "when": {
             "T_NUGGET_PIANO_TUNED": true
           },
-          "say": "It is still in tune. Nobody has had time to undo it."
+          "say": "It's still in tune! Nobody's had time to get at it."
         },
         {
           "case": "before the barman's offer",
           "when": {
             "T_PIANO_JOB": false
           },
-          "say": "Not without asking whose it is. A man who tunes a stranger's piano unasked has adopted it."
+          "say": "I ought to ask whose it is. If you tune a strange piano, it follows you home."
         },
         {
           "case": "still owed for the last",
@@ -121,7 +121,7 @@
           "say": "Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.",
           "direction": true,
           "then": [
-            "In tune again. He still owes me for the last time, so this one is a gesture of good faith."
+            "It's in tune again. He still owes me for the other one, so that was a present."
           ]
         },
         {
@@ -135,7 +135,7 @@
           "say": "Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.",
           "direction": true,
           "then": [
-            "I have tuned it again, for nothing. The barman did not pay and I did not ask. It is a matter of principle, and I am not sure whose."
+            "I've tuned it again, and nobody asked, and nobody paid. I just couldn't sit there."
           ]
         },
         {
@@ -166,7 +166,7 @@
           "say": "Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.",
           "direction": true,
           "then": [
-            "Flat again. A man at the bar says the right note was making him nervous. The barman has seen it done. We have a routine."
+            "It'd gone flat again. A man at the bar says the right note was making him nervous. The barman saw me do it, and he nodded. We've got a routine!"
           ]
         },
         {
@@ -183,7 +183,7 @@
           "say": "Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.",
           "direction": true,
           "then": [
-            "C-sharp, home again. The barman is already reaching under the bar. I am, by the narrowest definition, employed."
+            "That's C-sharp, home again. The barman's already reaching under the bar. I think this is a job!"
           ]
         }
       ]
@@ -270,7 +270,7 @@
       "room": "claims_registrar",
       "target": "sump",
       "puzzle": "A9",
-      "say": "Two dollars, for a number in a book. He has taken it without looking at me, which I am told is the correct procedure.",
+      "say": "That's two dollars, for a number in a book. He took it without looking up. I think that's how you can tell it's official.",
       "rules": [
         {
           "case": "after both",
@@ -278,7 +278,7 @@
             "T_SURVEY_LODGED": true,
             "T_BORDERS_MOTT": false
           },
-          "say": "Two dollars, for a number in a book. He has taken it without looking at me, which I am told is the correct procedure.",
+          "say": "That's two dollars, for a number in a book. He took it without looking up. I think that's how you can tell it's official.",
           "then": [
             {
               "speaker": "sump",
@@ -369,25 +369,25 @@
       "item": "tuning_fork",
       "room": "main_street",
       "target": "posted_notices",
-      "say": "Paper. It absorbs. I have learned nothing and I am going to do it again."
+      "say": "Paper doesn't ring. I've found that out, and I'm going to try it again."
     },
     {
       "item": "tuning_fork",
       "room": "main_street",
       "target": "mud",
-      "say": "Nothing. Mud does not resonate. I have now established that experimentally and I would like it forgotten."
+      "say": "Mud doesn't ring. Now I know. I'd like everybody to forget how."
     },
     {
       "item": "tuning_fork",
       "room": "main_street",
       "target": "dog",
-      "say": "He has heard it. He has decided against having an opinion."
+      "say": "He heard it. One ear went up, and then it went down again. I've had worse reviews."
     },
     {
       "item": "tuning_fork",
       "room": "main_street",
       "target": "church_steeple",
-      "say": "Four hundred yards away, and I have struck a tuning fork at it. I am aware."
+      "say": "I've struck a tuning fork at a church, from the other end of the street. It's a good job it's such a forgiving church."
     },
     {
       "item": "tuning_fork",
@@ -399,7 +399,7 @@
       "item": "blanket",
       "room": "main_street",
       "target": "dog",
-      "say": "He is warmer than I am.",
+      "say": "He's warmer than I am. I nearly asked him for a corner.",
       "verbs": [
         "USE",
         "GIVE"
@@ -409,13 +409,13 @@
       "item": "company_map",
       "room": "main_street",
       "target": "hills",
-      "say": "I have compared the map to the hills. The hills are winning."
+      "say": "I held the map up against the hills. The hills are a lot better at it."
     },
     {
       "item": "deed",
       "room": "main_street",
       "target": "mud",
-      "say": "I have shown the mud its deed. The mud is unmoved, which is the correct response and I resent it."
+      "say": "I showed the mud a deed. I thought it might be pleased."
     },
     {
       "item": "padded_log",
@@ -572,7 +572,7 @@
       "room": "claims_registrar",
       "target": "counter",
       "puzzle": "A9",
-      "say": "The survey, on the correct form. He has read it without expression. In this office, that is the highest mark.",
+      "say": "That's the survey, on the right form. He read every word, and his face didn't move. I think that means he liked it.",
       "note": "Doc 57 A9 (not doc 24): the survey on the counter, after the deed and before it.",
       "rules": [
         {
@@ -590,7 +590,7 @@
           "when": {
             "T_DEED_LODGED": true
           },
-          "say": "The survey, on the correct form. He has read it without expression. In this office, that is the highest mark.",
+          "say": "That's the survey, on the right form. He read every word, and his face didn't move. I think that means he liked it.",
           "takes": [
             "survey"
           ],
@@ -662,7 +662,7 @@
       "room": "ozymandias_tent",
       "target": "ozymandia",
       "puzzle": "A7",
-      "say": "That was the filing fee. It is now a divining fee.",
+      "say": "That was my filing fee. It's a divining fee now.",
       "note": "Doc 57 A7, step 3: the filing fee becomes a divining fee, once she has named her price (OZY_A1 option 1).",
       "rules": [
         {
@@ -671,7 +671,7 @@
             "T_OZY_ASKED": true,
             "T_OZY_PAID": false
           },
-          "say": "That was the filing fee. It is now a divining fee.",
+          "say": "That was my filing fee. It's a divining fee now.",
           "then": [
             {
               "speaker": "ozymandia",
@@ -683,7 +683,7 @@
             },
             {
               "speaker": "thad",
-              "line": "It is two miles away and up a hill."
+              "line": "It's a mile away, and it's up a hill."
             },
             {
               "speaker": "ozymandia",
@@ -746,7 +746,7 @@
               "speaker": "ozymandia",
               "line": "The earth is shy today, darling. Take the rod. It only wants walking round the property."
             },
-            "I am to do the divining.",
+            "So I'm doing the divining.",
             {
               "speaker": "ozymandia",
               "line": "You are to hold the stick. I shall do the divining. Commence."
@@ -946,7 +946,7 @@
           "when": {
             "T_FUMES": true
           },
-          "say": "Not until the air clears. Possibly not until the season does."
+          "say": "I've got to wait till the air clears. That might be spring."
         },
         {
           "case": "improved, with the raccoon in",
@@ -962,7 +962,7 @@
               "line": "Thad ducks.",
               "direction": true
             },
-            "He has sent it back, at speed. I did not know they could throw."
+            "He's sent it back, at speed! I didn't know they could throw."
           ],
           "takes": [
             "eggs"
@@ -978,7 +978,7 @@
           },
           "say": "An egg at the entrance, as an inducement.",
           "then": [
-            "He has called a meeting."
+            "He's called a meeting."
           ],
           "takes": [
             "eggs"
@@ -1003,7 +1003,7 @@
           "when": {
             "T_FUMES": true
           },
-          "say": "Not until the air clears. Possibly not until the season does."
+          "say": "I've got to wait till the air clears. That might be spring."
         },
         {
           "case": "with the raccoon in",
@@ -1017,7 +1017,7 @@
               "line": "It fumes. Thad retreats, coughing, as far as the claim marker.",
               "direction": true
             },
-            "He is unbothered. I, on the other hand, cannot now go within ten feet of my own hole. We are both locked out, which is a kind of fairness."
+            "He doesn't mind it a bit! It's me who can't get near. I've smoked myself out of my own hole."
           ],
           "takes": [
             "tonic"
@@ -3524,47 +3524,47 @@
   ],
   "itemPools": {
     "tuning_fork": [
-      "I've struck it against it. The fork is still a perfect A. The world remains slightly out of tune.",
-      "It rings beautifully. Nothing else does, but give it time.",
-      "That can't be tuned. I've established this experimentally, which tells you something about my week.",
-      "A. Four hundred and forty. Everything else remains as it was, which is its loss.",
-      "Nothing. I am beginning to think the fault is not with the fork."
+      "I gave it a tap with the fork. The fork's perfect. I can't speak for the other one.",
+      "It rings beautifully! The fork does. The other thing just stood there.",
+      "You can't tune that. I know that now.",
+      "That's an A. And that's everything else, not being an A.",
+      "Not a thing. I'm starting to think it isn't the fork."
     ],
     "blanket": [
-      "It's a blanket. It goes over things, or under them, and that's the whole of its range.",
-      "I've put a blanket on it. Nothing's improved, though it does look cosier.",
-      "No. Even I can see that, and I'm an optimist."
+      "It's a blanket. It goes over things, or it goes under things. I've tried both.",
+      "I've put a blanket on it. It isn't any better, but it does look cozy.",
+      "No. Even I can see that, and I'm nearly always hopeful."
     ],
     "company_map": [
-      "It's a map. It tells me where things are. It doesn't do anything to them.",
-      "I've held a map against it. We're both embarrassed."
+      "It's a map. It'll tell you where a thing is. It won't do anything about it.",
+      "I've held a map up to it. We both felt a bit silly."
     ],
     "deed": [
-      "I'm not going to wave a legal document at it. It's far too precious.",
-      "It's a paper saying that forty feet of mud belongs to me. It has no further powers, and I'm keeping an open mind."
+      "I'm not waving my deed at that. It's the only one I've got.",
+      "It says I own forty feet of mud. It doesn't mention this."
     ],
     "letter": [
-      "It's sealed, and it's addressed to a dead man. I'm not opening it for this."
+      "It's sealed, and it's for a dead man. I'm not opening it for this."
     ],
     "four_dollars": [
-      "That's money, and that isn't a thing money buys.",
-      "I have four dollars, and they have a future. It isn't that."
+      "That's money, and that's something you can't buy with it. I've found one at last!",
+      "I've got hopes for this money. That wasn't one of them."
     ],
     "filing_fee": [
-      "That's the filing fee. It has one job, and this isn't it.",
-      "Two dollars, promised to a number in a book. I don't break promises to books."
+      "That's two dollars, and I'm not spending it on that.",
+      "I only ever get two dollars at a time. I've got to be careful with them."
     ],
     "pickaxe": [
-      "I could. I have thought about it. I am not going to.",
-      "That would be destruction of property, and at least a third of the property is mine."
+      "I could. I've thought about it. I've put the pickaxe down.",
+      "That'd be breaking things. I'd have to pay for it, and I'm still paying for the pickaxe."
     ]
   },
   "itemPoolNote": "Rotated in order, so a line never follows itself -- the same rule doc 13 sets for the verb pools. Doc 24 note 1: the fork pool is the highest-traffic piece of writing in Act I, because striking the fork against things is what the character does and the player finds that out within minutes.",
   "globalPool": [
-    "That accomplishes nothing I can see, and I looked hard.",
-    "No. They're two separate objects, and I'd like them to stay friends.",
-    "I've tried it. Nothing about the arrangement improved.",
-    "I don't know what I expected. Something wonderful, probably. I usually do."
+    "That didn't do anything. I looked quite hard.",
+    "No. They're very different things, and I don't think they'd get on.",
+    "I've tried it. They've both gone back to how they were.",
+    "I thought something wonderful was going to happen. I usually do."
   ],
   "areaPools": [
     {
@@ -3615,14 +3615,14 @@
   ],
   "givePools": {
     "people": [
-      "I held it out with my warmest smile. Both were declined, politely.",
-      "A gift, freely given! It was looked at, then I was, and we were both found wanting.",
-      "I'd have loved to see it go to a good home. Not this one, apparently."
+      "I held it out, and I smiled. They looked at it, and they looked at me, and I put it away again.",
+      "They don't want it. They were ever so nice about it, and that made it worse.",
+      "I'd have loved it to go to a good home. I've got to stop offering things."
     ],
     "things": [
-      "I'd have given it gladly. It has no hands, which I checked only after offering.",
-      "It isn't in a position to accept, though I like to think it was touched.",
-      "Generosity, wasted on it. I'd do it again. I'm like that."
+      "I'd have given it that, gladly. It hasn't got any hands. I only noticed when I'd got mine out.",
+      "It can't take it. I think it was touched, though.",
+      "I tried to give it something. I'm like that."
     ]
   },
   "givePoolsNote": "Errata 282, doc 127: GIVE with no pair -- to a person, or to a thing. Said in turn.",
@@ -3674,7 +3674,7 @@
     "letter": {
       "until": "T_PIKE_DEAD",
       "lines": [
-        "It's sealed, and it's addressed to Mr. Pike. I'm not opening it for this."
+        "It's sealed, and it's for Mr. Pike. I'm not opening it for this."
       ]
     }
   }

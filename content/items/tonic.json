@@ -7,25 +7,25 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "Dr. Purvis's tonic. The label promises everything except what it does.",
+        "say": "It's Dr. Purvis's Restorative Bile Tonic. There's a whole list of what it does for you, and there isn't a word about what's in it.",
         "repeat": [
-          "The cork has been wired down. Someone has learned from experience.",
-          "Take a spoonful at need, it says. It does not say whose need."
+          "They've wired the cork down. So it's got out before.",
+          "It says to take a spoonful when you need it. I poured one out, and I felt better straight away, and I poured it back."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "A faint fizz, as though it were thinking it over.",
+        "say": "It's fizzing. I haven't touched it.",
         "repeat": [
-          "A small, sullen bubble rising.",
-          "Nothing. Whatever is in there has gone quiet, which is worse."
+          "That was a bubble. It took its time coming up, and it wasn't happy when it got there.",
+          "It's stopped fizzing. Now I don't know where it is."
         ]
       }
     ],
     "OPEN": [
       {
-        "say": "Not indoors. Not near anyone I like."
+        "say": "Not indoors! And not outdoors, if there's anybody I like."
       }
     ]
   }

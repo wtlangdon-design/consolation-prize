@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "Two dollars, earned by tuning a saloon piano.",
+        "say": "It's two dollars, and I earned it! I put a piano right, and a man gave me money for it. It's never gone in that order before.",
         "repeat": [
-          "Two dollars. Somebody in this town will want them. Somebody always does.",
-          "The most useful money I have earned in my life, and it is for paperwork."
+          "Two dollars. Somebody here's going to want that. Somebody always does.",
+          "It's the best money I've ever made. I've never wanted to spend anything less."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Coin.",
+        "say": "Clink. That's honest money. It echoes, if you're proud enough.",
         "repeat": [
-          "Coin.",
-          "Nothing. It is two dollars and it will not be two dollars for long."
+          "They're knocking together. I think they're saying goodbye.",
+          "I've stopped jingling it. People were looking up."
         ]
       }
     ]

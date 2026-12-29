@@ -35,3 +35,11 @@ test('what the Nugget shows lit is not called out, and the claims are as far as 
   const road = room('main-street').exits.find((one) => one.id === 'to_claims_road');
   for (const rule of road.responses.LOOK_AT) for (const line of [rule.say, ...(rule.repeat ?? [])]) assert.doesNotMatch(line, /two miles/i, line);
 });
+
+test('and he tells Madame Ozymandia the same distance (errata 405)', () => {
+  const pairs = JSON.parse(readFileSync(new URL('../content/combinations.json', import.meta.url), 'utf8')).pairs;
+  const fee = pairs.filter((pair) => pair.item === 'filing_fee' && pair.target === 'ozymandia');
+  assert.ok(fee.length);
+  assert.match(JSON.stringify(fee), /a mile away/);
+  assert.doesNotMatch(JSON.stringify(fee), /two miles/i);
+});

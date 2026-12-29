@@ -45,20 +45,20 @@ Monkey Island answered a hand-over it had not planned for with a short refusal. 
 
 **GIVE, to a person:**
 
-- "I held it out with my warmest smile. Both were declined, politely."
-- "A gift, freely given! It was looked at, then I was, and we were both found wanting."
-- "I'd have loved to see it go to a good home. Not this one, apparently."
+- "I held it out, and I smiled. They looked at it, and they looked at me, and I put it away again."
+- "They don't want it. They were ever so nice about it, and that made it worse."
+- "I'd have loved it to go to a good home. I've got to stop offering things."
 
 **GIVE, to a thing that is not a person:**
 
-- "I'd have given it gladly. It has no hands, which I checked only after offering."
-- "It isn't in a position to accept, though I like to think it was touched."
-- "Generosity, wasted on it. I'd do it again. I'm like that."
+- "I'd have given it that, gladly. It hasn't got any hands. I only noticed when I'd got mine out."
+- "It can't take it. I think it was touched, though."
+- "I tried to give it something. I'm like that."
 
 **GIVE, with nothing in hand, to a person:**
 
-- "Give what? I'm holding nothing, and I've grown rather attached to it."
+- "I haven't got anything in my hand. I held it out anyway. It was a nice moment."
 
 **GIVE, with nothing in hand, to a thing:**
 
-- "I'd have to be holding something first. It's the one rule of giving."
+- "I've got to be holding something first. That's the whole secret of giving."

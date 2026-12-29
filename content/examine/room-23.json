@@ -86,9 +86,9 @@
         "He's breathing at me again. I've a feeling I've been looked over, and I'll do."
       ],
       "overrides": {
-        "PICK_UP": "No. He is in residence, and I am not his landlord in any sense he recognizes.",
+        "PICK_UP": "No. He lives there. I think I'm the one who's visiting.",
         "PUSH": "I'm not going to push a raccoon further into a hole he already likes. That's encouragement.",
-        "USE": "He is not a tool. He is barely a tenant."
+        "USE": "You can't use a raccoon. He'd want paying."
       }
     },
     {

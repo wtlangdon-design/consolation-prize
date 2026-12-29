@@ -7,25 +7,25 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "The Improvement Company's submission log. Two-thirds of these entries are the same sample under different names.",
+        "say": "It's the Company's submission log, and two thirds of it's the same rock! They've just kept on changing its name.",
         "repeat": [
-          "Same weights, same notation, same hand. Different claim numbers. Repeated until the queue became eight months long.",
-          "Nine years of delay, entered neatly enough to look like work."
+          "It's the same weight, and it's the same writing, and it's a different claim every time. That's how you get a queue that's eight months long.",
+          "It's nine years of making people wait, and it's beautifully neat. I think that's what bothers me."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Paper.",
+        "say": "It's only a book. I'd thought it'd sound guiltier.",
         "repeat": [
-          "Nothing.",
-          "Nothing. It has already said enough."
+          "The pages go over very smoothly. He's had practice.",
+          "I don't need to listen. It's all written down."
         ]
       }
     ],
     "OPEN": [
       {
-        "say": "I have read enough of it. One sample, under a great many names."
+        "say": "I've seen enough of it. It's one rock, and it's got more names than a duke."
       }
     ]
   },

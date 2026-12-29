@@ -52,31 +52,31 @@
         ],
         "PUSH": [
           {
-            "say": "I moved it away. He moved it back, with the air of a man returning my hat.",
+            "say": "I moved it away, and he moved it back, ever so kindly, as if I'd dropped my hat.",
             "sceneLine": "docs/120-act-one-by-hand.md::### I-1 · The dinner: the lines · **THE GLASS, TRIED** - PUSH"
           }
         ],
         "PULL": [
           {
-            "say": "I moved it away. He moved it back, with the air of a man returning my hat.",
+            "say": "I moved it away, and he moved it back, ever so kindly, as if I'd dropped my hat.",
             "sceneLine": "docs/120-act-one-by-hand.md::### I-1 · The dinner: the lines · **THE GLASS, TRIED** - PUSH"
           }
         ],
         "PICK_UP": [
           {
-            "say": "I have it. So has he, in every way that signifies.",
+            "say": "I've got hold of it. So's he. He's better at it.",
             "sceneLine": "docs/120-act-one-by-hand.md::### I-1 · The dinner: the lines · **THE GLASS, TRIED** - PICK UP"
           }
         ],
         "USE": [
           {
-            "say": "It was full again before I had set it down.",
+            "say": "I put it down, and it was full again.",
             "then": [
-              "One glass, by my count. By the glass's count, none."
+              "I've had one glass. The glass says I haven't had any."
             ],
             "repeat": [
-              "Two. I am keeping the tally on my fingers, under the table, where he cannot refill them.",
-              "I have stopped counting. The glass never started."
+              "That's two. I'm counting on my fingers, under the table, where he can't top them up.",
+              "I've lost count. The glass never started."
             ],
             "sceneLine": "docs/120-act-one-by-hand.md::### I-1 · The dinner: the lines · **THE GLASS, TRIED** - USE"
           }
@@ -126,7 +126,7 @@
         ],
         "CLOSE": [
           {
-            "say": "It has no cork that I can find. I do not believe he has ever needed one.",
+            "say": "I can't find a cork. I don't believe he's ever needed one.",
             "sceneLine": "docs/120-act-one-by-hand.md::### I-1 · The dinner: the lines · **THE BOTTLE, TRIED** - CLOSE"
           }
         ],
@@ -144,7 +144,7 @@
         ],
         "PICK_UP": [
           {
-            "say": "He has it before I do. He has had it since before I thought of it.",
+            "say": "I went to get it, and he'd already got it. I don't know how he does it.",
             "sceneLine": "docs/120-act-one-by-hand.md::### I-1 · The dinner: the lines · **THE BOTTLE, TRIED** - PICK UP"
           }
         ]
@@ -404,19 +404,19 @@
         ],
         "PUSH": [
           {
-            "say": "It does not slide. It has been set down by a man who meant it to stay.",
+            "say": "It won't slide. He put that down and meant it.",
             "sceneLine": "docs/120-act-one-by-hand.md::### I-1 · The dinner: the lines · **THE DISH, TRIED** - PUSH"
           }
         ],
         "PULL": [
           {
-            "say": "It does not slide. It has been set down by a man who meant it to stay.",
+            "say": "It won't slide. He put that down and meant it.",
             "sceneLine": "docs/120-act-one-by-hand.md::### I-1 · The dinner: the lines · **THE DISH, TRIED** - PUSH"
           }
         ],
         "PICK_UP": [
           {
-            "say": "It is the size of a saddle and it is his. I should need a horse and a reason.",
+            "say": "It's as big as a saddle, and it's his. I'd need a horse.",
             "sceneLine": "docs/120-act-one-by-hand.md::### I-1 · The dinner: the lines · **THE DISH, TRIED** - PICK UP"
           }
         ],
@@ -496,7 +496,7 @@
             "when": {
               "T_PARSLEY_TAKEN": false
             },
-            "say": "A man who picks up a contract at this table has as good as read it aloud. I have picked up the parsley.",
+            "say": "If you pick up a contract at this table, you've as good as signed it. So I've picked up the parsley.",
             "set": {
               "T_PARSLEY_TAKEN": true
             },
@@ -509,7 +509,7 @@
             "when": {
               "T_PARSLEY_TAKEN": true
             },
-            "say": "I have left it on its plate. I have left the plate nothing else.",
+            "say": "I've left it on its plate. I've had its parsley.",
             "sceneLine": "docs/121-the-not-done-list.md::### N-3 and N-4 · The objects: the lines · **THE CONTRACT** · PICK UP *(in place of doc 120's line)* - PICK UP, *again*"
           }
         ],
@@ -545,31 +545,31 @@
         ],
         "OPEN": [
           {
-            "say": "It is one page. There is nothing to open. It took him one page.",
+            "say": "It's only the one page. It's amazing what you can lose in one page.",
             "sceneLine": "docs/120-act-one-by-hand.md::### I-1 · The dinner: the lines · **THE CONTRACT, TRIED** - OPEN"
           }
         ],
         "PUSH": [
           {
-            "say": "I pushed it an inch away. He passed me the salt, and now it is two inches nearer.",
+            "say": "I pushed it away a bit. He passed me the salt, and now it's closer.",
             "then": [
-              "It is nearer than when I began. I shall stop helping."
+              "It's closer than when I started. I'm going to stop helping."
             ],
             "sceneLine": "docs/120-act-one-by-hand.md::### I-1 · The dinner: the lines · **THE CONTRACT, TRIED** - PUSH"
           }
         ],
         "PULL": [
           {
-            "say": "I pushed it an inch away. He passed me the salt, and now it is two inches nearer.",
+            "say": "I pushed it away a bit. He passed me the salt, and now it's closer.",
             "then": [
-              "It is nearer than when I began. I shall stop helping."
+              "It's closer than when I started. I'm going to stop helping."
             ],
             "sceneLine": "docs/120-act-one-by-hand.md::### I-1 · The dinner: the lines · **THE CONTRACT, TRIED** - PUSH"
           }
         ],
         "USE": [
           {
-            "say": "He has not asked me to sign. He has only made it extremely convenient.",
+            "say": "He hasn't asked me to sign it. There's just a pen, wherever I look.",
             "sceneLine": "docs/120-act-one-by-hand.md::### I-1 · The dinner: the lines · **THE CONTRACT, TRIED** - USE"
           }
         ]

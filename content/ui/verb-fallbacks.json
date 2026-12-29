@@ -3,72 +3,72 @@
   "note": "Doc 13 Part One, verbatim. Used when an object has no written response and no object-specific override. Pools ROTATE and never repeat consecutively. Doc 06: an unhandled combination gets a Thad line, never a generic refusal -- the pool is itself comedy.",
   "pools": {
     "PICK_UP": [
-      "I gave it a good try. It stays where it is.",
-      "I'd better not. It's part of the town, and I'm hoping the town will like me."
+      "I gave it a good try, and it's still there. We've both learned something.",
+      "I'd better not. I'd like this town to like me."
     ],
     "USE": [
-      "I've no plan for it yet. Give me time; I'm full of plans.",
-      "Not usefully. Not yet.",
-      "I'd need to want something from it first, and for once I don't.",
-      "That would want a purpose, and I'm saving mine for the big things."
+      "I haven't got a plan for that yet. I've got plans for nearly everything else.",
+      "I had a go. I don't think that's what it's for.",
+      "I'd have to know what I wanted first.",
+      "I'm sure it's good for something. I'm just not the man it's waiting for."
     ],
     "OPEN": [
-      "It doesn't open. Very little here does, but I live in hope.",
-      "There's no way into it. I checked, thoroughly and with optimism.",
-      "It isn't that kind of thing, more's the pity."
+      "It doesn't open. I keep hoping, though, with most things.",
+      "I looked all round it for the way in. There isn't one.",
+      "It's not that sort of thing. It'd be lovely if it was."
     ],
     "CLOSE": [
-      "It's already as closed as it means to be.",
-      "It isn't open. I'd have noticed. I notice things.",
-      "There's nothing to close. I'm almost disappointed."
+      "It's as closed as it's ever going to be.",
+      "It isn't open! I'd have noticed. I notice things.",
+      "There's nothing to shut. I just stood there with my hand out."
     ],
     "PUSH": [
-      "It doesn't move. I've committed to this now, and it still doesn't move.",
-      "Nothing. And I put my back into it, too.",
-      "It stays. I'll give it this: it knows its own mind."
+      "It won't move. I've started now, and people have seen me, and it still won't move.",
+      "I put my back into that. My back's come out again.",
+      "It's staying where it is. I do admire that."
     ],
     "PULL": [
-      "It stays where it is, and I look like a man pulling at a thing.",
-      "No. Not for want of trying.",
-      "It isn't coming. I can respect a thing that knows where it belongs."
+      "It's staying there, and I'm a man holding on to it.",
+      "No. It wasn't for want of pulling.",
+      "It isn't coming. It likes it here. So do I, as it happens."
     ],
     "TALK_TO": [
-      "I've decided against it. I'll save my charm for something that can answer.",
-      "It's said nothing, I've said nothing, and we're both perfectly content.",
-      "I'd like it on record that I considered it."
+      "I'd only run out of things to say, and it wouldn't help.",
+      "I kept quiet, and it kept quiet. It's going very well.",
+      "I cleared my throat. That's as far as it got."
     ],
     "GIVE": [
-      "I'd have to be holding something first. It's the one rule of giving."
+      "I've got to be holding something first. That's the whole secret of giving."
     ]
   },
   "people": {
     "note": "Doc 07: verbs other than TALK TO, pointed at a person. Thad's lines, not the character's, and shared across everyone -- 'I am not going to push a stranger' is the same sentiment whichever stranger it is. Before these existed, every verb on an ambient character opened their dialogue tree, so PUSH started a conversation.",
     "LOOK_AT": [
-      "A person! I've decided to be polite about it. I'm polite to everyone; it's half my charm."
+      "It's a person! I've smiled. I'm waiting to see if it takes."
     ],
     "PICK_UP": [
-      "No. I've thought about it for exactly as long as it deserves."
+      "No. We've only just met."
     ],
     "PUSH": [
-      "I've never pushed anybody in my life, and I'm not starting on a street this muddy."
+      "I've never pushed anybody in my life. I'd only end up helping them up."
     ],
     "PULL": [
-      "Pulling a stranger is how a man ends up known for something."
+      "You can't go about pulling people. They start pulling back."
     ],
     "OPEN": [
-      "They're already as open as they mean to be."
+      "You can't open people. You've got to wait."
     ],
     "CLOSE": [
-      "One does not close a person. One is closed by them, usually at cards."
+      "I don't know how you'd close a person. I've had it done to me."
     ],
     "USE": [
-      "I wouldn't know where to begin, and the beginning is the part people object to."
+      "I wouldn't know where to start, and they'd want to know why I had."
     ],
     "LISTEN_TO": [
-      "Breathing, and the particular silence of somebody deciding whether I am worth their afternoon."
+      "They're breathing, and they're wondering what I'm doing."
     ],
     "GIVE": [
-      "Give what? I'm holding nothing, and I've grown rather attached to it."
+      "I haven't got anything in my hand. I held it out anyway. It was a nice moment."
     ]
   }
 }

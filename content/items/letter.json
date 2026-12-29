@@ -1,68 +1,68 @@
 {
- "schema": 1,
- "id": "letter",
- "name": "The letter of introduction",
- "short": "THE LETTER",
- "note": "Doc 23, and the only Act I inventory item with a ruling 19a state change. Both states carry a full line set; the gate is T_PIKE_DEAD. Doc 23 note 1: the after-state's third LOOK is the one moment in the act where Thad is not being funny, and a joke must not be added to it. Two rules over one item rather than two items, because the letter's semantic identity does not change -- what changed is the world. Ruling 19a's two-hotspots pattern is for when the NAME changes too, which is the coach.",
- "responses": {
-  "LOOK_AT": [
-   {
-    "when": {
-     "T_PIKE_DEAD": true
-    },
-    "say": "A letter of introduction to a man who has been dead six years. I have not opened it.",
-    "repeat": [
-     "Still sealed. It seems rude, somehow, and I am not certain to whom.",
-     "My father did not know. That is the part I keep arriving at."
+  "schema": 1,
+  "id": "letter",
+  "name": "The letter of introduction",
+  "short": "THE LETTER",
+  "note": "Doc 23, and the only Act I inventory item with a ruling 19a state change. Both states carry a full line set; the gate is T_PIKE_DEAD. Doc 23 note 1: the after-state's third LOOK is the one moment in the act where Thad is not being funny, and a joke must not be added to it. Two rules over one item rather than two items, because the letter's semantic identity does not change -- what changed is the world. Ruling 19a's two-hotspots pattern is for when the NAME changes too, which is the coach.",
+  "responses": {
+    "LOOK_AT": [
+      {
+        "when": {
+          "T_PIKE_DEAD": true
+        },
+        "say": "It's a letter to a man who's been dead six years. I still haven't opened it.",
+        "repeat": [
+          "It's still sealed. It'd be rude to open it, and I can't work out who I'd be rude to.",
+          "My father didn't know. I keep coming back to that."
+        ]
+      },
+      {
+        "when": {
+          "T_PIKE_DEAD": false
+        },
+        "say": "It's a letter to Mr. Ezra Pike, from my father. It's all about me, and I'm not allowed to read it.",
+        "repeat": [
+          "My father wrote it all in one go, and he kept his arm round it, so that I couldn't see.",
+          "It's still sealed. I've held it up to a lamp. I'm not proud of that."
+        ]
+      }
+    ],
+    "LISTEN_TO": [
+      {
+        "when": {
+          "T_PIKE_DEAD": true
+        },
+        "say": "It's only paper. It used to be more than that.",
+        "repeat": [
+          "Whatever it says, it's got nobody to say it to.",
+          "It doesn't rustle the way it did. I think it's heard."
+        ]
+      },
+      {
+        "when": {
+          "T_PIKE_DEAD": false
+        },
+        "say": "I gave it a shake. It sounds as if it thinks well of me.",
+        "repeat": [
+          "It's a heavy one. He must've had a lot to say. That could go either way.",
+          "I've had my ear to it. My father doesn't write loudly."
+        ]
+      }
+    ],
+    "OPEN": [
+      {
+        "when": {
+          "T_PIKE_DEAD": true
+        },
+        "say": "It was sealed for Mr. Pike, and it's going to get to him sealed. I don't know how yet."
+      },
+      {
+        "when": {
+          "T_PIKE_DEAD": false
+        },
+        "say": "It's for Mr. Pike to open. If I open it, I haven't been introduced. I'm just a man reading his own letter."
+      }
     ]
-   },
-   {
-    "when": {
-     "T_PIKE_DEAD": false
-    },
-    "say": "A letter of introduction to Mr Ezra Pike of Consolation, in my father's hand, sealed.",
-    "repeat": [
-     "My father wrote it in one sitting and would not let me read it.",
-     "Sealed. I have carried it three thousand miles without opening it, which I had thought was patience."
-    ]
-   }
-  ],
-  "LISTEN_TO": [
-   {
-    "when": {
-     "T_PIKE_DEAD": true
-    },
-    "say": "Nothing. Paper.",
-    "repeat": [
-     "Nothing.",
-     "Nothing. Whatever it says, it is saying it to nobody."
-    ]
-   },
-   {
-    "when": {
-     "T_PIKE_DEAD": false
-    },
-    "say": "Nothing. Paper.",
-    "repeat": [
-     "Nothing.",
-     "Nothing."
-    ]
-   }
-  ],
-  "OPEN": [
-   {
-    "when": {
-     "T_PIKE_DEAD": true
-    },
-    "say": "It was sealed for Mr. Pike, and it will reach him sealed. Somehow."
-   },
-   {
-    "when": {
-     "T_PIKE_DEAD": false
-    },
-    "say": "It's sealed, and it's for Mr. Pike to open. An introduction is meant to arrive sealed; opened, it's only a letter."
-   }
-  ]
- },
- "startsHeldNote": "REMOVED. This item is granted by the case's PICK UP in Room 1 -- stage-road.json case_mud gives letter, tuning_fork and four_dollars -- so startsHeld put it in the inventory a second time, before the case had been lifted. Reported from a play-through as the case's contents already being carried. The inventory is EMPTY until the case is picked up; the case is the only thing that grants these."
+  },
+  "startsHeldNote": "REMOVED. This item is granted by the case's PICK UP in Room 1 -- stage-road.json case_mud gives letter, tuning_fork and four_dollars -- so startsHeld put it in the inventory a second time, before the case had been lifted. Reported from a play-through as the case's contents already being carried. The inventory is EMPTY until the case is picked up; the case is the only thing that grants these."
 }

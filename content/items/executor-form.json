@@ -10,26 +10,26 @@
         "when": {
           "T_HOB_SIGNED": false
         },
-        "say": "Form 31-E, Appointment of Executor. Blank where the executor signs. Mr. Sump wants somebody with no interest in any claim in this town, which in Consolation narrows it to nearly nobody.",
+        "say": "It's Form 31-E, and that's where my executor signs. It's got to be somebody who isn't after anybody's claim. In this town! That's hardly anyone.",
         "repeat": [
-          "A space for a signature, and beside it, in Mr. Sump's hand, the word EXECUTOR, underlined once.",
-          "The rest is filled in: my name, and DECEASED. All it lacks is a man who wants nothing from me."
+          "There's a gap for him to sign in, and Mr. Sump's written EXECUTOR next to it, and he's underlined it. I've never known him to get carried away.",
+          "The rest's all filled in. It's got my name, and then it says DECEASED. It only wants a man who doesn't want anything from me."
         ]
       },
       {
-        "say": "Form 31-E, Appointment of Executor. Signed 'Hob', and nothing else. Mr. Sump will want a surname.",
+        "say": "It's Form 31-E, and it's signed! It says 'Hob.' That's all it says. Mr. Sump's going to want the rest of him.",
         "repeat": [
-          "A very neat hand. Small, upright, and in no hurry at all.",
-          "It names my executor 'and his agent, as he shall appoint.' He has appointed me. I am, in law, my own estate's errand boy."
+          "It's very neat writing. It's small, and it's upright, and it wasn't in any hurry.",
+          "It says 'and his agent, as he shall appoint.' And he's appointed me. So I'm running errands for my own estate."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Paper.",
+        "say": "It's only paper. I'm told that's all I am now, too.",
         "repeat": [
-          "Nothing.",
-          "Nothing. It was signed by a man who says almost nothing, and it has taken after him."
+          "It's keeping very still. I suppose you'd want that, in an executor.",
+          "I said my name to it. It didn't correct me."
         ]
       }
     ]

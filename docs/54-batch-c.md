@@ -125,9 +125,9 @@
 
 ## Overrides
 
-> **THE RACCOON** · PICK UP — "No. He is in residence, and I am not his landlord in any sense he recognizes."
+> **THE RACCOON** · PICK UP — "No. He lives there. I think I'm the one who's visiting."
 > **THE RACCOON** · PUSH — "I'm not going to push a raccoon further into a hole he already likes. That's encouragement."
-> **THE RACCOON** · USE — "He is not a tool. He is barely a tenant."
+> **THE RACCOON** · USE — "You can't use a raccoon. He'd want paying."
 
 *Errata 189 (Tyler, 2026-11-08, of Ozymandia standing at Prosperity in Act IV, reference/ozymandia-prosperity/talk-to-handoff.md: he chose C). Thad says one of these, and she answers each time with her one line from doc 04, and nothing else. One voice, under doc 59 and doc 99. These lines are not a clue: the void is already found.*
 
@@ -139,13 +139,13 @@
 
 *The naming is doc 04's `RAC_A1`; sending Pratt is doc 04's `PRA_A1`; the blanket is LIV_A1 option 5. The attempts below are Thad's lines and the stage directions doc 31 Table 3 asks for. Nothing here is set by LISTENING to the hole, and the blanket goes back into inventory, so the hole's LISTEN never changes.*
 
-**The bait** · USE THE PICKLED EGGS on THE HOLE — "An egg at the entrance, as an inducement." *(Rustling. Sniffing. Three more raccoons arrive from nowhere in particular and settle in around the first.)* "He has called a meeting." *(The eggs are spent. The three are gone the next time Thad enters.)*
+**The bait** · USE THE PICKLED EGGS on THE HOLE — "An egg at the entrance, as an inducement." *(Rustling. Sniffing. Three more raccoons arrive from nowhere in particular and settle in around the first.)* "He's called a meeting." *(The eggs are spent. The three are gone the next time Thad enters.)*
 
-**The smoke** · USE DR. PURVIS'S TONIC on THE HOLE — "Dr. Purvis's Restorative Bile Tonic, applied where it might do some good." *(It fumes. Thad retreats, coughing, as far as the claim marker.)* "He is unbothered. I, on the other hand, cannot now go within ten feet of my own hole. We are both locked out, which is a kind of fairness." *(The tonic is spent.)*
-> While the fumes last, any verb on THE HOLE or THE RACCOON — "Not until the air clears. Possibly not until the season does."
+**The smoke** · USE DR. PURVIS'S TONIC on THE HOLE — "Dr. Purvis's Restorative Bile Tonic, applied where it might do some good." *(It fumes. Thad retreats, coughing, as far as the claim marker.)* "He doesn't mind it a bit! It's me who can't get near. I've smoked myself out of my own hole." *(The tonic is spent.)*
+> While the fumes last, any verb on THE HOLE or THE RACCOON — "I've got to wait till the air clears. That might be spring."
 
-**The blanket** · USE THE LIVERY BLANKET on THE HOLE — "The blanket, over the mouth of the hole." *(The cloth settles. A long pause. The raccoon emerges, gives Thad one look of complete contempt, and leaves at a walk.)* "He's gone, and he took his time about it. The hole is mine. It's the first thing in this territory I've won." *(Thad takes the blanket back.)* → A5, `T_WARM_HOLE`
-> USE THE LIVERY BLANKET on THE HOLE, after — "It has done its work. I will not insult the hole twice."
+**The blanket** · USE THE LIVERY BLANKET on THE HOLE — "There we are. That's one blanket, over one hole." *(The cloth settles. A long pause. The raccoon emerges, gives Thad one look of complete contempt, and leaves at a walk.)* "He's gone, and he took his time about it. The hole is mine. It's the first thing in this territory I've won." *(Thad takes the blanket back.)* → A5, `T_WARM_HOLE`
+> USE THE LIVERY BLANKET on THE HOLE, after — "It's done what it came for. I'm not going to rub it in."
 
 *THE PICKLED EGGS, DR. PURVIS'S TONIC and THE LIVERY BLANKET, the inventory items A5 uses, moved to doc 23 so items live in one place (errata 75).*
 

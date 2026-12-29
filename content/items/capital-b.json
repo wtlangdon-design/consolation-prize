@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "A capital B, in lead, cast backward and worn nearly flat. It has been in every edition I have.",
+        "say": "It's a capital B, made of lead, and it's back to front. It's been in every paper I've been in.",
         "repeat": [
-          "Backward, it looks like nothing at all. That is the whole secret of the trade.",
-          "Lead. It is the weightiest remark the Clarion has made about me."
+          "You can't read it, this way on. You've got to hit a newspaper with it first.",
+          "It's lead. That's the heaviest thing anybody's ever said about me."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Nothing. It has been pressed into my name so often it has no more to say.",
+        "say": "I asked it a question. It said, 'B.'",
         "repeat": [
-          "A dull click against the tuning fork. Lead does not ring. It was never meant to.",
-          "Nothing. One letter is not yet an opinion."
+          "It goes clunk, on the fork. It isn't musical. It's more of a talker.",
+          "There's only the one of it. You can't start a rumor with one."
         ]
       }
     ]

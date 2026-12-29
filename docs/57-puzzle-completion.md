@@ -58,9 +58,9 @@ Built as doc 17 v3 and doc 27 have it: the stage driver sends Thad to the undert
 2. LISTEN TO the piano. Its first LISTEN is the line that teaches the verb.
 3. USE THE TUNING FORK on the piano.
 
-> **THE PARLOR PIANO** · USE THE TUNING FORK, *before `T_TUNES_PIANOS`* — "Tuning a hotel's piano without being asked is how a man ends up in the street, holding a fork and an explanation."
+> **THE PARLOR PIANO** · USE THE TUNING FORK, *before `T_TUNES_PIANOS`* — "You can't just tune a man's piano. You'd end up out in the street, holding a fork and trying to explain."
 > **THE PARLOR PIANO** · USE THE TUNING FORK, *after `T_TUNES_PIANOS`* — *(Thad sounds the fork at the keyboard and leans in over the hotel piano's pins, one after another.)* doc 24's line ("There! That's the most honest work anybody's done in here in ages, and it was me."), then **CLERK:** "Top of the stairs, second door. The key sticks. You have to want it." → **A2**. *(The room is the reward; there is no key item. Room 19 opens.)*
-> **THE PARLOR PIANO** · USE THE TUNING FORK, *after A2* — "In tune. I keep checking. It keeps being."
+> **THE PARLOR PIANO** · USE THE TUNING FORK, *after A2* — "It's in tune. I keep checking, and it keeps being in tune. I could do this all day."
 > **THE STAIRS** · USE or walk up, *before A2* — **CLERK:** "The stairs come with a room, sir. They are not sold separately."
 
 ## A3 · The swindle
@@ -87,7 +87,7 @@ When option 6's exchange settles *(now written into doc 27's option 6, which is 
 - **Pratt** is asked only while the raccoon is in the hole (PRA_A1 option 1); the bite is a standing topic afterward (option 4).
 - **Talking to the raccoon after naming him:**
 
-> **THE RACCOON** · TALK TO, *named* — "He has heard me. He has decided against it." · *(again)* "I asked after his health. He ate something I hadn't known was edible." · *(again, and after)* "We have reached an understanding. He understands it and I do not."
+> **THE RACCOON** · TALK TO, *named* — "I told him it was my hole. He heard me out. He hasn't moved." · *(again)* "I asked him how he was, and he ate something. I didn't know you could eat that." · *(again, and after)* "We understand each other. At least, he does."
 
 ## A6 · The deed has no boundary
 
@@ -103,7 +103,7 @@ When option 6's exchange settles *(now written into doc 27's option 6, which is 
 2. OZY_A1 option 1 (doc 04) — two dollars, in advance.
 3. Pay her. Show her the ground.
 
-> **MADAME OZYMANDIA** · USE THE FILING FEE, *after OZY_A1 option 1* — "That was the filing fee. It is now a divining fee." **OZYMANDIA:** *(She takes it without looking at it.)* "The earth thanks you. I shall pass it on." *(beat)* "Now. Show me the ground." — "It is two miles away and up a hill." — "Then show me a picture of it." → the fee is spent; `T_OZY_PAID`.
+> **MADAME OZYMANDIA** · USE THE FILING FEE, *after OZY_A1 option 1* — "That was my filing fee. It's a divining fee now." **OZYMANDIA:** *(She takes it without looking at it.)* "The earth thanks you. I shall pass it on." *(beat)* "Now. Show me the ground." — "It's a mile away, and it's up a hill." — "Then show me a picture of it." → the fee is spent; `T_OZY_PAID`.
 > **MADAME OZYMANDIA** · USE THE FILING FEE, *before OZY_A1 option 1* — **OZYMANDIA:** "Put that away, darling. The rod has not yet told me what you owe." *(errata 189)*
 > **MADAME OZYMANDIA** · USE THE COMPANY MAP, *after `T_OZY_PAID`* — *(She unrolls it on her table and finds Claim Two at once; somebody has circled it. She holds the rod over it and hums. The humming goes on for some time. The rod does not move. She takes a Form 12-C from a stack of them and writes in purple ink.)* **OZYMANDIA:** "The earth has spoken. The earth was brief." — "Is that a Form 12-C?" — "The earth prefers them." *(She hands back the map.)* → THE SURVEY, **A7**.
 > **MADAME OZYMANDIA** · USE THE COMPANY MAP, *not yet paid* — **OZYMANDIA:** "The earth will read your map — two dollars — the earth reads *everything* — in advance —"
@@ -115,13 +115,13 @@ When option 6's exchange settles *(now written into doc 27's option 6, which is 
 
 *Room 3.* **Requires the tuning fork and the barman's word** (errata 331; doc 02's "requires the boundary" is withdrawn: it made the money circular). Tyler, 2026-11-15, asked that the barman say first that he will pay for the piano put right, and pay for it deliberately afterwards: the fork had paid by itself, and the puzzle jumped to its end. So it is three steps, each said out loud. THE BARMAN (doc 27) offers two dollars to any man who can put the piano right (`T_PIANO_JOB`). The fork puts it right, and he owes for it (`T_PIANO_OWED`). Told so across the bar, he pays (THE BARMAN, row 3). Nobody else looks up. The piano is flat again every time Thad comes back, which is why this is the game's repeatable money and why "the joke improves with repetition" (doc 02's dead-end audit).
 
-> **THE PIANO** · USE THE TUNING FORK, *already tuned this visit* — "It is still in tune. Nobody has had time to undo it."
-> **THE PIANO** · USE THE TUNING FORK, *before the barman's offer* — "Not without asking whose it is. A man who tunes a stranger's piano unasked has adopted it."
-> **THE PIANO** · USE THE TUNING FORK, *still owed for the last* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* "In tune again. He still owes me for the last time, so this one is a gesture of good faith."
-> **THE PIANO** · USE THE TUNING FORK, *already holding THE FILING FEE* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* "I have tuned it again, for nothing. The barman did not pay and I did not ask. It is a matter of principle, and I am not sure whose."
+> **THE PIANO** · USE THE TUNING FORK, *already tuned this visit* — "It's still in tune! Nobody's had time to get at it."
+> **THE PIANO** · USE THE TUNING FORK, *before the barman's offer* — "I ought to ask whose it is. If you tune a strange piano, it follows you home."
+> **THE PIANO** · USE THE TUNING FORK, *still owed for the last* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* "It's in tune again. He still owes me for the other one, so that was a present."
+> **THE PIANO** · USE THE TUNING FORK, *already holding THE FILING FEE* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* "I've tuned it again, and nobody asked, and nobody paid. I just couldn't sit there."
 > **THE PIANO** · USE THE TUNING FORK, *first time* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* doc 24's line ("C-sharp's come home! Nobody's looked up."), then "The barman has."
-> **THE PIANO** · USE THE TUNING FORK, *second time* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* "Flat again. A man at the bar says the right note was making him nervous. The barman has seen it done. We have a routine."
-> **THE PIANO** · USE THE TUNING FORK, *third time and after* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* "C-sharp, home again. The barman is already reaching under the bar. I am, by the narrowest definition, employed."
+> **THE PIANO** · USE THE TUNING FORK, *second time* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* "It'd gone flat again. A man at the bar says the right note was making him nervous. The barman saw me do it, and he nodded. We've got a routine!"
+> **THE PIANO** · USE THE TUNING FORK, *third time and after* — *(Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.)* "That's C-sharp, home again. The barman's already reaching under the bar. I think this is a job!"
 
 *The fork pays nothing itself. Every case but the first two tunes the piano for this visit, and the last three leave the barman owing. Payment is his row 3, which gives THE FILING FEE and, the first time, completes **A8**.*
 
@@ -130,10 +130,10 @@ When option 6's exchange settles *(now written into doc 27's option 6, which is 
 *Room 7. SUM_A1 option 1″ tells the order: the deed, the survey, the fee.* Each is a USE; the last one triggers the read-back.
 
 > **THE COUNTER** · USE THE DEED, *with THE SURVEY* — doc 24's line ("Lodged. Mr. Sump has written a number in a book. It isn't mine until the survey and the two dollars say so.")
-> **THE COUNTER** · USE THE SURVEY, *after the deed* — "The survey, on the correct form. He has read it without expression. In this office, that is the highest mark." *(The survey is lodged; it leaves inventory.)*
+> **THE COUNTER** · USE THE SURVEY, *after the deed* — "That's the survey, on the right form. He read every word, and his face didn't move. I think that means he liked it." *(The survey is lodged; it leaves inventory.)*
 > **THE COUNTER** · USE THE SURVEY, *before the deed* — **SUMP:** "The deed first. The order is in the statute."
 > **REGISTRAR SUMP** · USE THE FILING FEE, *before the deed and the survey* — **SUMP:** "The money last, Mr. Grubb, so that nobody can say he paid for the paper."
-> **REGISTRAR SUMP** · USE THE FILING FEE, *after both* — doc 24's line ("Two dollars, for a number in a book. He has taken it without looking at me, which I am told is the correct procedure."), then **the read-back**:
+> **REGISTRAR SUMP** · USE THE FILING FEE, *after both* — doc 24's line ("That's two dollars, for a number in a book. He took it without looking up. I think that's how you can tell it's official."), then **the read-back**:
 
 > **SUMP:** *(He reads the boundary aloud, every word, in exactly the voice he would use for a better one.)* "Claim Two. 'Prosperity,' in pencil. Commencing at the stake, thereabouts; thence uphill, with feeling, to the larger of the two rocks; thence along the line the rod preferred, some forty feet, until the humming stopped; thence home." *(He blots it.)* "Bounded west by Claim Three. North by the creek. South by the road." *(beat)* "East by Claim One."
 > **THAD:** "Claim One."

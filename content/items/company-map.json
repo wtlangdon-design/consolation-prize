@@ -7,25 +7,25 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "A printed map of the district, given to me free by the Improvement Company. Claim Two is circled.",
+        "say": "It's a map, and it's properly printed, and the Colonel gave it to me for nothing! Claim Two's got a ring round it.",
         "repeat": [
-          "I did not circle it. I have thought about that several times since.",
-          "The roads on it are accurate. Everything else on it is an advertisement."
+          "I didn't put that ring round it. I keep thinking about that.",
+          "The roads are all right. The rest of it's mostly about how nice the Company is."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Paper. Good paper — better than the deed it describes.",
+        "say": "That's good thick paper, that is. It's a lot better than my deed.",
         "repeat": [
-          "Nothing.",
-          "Nothing at all."
+          "It unrolls with a snap. It's very sure of itself.",
+          "I listened to Claim Two, specially. It sounds like paper."
         ]
       }
     ],
     "OPEN": [
       {
-        "say": "Unrolled: the district, the roads, and Claim Two, circled. It is still circled. I check."
+        "say": "There's the town, and there's the road, and there's Claim Two. The ring's still on it. I do check."
       }
     ]
   }

@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "A photograph of Obadiah Mott, discoverer of the Consolation strike. There were forty of him in the drawer.",
+        "say": "It says it's Obadiah Mott. There were forty of him in the drawer, so they must've been expecting company.",
         "repeat": [
-          "He has a very good collar. Mr. Sheng has the same gentleman in his window, advertising the collar.",
-          "Nobody in Consolation knows what Mott looked like. This is what they have agreed to remember instead."
+          "He's got a very good collar. Mr. Sheng's got the same gentleman in his window, selling the collar.",
+          "Nobody here knows what Mott looked like. So they had a think, and they picked somebody nice."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Card. Good card.",
+        "say": "It's good stiff card. He'd want that.",
         "repeat": [
-          "Nothing.",
-          "Nothing. He has the look of a man who would not say much, and he does not."
+          "I asked him who he was. He kept his chin up.",
+          "He looks as if he'd tell you, if you bought a collar."
         ]
       }
     ]

@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "One nail, out of a keg of every size mixed. I have no idea which size it is. Neither had the keg.",
+        "say": "It's a nail. They were all mixed up in the keg, so I don't know what size it is. It doesn't know either.",
         "repeat": [
-          "It is on my account at the mercantile, under EGGS and TONIC. My debts are becoming a household.",
-          "A nail wants a board and a reason. I have been carrying it about until it found both."
+          "It's on my account, under the eggs and the tonic. I'm building up quite a list.",
+          "You can't do a thing with a nail on its own. You want a board, and you want a reason."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Nothing. It expects to be hit, like most of us here.",
+        "say": "It's a nail. It's waiting to be hit. I know a few people like that.",
         "repeat": [
-          "A thin note against the tuning fork. Iron, and sharp with it.",
-          "Nothing. One nail does not rattle. It takes company for that."
+          "It goes ting, on the fork. It's very high, and a bit cross.",
+          "It doesn't rattle. You need two."
         ]
       }
     ]

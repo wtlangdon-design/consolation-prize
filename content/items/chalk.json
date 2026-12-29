@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "The judges' chalk, worn to the shape of a thumb. Every lie in Consolation has been scored with it.",
+        "say": "It's the judges' chalk, and it's worn down to the shape of somebody's thumb. Every lie in town's been marked up with this.",
         "repeat": [
-          "It writes white on anything. It has no other character, and I rather envy it.",
-          "I have stolen the one honest instrument in the Nugget. It kept the score."
+          "It writes on anything. It isn't fussy. I do like that in a chalk.",
+          "I've pinched the one honest thing in the Nugget. It was only keeping the score."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Nothing. Chalk at rest has nothing to add.",
+        "say": "It's quiet till you press on it. Then it tells everybody.",
         "repeat": [
-          "A dry squeak, when I try it on my thumbnail. The sound of a number about to be believed.",
-          "Nothing. It is waiting to be put to something."
+          "I tried it on my thumbnail, and it squeaked, and I thought the whole saloon would come running.",
+          "It's waiting for something to write on. I'm looking."
         ]
       }
     ]
