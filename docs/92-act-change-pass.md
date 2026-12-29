@@ -68,7 +68,7 @@ Written into doc 05 Part Two-B's blocks for Rooms 3, 5, 7, 18 and 19. Room 19's 
 | 5 | 4 | The window sign | LOOK | THIS WINDOW CLOSES AT FOUR. In a town built on a story, it's the one sign that's never once exaggerated. |
 | 7 | 3 | The number spindle | LOOK | A spindle of numbered tickets. I was ninety-one. The dead don't queue, but I've kept my ticket. |
 | 7 | 3 | The two lines | LOOK | Two roped lines, FILING and INQUIRIES, and no line for the deceased. I'd make a fuss, but who'd write it down? |
-| 18 | 3 | The key rack | LOOK | Forty keys. Mine's still out. The clerk hasn't asked for it back, which is either tact or a backlog. |
+| 18 | 3 | The key rack | LOOK | Mine's still out. The clerk hasn't asked for it back, which is either tact or a backlog. |
 | 18 | 4 | The clock | LOOK | The lobby clock, nineteen minutes off the Registrar's. After what I've learned, a lie that small is practically good manners. |
 | 18 | 3 | The settee | LISTEN | Horsehair, sighing, same as when I was alive. |
 | 18 | 4 | The engraving | LOOK | The Bay of Naples, carried four hundred miles on purpose. Somebody here believed in something real once. I've started to respect that. |

@@ -36,4 +36,8 @@
 **THE CLAIMS** · *from the high ridge, once he has bought one (errata 391)*
 - LOOK — "Four hundred claims, all laid out like a badly ruled page, and one of them's mine! It doesn't look like much. I don't suppose I do, from there." · "You can see which ones have been given up on. Nobody ever gave up on mine. They'd have had to start." · "Mine's right beside the famous one. From up here they look exactly the same size. That's because they are."
 
+**THE PARLOR PIANO** · *once he has tuned it and has a room (errata 395)*
+- LOOK — "That's my piano. It isn't, but I know every string in it." · "DONATED BY THE CONSOLATION IMPROVEMENT COMPANY. Then there's a bit of room underneath. TUNED BY T. GRUBB would just about go in there." · "The dust's gone off the keys! That was me. I'd like to think that somebody'll come and put some fingerprints on it."
+- LISTEN — "A cart went by, and they all hummed, and they all agreed! I looked round to see who else had heard." · "That's an A. That's a real one. It's four hundred and forty, and it's mine." · "It's just standing there, being in tune. I could listen to that all night, and I've got a room to do it in."
+
 **THE SIDEBOARD DRAWER** · *what the drawer in Fanshawe's office is called until Thad has seen what is in it.*

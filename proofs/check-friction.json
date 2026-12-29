@@ -1429,6 +1429,12 @@
    "date": "2026-12-28",
    "kind": "loosened",
    "why": "Not loosened: the claims' lines for after one is bought are written in doc 134 (errata 391), so the test reads that document too. Every line must still be written in one."
+  },
+  {
+   "check": "tests/contractions.test.mjs",
+   "date": "2026-12-28",
+   "kind": "loosened",
+   "why": "Not loosened: tightened. The hotel lobby's exemption is removed now that the room is redrafted (errata 395), so the check covers one more room than before."
   }
  ]
 }

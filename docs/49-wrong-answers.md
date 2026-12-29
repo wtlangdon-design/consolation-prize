@@ -216,15 +216,15 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 18 — HOTEL LOBBY
 
-**THE CLERK'S BELL** · USE — "I rang it. The clerk arrived from a direction the building does not have."
-**THE REGISTER** · USE — "I corrected my name in it. I looked away, and it was wrong again, differently. The register is alive, or the clerk is loyal to some principle I lack."
-**THE KEY RACK** · PICK_UP — "Four keys out, and mine is one, and the other three belong to men I've never seen. The hotel is fuller of mystery than of guests."
-**THE STAIRS** · PUSH — "The fourth step and I have an arrangement: I skip it, and it tells no one my hours."
-**THE PAINTING** · PULL — "Behind it: wall. I don't know what I expected. More wall, perhaps, but honest about it."
+**THE CLERK'S BELL** · USE — "I rang it! He came out of somewhere that I'd have sworn was a wall."
+**THE REGISTER** · USE — "I put my name right. I looked away, and I looked back, and it was wrong again, in a different place! I've stopped. I think it's enjoying itself."
+**THE KEY RACK** · PICK_UP — "You can't just help yourself to a room. I did ask."
+**THE STAIRS** · PUSH — "I've got an arrangement with that fourth step. I go over it, and it doesn't tell anybody what time I got in."
+**THE PAINTING** · PULL — "I looked behind it. It was wall! I don't know what I was hoping for. I put it back, and I told it nothing had changed."
 
 *New lines, errata 123 (Tyler, 2026-11-06, the permission of errata 113-114, for the rooms players click most):*
-**THE SPITTOON** · PICK_UP — "Not for five dollars. Not for a room. Not for anything this hotel has ever offered."
-**THE FRONT WINDOW** · OPEN — "Painted shut. The street gets in anyway, one draft at a time."
+**THE SPITTOON** · PICK_UP — "Not for five dollars. Not for a room. Not if they put my name up in brass."
+**THE FRONT WINDOW** · OPEN — "It's been painted shut. The street gets in anyway. It just has to breathe in."
 
 ## ROOM 19 — THAD'S HOTEL ROOM
 

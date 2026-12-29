@@ -192,22 +192,22 @@
 
 **THE REGISTER**
 > **LOOK:** "My name, spelled in a way it has never previously been spelled, in a hand of tremendous confidence."
-> **LISTEN:** "The pen, rolling a quarter inch in its groove when the door goes."
+> **LISTEN:** "The pen rolled a bit in its groove when the door went."
 
 **THE KEY RACK**
-> **LOOK:** "Forty keys. Four of them are out. The hotel is one-tenth occupied and charges as though it were not."
-> **LISTEN:** "One of them is swinging a little on its hook. Somebody came down in a hurry."
+> **LOOK:** "There are only four keys out, and all the rest are home. It's a very quiet hotel. They charge as if it weren't."
+> **LISTEN:** "One of them's still swinging a bit. Somebody came down in a hurry."
 
 **THE ENGRAVING**
-> **LOOK:** "An engraving of the Bay of Naples, in a hotel lobby, in a mining camp, four hundred miles from a paved road. Somebody carried this here on purpose."
-> **LISTEN:** "The wire it hangs on, ticking once."
+> **LOOK:** "That's the Bay of Naples! There isn't a paved road for four hundred miles, and somebody's carried the Bay of Naples out here, under glass, and not cracked it."
+> **LISTEN:** "The wire ticked. Only the once."
 
 **THE CLOCK**
-> **LOOK:** "A lobby clock. It disagrees with the Registrar's clock by nineteen minutes and neither has ever been challenged."
-> **LISTEN:** "Ticking. Slightly slow. I'm not going to say anything."
+> **LOOK:** "That's nineteen minutes different from the Registrar's, and neither of them's ever been asked to explain."
+> **LISTEN:** "Tick. That's a shade slow. I'm not going to say anything."
 
 **THE SETTEE** · **THE STAIRS** · **THE STOVE** · **THE SPITTOON**
-> *(The stairs — **LISTEN:** "Somebody on the landing, not moving. Every hotel has one.")*
+> *(The stairs — **LISTEN:** "There's somebody up on the landing, standing still. I think it comes with the hotel.")*
 
 ---
 

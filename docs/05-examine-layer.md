@@ -368,36 +368,36 @@ The only prose line in the entire room, on the correct spot:
 *Act I onward. Eight hotspots. Scripted in the W3 volume pass (doc 47); calibrated against the twelve above.*
 
 **THE REGISTER**
-> **LOOK:** "There I am. 'Thaddeus Grubbe.' The hotel has added exactly the letter it felt I was missing."
-> **LISTEN:** "Pages settling. Mine has already been turned."
+> **LOOK:** "There I am! 'Thaddeus Grubbe.' They've put an E on the end. I think it's complimentary."
+> **LISTEN:** "The pages are settling. They've already turned me over."
 
 **THE CLERK'S BELL**
-> **LOOK:** "A bell for summoning the clerk! I do enjoy a bell. The handle is worn to bare brass, which tells you how often the clerk is elsewhere."
-> **LISTEN:** "It wants ringing. I decline."
+> **LOOK:** "A bell, for calling the clerk! I do love a bell. It's had a lot of use, which tells you how much he's here."
+> **LISTEN:** "It's dying to be rung. I'm not going to be the first to give in."
 
 **THE KEY RACK**
 > **LOOK:** "Forty hooks, three keys. Either the hotel is full, or the keys leave and do not write."
-> **LISTEN:** "A key only speaks when dropped. These are well behaved."
+> **LISTEN:** "A key won't say anything till you drop it. These have been very well brought up."
 
 **THE STAIRS**
-> **LOOK:** "Worn in the middle by men going up hopeful and coming down otherwise."
-> **LISTEN:** "The fourth step confesses under any weight at all."
+> **LOOK:** "They're worn down in the middle. That's a lot of men going up with hopes and coming down with luggage."
+> **LISTEN:** "It's the fourth step. You've only got to think about it, and it tells everybody."
 
 **THE SETTEE**
-> **LOOK:** "A settee in a color that was once a decision. Someone has slept on it recently, and at length."
-> **LISTEN:** "Horsehair, resettling. It sighs longer than furniture should."
+> **LOOK:** "That green must've been somebody's decision, once. Somebody's slept on it since, and not just the one night."
+> **LISTEN:** "That's horsehair, settling back down. It's got a longer sigh than I have."
 
 **THE SPITTOON**
-> **LOOK:** "I won't be examining the spittoon closely. Some economies are false."
+> **LOOK:** "I won't be looking too closely at that. There's such a thing as knowing enough."
 > **LISTEN:** "No."
 
 **THE PAINTING**
-> **LOOK:** "A mountain scene, signed with tremendous confidence. It is not one of our mountains; the painter never came west of the frame shop."
-> **LISTEN:** "Canvas, ticking in a draft. The draft is real, at least."
+> **LOOK:** "That's a mountain, and he's signed it as if he'd made it. It isn't one of ours. I don't believe he ever got further west than the frame shop."
+> **LISTEN:** "It's ticking a bit, in the draft. The draft's real."
 
 **THE FRONT WINDOW**
-> **LOOK:** "Main Street through glass with a wave in it. The town ripples, like it has not set yet."
-> **LISTEN:** "The street, muffled. The glass keeps out the words and lets the arguing through."
+> **LOOK:** "That's Main Street, through glass with a wave in it. The whole town wobbles, as if they'd only just poured it."
+> **LISTEN:** "The glass keeps the words out, and it lets all the arguing through."
 
 ---
 
@@ -1469,7 +1469,7 @@ bark budget, not here.
 *New writing, errata 113's act-change pass (doc 92):*
 
 **THE KEY RACK** *(act: 3)*
-> **LOOK:** "Forty keys. Mine's still out. The clerk hasn't asked for it back, which is either tact or a backlog."
+> **LOOK:** "Mine's still out. The clerk hasn't asked for it back, which is either tact or a backlog."
 
 **THE CLOCK** *(act: 4)*
 > **LOOK:** "The lobby clock, nineteen minutes off the Registrar's. After what I've learned, a lie that small is practically good manners."
