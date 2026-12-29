@@ -251,7 +251,7 @@ where the two conflicted, the better line won and is noted in doc 13.
 *New lines, errata 161 (Tyler, 2026-11-07: "Lower Street and the Lane"), written with doc 97.*
 **THE BELL** · TALK_TO — "I told it it was flat. It took it better than most of the people I've told things to here."
 **THE BELL** · USE — "Not without the mallet, and not without the man who owns the mallet, and ideally not at all."
-**THE CHURCH** · TALK_TO — "I said a short word for my claim. It was received the way the Registrar receives things: in silence, and filed."
+**THE CHURCH** · TALK_TO — "I said a short word. It was received the way the Registrar receives things: in silence, and filed."
 **SUMP'S WINDOW** · OPEN — "It doesn't open. The Registrar's business is done through the door, in the order received."
 **THE TROUGH** · USE — "I washed my face in it. Now I'm dusty and wet, which out here passes for clean."
 **THE STREET** · PICK_UP — "Lower Street's mud is Main Street's, only less looked at. I'll leave it its privacy."

@@ -9040,6 +9040,7 @@ The last of the room descriptions (errata 386, 388 to 392), approved as drafted 
 - The Mercantile's counter had forty years of coins in a town of twelve; its lamp oil is in cans, not a drum with a tap; its stove is lit; the plate has no window by the calico and no magnet by the nails.
 - The church's bell is in plain view and he could not see it; its stove is lit and was cold; the pulpit's USE spoke of his claim, and the church is open before he has one.
 - The wardrobe has no drawer. The road's favorite rut was chosen "by now" on his first walk.
+- Lower Street's church, TALK TO, said "a short word for my claim" before he had one; the three words "for my claim" are cut (found by the test below, not in the draft).
 
 Four retired quotations join `proofs/written-not-built.json` with their reasons.
 
