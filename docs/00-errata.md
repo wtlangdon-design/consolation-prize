@@ -9205,3 +9205,14 @@ The look of the game, first batch. Nothing here is a generated picture, and no l
 - A figure is lit once and kept until he changes, so a man standing still costs nothing a frame.
 
 Lesson: `tests/panel-and-light.test.ts` and `tests/colonel-eyes.test.mjs`, which fail on main; doc 55 section 8 has the two about cutting and edges.
+
+## 408 · One panel of verbs, one open tray, and room round the sentence (Tyler, 2026-12-29: "'Walk to' looks a bit smashed... I don't know if I love each item having its own box?", then, shown four ways, "I definitely prefer C")
+
+Amends errata 407's panel.
+
+- **The sentence** has fourteen units under the rail and eighteen over the verbs. It had six and ten.
+- **The verbs** share one panel, plain words on it; the chosen one still lights.
+- **What he carries** lies in one open tray. Only the thing in his hand has a brass edge.
+- The panel and the tray end on the same line.
+
+Lesson: `tests/panel-and-light.test.ts`, the sentence's air and no line between two things or two verbs; it fails on errata 407's panel.

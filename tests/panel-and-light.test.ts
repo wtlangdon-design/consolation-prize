@@ -49,6 +49,25 @@ test('nothing on the bar overlaps, and all of it is on the screen', () => {
   }
 });
 
+test('the sentence has air round it, and the verbs and the tray stand on one line (errata 408)', () => {
+  const { sentence, verbs, inventory, skin } = panel;
+  const RAIL = 880;
+  const top = verbs.rows[0] - 4;
+  const foot = sentence.y + 7 * PANEL_GLYPH_SCALE;
+  assert.ok(sentence.y - RAIL >= 12, `${sentence.y - RAIL} under the rail`);
+  assert.ok(top - foot >= 12, `${top - foot} over the verbs`);
+  assert.equal(verbs.rows.at(-1) + verbs.height + 4, inventory.y + inventory.rows * inventory.cell[1]);
+  // One open tray and one panel of verbs: no edge is drawn between two things carried, or between two verbs.
+  const sheet = png(skin.sheet);
+  const light = (x: number, y: number) => [0, 1, 2].reduce((n, k) => n + (sheet.pixels[((y - 864) * sheet.width + x) * 4 + k] as number), 0) / 3;
+  for (let i = 1; i < inventory.cols; i += 1) for (let dx = -8; dx <= 8; dx += 4) {
+    assert.ok(light(inventory.x + i * inventory.cell[0] + dx, inventory.y + 44) < 30, 'a line between two things carried');
+  }
+  for (const x of verbs.cols.slice(1)) for (let dx = -16; dx <= 8; dx += 4) {
+    assert.ok(light(x + dx, verbs.rows[1] + 18) < 40, 'a line between two verbs');
+  }
+});
+
 test('a sentence too long for the bar steps down a whole size and never runs under the tray', () => {
   assert.equal(sentenceScale(1080, 1080), 4);
   assert.equal(sentenceScale(1084, 1080), 3);
