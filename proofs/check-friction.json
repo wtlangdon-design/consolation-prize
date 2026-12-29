@@ -1435,6 +1435,12 @@
    "date": "2026-12-28",
    "kind": "loosened",
    "why": "Not loosened: tightened. The hotel lobby's exemption is removed now that the room is redrafted (errata 395), so the check covers one more room than before."
+  },
+  {
+   "check": "tests/room-41.test.ts",
+   "date": "2026-12-28",
+   "kind": "loosened",
+   "why": "Not loosened: it looked for the old words that count the fourteen desks and hooks, and now looks for the approved ones (errata 397). The counts are still held, and a check on the stove is added."
   }
  ]
 }
