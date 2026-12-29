@@ -21,8 +21,8 @@
 - LISTEN — "Paper, and a lot less patience needed."
 
 **THE QUEUE BENCH** · *before that*
-- LOOK — "It seats nine, and there are two on it. The other seven only exist in the book." · "Nine places. I'd like one, and I'd like the names in front of me to come and sit in theirs." · "The two men on it haven't moved. I think they've been hired."
-- LISTEN — "Two men, waiting for nine."
+- LOOK — "It seats nine, and there's nobody on it. The whole queue's in the book." · "There are nine places! I'd like one, and I'd like all those names to come and sit in the others, so that I could have a look at them." · "It's empty. I've never been so far behind so few people."
+- LISTEN — "That's a very long queue, and there isn't anybody in it."
 
 **THE TICKET RAIL** · *in Act I*
 - LOOK, *third* — "There's a bare hook at the end. I've got a shirt that would look very well on it."

@@ -12,6 +12,8 @@ import test from 'node:test';
 
 // The list is data, so a room joining it does not edit the check (errata 389).
 const PASSED = JSON.parse(readFileSync(new URL('./data/voice-passed-rooms.json', import.meta.url), 'utf8'));
+// Doc 08 Room 27: the last marker's "Nothing." is written to be heard again and again (as tests/still-to-write.test.mjs).
+const DESIGNED = new Set(['claim-row/claim_marker_the_blank_one']);
 const BARE = /^(Still nothing|Nothing at all|Nothing)[.,]? ?(?=$|[A-Z])/;
 
 test('a room that has had the voice pass answers LISTEN with one "Nothing." at most', () => {
@@ -20,7 +22,7 @@ test('a room that has had the voice pass answers LISTEN with one "Nothing." at m
     const room = JSON.parse(readFileSync(new URL(`../content/rooms/${file}.json`, import.meta.url), 'utf8'));
     const seen = new Set();
     for (const target of [...room.hotspots, ...(room.exits ?? [])]) {
-      if (target.stateOf) continue;
+      if (target.stateOf || DESIGNED.has(`${file}/${target.id}`)) continue;
       for (const rule of target.responses?.LISTEN_TO ?? []) {
         for (const line of [rule.say, ...(rule.repeat ?? [])]) if (typeof line === 'string' && BARE.test(line)) seen.add(`${target.id}: ${line}`);
       }

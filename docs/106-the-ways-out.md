@@ -26,7 +26,7 @@
 
 ## ROOM 6 · ASSAY OFFICE, RECORDS ROOM
 
-> **THE ASSAY OFFICE** — LOOK 1 "The door back to the counter, with the window and the queue on the far side of it. In here she keeps it shut, and I understand why." · 2 "The paint is worn through at the height of a hand that has opened it carrying a ledger every day for nine years." · 3 "There is a cot in here. Some nights this room is the whole of her house, and that is its front door." | LISTEN 1 "The front office through the door, the counter creaking when somebody leans on it." · 2 "The street, two rooms away and much less important from here." · 3 "The stove behind me ticking, and the door letting none of it out."
+> **THE ASSAY OFFICE** — LOOK 1 "That's the door back to the counter. She keeps it shut, and I do see why." · 2 "The paint's gone, just at the height of somebody's hand. That's her, with a ledger under the other arm, every day for nine years." · 3 "Some nights this room's her whole house, and that's the front door." | LISTEN 1 "That's the counter, creaking. Somebody's leaning on it who oughtn't to be." · 2 "You can hear the street, two rooms off. It sounds a lot less important from in here." · 3 "The stove's ticking, behind me, and the door's keeping it in."
 
 ## ROOM 8 · THE REGISTRAR'S ARCHIVE
 
@@ -86,7 +86,7 @@
 
 ## ROOM 27 · ABANDONED CLAIM ROW
 
-> **THE ROAD** — LOOK 1 "The way back down to the road. From this end of the row it is the most hopeful thing in sight." · 2 "Scrub on both sides and the road somewhere below. Everyone who ever filed on this row walked down it eventually." · 3 "Nobody put a marker on the way out. It's the one piece of the row nobody claimed." | LISTEN 1 "The road below, very faint: a cart, or the wind pretending to be one." · 2 "Scrub brushing against itself in the wind." · 3 "Wind going down the path ahead of me, as though it had somewhere to be."
+> **THE ROAD** — LOOK 1 "That's the way back down to the road. It's the most hopeful thing you can see from here." · 2 "Everybody who ever had a claim on this row went down there, in the end. I'm only going for my supper." · 3 "There isn't a sign on the way out. It's the one bit that nobody claimed." | LISTEN 1 "That's the road, down there, very faint. That's a cart, or else it's the wind, doing a cart." · 2 "That's only the scrub, rubbing its hands together." · 3 "The wind's gone on down ahead of me. It must have somewhere to be."
 
 ## ROOM 28 · SHENG'S LAUNDRY
 

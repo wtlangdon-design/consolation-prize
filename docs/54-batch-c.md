@@ -606,47 +606,47 @@
 
 ## Repeats
 
-**CLAIM MARKER — "EUREKA"** — LOOK 2 "Dated the spring of the rush. He was among the first, and the first to be wrong." · 3 "Someone has scratched a small question mark after it. Not the same hand. A later, sadder hand." | LISTEN 2 "The board ticks in the sun. It has dried out, like the word." · 3 "Nothing. Eureka is a word you only get to say once."
+**CLAIM MARKER — "EUREKA"** — LOOK 2 "He was one of the first ones here. So he was one of the first to be wrong. You've got to admire how quick he was." · 3 "There's a little question mark after it. It isn't the same paint. I think he had another look." | LISTEN 2 "The board ticked. It's dried right out, like the word." · 3 "It isn't a thing you can say twice, is it?"
 
-**CLAIM MARKER — "PROVIDENCE"** — LOOK 2 "The lettering is careful, the hand schooled. Somebody's mother taught him that hand, in the same town as mine." · 3 "I find I've stood here longer than at the others. I'm not going to examine why. I'm going to go and dig." | LISTEN 2 "Wind across the face of it. It sounds like a Sunday afternoon a long way off." · 3 "Nothing. The reference is lost on the territory."
+**CLAIM MARKER — "PROVIDENCE"** — LOOK 2 "That's school handwriting. I know that school. He's got the same loop on his P that I've got." · 3 "I've been standing here longer than I stood at the others. I'm not going to go into it. I'm going to go and get on." | LISTEN 2 "The wind goes across it, and it sounds like a Sunday afternoon, a long way off." · 3 "I asked it which street. It was worth a try."
 
-**CLAIM MARKER — "THE SURE THING"** — LOOK 2 "Beneath the name, smaller, a date, and smaller still, a second date. On the second, he was sure of something else." · 3 "It is the best-made marker in the row. He was sure of the carpentry, at least." | LISTEN 2 "The nail again, ringing when the wind leans." · 3 "The nail, and then nothing. Even the one sure thing is working loose."
+**CLAIM MARKER — "THE SURE THING"** — LOOK 2 "There's a date on it, and there's another date, smaller. He was sure of something else by then." · 3 "It's the best-made sign in the row. He was right about the carpentry." | LISTEN 2 "There's that nail again, whenever the wind leans on it." · 3 "It's working its way out. Even that."
 
-**CLAIM MARKER — "PATIENCE"** — LOOK 2 "The paint is thick and careful, laid on in three coats. He had time for that, at the beginning." · 3 "Nobody has filed on it since. The town learned something here and will not say what." | LISTEN 2 "Nothing. Not even the wind waits here long." · 3 "Nothing. It was very patient, and then it was not."
+**CLAIM MARKER — "PATIENCE"** — LOOK 2 "It's got three coats of paint on it. So he had plenty, to begin with." · 3 "It's never been taken on since. I think they're all worried that it's catching." | LISTEN 2 "The wind doesn't stop here very long, either." · 3 "I listened for as long as I could. I do see how it happened."
 
-**CLAIM MARKER — "THE MOTHERLODE"** — LOOK 2 "He painted the O's as nuggets. He had the whole thing planned, except the gold." · 3 "Knee deep. I measured it against my own knee. The hole never came up to the name." | LISTEN 2 "The two boards knocking, one for MOTHER and one for LODE, and they have never agreed." · 3 "A slow double knock, like someone at a door who does not expect an answer."
+**CLAIM MARKER — "THE MOTHERLODE"** — LOOK 2 "He's done both the O's as nuggets. He'd got it all planned, apart from the gold." · 3 "I've measured it, and it's only the knee. I'd say he spent longer on the sign." | LISTEN 2 "One's for MOTHER, and one's for LODE, and they don't get on." · 3 "There's a knock, and then there's another knock. I very nearly answered it."
 
-**CLAIM MARKER — "LUCKY DAN'S"** — LOOK 2 "DAN'S is in bigger letters than LUCKY. He knew which part he could count on." · 3 "Three men bought this claim from each other after Dan. None of them changed the marker. It was the only thing on it with any value." | LISTEN 2 "The creak again, with its rhythm. Dan, laughing all the way to Sacramento." · 3 "Nothing. The joke has been told, and Dan has gone with the punchline."
+**CLAIM MARKER — "LUCKY DAN'S"** — LOOK 2 "He's done the DAN'S bigger than the LUCKY. He knew which one he could rely on." · 3 "Three men have had it since, and they bought it off each other, and they all kept the sign. It was the only thing on it that was worth anything." | LISTEN 2 "There it goes again. That's Dan, all the way to Sacramento." · 3 "It's stopped. He's had his joke."
 
-**CLAIM MARKER — "BONANZA"** — LOOK 2 "The last attempt is the smallest, squeezed in at the edge. He ran out of board and patience together." · 3 "Somebody has since corrected it a fourth time, in chalk, and got it right. Too late to matter to anyone." | LISTEN 2 "Nothing. Neither side is talking." · 3 "Wind in the letters. Even it cannot decide on the Z."
+**CLAIM MARKER — "BONANZA"** — LOOK 2 "The last go's the smallest, right up against the edge. He ran out of board. It happens to the best of us." · 3 "Somebody's come by since, and done it properly, in chalk. I hope he never saw." | LISTEN 2 "Neither of them's speaking." · 3 "That's the wind, going over the letters. It slows down at the Z."
 
-**CLAIM MARKER — "GLORY HOLE"** — LOOK 2 "The shaft goes deeper than any other on the row. He was the most certain or the most stubborn, and out here they look the same." · 3 "His initials are cut into the lip of the shaft, at the height of a man sitting on the edge. By the wear, he sat there a long time." | LISTEN 2 "The low note again, held as long as the wind holds it." · 3 "The note, falling away. The shaft lets it go, the way it let everything go."
+**CLAIM MARKER — "GLORY HOLE"** — LOOK 2 "It's deeper than any of the others. He was either the surest or the stubbornest, and I can't tell them apart out here." · 3 "He's cut his initials, right on the edge, just where your hand would be if you were sitting down. I think he did a lot of sitting down." | LISTEN 2 "There it is again. It'll hold it for just as long as there's any wind." · 3 "It's put it down again. It did it very nicely."
 
-**CLAIM MARKER — "THE WIDOW'S MITE"** — LOOK 2 "The workings are no wider than her shoulders. She dug them to fit herself, exactly." · 3 "Somebody keeps the marker upright. Not straightened — kept. A stone has been set at its foot, and replaced." | LISTEN 2 "Very quiet. The wind goes round it." · 3 "Nothing, and a different nothing from the others. It sounds attended to."
+**CLAIM MARKER — "THE WIDOW'S MITE"** — LOOK 2 "It's only as wide as her shoulders. She made it to fit, like a dress." · 3 "Somebody keeps it standing up. There's a stone at the bottom, and it's a new stone, and it isn't the first." | LISTEN 2 "The wind goes round it." · 3 "It's quiet in a different way from the others. It's how a room is, when somebody's just been in."
 
-**CLAIM MARKER — "NEW CANAAN"** — LOOK 2 "On the back, under AND THE LORD, the ghost of more words, gone too pale to follow." · 3 "Claimed and quit in one summer. The promised land took less time to leave than to reach." | LISTEN 2 "Split wood, ticking. The sermon has reached a pause." · 3 "Nothing. The congregation has gone home."
+**CLAIM MARKER — "NEW CANAAN"** — LOOK 2 "There was more of it, under AND THE LORD, and it's gone too pale to read. I'd have liked to know what He did." · 3 "It took Moses forty years, and he didn't get in. This one got in, and he left." | LISTEN 2 "It's got to a pause. I didn't like to cough." · 3 "They've all gone home."
 
-**CLAIM MARKER — THE BLANK ONE** — LOOK 2 "Not weathered off. Never painted. The wood is as clean as the day it was set." · 3 "The workings behind it are the deepest on the row. Whoever he was, he did not need a name to dig." | LISTEN 3 "Nothing."
+**CLAIM MARKER — THE BLANK ONE** — LOOK 2 "It hasn't worn off. There was never anything on it. It's as clean as the day he put it in." · 3 "There's a lot of digging behind it. Whoever he was, he didn't need a name to do it." | LISTEN 3 "Nothing."
 
 *(The blank marker's LISTEN runs doc 05's line, then doc 08's "Nothing.", then "Nothing." again — doc 08's device, deliberately repeated. Declare it as a deliberate repetition in content.)*
 
-**THE WORKINGS** — LOOK 2 "Every hole on the row is a different depth, and every depth is a different day somebody gave up." · 3 "Some were filled back in, neatly. Most were not. You can tell the tidy men from here." | LISTEN 2 "Wind in the holes, eleven notes, none of them in tune with another." · 3 "Nothing, in a lull. Eleven holes, holding their breath."
+**THE WORKINGS** — LOOK 2 "They're all different depths. That's eleven different days of giving up." · 3 "One or two of them have been filled in again, all neat. I think I'd have got on with those men." | LISTEN 2 "It's eleven notes, and there aren't two of them in tune with each other." · 3 "The wind's dropped. That's eleven holes, all holding their breath."
 
-**A BOOT** — LOOK 2 "A left boot. I looked at the other markers for a right one. There isn't one." · 3 "Good stitching, gone gray. Somebody paid a month's wages for this boot and walked out of it." | LISTEN 2 "Wind across the top of it, a hollow little hoot." · 3 "Nothing. It is waiting for the other one, and so, a little, am I."
+**A BOOT** — LOOK 2 "It's a left. I went all along the row, looking for the right." · 3 "That's good stitching. That was a month's pay, and somebody walked out of it, and he kept on walking." | LISTEN 2 "The wind's got across the top of it. It hoots, very softly." · 3 "It's waiting for the other one. So am I, a bit, now."
 
-**THE PATH** — LOOK 2 "Worn down past the topsoil to the hardpan. A great many days went into this path." · 3 "It is the one thing on the row that was finished." | LISTEN 2 "My own boots on it, and nobody else's." · 3 "Nothing. The path has outlasted every reason to walk it."
+**THE PATH** — LOOK 2 "It's down through the soft stuff, to where it's like brick. That's a lot of mornings." · 3 "It's the only thing on the row that anybody finished." | LISTEN 2 "That's only me." · 3 "It's very quiet, for something that's had so many boots on it."
 
 ### THE SLUICE FRAMES
-**LOOK** 1 "The frames of old sluices, their boards long since borrowed for something else. The skeleton of an idea about water." · 2 "One still has its riffles, nailed in hope and left in place." · 3 "The water they were built for went somewhere else a season later. Even the creek left the row."
-**LISTEN** 1 "Wind through the frames, a dry rattle where water should be." · 2 "A loose board tapping, as if asking to be used." · 3 "Nothing. They have been dry long enough to forget."
+**LOOK** 1 "Those are old sluices, up there, and somebody's borrowed all the boards. It's what's left of an idea about water." · 2 "There's one with a few of the slats still nailed in. He must've been expecting some." · 3 "The water went somewhere else, the year after. Even the creek gave up on this row."
+**LISTEN** 1 "The wind's rattling them. There ought to be water in that." · 2 "There's a loose board, tapping. I think it's after a job." · 3 "They've stopped. It's been so long that they've forgotten what they were for."
 
 ## Newly written *(errata 185)*
 
 *Tyler, 2026-11-08: "Write them". Doc 49's THE ROW ENTIRE, the row as one thing, as Pratt's claim has THE CLAIM ENTIRE. One voice, under doc 59 and doc 99; true in every act.*
 
 ### THE ROW ENTIRE
-**LOOK** 1 "Eleven claims along the ridge, eleven markers, eleven names. Read from one end, it's a sentence that never gets to its verb." · 2 "From the path you can see every claim on it at once. I expect that was the selling point." · 3 "Any of them could be mine for the price of a form. I find I'd rather keep Prosperity, and I didn't think anything could make me say that."
-**LISTEN** 1 "Wind along the ridge, taking the markers one at a time, like a man reading out names." · 2 "Nothing from the row as a whole. It has said what it had to say eleven times." · 3 "The wind again, down the row and back. It doesn't stop at any of them either."
+**LOOK** 1 "There are eleven claims, and there are eleven signs. If you read them all the way along, you'd think it was going to turn into a story." · 2 "You can see every one of them at once, from here. It must've looked like a street, to start with." · 3 "I could have any of them for the price of a form. I'd sooner keep Prosperity! I didn't expect to hear myself say it."
+**LISTEN** 1 "The wind comes along and does them one at a time, like a man reading out names." · 2 "It's said all it had to say, eleven times over." · 3 "There it goes, down the row and back. It doesn't stop at any of them, either."
 
 ---
 
@@ -663,37 +663,37 @@
 
 ## Repeats
 
-**THE DARK** — LOOK 2 "I turned the lamp down once, to see what the dark was like on its own. I turned it back up." · 3 "It isn't empty. It's only unlit." | LISTEN 2 "The ringing in my ears, settling on a note. A little flat. Of course it is." · 3 "My own heartbeat, which I have not heard in some years, keeping better time than the town."
+**THE DARK** — LOOK 2 "I turned the lamp down, to see what it was like on its own. I've turned it back up." · 3 "It isn't empty. It's only that nobody's lit it." | LISTEN 2 "It's settled on a note. It's a bit flat. Of course it is." · 3 "That's my heart. I haven't heard it in years. It keeps better time than the town does."
 
-**THE AIR** — LOOK 3 "There's nothing to see. I keep looking anyway, like a man rereading a letter he knows by heart." | LISTEN 3 "Moving, and warmer. I've stopped being surprised by it and started paying attention."
+**THE AIR** — LOOK 3 "There's nothing to see. I keep on looking, the way you'd check a pocket." | LISTEN 3 "Moving, and warmer. I've stopped being surprised by it and started paying attention."
 
-**THE WALLS** — LOOK 2 "Rock." · 3 "Rock, mostly." | LISTEN 2 "Water inside the stone again, going about its business." · 3 "Nothing I can name yet. I'm listening anyway. It's what I'm for."
+**THE WALLS** — LOOK 2 "Rock." · 3 "Rock, mostly." | LISTEN 2 "There it goes. It knows the way." · 3 "I can't put a name to that yet. I'm still listening. It's what I'm for."
 
 *(THE WALLS' LOOK repeats empty out, as doc 10 asks of this room and doc 05 asks of Room 33's rock. Doc 10's THE ROCK FACE is the face of the tunnel, not these walls, and keeps its own lines.)*
 
-**THE TIMBERING** — LOOK 2 "The joints are pegged, not nailed, by somebody who had more time than nails." · 3 "It's held a town on top of it for twelve years without a word of complaint. I know men who could learn from it." | LISTEN 2 "A long creak overhead, and then the mountain settles back." · 3 "Nothing for a while. Then one small tick, like a clock deciding not to strike."
+**THE TIMBERING** — LOOK 2 "It's all pegged together. He had more time than he had nails." · 3 "It's held up a whole town for twelve years, and it's never once mentioned it." | LISTEN 2 "There was a long creak, up there, and then the mountain sat down again." · 3 "There was one small tick, like a clock that had thought about striking."
 
-**THE SEAM** — LOOK 2 "It runs at a slant into the dark, wider than my hand and further than the lamp." · 3 "I've looked at it a long time. It doesn't do anything. It doesn't need to." | LISTEN 2 "Silence. Gold has never had to raise its voice." · 3 "Nothing. Twelve years of a town, built on top of a silence."
+**THE SEAM** — LOOK 2 "It goes up at a slant, and it's wider than my hand, and it goes on further than the lamp does." · 3 "I've been looking at it for a long time. It doesn't do anything. It doesn't have to." | LISTEN 2 "It's never had to raise its voice." · 3 "There's been a town up there for twelve years, all shouting about this, and it's never said a word."
 
-**THE OLD LANTERN** — LOOK 2 "The wick has been trimmed square, the way a careful man trims one." · 3 "It hangs where it would light the way back up, not the way in. Whoever kept it always meant to leave." | LISTEN 2 "Nothing. Its tin cooled a long time ago." · 3 "Nothing. It's waiting for its keeper, and its keeper isn't coming down tonight."
+**THE OLD LANTERN** — LOOK 2 "The wick's been cut square. That's a careful man." · 3 "It's hung where it'd light you up, and not where it'd light you in. So he always meant to go back up." | LISTEN 2 "It's cold right through." · 3 "It's waiting for whoever it belongs to. He isn't coming down tonight."
 
-**THE FOOTPRINTS** — LOOK 2 "The stride never shortens, coming or going. Whoever made these was never in a hurry and never tired." · 3 "Mine cross his now, clumsier and in a hurry. He wouldn't have approved." | LISTEN 2 "Nothing. The clay has kept every step and repeats none of them." · 3 "Nothing. A path nobody walks any more makes exactly this sound."
+**THE FOOTPRINTS** — LOOK 2 "It's the same going in as it is coming out. He was never in a hurry, and he never flagged." · 3 "Those are mine, all over the top of his, going every which way. He'd have been ashamed of me." | LISTEN 2 "The clay's kept every single step, and it won't say a word about them." · 3 "That's just how a path sounds, when nobody walks it any more."
 
-**THE WAY BACK UP** — LOOK 3 "The coin of light has moved. It's later up there than I thought." | LISTEN 3 "Somebody up there laughing, very far off. They don't know yet."
+**THE WAY BACK UP** — LOOK 3 "The light's moved. It's later up there than I thought." | LISTEN 3 "Somebody laughed, up there, ever so far off. They don't know yet."
 
-**THE TUNNEL** — LOOK 2 "There is a bend in it where I lost my nerve and a straight stretch after where I found it again." · 3 "My pick marks are everywhere and none of them in a line. It's the most honest piece of work I've ever done." | LISTEN 2 "My own breathing, loud in here. The tunnel keeps nothing to itself." · 3 "A trickle of loose dirt from the roof, then quiet: the tunnel, settling into being a tunnel."
+**THE TUNNEL** — LOOK 2 "There's a bend in it where I lost my nerve, and then there's a straight bit where I found it again." · 3 "It's my pick marks all the way along, and there aren't two of them going the same way. It's the most honest work I've ever done." | LISTEN 2 "I'm very loud in here. It doesn't keep anything to itself." · 3 "A bit of dirt came down, and then it stopped. It's only getting used to being a tunnel."
 
 **THE ROCK FACE** — LOOK 2 "Rock. I've looked at it enough to know it's rock." · 3 "Still rock." | LISTEN 2 "The same small difference. It has not gone away." · 3 "Not much. Not nothing."
 
 *(THE ROCK FACE's LISTEN repeats say no more than doc 10's line 1 — "…Different. Not by much." — already says, and point nowhere.)*
 
-**THE LAMP** — LOOK 2 "Less oil now. I'm doing the arithmetic more often than I'd like." · 3 "It throws my shadow up the wall, three times my size and twice as confident." | LISTEN 2 "A soft hiss as the wick drinks." · 3 "Burning, still. The most reassuring word in the language."
+**THE LAMP** — LOOK 2 "There's less of it now. I'm doing that sum more often than I'd like." · 3 "It's put my shadow right up the wall. I'm three times as big, and I look as if I know what I'm doing." | LISTEN 2 "It's having a drink. That's all that is." · 3 "It's still burning. That's the nicest word there is, down here."
 
-**THE TUNING FORK** — LOOK 2 "The tines are worn bright at the ends, where I have struck it on ten thousand boot heels." · 3 "It's the only thing I own that's exactly what it claims to be." | LISTEN 2 "I struck it. A, held, ringing down to nothing." · 3 "A. The same A it gave in my father's shop. Some things don't move."
+**THE TUNING FORK** — LOOK 2 "It's worn bright at the ends, from all the boot heels I've struck it on." · 3 "It's the only thing I own that's just what it says it is." | LISTEN 2 "I struck it, and I held it, and I listened to it go all the way down to nothing." · 3 "A. It's the same A that it was in my father's shop. Some things don't move."
 
 ### THE FLOOR
-**LOOK** 1 "Clay, packed hard by somebody's boots long before mine." · 2 "My own prints, and the drag marks of my pick behind them." · 3 "It is level, more or less, which down here counts as hospitality."
-**LISTEN** 1 "My boots, thudding, close and flat." · 2 "Grit under my heel, very loud in all this quiet." · 3 "Nothing, when I stand still. I stand still a while longer, just to hear it."
+**LOOK** 1 "It's clay, and it was trodden down hard by somebody's boots, a long time before mine." · 2 "That's me, going that way, and that's my pick, being dragged along after me." · 3 "It's more or less level. I think that's what passes for a welcome, down here."
+**LISTEN** 1 "That's my boots. They sound very close." · 2 "That's a bit of grit, under my heel. I thought it was the roof." · 3 "It stops when I stop. I've stopped again, just to hear it."
 
 ## Merge decisions *(errata 68 H)*
 
@@ -1233,45 +1233,45 @@
 
 ## Repeats
 
-**THE REGISTER OF ASSAYS** — LOOK 3 "The columns are ruled by hand, every page, every year. She has never once bought ruled paper." | LISTEN 3 "A page lifting in the draft from the door and lying down again exactly where it was."
+**THE REGISTER OF ASSAYS** — LOOK 3 "She's ruled all the lines herself. You can buy it ruled. I don't think she'd have trusted the lines." | LISTEN 3 "A page lifted up, and then it lay down again, just where it was. Even the draft's careful in here."
 
-**THE NINETEEN NAMES** — LOOK 2 "Each name has a date beside it, and the dates are spread across nine years like a slow leak." · 3 "I've read them often enough to know any of them if I met him. I'm not going to meet most of them." | LISTEN 2 "Nothing. Nineteen men, filed quietly." · 3 "Nothing. A short list keeps a long silence."
+**THE NINETEEN NAMES** — LOOK 2 "They've all got a date, and the dates go right across nine years. It's about two a year. You wouldn't build a town on it." · 3 "I've read them so often that I'd know them to nod to. I don't think I'll get the chance, with most of them." | LISTEN 2 "It's only nineteen men. It doesn't take long to listen to." · 3 "Nothing. I left a gap after each one, in case."
 
-**THE SAMPLE SHELF** — LOOK 3 "There are gaps where bottles were taken out and never returned. Some men took their pinch home to remember it by." | LISTEN 3 "The ring again, very faint, as I step back. Glass, sorry to see me go."
+**THE SAMPLE SHELF** — LOOK 3 "There are one or two gone. I think some of them asked for their bit back, to remember it by." | LISTEN 3 "There it goes again, as I step away. I'd call that a fond farewell."
 
-**THE CRUCIBLE** — LOOK 2 "Its inside is glazed by fire to a dull gold that has nothing to do with gold." · 3 "Tongs hang beside it, long enough to keep a hand well away from the truth." | LISTEN 2 "Nothing. It's waiting for a fire and a question." · 3 "A faint tick as it settles on its stand. Even cold, it has weight."
+**THE CRUCIBLE** — LOOK 2 "It's gone a sort of dull gold inside, from the fire. It isn't gold. It's only met a great many men who thought so." · 3 "There are tongs to go with it, nice and long, so that you needn't get too near the answer." | LISTEN 2 "It's waiting for a fire and a question. I've got plenty of questions." · 3 "It ticked, and I apologized. I don't know what for."
 
-**THE SCALES CABINET** — LOOK 2 "The glass door has a brass lock. The key, I'm told, is on a ribbon round her neck." · 3 "Beside the scales, a set of weights in a velvet tray, each in its own hollow, none missing." | LISTEN 2 "Precision doesn't hum." · 3 "The glass door ticking very slightly in its frame when the street door goes."
+**THE SCALES CABINET** — LOOK 2 "It's got a brass lock. I'm told the key's on a ribbon, round her neck. I looked at my boots, when I was told." · 3 "There are the weights, all along the bottom, from small to smaller. They're all there. You'd know, if they weren't. She'd have told somebody." | LISTEN 2 "I hummed at it. I don't think it was impressed." · 3 "The glass ticks when the front door goes. That's as excited as it gets."
 
-**THE MAP OF CLAIMS** — LOOK 2 "The claims along the creek are drawn in a careful hand, the ones up the hill in a quicker one, as if the town got ahead of her." · 3 "Claim One is drawn in ink and labeled. Every other claim is pencil." | LISTEN 2 "A pin working loose somewhere in the damp." · 3 "Nothing. The district, flat and quiet, the way it never is."
+**THE MAP OF CLAIMS** — LOOK 2 "The ones down by the creek are done ever so carefully. The ones up the hill are quicker. You can see the town getting ahead of her." · 3 "Claim One's done in ink. All the rest of us are in pencil." | LISTEN 2 "There's a pin working loose. I pushed it back in. I hope that was all right." · 3 "It's the whole district, and nobody's shouting. It's a very good likeness, apart from that."
 
-**THE STOOL** — LOOK 2 "One leg has been mended with wire. She mended it herself, by the look of the wire." · 3 "It stands exactly where the window light falls on the ledger. Not an inch to the left." | LISTEN 2 "The loose joint again, when I set a hand on it. It is used to one weight only." · 3 "Nothing. It's waiting for her."
+**THE STOOL** — LOOK 2 "She's mended the leg with a bit of wire. I know it was her. It's the neatest bit of wire I ever saw." · 3 "It's just where the lamplight falls on the book, and it isn't an inch out." | LISTEN 2 "I put my hand on it, and it squeaked. It's only used to the one person." · 3 "It's waiting for her. I'm not her. It's noticed."
 
-**THE ACID BOTTLES** — LOOK 2 "Each bottle carries a printed label, POISON, and beneath it, in her hand: ALSO TRUTH." · 3 "One drop has eaten into the bench, a small brown crater. It was a test somebody failed." | LISTEN 2 "A tiny ping of glass as the shelf takes the weight of the morning." · 3 "Nothing. It does its work in silence. I respect that more than I can say, and I've tried."
+**THE ACID BOTTLES** — LOOK 2 "There's a label that says POISON, and she's written underneath it, ALSO TRUTH. I do like her." · 3 "There's a hole in the bench, no bigger than a pea, where some got out. It was only the one drop." | LISTEN 2 "There was a ping. It was only the glass. I'm over by the door now." · 3 "It does its work, and it doesn't talk about it. I do admire that. I've tried it."
 
-**THE FILED CERTIFICATES** — LOOK 2 "Each certificate is stamped, signed and dated, and most of them say nothing worth stamping." · 3 "The folders are tied with tape, and every bow is the same size." | LISTEN 2 "Nothing. Certainty, in folders, makes no sound." · 3 "Paper settling in a drawer, a long, dry exhale."
+**THE FILED CERTIFICATES** — LOOK 2 "They're all stamped, and signed, and dated, and nearly all of them come to nothing. She's filled them in as if they hadn't." · 3 "They're tied up in tape, and every bow's the same size. I've been and checked." | LISTEN 2 "There's no arguing in there. It's all been answered." · 3 "Something slid down, at the back of a drawer. It's only getting comfortable."
 
-**THE BACK WINDOW** — LOOK 2 "It's set high, so nobody passing can see in. She can only see out by standing on the stool. I tried it. The stool announced me." · 3 "From up here the diggings look like a page of arithmetic, and none of it adds up." | LISTEN 2 "A pick, then another, then a man laughing at something that was probably not funny." · 3 "The wind across the glass, come down from the diggings with nothing in its hands."
+**THE BACK WINDOW** — LOOK 2 "She'd have to stand on the stool to see out. I tried it. The stool told on me." · 3 "It's set up high, so that nobody can look in. There's nothing to see. It's only somebody doing her job." | LISTEN 2 "That's a pick, and that's another one, and that's a man laughing. He can't have found anything, or he'd have kept it quiet." · 3 "That's the wind, on the glass. It's come all the way down from the diggings, and it hasn't brought anything."
 
-**THE STAIN ON THE FLOOR** — LOOK 2 "Someone has laid a mat over the edge of it. The mat is not quite big enough." · 3 "It's the shape of a hand, if you look at it the wrong way. I looked at it the wrong way." | LISTEN 2 "Nothing. The floor has forgiven it." · 3 "Even the boards around it are quiet."
+**THE STAIN ON THE FLOOR** — LOOK 2 "She's put a mat down over the edge of it, and it isn't quite big enough. I expect that annoys her." · 3 "It's the shape of a hand, if you look at it wrong. I've looked at it wrong." | LISTEN 2 "I think the floor's forgiven him." · 3 "It doesn't even creak. I went the long way about, all the same."
 
-**THE COT IN THE CORNER** — LOOK 2 "One blanket, folded square, and a pillow with the shape of a head still in it." · 3 "From it you can see the street door. She sleeps facing the way she might be needed." | LISTEN 2 "Nothing. It's very carefully not being slept in, just now." · 3 "A spring easing in the frame, long after anyone sat on it."
+**THE COT IN THE CORNER** — LOOK 2 "There's one blanket, folded up square, and there's a dent in the pillow. I'm going to look at something else." · 3 "You can see the door from it. So she sleeps facing it, in case she's wanted." | LISTEN 2 "It's very carefully not being slept in." · 3 "A spring went off, down there. I never touched it!"
 
 ### THE STOVE
-**LOOK** 1 "A small stove, lit low, with a kettle on it and a pan of something that might be supper or might be glue." · 2 "The fender is polished. Everything in this room is looked after, and the stove is looked after twice." · 3 "Her shawl is drying on the rail. She works here, and lives a good part of the rest of the time here too."
-**LISTEN** 1 "A low ticking, like a clock that has been told to keep its voice down." · 2 "The kettle, thinking about it." · 3 "Coals shifting, settling, staying in."
+**LOOK** 1 "There's a kettle on, and this one is for tea! I knew there'd be one." · 2 "It's been blacked, and it's been polished. Everything gets looked after in here. I do wonder who looks after her." · 3 "It's only a small one. You'd have to sit right up close to it, of a night. I expect she brings her work."
+**LISTEN** 1 "It's ticking very softly, as if there were somebody asleep." · 2 "The kettle's thinking about it." · 3 "The coals settled down. I very nearly did, too."
 
 ### THE SPARE APRON
-**LOOK** 1 "A spare apron on a peg, starched and pressed, with acid holes along the hem in a neat row." · 2 "The pocket holds a pencil sharpened at one end only, which in this town is a sign of good character." · 3 "It matches the one she's wearing, stain for stain. She keeps a spare of everything except time."
-**LISTEN** 1 "Nothing. Linen, on a peg." · 2 "The peg creaking very slightly when the door opens." · 3 "It's ready for tomorrow, and the day after."
+**LOOK** 1 "It's a spare apron, all starched, with a row of little burns along the hem. Even the burns are in a line." · 2 "There's a pencil in the pocket, and it's only sharp at the one end. That's somebody who's made up her mind." · 3 "She's got a spare of everything, I'd think, apart from a day off."
+**LISTEN** 1 "It's only an apron, on a peg. It hangs very straight." · 2 "The peg creaked when I shut the door." · 3 "It's all ready for tomorrow. It makes me feel I should be."
 
 ### THE SHELF OF REFERENCE VOLUMES
-**LOOK** 1 "Assaying manuals, a chemistry, a German dictionary and the territorial statutes, all with their spines broken in the right places." · 2 "One manual is annotated in her hand. In three places she has corrected the author." · 3 "The German dictionary is the most used. I can't think what for, and I'm afraid to ask."
-**LISTEN** 1 "Nothing. Knowledge, resting." · 2 "A spine creaking as the shelf takes the damp." · 3 "They've been read thoroughly, and they have nothing new to say."
+**LOOK** 1 "They're all about rocks, apart from a German dictionary, and the laws of the territory. She's broken all their backs in the right places." · 2 "She's written in this one. She's put the author right, on nearly every page. I hope he never finds out." · 3 "It's the German dictionary that's had the most use. I can't think why, and I'm frightened to ask."
+**LISTEN** 1 "They're having a rest. I'd say they've earned it." · 2 "One of the spines creaked. It's the damp. It isn't anything I did." · 3 "They've told her everything they know. They look a bit tired."
 
 ### HER TEA THINGS
-**LOOK** 1 "A cup, a saucer, a tin of tea and a spoon, arranged on a tray as exactly as everything else she keeps." · 2 "One cup. She doesn't entertain." · 3 "The tin's label is from Canton by way of San Francisco by way of Sheng. Even her tea has a paper trail."
-**LISTEN** 1 "A faint clink of spoon on saucer as the floor moves." · 2 "Nothing. The cup is clean and dry and upside down." · 3 "Nothing. Tea for one makes the smallest sound in the world."
+**LOOK** 1 "There's a mug, on a little table of its own. I think that's all the sitting down she does." · 2 "There's only the one mug. I suppose she doesn't get callers. I'm a caller!" · 3 "I had a sniff. That's Canton tea, and it's come by way of San Francisco, and then by way of Sheng. Even her tea's got its papers in order."
+**LISTEN** 1 "There was a bit of a ring out of it, when I walked by." · 2 "It's gone cold. She must've been in the middle of something. She's always in the middle of something." · 3 "It's very quiet, tea for one."
 
 ---
 

@@ -36,47 +36,47 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The rope to the surface, and the coin of gray light at the top of it. Up there this is still the worthless claim. I'm in no hurry to correct anyone.",
+            "say": "There's my rope, with some gray light at the top of it, about as big as a coin. Up there, this is still the worthless claim. I'm in no hurry to tell them.",
             "repeat": [
-              "Daylight, a long way up, the size of a coin.",
-              "The coin of light has moved. It's later up there than I thought."
+              "It's a very long way up. You could cover it with your thumb.",
+              "The light's moved. It's later up there than I thought."
             ],
             "when": {
               "T_BROKE_THROUGH": true
             }
           },
           {
-            "say": "The rope to the surface, and the coin of gray light at the top of it. Up there it is still the worthless claim, and so far down here it agrees.",
+            "say": "There's my rope, with some gray light at the top of it, about as big as a coin. They all think this claim's worthless, up there. Down here, I can see their point.",
             "repeat": [
-              "Daylight, a long way up, the size of a coin.",
-              "The coin of light has moved. It's later up there than I thought."
+              "It's a very long way up. You could cover it with your thumb.",
+              "The light's moved. It's later up there than I thought."
             ],
             "otherHalf": "T_BROKE_THROUGH"
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The surface, at a great distance: wind, and the suggestion of a town.",
+            "say": "That's up top, a very long way off. There's some wind, and there's the idea of a town.",
             "repeat": [
-              "The town. Very faint. Somebody is arguing about a boundary.",
-              "Somebody up there laughing, very far off. They don't know yet."
+              "I can hear the town, very faint. There's somebody arguing about a boundary.",
+              "Somebody laughed, up there, ever so far off. They don't know yet."
             ],
             "when": {
               "T_BROKE_THROUGH": true
             }
           },
           {
-            "say": "The surface, at a great distance: wind, and the suggestion of a town.",
+            "say": "That's up top, a very long way off. There's some wind, and there's the idea of a town.",
             "repeat": [
-              "The town. Very faint. Somebody is arguing about a boundary.",
-              "Somebody up there laughing, very far off. Not at me, for once."
+              "I can hear the town, very faint. There's somebody arguing about a boundary.",
+              "Somebody laughed, up there, ever so far off. It wasn't at me, for once."
             ],
             "otherHalf": "T_BROKE_THROUGH"
           }
         ]
       },
       "overrides": {
-        "TALK_TO": "I called up that I was all right. The gray coin of daylight did not answer, which is how daylight is."
+        "TALK_TO": "I called up that I was all right. Nobody'd asked."
       },
       "fallback": [],
       "defaultVerb": "WALK_TO",
@@ -101,10 +101,10 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Where my tunnel broke into a hollow in the rock. The warm air comes out of it.",
+            "say": "That's where I came through, into a hollow in the rock. That's where the warm's coming from.",
             "repeat": [
-              "Wide enough for a man who has stopped minding his coat.",
-              "Dark beyond. Not the dark of a tunnel. The dark of a room."
+              "It's wide enough for a man who's stopped worrying about his coat.",
+              "It's dark in there. It isn't dark like a tunnel. It's dark like a room."
             ]
           }
         ],
@@ -241,25 +241,31 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "My father thought this was a sensible investment. He was, on the evidence, the only person in my family who has ever been right about anything.",
+            "say": "My father thought that was a sensible thing to spend money on.",
             "repeat": [
-              "The tines are worn bright at the ends, where I have struck it on ten thousand boot heels.",
-              "It's the only thing I own that's exactly what it claims to be."
+              "It's worn bright at the ends, from all the boot heels I've struck it on.",
+              "It's the only thing I own that's just what it says it is."
+            ],
+            "then": [
+              "He's the only one of us who's ever been right about anything."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A. Four hundred and forty. It is still the only correct thing within a hundred miles.",
+            "say": "A. That's four hundred and forty.",
             "repeat": [
-              "I struck it. A, held, ringing down to nothing.",
-              "A. The same A it gave in my father's shop. Some things don't move."
+              "I struck it, and I held it, and I listened to it go all the way down to nothing.",
+              "A. It's the same A that it was in my father's shop. Some things don't move."
+            ],
+            "then": [
+              "It's still the only thing for a hundred miles that's right."
             ]
           }
         ],
         "PICK_UP": [
           {
-            "say": "I'll take it up when I want it. It's where I'll find it.",
+            "say": "I'll have it when I want it. I know where it is.",
             "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: WHAT IS TRUE LATER · **THE TUNING FORK** · *on the stump under Prosperity, where I set it down* - PICK UP"
           }
         ]
@@ -286,22 +292,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A lantern, not mine, hung on a spike and burned dry — years dry. Its glass is clean.",
+            "say": "There's a lantern, and it isn't mine.",
             "repeat": [
-              "The wick has been trimmed square, the way a careful man trims one.",
-              "It hangs where it would light the way back up, not the way in. Whoever kept it always meant to leave."
+              "The wick's been cut square. That's a careful man.",
+              "It's hung where it'd light you up, and not where it'd light you in. So he always meant to go back up."
             ],
             "then": [
-              "Someone tended it, once, regularly."
+              "It burned dry years ago, and the glass is clean. Somebody used to look after it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Long finished. But kept, not abandoned.",
+            "say": "Nothing. It's been out for years. But it was put away, and it wasn't left.",
             "repeat": [
-              "Nothing. Its tin cooled a long time ago.",
-              "Nothing. It's waiting for its keeper, and its keeper isn't coming down tonight."
+              "It's cold right through.",
+              "It's waiting for whoever it belongs to. He isn't coming down tonight."
             ],
             "then": [
               "There's a difference, and you can hear it."
@@ -310,7 +316,7 @@
         ]
       },
       "overrides": {
-        "USE": "Not mine to light. Its keeper knows where it hangs, and I find I want him to find it as he left it."
+        "USE": "It isn't mine to light. He knows where he hung it, and I'd like him to find it the way he left it."
       },
       "walkTo": {
         "x": 686,
@@ -331,10 +337,10 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "One lamp, and not a great deal of oil in it.",
+            "say": "I've got one lamp, and there isn't a great deal of oil in it.",
             "repeat": [
-              "Less oil now. I'm doing the arithmetic more often than I'd like.",
-              "It throws my shadow up the wall, three times my size and twice as confident."
+              "There's less of it now. I'm doing that sum more often than I'd like.",
+              "It's put my shadow right up the wall. I'm three times as big, and I look as if I know what I'm doing."
             ]
           }
         ],
@@ -342,14 +348,14 @@
           {
             "say": "Burning.",
             "repeat": [
-              "A soft hiss as the wick drinks.",
-              "Burning, still. The most reassuring word in the language."
+              "It's having a drink. That's all that is.",
+              "It's still burning. That's the nicest word there is, down here."
             ]
           }
         ],
         "PICK_UP": [
           {
-            "say": "Not yet. I set it there to see by, and I'm still looking.",
+            "say": "Not yet. I put it there to see by, and I'm still looking.",
             "sceneLine": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: WHAT IS TRUE LATER · **THE LAMP** · *on the stump under Prosperity, where I set it down* - PICK UP"
           }
         ]
@@ -373,10 +379,10 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "You can't see it, and down here that's the most interesting thing about it: the flame leans. The air is going somewhere.",
+            "say": "You can't see it, of course. But the flame's leaning over. It's going somewhere.",
             "repeat": [
-              "Nothing to look at. There has never been anything to look at.",
-              "There's nothing to see. I keep looking anyway, like a man rereading a letter he knows by heart."
+              "There's nothing to look at. There never has been.",
+              "There's nothing to see. I keep on looking, the way you'd check a pocket."
             ]
           }
         ],
@@ -415,19 +421,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Boot prints in the clay, preserved like the creek bank's, but one pair, many visits, all the same stride. Even. He was counting.",
+            "say": "There are boot prints in the clay. It's one pair, and he came a lot, and every step's the same length. I think he was counting.",
             "repeat": [
-              "The stride never shortens, coming or going. Whoever made these was never in a hurry and never tired.",
-              "Mine cross his now, clumsier and in a hurry. He wouldn't have approved."
+              "It's the same going in as it is coming out. He was never in a hurry, and he never flagged.",
+              "Those are mine, all over the top of his, going every which way. He'd have been ashamed of me."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. But the silence here is worn smooth, like a path.",
+            "say": "It's quiet here in a different way. It's been worn smooth.",
             "repeat": [
-              "Nothing. The clay has kept every step and repeats none of them.",
-              "Nothing. A path nobody walks any more makes exactly this sound."
+              "The clay's kept every single step, and it won't say a word about them.",
+              "That's just how a path sounds, when nobody walks it any more."
             ]
           }
         ]
@@ -451,22 +457,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Dark with a texture to it.",
+            "say": "It's the thick sort.",
             "repeat": [
-              "I turned the lamp down once, to see what the dark was like on its own. I turned it back up.",
-              "It isn't empty. It's only unlit."
+              "I turned the lamp down, to see what it was like on its own. I've turned it back up.",
+              "It isn't empty. It's only that nobody's lit it."
             ],
             "then": [
-              "The lamp makes a room the size of the lamp, and the rest of the underworld waits its turn."
+              "The lamp makes a room about as big as the lamp, and everything else has to wait."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "My own ears, ringing faintly. Underground, silence has a pitch. I could tune to it.",
+            "say": "That's my own ears, ringing. It's got a pitch to it, being quiet. I could tune to that.",
             "repeat": [
-              "The ringing in my ears, settling on a note. A little flat. Of course it is.",
-              "My own heartbeat, which I have not heard in some years, keeping better time than the town."
+              "It's settled on a note. It's a bit flat. Of course it is.",
+              "That's my heart. I haven't heard it in years. It keeps better time than the town does."
             ]
           }
         ]
@@ -488,25 +494,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The seam, where the lamp stops being casual. I've seen color in a pan, in a bottle, on a scale. I've never seen it at home before. It's different at home.",
+            "say": "There it is. I've seen it in a pan, and I've seen it in a bottle, and I've seen it on a scale. I've never seen it at home. It's different, at home.",
             "repeat": [
-              "It runs at a slant into the dark, wider than my hand and further than the lamp.",
-              "I've looked at it a long time. It doesn't do anything. It doesn't need to."
+              "It goes up at a slant, and it's wider than my hand, and it goes on further than the lamp does.",
+              "I've been looking at it for a long time. It doesn't do anything. It doesn't have to."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Not a sound. It's been keeping this quiet for longer than there have been ears.",
+            "say": "There isn't a sound. It was keeping quiet before there was anybody to keep quiet from.",
             "repeat": [
-              "Silence. Gold has never had to raise its voice.",
-              "Nothing. Twelve years of a town, built on top of a silence."
+              "It's never had to raise its voice.",
+              "There's been a town up there for twelve years, all shouting about this, and it's never said a word."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "Not with my hands. This one goes through the window, into the book, past Winnie's scales — the whole liturgy. Some gold you take; this gold I intend to file."
+        "PICK_UP": "I'm not taking it in my hands. This goes through the window, and into the book, and onto her scales, the way it's supposed to. I'm going to file it."
       },
       "walkTo": {
         "x": 1475,
@@ -527,13 +533,13 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Forty feet of my own digging.",
+            "say": "That's forty feet, and I dug it!",
             "repeat": [
-              "There is a bend in it where I lost my nerve and a straight stretch after where I found it again.",
-              "My pick marks are everywhere and none of them in a line. It's the most honest piece of work I've ever done."
+              "There's a bend in it where I lost my nerve, and then there's a straight bit where I found it again.",
+              "It's my pick marks all the way along, and there aren't two of them going the same way. It's the most honest work I've ever done."
             ],
             "then": [
-              "It isn't square and it isn't swept, and Nickel Pratt would weep."
+              "It isn't square, and it isn't swept, and Nickel Pratt would weep."
             ]
           }
         ],
@@ -541,8 +547,8 @@
           {
             "say": "Air. Still moving. Still going somewhere.",
             "repeat": [
-              "My own breathing, loud in here. The tunnel keeps nothing to itself.",
-              "A trickle of loose dirt from the roof, then quiet: the tunnel, settling into being a tunnel."
+              "I'm very loud in here. It doesn't keep anything to itself.",
+              "A bit of dirt came down, and then it stopped. It's only getting used to being a tunnel."
             ]
           }
         ]
@@ -566,36 +572,36 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Clay, then rock, then a seam of something the lamp takes an interest in.",
+            "say": "It's clay, and then it's rock, and then there's something the lamp likes the look of.",
             "repeat": [
               "Rock.",
               "Rock, mostly."
             ],
             "then": [
-              "I'm declining to be excited. The territory has trained me thoroughly."
+              "I won't get excited. I've been trained out of it."
             ],
             "when": {
               "T_BROKE_THROUGH": true
             }
           },
           {
-            "say": "Clay, then rock, then more rock. The lamp finds nothing it cares to point out.",
+            "say": "It's clay, and then it's rock, and then it's more rock.",
             "repeat": [
               "Rock.",
               "Rock, mostly."
             ],
             "then": [
-              "I'm declining to be excited. The territory has trained me thoroughly."
+              "I won't get excited. I've been trained out of it."
             ],
             "otherHalf": "T_BROKE_THROUGH"
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Water, somewhere inside the stone, going about its business.",
+            "say": "There's water, somewhere inside the stone, going about its business.",
             "repeat": [
-              "Water inside the stone again, going about its business.",
-              "Nothing I can name yet. I'm listening anyway. It's what I'm for."
+              "There it goes. It knows the way.",
+              "I can't put a name to that yet. I'm still listening. It's what I'm for."
             ]
           }
         ]
@@ -655,19 +661,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Clay, packed hard by somebody's boots long before mine.",
+            "say": "It's clay, and it was trodden down hard by somebody's boots, a long time before mine.",
             "repeat": [
-              "My own prints, and the drag marks of my pick behind them.",
-              "It is level, more or less, which down here counts as hospitality."
+              "That's me, going that way, and that's my pick, being dragged along after me.",
+              "It's more or less level. I think that's what passes for a welcome, down here."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "My boots, thudding, close and flat.",
+            "say": "That's my boots. They sound very close.",
             "repeat": [
-              "Grit under my heel, very loud in all this quiet.",
-              "Nothing, when I stand still. I stand still a while longer, just to hear it."
+              "That's a bit of grit, under my heel. I thought it was the roof.",
+              "It stops when I stop. I've stopped again, just to hear it."
             ]
           }
         ]
@@ -686,25 +692,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Old timbering, not mine, not recent. Someone was down here before the town was up there, and shored it like they meant to come back.",
+            "say": "That's old timber, and it isn't mine. Somebody was down here before there was a town up there, and he's propped it up as if he meant to come back.",
             "repeat": [
-              "The joints are pegged, not nailed, by somebody who had more time than nails.",
-              "It's held a town on top of it for twelve years without a word of complaint. I know men who could learn from it."
+              "It's all pegged together. He had more time than he had nails.",
+              "It's held up a whole town for twelve years, and it's never once mentioned it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The wood takes the mountain's weight and says so, once in a while, quietly.",
+            "say": "That's the wood, with the mountain on its back.",
             "repeat": [
-              "A long creak overhead, and then the mountain settles back.",
-              "Nothing for a while. Then one small tick, like a clock deciding not to strike."
+              "There was a long creak, up there, and then the mountain sat down again.",
+              "There was one small tick, like a clock that had thought about striking."
+            ],
+            "then": [
+              "It says so, now and then, very quietly."
             ]
           }
         ]
       },
       "overrides": {
-        "PULL": "The timber holds the mountain. I hold my curiosity. Everyone keeps their post."
+        "PULL": "The timber's got the mountain, and I've got my curiosity, and we'd both better hang on."
       },
       "walkTo": {
         "x": 1000,

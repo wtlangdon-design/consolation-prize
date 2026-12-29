@@ -159,20 +159,20 @@ Twelve rooms, fully written. These include every load-bearing room and every spe
 *Nine hotspots. Contains the second ledger's hiding place, unmarked.*
 
 **THE WINDOW SIGN**
-> **LOOK:** "THIS WINDOW CLOSES AT FOUR. Handwritten. The ink has faded but the sentiment has not."
-> **LISTEN:** "Nothing. It's been saying the same thing for years, and it needs no help."
+> **LOOK:** "THIS WINDOW CLOSES AT FOUR. The ink's gone brown, and I don't believe she's changed her mind."
+> **LISTEN:** "It doesn't need to raise its voice."
 
 **THE SCALES**
-> **LOOK:** "A balance, in a glass case, so accurate that men have wept in front of it. Not for joy."
-> **LISTEN:** "Nothing at all. It's the only instrument in Consolation that can't be argued with."
+> **LOOK:** "There's a balance, under a glass, and it's so exact that men have cried in front of it. It wasn't because they were happy."
+> **LISTEN:** "There isn't a sound out of it. You can't argue with that. I'm told they've tried."
 
 **THE QUEUE BOOK**
-> **LOOK:** "Eight months of names. Two-thirds of them in the same hand."
-> **LISTEN:** "Paper."
+> **LOOK:** "There are eight months of names in here, and two out of every three are in the same handwriting."
+> **LISTEN:** "That's a lot of paper, being patient."
 
 **THE FLOORBOARD** — ***critical, unmarked***
-> **LOOK:** "A floorboard. It sits a little proud of the others."
-> **LISTEN:** "Loose. There's a space under it."
+> **LOOK:** "There's a floorboard here that sits up a bit higher than the rest."
+> **LISTEN:** "It's loose. There's a space under it."
 
 **THE SAMPLE SHELVES** · **HER PEN** · **THE CERTIFICATE ON THE WALL** · **THE STOVE** · **THE HANGING LAMP** — *(working script)*
 
@@ -554,48 +554,48 @@ The only prose line in the entire room, on the correct spot:
 *Eleven hotspots. The nineteen names live here.*
 
 **THE REGISTER OF ASSAYS**
-> **LOOK:** "Every ounce of color ever brought in, weighed and named. Nineteen names in nine years. It is a shorter book than the town believes."
-> **LISTEN:** "Pages. Very few of them turn."
+> **LOOK:** "That's every bit of gold that anybody's ever brought in here. There are nineteen names, and it's taken nine years. It's a much thinner book than you'd think, to hear them talk."
+> **LISTEN:** "The pages don't get turned very often. There isn't much to turn them for."
 
 **THE NINETEEN NAMES**
-> **LOOK:** "The nineteen. Some are dead, some left, one runs the bakehouse now. Not one of them found enough to matter, and every one of them is famous for it."
-> **LISTEN:** "Nothing. Fame this size is very quiet."
+> **LOOK:** "There they are, all nineteen. Some of them are dead, and some of them left, and one runs the bakehouse now. Not one of them found enough to matter, and the whole town can say them off by heart."
+> **LISTEN:** "It's very quiet, for fame."
 
 **THE SAMPLE SHELF**
-> **LOOK:** "Rows of little bottles, each holding a pinch of the territory. Labeled in a hand that gets smaller as the years go on."
-> **LISTEN:** "Glass, shoulder to shoulder. A faint ring when the floor moves."
+> **LOOK:** "They go all the way up, and there's a pinch of something in every one. The writing gets smaller as you go along. She must've been saving room."
+> **LISTEN:** "They're shoulder to shoulder. They ring a little, when you walk by."
 
 **THE CRUCIBLE**
-> **LOOK:** "The crucible that has judged every hope in the district. It is the size of a teacup and twice as final."
-> **LISTEN:** "Cold. A crucible only speaks at temperature."
+> **LOOK:** "That's what decides it. Every hope in the district's been in that, and it's about the size of a teacup."
+> **LISTEN:** "It's cold. It doesn't say anything till it's hot, and then it only says the one thing."
 
 **THE SCALES CABINET**
-> **LOOK:** "The good scales, behind glass, level to a hair. The one instrument in Consolation nobody has ever accused of anything."
-> **LISTEN:** "Nothing at all. Precision resting."
+> **LOOK:** "Those are the good scales. Nobody in this town's ever called them a liar, and they've called most of the town one."
+> **LISTEN:** "There isn't a sound. It's being exact."
 
 **THE MAP OF CLAIMS**
-> **LOOK:** "The district in pencil, each claim a small rectangle of intention. Mine is there. It is drawn slightly crooked, which feels personal."
-> **LISTEN:** "Paper on a damp wall, easing."
+> **LOOK:** "It's all the claims, done in pencil, and there's mine! It isn't drawn quite straight. I'm trying not to take it to heart."
+> **LISTEN:** "It's only paper, on a damp wall. It's letting its belt out a bit."
 
 **THE STOOL**
-> **LOOK:** "A high stool worn by the assayer's particular way of sitting, which is mostly leaning."
-> **LISTEN:** "One loose joint. It announces her."
+> **LOOK:** "It's all worn down on the one side. She doesn't sit. She leans."
+> **LISTEN:** "It's got one loose joint, and it tells everybody when she moves."
 
 **THE ACID BOTTLES**
-> **LOOK:** "Aqua fortis, in brown glass, with a stopper the shape of regret. It tells gold from everything that wishes it were."
-> **LISTEN:** "A hiss so small it may be memory."
+> **LOOK:** "That's aqua fortis, in the brown glass. It can tell real gold from anything that's only hoping. I've kept well back."
+> **LISTEN:** "There's a hiss, so small that I may have brought it with me."
 
 **THE FILED CERTIFICATES**
-> **LOOK:** "Certificates of assay, filed by year. The folders get thinner toward the present, like the town is holding its breath."
-> **LISTEN:** "Paper, in quantity. A dry sea."
+> **LOOK:** "They're all in here, every answer she's ever given, by the year. The drawers get emptier as you go along."
+> **LISTEN:** "That's a great deal of paper, all breathing out."
 
 **THE BACK WINDOW**
-> **LOOK:** "It looks up the diggings. From here you can watch men carry hope in and results out."
-> **LISTEN:** "Picks, far off. The hills, being asked."
+> **LOOK:** "If you're tall, you can see the diggings out of that. I'm not tall enough. I could tell you all about the sky."
+> **LISTEN:** "There are picks going, a long way off. That's the hills, being asked again."
 
 **THE STAIN ON THE FLOOR**
-> **LOOK:** "An old acid burn, scrubbed at for years and settled into the grain. Some result somebody took badly."
-> **LISTEN:** "Nothing. Whatever happened here is finished happening."
+> **LOOK:** "There's an old burn on the floor. It's acid, and it's been scrubbed at for years. I think somebody got an answer he didn't like."
+> **LISTEN:** "Whatever it was, it's over."
 
 ---
 
@@ -995,47 +995,47 @@ The only prose line in the entire room, on the correct spot:
 *Eleven hotspots: eleven markers, eleven hopeful names.*
 
 **CLAIM MARKER — "EUREKA"**
-> **LOOK:** "The first marker in the row. EUREKA, it says, dated the spring of the rush. He found the name and nothing else."
-> **LISTEN:** "Wind on split wood. The exclamation has weathered off."
+> **LOOK:** "EUREKA, it says! It's the first one in the row, and it's from the first spring of the rush. He'd found the name, and he never found anything else."
+> **LISTEN:** "It's only the wind, in the wood. It was the exclamation mark that went first."
 
 **CLAIM MARKER — "PROVIDENCE"**
-> **LOOK:** "PROVIDENCE. A Rhode Island man, then. We are three thousand miles from the reference and it did not help him either."
-> **LISTEN:** "Nothing. Providence has moved on."
+> **LOOK:** "PROVIDENCE! That's home. That's a Rhode Island man. We're three thousand miles from anybody who'd know, and it didn't help him."
+> **LISTEN:** "There's nobody home."
 
 **CLAIM MARKER — "THE SURE THING"**
-> **LOOK:** "THE SURE THING. The paint outlasted the certainty."
-> **LISTEN:** "A loose nail, ringing faintly. The one sure thing on the claim."
+> **LOOK:** "THE SURE THING. The paint's lasted longer than he did."
+> **LISTEN:** "There's a nail, ringing. It's the one sure thing on the place."
 
 **CLAIM MARKER — "PATIENCE"**
-> **LOOK:** "PATIENCE. Abandoned second in the row, the register says. There is a lesson and nobody wants it."
-> **LISTEN:** "Nothing at all. It ran out."
+> **LOOK:** "PATIENCE. The register says he was the second one to give up. I'm sure there's a lesson in it, and I'm sure I don't want it."
+> **LISTEN:** "It's run out."
 
 **CLAIM MARKER — "THE MOTHERLODE"**
-> **LOOK:** "THE MOTHERLODE, in letters that used up two boards. Ambition at marker scale. The hole behind it is knee deep."
-> **LISTEN:** "Both boards knock in the wind, out of time with each other."
+> **LOOK:** "THE MOTHERLODE! It's so big that he had to use two boards. The hole behind it comes up to my knee."
+> **LISTEN:** "The two boards knock together in the wind, and they can't get in time."
 
 **CLAIM MARKER — "LUCKY DAN'S"**
-> **LOOK:** "LUCKY DAN'S. Dan, the story goes, left the territory with money — from selling this marker's claim to the next optimist. The luck was real. It was just all in the leaving."
-> **LISTEN:** "A creak with a rhythm to it. Almost a chuckle."
+> **LOOK:** "LUCKY DAN'S. They say he's the only man on this row who made any money. He sold it. That was the lucky part."
+> **LISTEN:** "It's got a creak with a bit of a rhythm to it. It's very nearly a chuckle."
 
 **CLAIM MARKER — "BONANZA"**
-> **LOOK:** "BONANZA, misspelled BONANSA, corrected, the correction misspelled. He fought that word to a draw and the ground beat him."
-> **LISTEN:** "Nothing. The argument is over."
+> **LOOK:** "BONANSA, it says. He's put it right, underneath, and he's got it wrong again. I'd call it a draw."
+> **LISTEN:** "It's all over now. Nobody won."
 
 **CLAIM MARKER — "GLORY HOLE"**
-> **LOOK:** "GLORY HOLE. A mining term, I'm assured. The hole is there. The glory is on back order."
-> **LISTEN:** "Wind across the shaft mouth below. A low note, held."
+> **LOOK:** "GLORY HOLE. I'm told that it's a mining word. Well, there's the hole."
+> **LISTEN:** "The wind's going over the top of it. It's one long note, right at the bottom, and it holds it."
 
 **CLAIM MARKER — "THE WIDOW'S MITE"**
-> **LOOK:** "THE WIDOW'S MITE. Small letters, careful hand. Whoever she was, she dug it herself; the workings are narrow and exact."
-> **LISTEN:** "The quietest marker in the row. Even the wind lowers its voice."
+> **LOOK:** "THE WIDOW'S MITE. It's small, careful writing. She dug it herself, and it's very neat, and it's very narrow."
+> **LISTEN:** "It's the quietest one. Even the wind takes its hat off."
 
 **CLAIM MARKER — "NEW CANAAN"**
-> **LOOK:** "NEW CANAAN. The promised land, claimed and quit inside one summer. The scripture on the reverse has weathered down to 'AND THE LORD.'"
-> **LISTEN:** "Split wood, breathing with the heat. The sermon continues at a whisper."
+> **LOOK:** "NEW CANAAN. That's the promised land, and he was in and out of it by the end of the summer. There's some scripture on the back, and it's worn down to 'AND THE LORD.'"
+> **LISTEN:** "The wood's muttering a bit. It's very like a sermon, from outside."
 
 **CLAIM MARKER — THE BLANK ONE**
-> **LOOK:** "The last marker has no name at all. Either he never chose one or he took it with him. Of the eleven, this is the one I think about."
+> **LOOK:** "This one hasn't got a name. Either he couldn't think of one, or he took it with him. There are eleven of them, and this is the one I think about."
 > **LISTEN:** "Nothing. Not a thing. It never said, and it isn't starting now."
 
 ---
@@ -1197,36 +1197,36 @@ The only prose line in the entire room, on the correct spot:
 *Act III–IV. Eight hotspots. The warm dark under the worthless claim.*
 
 **THE DARK**
-> **LOOK:** "Dark with a texture to it. The lamp makes a room the size of the lamp, and the rest of the underworld waits its turn."
-> **LISTEN:** "My own ears, ringing faintly. Underground, silence has a pitch. I could tune to it."
+> **LOOK:** "It's the thick sort. The lamp makes a room about as big as the lamp, and everything else has to wait."
+> **LISTEN:** "That's my own ears, ringing. It's got a pitch to it, being quiet. I could tune to that."
 
 **THE AIR**
-> **LOOK:** "You can't see it, and down here that's the most interesting thing about it: the flame leans. The air is going somewhere."
+> **LOOK:** "You can't see it, of course. But the flame's leaning over. It's going somewhere."
 > **LISTEN:** "Moving. Warmer than the day. I've heard this before, at the top of a hole, and used it to evict a raccoon."
 
 **THE WALLS**
-> **LOOK:** "Clay, then rock, then a seam of something the lamp takes an interest in. I'm declining to be excited. The territory has trained me thoroughly."
-> **LISTEN:** "Water, somewhere inside the stone, going about its business."
+> **LOOK:** "It's clay, and then it's rock, and then there's something the lamp likes the look of. I won't get excited. I've been trained out of it."
+> **LISTEN:** "There's water, somewhere inside the stone, going about its business."
 
 **THE TIMBERING**
-> **LOOK:** "Old timbering, not mine, not recent. Someone was down here before the town was up there, and shored it like they meant to come back."
-> **LISTEN:** "The wood takes the mountain's weight and says so, once in a while, quietly."
+> **LOOK:** "That's old timber, and it isn't mine. Somebody was down here before there was a town up there, and he's propped it up as if he meant to come back."
+> **LISTEN:** "That's the wood, with the mountain on its back. It says so, now and then, very quietly."
 
 **THE SEAM**
-> **LOOK:** "The seam, where the lamp stops being casual. I've seen color in a pan, in a bottle, on a scale. I've never seen it at home before. It's different at home."
-> **LISTEN:** "Not a sound. It's been keeping this quiet for longer than there have been ears."
+> **LOOK:** "There it is. I've seen it in a pan, and I've seen it in a bottle, and I've seen it on a scale. I've never seen it at home. It's different, at home."
+> **LISTEN:** "There isn't a sound. It was keeping quiet before there was anybody to keep quiet from."
 
 **THE OLD LANTERN**
-> **LOOK:** "A lantern, not mine, hung on a spike and burned dry — years dry. Its glass is clean. Someone tended it, once, regularly."
-> **LISTEN:** "Nothing. Long finished. But kept, not abandoned. There's a difference, and you can hear it."
+> **LOOK:** "There's a lantern, and it isn't mine. It burned dry years ago, and the glass is clean. Somebody used to look after it."
+> **LISTEN:** "Nothing. It's been out for years. But it was put away, and it wasn't left. There's a difference, and you can hear it."
 
 **THE FOOTPRINTS**
-> **LOOK:** "Boot prints in the clay, preserved like the creek bank's, but one pair, many visits, all the same stride. Even. He was counting."
-> **LISTEN:** "Nothing. But the silence here is worn smooth, like a path."
+> **LOOK:** "There are boot prints in the clay. It's one pair, and he came a lot, and every step's the same length. I think he was counting."
+> **LISTEN:** "It's quiet here in a different way. It's been worn smooth."
 
 **THE WAY BACK UP**
-> **LOOK:** "The rope to the surface, and the coin of gray light at the top of it. Up there this is still the worthless claim. I'm in no hurry to correct anyone."
-> **LISTEN:** "The surface, at a great distance: wind, and the suggestion of a town."
+> **LOOK:** "There's my rope, with some gray light at the top of it, about as big as a coin. Up there, this is still the worthless claim. I'm in no hurry to tell them."
+> **LISTEN:** "That's up top, a very long way off. There's some wind, and there's the idea of a town."
 
 ---
 
@@ -1410,8 +1410,8 @@ bark budget, not here.
 ## ROOM 5 — ASSAY OFFICE, FRONT
 
 **THE QUEUE BENCH** *(act: "2-4")*
-> **LOOK:** "The bench seats nine and holds two. The queue has been on a diet since a certain log was read aloud."
-> **LISTEN:** "Two people shifting. There is room between them."
+> **LOOK:** "It seats nine, and there's nobody on it, and now the book agrees. The queue's been on a diet since that log got read out."
+> **LISTEN:** "It creaked, and there's nobody on it. It's only stretching."
 
 *New writing, errata 113's act-change pass (doc 92):*
 

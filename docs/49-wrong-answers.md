@@ -62,12 +62,12 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 5 — ASSAY OFFICE, FRONT
 
-**THE QUEUE BENCH** · USE — "It seats nine. I've been all nine, on different days."
-**THE QUEUE BENCH** · PUSH — "Moving the bench does not move the queue. The queue is a spiritual object; the bench is merely where it condenses."
+**THE QUEUE BENCH** · USE — "It seats nine. I've sat in all nine, to see if any of them were quicker."
+**THE QUEUE BENCH** · PUSH — "You can move the bench, and it doesn't move the queue. I did ask."
 
 *New lines, errata 123 (Tyler, 2026-11-06, the permission of errata 113-114, for the rooms players click most):*
-**THE HANGING LAMP** · PULL — "It's hung dead center over her ledger. Moving it an inch would be a personal remark."
-**THE WINDOW SIGN** · TALK_TO — "I ask the sign whether it ever stays open late. It doesn't answer. It doesn't need to."
+**THE HANGING LAMP** · PULL — "It's hung dead center, over her book. If I moved it an inch, she'd know."
+**THE WINDOW SIGN** · TALK_TO — "I asked it if it ever stayed open late. I could feel her not looking up."
 
 ## ROOM 7 — CLAIMS REGISTRAR
 
@@ -142,11 +142,11 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 6 — ASSAY RECORDS ROOM
 
-**THE CRUCIBLE** · USE — "Cold, and not mine to fire. Some instruments you earn."
-**THE SCALES CABINET** · OPEN — "Locked, and the key is Winnie, and Winnie is the lock."
-**THE NINETEEN NAMES** · TALK_TO — "I read them aloud once, quietly. It felt like a roll call. Nobody answered, which is the point of the list."
-**THE SAMPLE SHELF** · PICK_UP — "Every bottle is somebody's whole year. I'm not qualified to hold a year."
-**THE STOOL** · USE — "I sat on it. It announced me. I got down."
+**THE CRUCIBLE** · USE — "It's cold, and it isn't mine to light. You've got to earn some things."
+**THE SCALES CABINET** · OPEN — "It's locked, and she's got the key. I think she is the key."
+**THE NINETEEN NAMES** · TALK_TO — "I read them out, not very loud. It felt like calling the register, and nobody said, 'Here.'"
+**THE SAMPLE SHELF** · PICK_UP — "That's somebody's whole year, in there. I'm not the man to hold it."
+**THE STOOL** · USE — "I sat on it, and it told the whole building. I've got down."
 
 ## ROOM 8 — REGISTRAR'S ARCHIVE
 
@@ -289,10 +289,10 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 27 — ABANDONED CLAIM ROW
 
-**THE BLANK MARKER** · TALK_TO — "I asked its name. The wind declined on its behalf. Of the eleven, it is still the one I think about."
-**"THE MOTHERLODE"** · PUSH — "Both boards knocked, out of time. Even leaning on it, you can hear the argument the name lost."
-**"LUCKY DAN'S"** · PICK_UP — "I considered taking the marker as a lesson. But the lesson is load-bearing where it stands."
-**THE ROW ENTIRE** · USE — "Eleven claims, free for the re-filing, and no takers in years. The row is used daily: as a warning, by everyone, on the way past."
+**THE BLANK MARKER** · TALK_TO — "I asked it what its name was. I waited, too. It's still the one I think about."
+**"THE MOTHERLODE"** · PUSH — "I leaned on it, and both the boards knocked, and they still couldn't agree."
+**"LUCKY DAN'S"** · PICK_UP — "I thought about taking it with me, as a lesson. It's doing more good where it is."
+**THE ROW ENTIRE** · USE — "You could take any of these, for nothing but the filing, and it's been years since anybody did. They do get used, though. People walk by them, and think it over."
 
 ## ROOM 28 — SHENG'S LAUNDRY
 
@@ -340,10 +340,10 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 34 — UNDER PROSPERITY
 
-**THE SEAM** · PICK_UP — "Not with my hands. This one goes through the window, into the book, past Winnie's scales — the whole liturgy. Some gold you take; this gold I intend to file."
-**THE OLD LANTERN** · USE — "Not mine to light. Its keeper knows where it hangs, and I find I want him to find it as he left it."
-**THE TIMBERING** · PULL — "The timber holds the mountain. I hold my curiosity. Everyone keeps their post."
-**THE WAY BACK UP** · TALK_TO — "I called up that I was all right. The gray coin of daylight did not answer, which is how daylight is."
+**THE SEAM** · PICK_UP — "I'm not taking it in my hands. This goes through the window, and into the book, and onto her scales, the way it's supposed to. I'm going to file it."
+**THE OLD LANTERN** · USE — "It isn't mine to light. He knows where he hung it, and I'd like him to find it the way he left it."
+**THE TIMBERING** · PULL — "The timber's got the mountain, and I've got my curiosity, and we'd both better hang on."
+**THE WAY BACK UP** · TALK_TO — "I called up that I was all right. Nobody'd asked."
 
 ## ROOM 35 — THE COMPANY VAULT
 

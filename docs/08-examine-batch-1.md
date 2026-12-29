@@ -129,11 +129,11 @@
 *Eleven hotspots. The nineteen names are here, and they are findable before Winnie ever mentions them.*
 
 **THE SAMPLE WALL**
-> **LOOK:** "Every sample assayed in nine years, in labeled vials. It is beautiful, in the way that only a completed thing is beautiful."
-> **LISTEN:** "Nothing. Nine years of work, and not one bottle asking for anything."
+> **LOOK:** "That's everything anybody's brought her, for nine years. It's the loveliest thing in the room, and it's mostly dirt."
+> **LISTEN:** "It's nine years' work, and it hasn't said one word about itself."
 
 **THE OFFICIAL LEDGER**
-> **LOOK:** "Nine years of assays, in a hand that hasn't varied once. Not one crossing-out. My letters home are mostly crossing-out."
+> **LOOK:** "It's nine years, all in the one hand, and there isn't a crossing-out in it. I can't do my own name without one."
 > **LISTEN:** "Nothing."
 
 **THE FLOORBOARD, LIFTED** *(after C5)* — *LOCATION SUPERSEDED, errata 66 ruling D: the loose board and the second ledger are in Room 5, the assay office front; these lines apply there.*
@@ -149,7 +149,7 @@
 > **LISTEN:** "Nothing."
 
 **THE STOVE** · **THE COT IN THE CORNER** · **THE SPARE APRON** · **THE HIGH WINDOW** · **THE SHELF OF REFERENCE VOLUMES** · **HER TEA THINGS**
-> *(The cot — **LOOK:** "A cot. Used. She has slept in this building, and recently, and more than once." **LISTEN:** "Nothing.")*
+> *(The cot — **LOOK:** "There's a cot. She's slept in it, and not only the once. I don't think there's a house. I think this is it." **LISTEN:** "It isn't saying. I'd feel the same.")*
 
 ---
 
@@ -189,12 +189,12 @@
 > **LISTEN:** "Nothing." *(All eleven. The same word, eleven times, and the eleventh lands differently than the first.)*
 
 **THE WORKINGS**
-> **LOOK:** "Eleven holes. Some of them are forty feet deep. Somebody dug forty feet by hand and then stopped and walked away, and I'd like to know which day he decided."
+> **LOOK:** "There are eleven holes, and some of them are forty feet deep. Somebody dug down forty feet, by hand, and then he stopped, and he walked away. I'd like to know which day it was."
 > **LISTEN:** "Wind, in the holes. It's a low sound. It is almost the same sound as my hole and it is not the same sound at all."
 
 **THE SLUICE FRAMES** · **A BOOT** · **THE PATH**
-> *(The boot — **LOOK:** "One boot. Good quality, once. It is not paired with anything." **LISTEN:** "Nothing.")*
-> *(The path — **LOOK:** "A path, worn deep, between eleven claims that produced nothing. Somebody walked this every day for a long time." **LISTEN:** "Nobody walks it now but me, and the two who argue at the near end." *(errata 196)*)*
+> *(The boot — **LOOK:** "There's one boot. It was a good one. It hasn't got a friend." **LISTEN:** "It isn't going to tell me how.")*
+> *(The path — **LOOK:** "It's worn right down, and it goes by eleven claims, and not one of them ever came to anything. Somebody walked this every single day." **LISTEN:** "There's nobody walks it now but me, and the two who argue at the near end." *(errata 196)*)*
 
 ---
 

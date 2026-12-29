@@ -9101,3 +9101,15 @@ Two hundred and thirty-two lines, ways out included, approved as drafted (projec
 - Doc 97's rules stand: nothing about whose face is in the photographer's window, and no note at the livery.
 
 Lesson: `tests/true-before-and-after.test.mjs`, which fails on main.
+
+## 399 · The assay office, the records room, the abandoned claims and under Prosperity in Thad's voice (Tyler, 2026-12-29: "Next", then "Approve")
+
+About three hundred and sixty lines, ways out included, approved as drafted (project, `claude/room-lines-assay-claims-under-prosperity-draft.md`), changed where they stood in docs 05, 08, 10, 25, 49, 54, 57, 106, 133 and 134, with their gates in `reference/act-line-gates.json`. **Every room in town has now had the pass;** Fiddler's Gulch is next.
+
+- **Untouched:** the rock face, the sound of the air and of the gap, "Burning.", the wind in the holes, the blank marker's silence, and every flag and gate.
+- **The queue bench is empty.** Errata 385's December lines had two men on it, whom nobody drew. Rewritten, with the lines for after the log.
+- **The hanging lamp** is out of the picture above the counter: only its light is seen, and he says so.
+- **The claim row is night:** two markers creaked in the sun and the heat. The Glory Hole is the row's deepest, and the blank one is not as well.
+- **The register of assays** no longer mentions his letters home (invariant 10). The records room has a mug, and a kettle on the stove, as drawn.
+
+Lesson: `tests/what-is-there.test.mjs`, which fails on main.
