@@ -9079,3 +9079,14 @@ A hundred and thirty-eight lines, approved as drafted (project, `claude/room-lin
 **The rooms had been called finished when they were not** (errata 393, "the last five rooms"): the tests only looked at rooms already on their list. Every room file is now on one of two lists, and the second says why.
 
 Lesson: `tests/every-room-accounted.test.mjs`, with `tests/data/voice-other-rooms.json`: a room on neither list, or on both, fails.
+
+## 397 · The bakehouse, the schoolhouse and the empty storefront in Thad's voice (Tyler, 2026-12-28: "Next and the gulch", then "Approve")
+
+A hundred and five lines, approved as drafted (project, `claude/room-lines-bakehouse-school-storefront-draft.md`), changed where they stood in docs 105 and 133. **Fiddler's Gulch is to be redrafted too,** after the seven rooms still to do in town.
+
+- **Corrected to the plates:** the flour sacks have wheat on them and not SACRAMENTO; the cart says nothing; twelve loaves on the table and thirteen on the rack, which he counts. The school desks have slates and no lids, and there is no chair in the room, which he notices. The storefront's crate has no label, its counter no notch, its window one ticket.
+- **The storefront's sign** was never hung, though the shop had traded for years: it is a new one, just painted when they closed.
+- **The schoolhouse kettle no longer steams** (errata 273 gave it smoke) on a stove whose own lines say it has never been lit. Dust turns in the moonlight by the door instead.
+- The schoolhouse's age is still not said (doc 07).
+
+Lesson: `tests/room-41.test.ts`, "a stove that has never been lit gives off no steam and no smoke", which fails on main.

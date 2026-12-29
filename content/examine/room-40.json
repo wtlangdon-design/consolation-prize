@@ -11,75 +11,75 @@
     {
       "name": "THE SIGN",
       "LOOK_AT": [
-        "HARDWARE & SUNDRIES. The paint is good. It was done by a professional, recently, at expense.",
-        "It's leaning on the wall instead of hanging over the door. They had it painted and then never put it up.",
-        "The letters are gold-edged. Somebody spent money on the sign before they spent it on anything else. That's a kind of hope."
+        "HARDWARE & SUNDRIES. That's lovely work, and it's done in gold, and it's never been up. It's never even been rained on.",
+        "They'd just had it painted, and then they never got as far as the ladder.",
+        "I'd like one of those. GRUBB, it'd say, in gold, just like that. I'd hang it the same day. I wouldn't wait."
       ],
       "LISTEN_TO": [
         "Nothing.",
-        "Nothing. A sign with nothing to say about the shop it's for.",
-        "The sign shifting a little against the wall when I walk past, then deciding against it."
+        "It shifted when I went by. I think it hoped I'd come about the ladder.",
+        "There's a draft along the top of it. It's trying for a note, and it can't get hold of one."
       ],
       "overrides": {
-        "PICK_UP": "It's somebody's. They paid for it. They'll want it, when they come back, which they won't."
+        "PICK_UP": "It's theirs. They paid for it. I'd want mine left alone."
       }
     },
     {
       "name": "THE SWEPT FLOOR",
       "LOOK_AT": [
-        "Somebody swept up before they left. On the last day, they swept.",
-        "There's a pile of sweepings in the corner, neatly gathered, and nobody came back for the pan.",
-        "Swept to the corners, swept under the counter. It's the cleanest floor in town, and nobody walks on it."
+        "Somebody swept up. It was their last day, and they'd lost everything, and they got the broom out. I hope I would.",
+        "There's the pile, over by the door, all neat. I suppose they looked round for the dustpan, and then they remembered they'd sold it.",
+        "You could eat off that. It's the cleanest floor in town, and it's got the fewest people on it."
       ],
       "LISTEN_TO": [
-        "Nothing.",
-        "My own boots on it, louder than they ought to be.",
-        "Nothing. Even the dust has left."
+        "That's my boots. They're a lot louder than I'd like.",
+        "I stopped, and it stopped. It's only me.",
+        "There isn't even a crunch. They were very thorough."
       ]
     },
     {
       "name": "THE COUNTER",
       "LOOK_AT": [
-        "A counter with nothing on it but a square of cleaner wood, where a cash box sat until the end.",
-        "There's a notch cut in the edge, for measuring rope by the yard. Someone measured a lot of rope here.",
-        "A ledger shelf underneath. Empty. They took the books. Nobody leaves the books."
+        "That's a good solid counter, without a thing on it. I stood at it for a bit, in case I got served.",
+        "It's worn smooth, all along the edge. That's elbows. They had customers, once.",
+        "There's a shelf underneath, for the books, and it's empty. They took the books. You would. You'd need to see where it went wrong."
       ],
       "LISTEN_TO": [
-        "Nothing. I rapped on it, the way you would, and nobody came.",
-        "Hollow, when I knock. A good counter rings like that.",
-        "Nothing. It's waiting for a customer, like every counter in this territory."
+        "I knocked on it. You do. Nobody came.",
+        "It's got a nice hollow ring to it. That's good wood, or else it's an empty shop.",
+        "It's so quiet that I nearly bought something."
       ],
       "overrides": {
-        "PUSH": "It's built in. Everything in the shop that could leave has left."
+        "PUSH": "It's built in. That's the only reason it's still here."
       }
     },
     {
       "name": "THE WINDOW",
       "LOOK_AT": [
-        "A shop window with the price tickets still stuck to the inside of the glass. The goods have gone. The prices stayed, out of loyalty.",
-        "NAILS 5¢ LB. LAMP OIL 30¢. The last prices in this shop, kept clear in the window, like a memorial.",
-        "The glass is clean. They cleaned the window on the way out, so nobody would think badly of them."
+        "The boards are up outside, and there's still a price ticket on the glass. Nobody told the ticket.",
+        "NAILS 5¢ LB. LAMP OIL 30¢. That's very fair! I've only missed it by two years.",
+        "They washed the window, and then they boarded it up. Whoever brought them up would be proud."
       ],
       "LISTEN_TO": [
-        "The street outside, going past. It has stopped looking in.",
-        "A wagon going by, and not slowing.",
-        "The glass humming faintly in the wind. It holds a note. The note is flat."
+        "There are people going by out there. They've stopped looking in. There's nowhere left to look in through.",
+        "That's a wagon. It didn't slow down.",
+        "The wind's humming on the glass. It's got hold of a note, and the note's flat. I'd have told them, if I'd been here."
       ]
     },
     {
       "name": "THE BACK ROOM",
       "LOOK_AT": [
-        "The back room: empty shelves, and one crate, labelled NAILS, that is empty too. They took the nails.",
-        "Marks on the floor where heavy things stood for a long time and then didn't.",
-        "A calendar on a nail, turned to a month two years ago. That's when they stopped turning it."
+        "There's a crate, and I looked, and it's empty. They even took the nails out of the lid.",
+        "There's a calendar on the wall, and it stopped two years ago. Somebody looked at it one morning, and didn't bother.",
+        "It's dark, and it's bare, and I still can't help working out where I'd put the piano."
       ],
       "LISTEN_TO": [
-        "Nothing. A back room with nothing in it is the quietest place a man can stand.",
-        "Nothing. Nothing at all, which is a great deal of nothing for one room.",
-        "A mouse, somewhere, also deciding there's nothing here."
+        "Nothing. There's such a lot of it, too.",
+        "There's a mouse. He's come to the same conclusion.",
+        "I called out, and it called back. It sounded very pleased to see me."
       ],
       "overrides": {
-        "OPEN": "It's open. There's nothing in it to keep in."
+        "OPEN": "It's open. There's nothing in there to keep in."
       }
     }
   ]

@@ -113,22 +113,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Clean glass.",
+            "say": "You can see the whole town from here, all lit up. I don't believe it's ever looked back.",
             "repeat": [
-              "The glass is new and the putty's still pale. Built well, and built for children who'd want to look out.",
-              "A teacher at that desk would see the whole town at once, and know exactly who was late."
-            ],
-            "then": [
-              "Through it, the town, which is busy looking for gold and has never once glanced this way."
+              "That's good clean glass. There isn't a nose print on it. There ought to be nose prints, on a school.",
+              "If you stood at that desk, you'd see them all coming, and you'd know just who was late. I'd have been late."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The hammering from town, far off. Everybody is building something, and not this.",
+            "say": "Somebody's hammering, right over in town. They're putting something up.",
             "repeat": [
-              "Somebody hammering, very far off. Consolation builds at all hours, except in here.",
-              "Wind across the glass. It's the only lesson the room has ever had."
+              "He hasn't stopped. I wish he'd come and do some chairs.",
+              "It's only the wind on the glass. It's a slow sort of a lesson."
+            ],
+            "then": [
+              "They've already put this up."
             ]
           }
         ]
@@ -152,25 +152,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A brass handbell on the teacher's desk, for calling in a class that hasn't come.",
+            "say": "That's the teacher's bell!",
             "repeat": [
-              "Polished. Somebody comes in to polish a bell that has never been rung for a class.",
-              "The handle is turned wood, and fits a hand exactly. A teacher's hand. It's waiting for one."
+              "It's been polished. Somebody comes all the way in here, and polishes it, and goes home again.",
+              "It's got a turned handle, and it's just the right size for a hand. I haven't tried it. It isn't for my hand."
+            ],
+            "then": [
+              "It's brass, and it's a beauty, and there's nobody to ring it, and nobody to ring it at."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "…It's in tune. Of all the things in this town.",
+            "say": "…It's in tune! Of all the things in this town.",
             "repeat": [
-              "Still in tune. I've come back to check twice.",
-              "Nothing. I'm not going to ring it. Not for nobody."
+              "It's still in tune. I came back over to make sure. I'm glad I did.",
+              "I know it isn't ringing. I only wanted to stand next to something that was right."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "No. The first time that bell rings, it should mean something."
+        "USE": "No. The first time that bell rings, it ought to mean something."
       },
       "walkTo": {
         "x": 1583,
@@ -191,22 +194,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A school stove, blacked and cold, with the kindling laid ready in it.",
+            "say": "It's been blacked, and the kindling's laid, and there's never been a match put to it.",
             "repeat": [
-              "The coal scuttle's full, and the coal's never been touched. It's the best-stocked stove in town.",
-              "A kettle on top, clean, for a teacher's tea. There's a cup beside it, for one."
+              "The coal's right up to the top. That's the only full bucket of coal in town that nobody's guarding.",
+              "There's a kettle, and there's one cup. So they're only expecting the one teacher. I hope people ask them to supper."
             ],
             "then": [
-              "Ready for winter, and for children."
+              "It's all ready for the first cold morning."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. A cold stove sounds exactly like an empty room.",
+            "say": "It ticked. It can't be cooling down. It's never been warm.",
             "repeat": [
-              "Nothing. It's waiting for winter, and for someone to be cold in front of it.",
-              "A tick of iron, cooling further. It has never once been warm."
+              "There's a bit of wind in the pipe. That's all the practice it gets.",
+              "One match would do it. I've stepped back, so I won't be tempted."
             ]
           }
         ]
@@ -230,28 +233,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Blank. It has been washed.",
+            "say": "It's blank, and somebody's washed it.",
             "repeat": [
-              "There's chalk on the ledge, a whole new box, unopened.",
-              "The board's been oiled, so the chalk would take. It's ready for the alphabet, and the alphabet hasn't come."
+              "There's a new box of chalk, and it hasn't been opened. I never had a new box. We had the bits.",
+              "It's all ready for the alphabet. It's the alphabet that's late."
             ],
             "then": [
-              "Somebody washed a blackboard that has never been written on."
+              "There's never been a word on it, and they've washed it all the same."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing.",
+            "say": "Nothing. Nobody's ever told it anything.",
             "repeat": [
-              "Nothing. A blackboard is quiet until somebody makes it squeak.",
-              "Nothing. I'm not going to make it squeak. It deserves better for a first word."
+              "That's the sort of quiet you get just before you're asked a question.",
+              "It's still waiting. I've been going over my sevens, in case."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I'd write something, but the first thing on that board ought to be the alphabet, not me."
+        "USE": "I'd love to. But the first thing up there ought to be the letter A, and it ought to be a child who gets it wrong."
       },
       "walkTo": {
         "x": 1510,
@@ -272,28 +275,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Fourteen desks, made by hand, well made. Nobody has ever sat in them.",
+            "say": "There are fourteen of them, and somebody's made them by hand, and made them well.",
             "repeat": [
-              "Each desk has an inkwell, filled. The ink has dried in every one, waiting.",
-              "The lids are carved: not by children, by the carpenter, with the date. Every desk is dated the same day."
+              "There isn't one chair. I think everybody thought somebody else was bringing them.",
+              "There's a slate on every one, and an inkwell, and somebody filled them all. It's dried up, waiting."
             ],
             "then": [
-              "I'd like to be here the day somebody does."
+              "I'd like to be here the day somebody sits down."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "New wood, ticking to itself. Still settling into being furniture.",
+            "say": "It's new wood. It's still ticking. It hasn't found out yet what it's for.",
             "repeat": [
-              "Nothing. Fourteen desks, and not a whisper among them.",
-              "A lid, settling, very quietly, as if it had nearly been opened."
+              "That's fourteen desks, and not one whisper. You'd think they were being good.",
+              "One of them creaked, at the back. There's always one at the back."
             ]
           }
         ]
       },
       "overrides": {
-        "PUSH": "They're in perfect rows. I'm not going to be the one who spoils that."
+        "PUSH": "They're in perfect rows. Somebody got down on the floor to do that. I won't touch them."
       },
       "walkTo": {
         "x": 855,
@@ -317,19 +320,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The schoolhouse door, on new hinges that have never once been opened by a child.",
+            "say": "That's a good door, on good hinges. It's never once been slammed. It doesn't know what it's missing.",
             "repeat": [
-              "A hook on the inside for each coat. Fourteen hooks. They counted.",
-              "There's a little step outside it, low, for short legs."
+              "There are hooks for the coats, and there are fourteen of those as well. Somebody sat down and counted children they hadn't got.",
+              "There's a low step outside it, for short legs. I tripped on it. I was very pleased to."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing, which in a schoolhouse is the saddest sound there is.",
+            "say": "There's nobody coming. You do listen for it, though, in a school.",
             "repeat": [
-              "The hinges, silent. They've been oiled, for nobody.",
-              "Nothing. It's been holding the door for a class for years."
+              "The hinges don't squeak. Somebody's oiled them, and that's somebody who's still hoping.",
+              "It's quiet. It ought to be the noisiest door in town."
             ]
           }
         ]
@@ -468,25 +471,23 @@
   },
   "motion": [
     {
-      "kind": "smoke",
+      "kind": "motes",
       "colour": [
-        214,
-        210,
-        202
+        176,
+        196,
+        232
       ],
-      "alpha": 0.32,
-      "amount": 4,
-      "rate": 0.35,
-      "rise": 60,
-      "drift": 10,
+      "alpha": 0.26,
+      "amount": 12,
+      "rate": 0.05,
       "rect": [
-        1780,
-        402,
-        10,
-        4
+        190,
+        250,
+        270,
+        380
       ],
-      "id": "kettle",
-      "note": "Errata 273: the room's own small motion (engine/render/MotionLayer.ts). Placed by eye on the plate; nothing here waits on a puzzle's flag."
+      "id": "moonlight_dust",
+      "note": "Errata 397: dust in the moonlight by the door. It was steam from the kettle (errata 273), on a stove that has never been lit."
     }
   ]
 }
