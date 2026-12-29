@@ -9135,3 +9135,9 @@ He was cut at the waist behind a table that is open underneath, so there was nob
 - The seven others drawn from the waist up were looked at in the game: each is behind something closed to the floor.
 
 Lesson: `tests/legs-under-the-table.test.mjs`, which fails on main.
+
+## 402 · The undertaker's apron is drawn, not filled in (Tyler, 2026-12-29: "Something looks wrong with the lower half of his apron like maybe it was blown up or stretched or something?")
+
+Errata 401 made the lower half of his apron by repeating a strip of cloth, and it was a box. Everything below his waist now comes from the first full-length drawing of him (`art/staging/room-13/undertaker-01/sheet.png`): the apron with its own folds and shading, brown trousers, brown shoes. The color is matched to his bib, the waist runs into the skirt, and his legs are in the table's shade. No image operation.
+
+Lesson: doc 55 §8, "A missing piece of a figure comes from a drawing of him, never from filled cells."

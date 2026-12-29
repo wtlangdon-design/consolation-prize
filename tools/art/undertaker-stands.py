@@ -1,6 +1,6 @@
 """THE UNDERTAKER STANDS BEHIND HIS TABLE (errata 401; Tyler, 2026-12-29: "The undertaker here has no legs and looks
-small and super ghostly"). No image operation: his own waist-up frames, his own trousers and shoes from the funeral
-sheet, the apron carried down between them, and the whole of him lit by the room's lamp. Built in art pixels, four
+small and super ghostly"). No image operation: his own waist-up frames, his apron's skirt, trousers and shoes from
+the first full-length drawing of him, and the whole of him lit by the room's lamp. Built in art pixels, four
 plate pixels each (errata 112's one level), so every part sits on one grid.
 
 He is drawn whole. The table is drawn in front of him by the room's plane 1 (his record's clipPlane), a mask read off
@@ -15,14 +15,14 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 P = lambda p: os.path.join(ROOT, p)
-BUSTS, LEGS = 'art/actors/room-13-undertaker-master.png', 'art/actors/room-31-undertaker-master.png'
+BUSTS, LEGS = 'art/actors/room-13-undertaker-master.png', 'art/staging/room-13/undertaker-01/sheet.png'
 PLATE, OUT = 'art/backgrounds/room-13-undertakers.png', 'art/actors/room-13-undertaker-standing.png'
 MASK = 'art/masks/room-13-plane-1.png'
 PX = 4                                  # plate pixels to an art pixel
 ROWS, COLS = 114, 42                    # a man of 456: the room's man is 462
 BUST = [[2, 2, 166, 192], [170, 2, 166, 192], [338, 2, 166, 192], [506, 2, 166, 192], [674, 2, 166, 192]]
-LEG, LEG_PX = [2, 2, 129, 400], 400 / 115
-SHIN, HEM = 34, 84                      # art rows of trouser and shoe kept; the row the apron ends at
+TOP, HEM = 42, 84                       # the rows his lower half starts at, and his trousers below the apron
+WHOLE_X, SKIRT = 300, (65, 82)           # the first figure of the sheet, and the rows of its apron below the hands
 LAMP = np.array([1.0, 0.86, 0.64])      # the room's light on him
 
 
@@ -51,44 +51,53 @@ def solid_of(a):
 
 busts = np.asarray(Image.open(P(BUSTS)).convert('RGBA'))
 legs = np.asarray(Image.open(P(LEGS)).convert('RGBA'))
-shin = art(legs, LEG, LEG_PX)[-SHIN:]
-on = shin[..., 3] > 128
-foot = np.nonzero(on[:6].any(0))[0]                            # his legs at the knee, not his toes
-shin[..., :3] = grade(shin[..., :3], 1.35)
-cloth = art(busts, BUST[2], PX)[35:41]                         # the pose that shows the apron clear: its own cloth
-mid = np.nonzero((cloth[..., 3] > 128).all(0))[0]; mid = int(mid.min() + mid.max()) // 2
-cloth = grade(cloth[:, mid - 3:mid + 3, :3])
+# HIS LOWER HALF, from the first full-length drawing of him: skirt of the apron below his hands, trousers and shoes.
+im = legs.astype(float)[:, :WHOLE_X]
+key = (im[..., 0] > im[..., 1] + 70) & (im[..., 2] > im[..., 1] + 70)
+ys, xs = np.nonzero(~key)
+im[..., 3] = np.where(key, 0, 255); im[key, :3] = 0
+one = im[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
+size = (round(one.shape[1] * ROWS / one.shape[0]), ROWS)
+rgbx = [np.asarray(Image.fromarray(one[..., c].astype(np.float32)).resize(size, Image.BOX)) for c in range(4)]
+full = np.stack([np.where(rgbx[3] > 0, rgbx[c] / np.maximum(rgbx[3], 1) * 255, 0) for c in range(3)] + [rgbx[3]], -1)
+if os.environ.get('SHOW'): Image.fromarray(full.clip(0, 255).astype(np.uint8)).resize((size[0] * 8, ROWS * 8), 0).save(os.environ['SHOW'])
+skirt = full[SKIRT[0]:SKIRT[1]].copy()
+bib = art(busts, BUST[2], PX)[34:42, 14:24]                    # the bib's own cloth, nothing else: the skirt takes its color
+on = bib[..., 3] > 128
+cloth = (skirt[..., 0] > 110) & (skirt[..., 3] > 128)
+for _ in range(6):                                             # matched as the eye sees it, after the room's light
+    skirt[cloth, :3] *= np.median(grade(bib[on][:, :3]), 0) / np.median(grade(skirt[cloth][:, :3]), 0)
+hidden = np.repeat(skirt[-1:], HEM - TOP - len(skirt), 0)       # behind the table: never seen
+LOWER = np.concatenate([skirt, hidden, full[HEM:]])
+cols = np.nonzero(cloth.any(0))[0]; MID = int(cols.min() + cols.max() + 1) // 2
 
+UNDER = lambda y: np.array([0.66, 0.78, 0.95]) if y >= HEM else 1.0   # the lamp does not reach under the table
 cells, ox = [], None
 for rect in BUST:
     cell = np.zeros((ROWS, COLS, 4))
-    # trousers and shoes
-    sx = COLS // 2 - (foot.min() + foot.max()) // 2
-    part = cell[ROWS - SHIN:, sx:sx + shin.shape[1]]
-    keep = on[:, :part.shape[1]]
-    part[keep, :3] = shin[:, :part.shape[1], :3][keep]; part[keep, 3] = 255
-    # the bust, its rim dark
     src = art(busts, rect, PX)
     solid = solid_of(src)
-    pad = np.pad(solid, 1)
-    rim = solid & ~(pad[:-2, 1:-1] & pad[2:, 1:-1] & pad[1:-1, :-2] & pad[1:-1, 2:])
-    rgb = grade(src[..., :3]); rgb[rim] *= 0.62
     if ox is None:                                             # the busts are already registered: one offset for all
         waist = np.nonzero(solid[45:46].all(0))[0]
         ox = COLS // 2 - (waist.min() + waist.max()) // 2
-    for y in range(min(44, src.shape[0])):
+    # his own lower half, then the bust over it
+    for y, row in enumerate(LOWER):
+        for x in range(row.shape[0]):
+            if row[x, 3] > 128: cell[TOP + y, x + COLS // 2 - MID] = [*grade(row[None, x, :3])[0] * UNDER(TOP + y), 255]
+    rgb = grade(src[..., :3])
+    low = np.nonzero(solid[43])[0]                             # no wider than his waist where it starts, then out
+    for y in range(TOP, TOP + 8):
+        out = max(0, y - 43) // 2
+        cell[y, :max(0, low.min() + ox - out)] = 0; cell[y, low.max() + ox + out + 1:] = 0
+    for y in range(46):
         for x in range(src.shape[1]):
             if solid[y, x] and 0 <= x + ox < COLS: cell[y, x + ox] = [*rgb[y, x], 255]
-    # the apron carried down in its own cloth, with its own dark edge and hem
-    a, b = COLS // 2 - 12, COLS // 2 + 12
-    for y in range(35, HEM):
-        for x in range(a, b):
-            if y < 44 and cell[y, x, 3]: continue
-            # shaded round, a fold down each side of the middle, darker away from the lamp
-            k = (0.42 if x in (a, b - 1) or y == HEM - 1 else 0.62 if x >= b - 4 or x == a + 1
-                 else 0.7 if x in (a + 8, b - 9) and y > 46 else 0.84)
-            k *= 0.7 if 43 <= y <= 45 else 1                   # his forearms' shadow
-            cell[y, x] = [*(cloth[y % 6, x % 6] * k), 255]
+    # one dark outline where he meets the room
+    solid = cell[..., 3] > 128
+    pad = np.pad(solid, 1)
+    rim = solid & ~(pad[:-2, 1:-1] & pad[2:, 1:-1] & pad[1:-1, :-2] & pad[1:-1, 2:])
+    rim[84:] = False
+    cell[rim, :3] *= 0.62
     cells.append(np.repeat(np.repeat(cell.astype(np.uint8), PX, 0), PX, 1))
 
 W, H = COLS * PX, ROWS * PX
