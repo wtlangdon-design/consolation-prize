@@ -363,53 +363,53 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 *Rooms 45 to 54, errata 199 (Tyler, 2026-11-08, told docs 108 and 109 wrote no wrong-verb layer for Fiddler's Gulch: "Write them (doc 49)"). One voice, under doc 59 and docs 108–109's rules: nothing hints, nothing in the mine favors a way, and every line is true whenever its room can be read.*
 
-**THE SLIDE** · PUSH — "I shoved it. A stone came down and stopped at my boot, like a reply."
-**THE SLIDE** · PICK_UP — "One stone at a time, I'd have the road clear by spring. Vessel would have spent everything by then."
-**THE SIGNPOST** · PULL — "It's set deep. Whoever put it up meant it. Then the hill disagreed."
-**THE SIGNPOST** · TALK_TO — "I asked it which way now. It pointed into the slide again. It's committed."
-**THE ROAD BACK** · TALK_TO — "I told the road I'd be back. Roads hear that from everybody, and believe nobody."
-**GRIEVANCE** · PUSH — "I pushed her, gently, to see if she'd come. She moved one hoof, onto better grass."
-**THE OLD MINE** · OPEN — "It's open. A hole doesn't have much else to offer."
+**THE SLIDE** · PUSH — "I gave it a shove, and a stone rolled down, and it stopped by my boot. I took that as a no."
+**THE SLIDE** · PICK_UP — "If I did it one stone at a time, I'd be through by the spring. Vessel would've spent it all by then."
+**THE SIGNPOST** · PULL — "It's in very deep. Whoever put it up meant it. It's the hill that changed its mind."
+**THE SIGNPOST** · TALK_TO — "I asked it which way now. It's sticking to its story."
+**THE ROAD BACK** · TALK_TO — "I told it that I'd be back. It wasn't listening. They must all say that, to a road."
+**GRIEVANCE** · PUSH — "I gave her a bit of a push, to see if she'd come. She moved the one foot, onto better grass."
+**THE OLD MINE** · OPEN — "It's open. That's really all there is to a hole."
 
 ## ROOM 46 — THE MINE: THE ADIT
 
-**THE STAKE** · PICK_UP — "It's driven in to the knee. Taking it would mean digging, and I came here to walk."
-**THE STAKE** · TALK_TO — "I said good morning to it. It's been standing here so long, I felt it was owed."
-**THE WAY OUT** · TALK_TO — "I called out to Grievance that I was all right. She didn't ask."
+**THE STAKE** · PICK_UP — "It's in up to the knee. I'd have to dig for it, and I only came in here to walk."
+**THE STAKE** · TALK_TO — "I wished it a good morning. It's been standing there all this time, and I felt that it was owed one."
+**THE WAY OUT** · TALK_TO — "I called out to Grievance that I was all right. She went on with her lunch."
 
 ## ROOM 47 — THE MINE: THE CLIMB
 
-**THE PROPS** · PULL — "No. Not even a little. Not even to see."
-**THE PROPS** · TALK_TO — "I thanked them. They hold up a hill all day for nothing, and nobody ever says."
-**THE SHAFT OF LIGHT** · USE — "I stood in it for a minute. It's warm. I'd forgotten the sun was still going on, up there."
+**THE PROPS** · PULL — "No. Not even a bit. Not even to see."
+**THE PROPS** · TALK_TO — "I said thank you to them. They've been holding up a hill all this time, and I don't expect it's ever come up."
+**THE SHAFT OF LIGHT** · USE — "I stood in it for a minute, and it was warm. I'd forgotten that they'd left the sun on."
 
 ## ROOM 48 — THE MINE: THE TWO ROCKS
 
-**THE BIG ROCK** · TALK_TO — "I asked it to move, politely. It's been asked before, by better men, with dynamite."
-**THE OTHER ROCK** · PICK_UP — "I tried. It's the small one, and it still beat me. I won't be telling the big one."
-**THE OTHER ROCK** · TALK_TO — "I told it I liked it best. I whispered, so the big one wouldn't hear."
+**THE BIG ROCK** · TALK_TO — "I asked it to move, ever so politely. It's been asked before, by better men than me, and they had dynamite."
+**THE OTHER ROCK** · PICK_UP — "I had a go. It's the small one, and it still beat me. I won't be telling the other one."
+**THE OTHER ROCK** · TALK_TO — "I told it that I liked it best. I whispered, so that the big one wouldn't hear."
 
 ## ROOM 49 — THE MINE: THE LINE
 
-**THE ORE CART** · PUSH — "I tried to set it on its wheels. It went back on its side, where it's comfortable."
-**THE ORE CART** · TALK_TO — "I asked May which way she went. She kept it to herself. I'd want the same, if I were May."
-**THE ORE CART** · USE — "I could climb in and go somewhere. It's on its side, and I'm a grown man. Two good reasons."
+**THE ORE CART** · PUSH — "I got it up on its wheels, and it lay down again. I think it's happier."
+**THE ORE CART** · TALK_TO — "I asked May which way she went. She wouldn't tell me. I'd want the same, if I were May."
+**THE ORE CART** · USE — "I could get in, and go somewhere. It's on its side, though, and then so would I be."
 
 ## ROOM 50 — THE LEDGE
 
-**THE RAVINE** · USE — "No. There's a path. I'll take the path."
-**THE CAIRN** · PUSH — "Somebody built it carefully. I'm not going to be the man who undid it, on my first day."
-**THE CAMP BELOW** · TALK_TO — "I shouted 'Hello!' down. A hundred men looked up, and one of them pointed a pan at me."
-**THE PATH DOWN** · PULL — "I tested the rope. It held. I'd like that noted somewhere official."
+**THE RAVINE** · USE — "No. There's a path. I'm going to take the path."
+**THE CAIRN** · PUSH — "Somebody's been ever so careful with that. I won't be the man who knocked it down, not on my first day."
+**THE CAMP BELOW** · TALK_TO — "I shouted down to them. About a hundred men looked up, and one of them pointed a pan at me."
+**THE PATH DOWN** · PULL — "I gave the rope a good pull, and it held. I'd like that written down."
 
 ## ROOM 51 — THE TENTS
 
-**THE COOK FIRE** · USE — "I warmed my hands at it. Nobody stopped me. It's the friendliest thing in camp."
-**THE WASHING LINE** · OPEN — "Every pocket's padlocked. I tried one, to see. A man across the way stood up."
-**THE CABINS** · OPEN — "I tried a latch. Three bolts answered from inside, one after another, like a choir."
-**THE TENTS** · OPEN — "I lifted a flap. Somebody inside said 'No', very calmly, and I put it down."
-**THE NOTICE** · PULL — "Taking down a notice against strangers would make me the stranger it means."
-**THE NOTICE** · TALK_TO — "I told it I wasn't a jumper. It went on saying FIRMLY."
+**THE COOK FIRE** · USE — "I warmed my hands on it, and nobody minded. It's the friendliest thing in the camp."
+**THE WASHING LINE** · OPEN — "I tried one of the pockets, only to see. A man stood up, right over on the other side."
+**THE CABINS** · OPEN — "I tried the latch, and three bolts answered, one after another. It was very nearly a chord."
+**THE TENTS** · OPEN — "I lifted up a flap, and somebody said, 'No,' very calmly, and I put it down again."
+**THE NOTICE** · PULL — "If I took it down, I'd be just the man it's talking about."
+**THE NOTICE** · TALK_TO — "I told it that I'm not a jumper. It still said FIRMLY."
 
 *The lookout (doc 109) at the foot of the path. These answer a wrong verb on him, before G3 and after it (errata 202); his tree, barks and GIVE lines are doc 109's.*
 
@@ -419,10 +419,10 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 52 — THE GROG TENT
 
-**THE PLANK** · PICK_UP — "It's the bar. You don't pick up a man's bar. Not here, and not with him watching."
-**THE BARRELS** · OPEN — "I reached for a tap. The keeper cleared his throat in a way that cost a pinch."
-**THE BOTTLES** · PICK_UP — "The prices are by the pinch, and I haven't got one. I put it back, carefully, while he watched."
-**THE TENT FLAP** · CLOSE — "I untied it. The whole tent looked at me. I tied it back."
+**THE PLANK** · PICK_UP — "That's the bar. You can't go picking up a man's bar, and he's standing right behind it."
+**THE BARRELS** · OPEN — "I reached for the tap, and the keeper cleared his throat. I think even that cost me a pinch."
+**THE BOTTLES** · PICK_UP — "It's all by the pinch, and I haven't got a pinch. I put it back, ever so carefully, and he watched me do it."
+**THE TENT FLAP** · CLOSE — "I untied it, and the whole tent looked at me, and I tied it back up."
 
 *The Deacon behind the plank and the rule-keeper on his barrel (doc 109). These answer a wrong verb on them (errata 202). The Deacon's three hold before THE FIND and after it, when his name reads DEKE VESSEL; the rule-keeper's hold before G5 and after. Their trees and barks are doc 109's.*
 
@@ -435,9 +435,9 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 53 — THE RIVER
 
-**THE ROCKER** · USE — "I offered to rock it a while. He held on tighter, as if I'd asked to hold his wallet."
-**THE LONG TOM** · PICK_UP — "There's gold in it, in plain sight, and a man with a shovel in plainer sight."
-**THE WATER** · TALK_TO — "I told the river it had made a lot of men rich. It went on past, not interested."
+**THE ROCKER** · USE — "I said that I'd rock it for him, if he'd like a rest. He held it a lot tighter after that."
+**THE LONG TOM** · PICK_UP — "There's gold in it, as plain as anything, and there's a man with a shovel, and he's plainer."
+**THE WATER** · TALK_TO — "I told it that it'd made an awful lot of men rich. It didn't stop."
 
 *The panner, knee-deep in the river (doc 109). These answer a wrong verb on him (errata 202); his tree and barks are doc 109's.*
 
@@ -447,10 +447,10 @@ where the two conflicted, the better line won and is noted in doc 13.
 
 ## ROOM 54 — UPSTREAM
 
-**THE STAKES** · PULL — "Pull one and I'm on somebody's side. Pull both and I'm on everybody's list."
-**THE BEST GROUND** · PICK_UP — "Gold, lying there. I reached. A shovel came down between my hand and it, gently."
-**THE SLUICE** · USE — "I'd finish it for them. NOT YET, says the board. I don't know whose 'yet' it is."
-**THE FALLS** · TALK_TO — "I sang it an E, to give it ideas. It stayed on D."
+**THE STAKES** · PULL — "If I pull up one, I've taken a side. If I pull up both, I've made two enemies, and they'd finally have something in common."
+**THE BEST GROUND** · PICK_UP — "There's gold, just lying there! I reached for it, and a shovel came down in front of it, quite gently."
+**THE SLUICE** · USE — "I'd finish it for them. It says NOT YET, though, and I don't know whose 'yet' it is."
+**THE FALLS** · TALK_TO — "I sang it an E, to give it the idea. It's sticking with D."
 
 *The man upstream, on the best ground (doc 109). These answer a wrong verb on him (errata 202); his tree and barks are doc 109's.*
 

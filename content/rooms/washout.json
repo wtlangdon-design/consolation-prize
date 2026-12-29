@@ -159,19 +159,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Grievance, standing where the road stopped. To be fair, she stopped first.",
+            "say": "That's Grievance, standing just where the road stopped.",
             "repeat": [
-              "She's found the one patch of grass on the slide and is treating it as the point of the trip.",
-              "She looked at the mine, then at me, then at the grass. One of us is going in."
+              "She's found the only bit of grass on the whole slide. I think this is what she came for.",
+              "She had a look at the mine, and she had a look at me, and she had a look at the grass. It wasn't close."
+            ],
+            "then": [
+              "She'd like it known that she stopped first."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Grass, torn up without hurry.",
+            "say": "She's eating. She isn't hurrying it.",
             "repeat": [
-              "A long breath through the nose, aimed at the slide.",
-              "Chewing. She'll be here. She's made that very clear."
+              "That was a long breath, out through the nose. I think that was about the hill.",
+              "She's chewing. She isn't coming in. She's been very clear."
             ]
           }
         ],
@@ -220,7 +223,7 @@
         ]
       },
       "overrides": {
-        "PUSH": "I pushed her, gently, to see if she'd come. She moved one hoof, onto better grass."
+        "PUSH": "I gave her a bit of a push, to see if she'd come. She moved the one foot, onto better grass."
       },
       "walkTo": {
         "x": 650,
@@ -241,26 +244,26 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A signpost: FIDDLER'S GULCH 3 MI, pointing straight into the slide.",
+            "say": "FIDDLER'S GULCH 3 MI, it says, and it's pointing right into the hill. The hill came later.",
             "repeat": [
-              "Three miles. I could walk three miles. I can't walk them through a hill.",
-              "Somebody has scratched out the 3 and written nothing in its place. Honest, at least."
+              "It's only three miles! I can walk three miles. I can't walk them through a hill.",
+              "The 3's been scratched out, and nobody's put anything instead. I do like an honest sign."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A loose board knocking in the wind.",
+            "say": "There's a board loose. It's knocking, as if it thought it'd be let in.",
             "repeat": [
-              "The sign creaking a quarter-turn and back. It isn't sure either.",
-              "Wind, and a crow further up, laughing at something."
+              "It creaks round a bit, and it creaks back. It isn't sure, either.",
+              "That's a crow, up there, and he's laughing at something. I've had a look behind me."
             ]
           }
         ]
       },
       "overrides": {
-        "PULL": "It's set deep. Whoever put it up meant it. Then the hill disagreed.",
-        "TALK_TO": "I asked it which way now. It pointed into the slide again. It's committed."
+        "PULL": "It's in very deep. Whoever put it up meant it. It's the hill that changed its mind.",
+        "TALK_TO": "I asked it which way now. It's sticking to its story."
       },
       "walkTo": {
         "x": 945,
@@ -281,25 +284,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The road back to Consolation. Days of it, and most of it held.",
+            "say": "That's the road to Consolation.",
             "repeat": [
-              "Somewhere down there is my claim. I hope it's asking after me.",
-              "I'm not going back for good without Vessel. I've told the road, and it took it well."
+              "My claim's down there, somewhere. I hope it misses me.",
+              "I told everybody I'd be back. I said it very loudly, so now I'll have to be."
+            ],
+            "then": [
+              "It took us days, and most of it stayed where it was."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind coming up it from the valley.",
+            "say": "That's the wind, coming up from the valley. It had an easier time of it than we did.",
             "repeat": [
-              "Far off, a wagon. Going the other way, sensibly.",
-              "Empty road. It's waiting for somebody with better luck."
+              "There's a wagon, a long way off. He's going the other way. He's heard about the hill.",
+              "There's nobody on it. I felt quite adventurous, for a moment."
             ]
           }
         ]
       },
       "overrides": {
-        "TALK_TO": "I told the road I'd be back. Roads hear that from everybody, and believe nobody."
+        "TALK_TO": "I told it that I'd be back. It wasn't listening. They must all say that, to a road."
       }
     },
     {
@@ -315,29 +321,26 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Half a hill, lying across the road.",
+            "say": "That's half a hill, lying down across the road. I expect the road's still going, underneath. It'll get to Fiddler's Gulch before I do.",
             "repeat": [
-              "Mud, boulders and a whole pine, roots up. It's recent. Nobody has thought to put it back.",
-              "I tried climbing it. It moved. I came down a different way than I went up."
-            ],
-            "then": [
-              "The road's still under there, I assume, going to Fiddler's Gulch without me."
+              "There's mud, and there's rocks, and there's a whole pine tree, upside down. I wouldn't like to be the man who has to put all that back.",
+              "I tried climbing it, and it moved. I came down by a different way, and I didn't get to choose it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Water working through it, a trickle at a time.",
+            "say": "There's water, getting through it, a bit at a time. I envy it.",
             "repeat": [
-              "Stones ticking down, one every so often.",
-              "Quiet, now. It's thinking about the next part."
+              "There's a stone, coming down. There's another one. I've stepped back.",
+              "It's stopped. I don't like it any better."
             ]
           }
         ]
       },
       "overrides": {
-        "PUSH": "I shoved it. A stone came down and stopped at my boot, like a reply.",
-        "PICK_UP": "One stone at a time, I'd have the road clear by spring. Vessel would have spent everything by then."
+        "PUSH": "I gave it a shove, and a stone rolled down, and it stopped by my boot. I took that as a no.",
+        "PICK_UP": "If I did it one stone at a time, I'd be through by the spring. Vessel would've spent it all by then."
       },
       "walkTo": {
         "x": 1310,
@@ -361,25 +364,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "An old mine in the ridge, propped with timbers. It goes into the hill the road can't get round.",
+            "say": "There's an old mine, going into the side of the hill! The road can't get round it. I don't see why I shouldn't have a go.",
             "repeat": [
-              "Somebody dug this looking for gold, and found the other side of the hill instead.",
-              "Rails come out of it and stop at the edge of the slide. The cart went with the road."
+              "Somebody dug all that, looking for gold, and he came out on the other side. He must've been furious.",
+              "There are rails coming out of it, and they stop at the slide. I don't know where the cart went. I've got an idea."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Cool air breathing out of the hill.",
+            "say": "There's cool air coming out. It's like a cellar that goes on and on.",
             "repeat": [
-              "Water dripping, a long way in.",
-              "The hill breathes out, and in again, through it."
+              "There's water dripping, a very long way in.",
+              "It breathes out, and then it breathes in. I'd sooner it didn't."
             ]
           }
         ]
       },
       "overrides": {
-        "OPEN": "It's open. A hole doesn't have much else to offer."
+        "OPEN": "It's open. That's really all there is to a hole."
       },
       "fallback": [],
       "defaultVerb": "WALK_TO",
@@ -407,25 +410,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "An old mine in the ridge, propped with timbers. It goes into the hill the road can't get round.",
+            "say": "There's an old mine, going into the side of the hill! The road can't get round it. I don't see why I shouldn't have a go.",
             "repeat": [
-              "Somebody dug this looking for gold, and found the other side of the hill instead.",
-              "Rails come out of it and stop at the edge of the slide. The cart went with the road."
+              "Somebody dug all that, looking for gold, and he came out on the other side. He must've been furious.",
+              "There are rails coming out of it, and they stop at the slide. I don't know where the cart went. I've got an idea."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Cool air breathing out of the hill.",
+            "say": "There's cool air coming out. It's like a cellar that goes on and on.",
             "repeat": [
-              "Water dripping, a long way in.",
-              "The hill breathes out, and in again, through it."
+              "There's water dripping, a very long way in.",
+              "It breathes out, and then it breathes in. I'd sooner it didn't."
             ]
           }
         ]
       },
       "overrides": {
-        "OPEN": "It's open. A hole doesn't have much else to offer."
+        "OPEN": "It's open. That's really all there is to a hole."
       },
       "fallback": [],
       "defaultVerb": "WALK_TO",

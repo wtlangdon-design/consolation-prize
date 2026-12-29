@@ -238,25 +238,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A rocker: a box on curved feet, rocked like a cradle, full of mud.",
+            "say": "It's a box, and you rock it, like a cradle. It's full of mud.",
             "repeat": [
-              "A man in a good hat is rocking it, scowling, as if the gold had insulted him.",
-              "He's rocked it so long the feet have worn hollows in the bank."
+              "He's got a lovely hat on, and he's scowling at it as if it owed him money. It's been paying him all day.",
+              "It's been rocked for so long that it's worn itself two grooves in the bank."
+            ],
+            "then": [
+              "I've known babies like that."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Chunk. Chunk. Chunk.",
+            "say": "Chunk. Chunk. Chunk. You could waltz to it.",
             "repeat": [
-              "Water sloshing, and gravel sliding.",
-              "The man rocking it, swearing in time."
+              "That's water, and that's gravel, all going over to the one side.",
+              "He swears on the beat. He's very good."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I offered to rock it a while. He held on tighter, as if I'd asked to hold his wallet."
+        "USE": "I said that I'd rock it for him, if he'd like a rest. He held it a lot tighter after that."
       },
       "walkTo": {
         "x": 470,
@@ -277,25 +280,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A long wooden trough with water running down it, and riffles to catch the gold.",
+            "say": "It's a long wooden trough with the river going down it, and little bars across, to catch the gold.",
             "repeat": [
-              "Two men feed it gravel and a third guards it with a shovel.",
-              "There's color in the riffles. Real gold, in a box, in the open. I've never been so close."
+              "It takes two of them to fill it up, and it takes one more to stand there with a shovel and not trust them.",
+              "There's gold in it. You can see it. It's just sitting there, in a box, outdoors! I've never been so near it in my life."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Water and gravel rattling down it.",
+            "say": "That's water and gravel, rattling all the way down.",
             "repeat": [
-              "A shovel scraping, and a man counting shovelfuls.",
-              "The rattle stops, and three men lean in, breathing."
+              "There's a man counting the shovelfuls. There's another man counting as well, and they've got different numbers.",
+              "It's stopped, and they've all leaned in, and nobody's breathing."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "There's gold in it, in plain sight, and a man with a shovel in plainer sight."
+        "PICK_UP": "There's gold in it, as plain as anything, and there's a man with a shovel, and he's plainer."
       },
       "walkTo": {
         "x": 1600,
@@ -323,19 +326,22 @@
             "sceneLine": "docs/109-fiddlers-gulch-lines.md::## THE RIVER · *After Duel One:* **LOOK**"
           },
           {
-            "say": "A gravel bar in the middle of the river, dry and flat: the bar.",
+            "say": "There's a bit of dry gravel, out in the middle of the river.",
             "repeat": [
-              "The camp holds its Assay out there. A man has to wade to lose.",
-              "A ring of stones and a stump to stand on. It's a courtroom, if you squint."
+              "That's where they hold their Assay. You've got to get your feet wet before you can even lose.",
+              "There's a ring of stones, and there's a stump to stand on. If you half shut your eyes, it's a courtroom."
+            ],
+            "then": [
+              "That's what they call the bar. I'd been expecting stools."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Water going round it on both sides.",
+            "say": "The river goes by it on both sides. It's being very fair.",
             "repeat": [
-              "Gravel shifting under the current.",
-              "The river arguing with the bar, as it always does."
+              "That's the gravel, moving about underneath. You don't want that, in a courtroom.",
+              "They've been at it for years, those two, the river and the bar."
             ]
           }
         ]
@@ -359,25 +365,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A cold, fast river, with rich men standing in it to the knee.",
+            "say": "It's fast, and it's freezing, and it's full of rich men up to their knees.",
             "repeat": [
-              "The water's brown with everybody's digging. Downstream it's somebody else's problem.",
-              "I put a hand in. I took it out again. They stand in this all day."
+              "It's gone brown with everybody's digging. That's somebody else's drinking water, further down.",
+              "I tried it with one hand. I've got it back now. They stand in that all day!"
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Fast water over stones.",
+            "say": "That's very quick water. It's got somewhere better to be.",
             "repeat": [
-              "Teeth chattering, out in the river.",
-              "The river, loud, not caring who's rich."
+              "Somebody's teeth are chattering, out there. He's keeping very good time.",
+              "It's very loud, and it doesn't care who anybody is."
             ]
           }
         ]
       },
       "overrides": {
-        "TALK_TO": "I told the river it had made a lot of men rich. It went on past, not interested."
+        "TALK_TO": "I told it that it'd made an awful lot of men rich. It didn't stop."
       },
       "walkTo": {
         "x": 840,
@@ -401,19 +407,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Back up the bank to the tents.",
+            "say": "That's the way back up to the tents.",
             "repeat": [
-              "Back to the tents, where it's dry and nobody trusts me any less.",
-              "Smoke from the cook fire, going straight up. Somebody's dinner, and nobody watching it."
+              "It's dry up there, and they don't trust me up there either.",
+              "There's the smoke, from the cook fire. That's somebody's dinner, and nobody's watching it. I'm only saying."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The cook fire, faintly.",
+            "say": "You can just hear the fire. I can hear the beans. I've got a very good ear.",
             "repeat": [
-              "Canvas flapping, up the bank.",
-              "A bolt sliding home, up among the cabins."
+              "That's canvas, up the bank, flapping.",
+              "That was a bolt. That'll be the cabins."
             ]
           }
         ]
@@ -441,19 +447,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The river bends up the gulch, toward the best ground.",
+            "say": "The river goes round a bend, up there. They say that's where the best of it is.",
             "repeat": [
-              "There's a man up there on his own, shouting at a stake.",
-              "The gulch narrows up there. The ground gets better and the people get worse."
+              "There's a man up there all by himself, and he's shouting at a stake.",
+              "It gets narrower, as you go up. The ground gets better, and the people get worse."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Water coming down faster, from up the gulch.",
+            "say": "It's coming down faster, from up there.",
             "repeat": [
-              "A man upstream, shouting at nobody.",
-              "Falling water, faint, a long way up."
+              "That's a man, shouting. I can't hear anybody shouting back.",
+              "There's a waterfall, a long way up. It's stuck on the one note."
             ]
           }
         ]

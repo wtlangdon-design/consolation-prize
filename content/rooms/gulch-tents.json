@@ -186,25 +186,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Shirts on a line between two tents. Every one has a padlock on the pocket.",
+            "say": "There are shirts on the line, and they've all got padlocks on the pockets.",
             "repeat": [
-              "Good shirts, too. Store-bought. Washed by somebody else, I'd bet.",
-              "One shirt has a padlock and no buttons. A man has his priorities."
+              "They're good shirts, as well. They're from a shop. I don't think he washes them himself.",
+              "There's one that's got a padlock, and it hasn't got a button on it. He knows what matters to him."
+            ],
+            "then": [
+              "On the washing!"
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Shirts flapping.",
+            "say": "That's shirts, flapping. They clank a bit.",
             "repeat": [
-              "A padlock knocking against a peg.",
-              "Washing, drying, with nothing to add."
+              "That's a padlock, knocking on a peg.",
+              "It's only washing. I didn't know that washing could be so careful."
             ]
           }
         ]
       },
       "overrides": {
-        "OPEN": "Every pocket's padlocked. I tried one, to see. A man across the way stood up."
+        "OPEN": "I tried one of the pockets, only to see. A man stood up, right over on the other side."
       },
       "walkTo": {
         "x": 1040,
@@ -225,26 +228,26 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A notice nailed to a stump: CLAIM JUMPERS WILL BE SPOKEN TO. Underlined twice.",
+            "say": "CLAIM JUMPERS WILL BE SPOKEN TO. It's underlined twice. I nearly apologized.",
             "repeat": [
-              "Underneath, in another hand: FIRMLY.",
-              "It's the most threatening thing I've read since Mr. Sump's forms."
+              "And somebody else has written underneath, FIRMLY.",
+              "It's the most frightening thing I've read since Mr. Sump's forms."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A nail working loose.",
+            "say": "There's a nail coming loose. It'll be spoken to.",
             "repeat": [
-              "The notice flapping at one corner.",
-              "Quiet. It's said its piece, firmly."
+              "It's flapping at the one corner.",
+              "It's said it. It said it firmly."
             ]
           }
         ]
       },
       "overrides": {
-        "PULL": "Taking down a notice against strangers would make me the stranger it means.",
-        "TALK_TO": "I told it I wasn't a jumper. It went on saying FIRMLY."
+        "PULL": "If I took it down, I'd be just the man it's talking about.",
+        "TALK_TO": "I told it that I'm not a jumper. It still said FIRMLY."
       },
       "walkTo": {
         "x": 1350,
@@ -265,28 +268,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A cook fire with a kettle on it and somebody's dinner in a pan. Nobody's watching it.",
+            "say": "There's a pot on, and there's somebody's dinner in a pan, and there's nobody watching it. They're all watching me.",
             "repeat": [
-              "Beans, with something better than beans in them. They eat well here. They can afford to.",
-              "I'm not going to steal a man's dinner. I've thought it through, and I'm not."
-            ],
-            "then": [
-              "Everybody's watching me."
+              "It's beans, and there's something in with the beans that's better than beans. They do eat well here.",
+              "I'm not going to steal a man's dinner. I've gone into it very thoroughly, and I'm not."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Beans, ticking in the pan.",
+            "say": "That's beans. I'd know that anywhere.",
             "repeat": [
-              "The kettle working up to something.",
-              "Fat spitting. The best sound in days."
+              "The pot's working up to something.",
+              "There's a bit of fat, spitting. I haven't heard anything so lovely in days."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I warmed my hands at it. Nobody stopped me. It's the friendliest thing in camp."
+        "USE": "I warmed my hands on it, and nobody minded. It's the friendliest thing in the camp."
       },
       "walkTo": {
         "x": 880,
@@ -307,25 +307,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Canvas tents, every one pegged down twice and guyed like a ship.",
+            "say": "They've pegged every one of them down twice, and they've roped them up like ships.",
             "repeat": [
-              "One tent has a sign on it: KNOCK. You can't knock on a tent. That's the idea.",
-              "In Consolation the tents are full of hope. These are full of gold, and it's made them twitchy."
+              "That one's got a sign on it that says KNOCK. You can't knock on a tent. I did try.",
+              "In Consolation the tents are full of hope. These are full of gold, and nobody in them's had a wink of sleep."
+            ],
+            "then": [
+              "I don't think it's the wind they're worried about."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Canvas breathing in the wind.",
+            "say": "It's only the canvas, going in and out.",
             "repeat": [
-              "Behind one flap, coins being stacked, carefully.",
-              "Somebody snoring lightly, like a man ready to wake."
+              "There's somebody in there putting coins on top of other coins, very, very quietly.",
+              "Somebody's snoring. He's doing it with one eye open. You can tell."
             ]
           }
         ]
       },
       "overrides": {
-        "OPEN": "I lifted a flap. Somebody inside said 'No', very calmly, and I put it down."
+        "OPEN": "I lifted up a flap, and somebody said, 'No,' very calmly, and I put it down again."
       },
       "walkTo": {
         "x": 1200,
@@ -346,28 +349,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Log cabins with chimneys of sticks and mud.",
+            "say": "Those are proper log cabins, with chimneys!",
             "repeat": [
-              "One cabin has three locks and no window. Whoever's inside has done well.",
-              "I knocked on one, to be friendly. A bolt went across inside. Then a second."
+              "There isn't a window in either of them. I suppose you'd only see people.",
+              "I knocked, to be neighborly. There was a bolt, and then there was another bolt."
             ],
             "then": [
-              "The doors have more bolts than the walls have logs."
+              "There are more bolts on the doors than there are logs in the walls."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A bolt sliding home.",
+            "say": "That's a bolt, going across.",
             "repeat": [
-              "Inside one, a man counting under his breath.",
-              "Counting again. He's lost his place and started over."
+              "There's a man in there, counting under his breath. I think he's in the thousands.",
+              "He's lost his place. He's had to start again. I feel terrible."
             ]
           }
         ]
       },
       "overrides": {
-        "OPEN": "I tried a latch. Three bolts answered from inside, one after another, like a choir."
+        "OPEN": "I tried the latch, and three bolts answered, one after another. It was very nearly a chord."
       },
       "walkTo": {
         "x": 440,
@@ -391,19 +394,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The path back up the ravine to the ledge and the mine.",
+            "say": "That's the way back up, to the ledge, and the mine, and a mule who won't be pleased.",
             "repeat": [
-              "Up there is the way home, eventually, and a mule.",
-              "The rope's worn bright on the bends, where everybody holds on hardest."
+              "It looks a lot longer from down here. I don't know how I was so brave.",
+              "The rope's all shiny on the corners. That's everybody, in just the same place, having the same thought."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Grit coming down the path.",
+            "say": "There's something small coming down after me. It's only gravel.",
             "repeat": [
-              "Wind on the ledge, high up.",
-              "The rope creaking, high up."
+              "It's windy, up on that ledge. It's best done quickly.",
+              "That's the rope, creaking, right up at the top. There's nobody on it."
             ]
           }
         ]
@@ -431,19 +434,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A big tent with the flap tied back and a sign: GROG. The only word anybody bothered to paint.",
+            "say": "There's a great big tent, and it says GROG. I do admire a short menu.",
             "repeat": [
-              "Men go in looking worried and come out poorer and less worried.",
-              "A man came out, looked at the sky, and went back in. It's that kind of tent."
+              "They go in there looking worried, and they come out looking poorer, and they don't seem so worried.",
+              "A man came out, and he had a look at the sky, and he went back in. I suppose he'd seen it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Glasses, low talk, and a man laughing a little too long.",
+            "say": "There's glasses, and there's talking, and there's a man who's been laughing a bit too long.",
             "repeat": [
-              "A plank creaking under somebody's elbows.",
-              "A cork, and somebody laughing at nothing."
+              "That's a lot of elbows, on not very much wood.",
+              "A cork went. Everybody sounded better."
             ]
           }
         ]
@@ -514,19 +517,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Down to the river, where the men are standing in it.",
+            "say": "That's the way down to the river. They're all standing in it.",
             "repeat": [
-              "The bank's churned to mud by a hundred pairs of rich boots.",
-              "From here every man in the river looks as if he's dropped something small."
+              "It's all been trodden to mud, by about a hundred pairs of very good boots.",
+              "They all look as if they'd dropped something small. Well, somebody did."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Water over stones, and shovels.",
+            "say": "That's water, and that's shovels. There isn't any talking.",
             "repeat": [
-              "Shovels, and a rocker, down the bank.",
-              "The rocker, and the river, going about their business."
+              "There's something rocking, down the bank. It's got a bit of a limp.",
+              "The river's getting on with it, and so are they."
             ]
           }
         ]

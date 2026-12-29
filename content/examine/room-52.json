@@ -14,49 +14,49 @@
     {
       "name": "THE PLANK",
       "LOOK_AT": [
-        "A plank across two barrels: the bar. Elbows have polished it to a shine.",
-        "A brass plate is screwed to it: GOLD ON THE PLANK. Even the furniture has rules.",
-        "I put my elbow on it. The keeper looked at my elbow until I took it off."
+        "It's a plank, on two barrels, and it's had so many elbows on it that it shines. I believe that's how you get mahogany.",
+        "There's a brass plate on it that says GOLD ON THE PLANK. It's the first time I've been told what to do by a piece of wood.",
+        "I put my elbow on it. He looked at my elbow, and I took it off."
       ],
       "LISTEN_TO": [
-        "Glasses set down, one at a time.",
-        "The plank creaking as a man leans.",
-        "A coin spinning on the wood, then lying still."
+        "That's glasses, going down, one at a time.",
+        "It creaks when anybody leans on it. Everybody leans on it.",
+        "Somebody's spinning a coin. It went round, and round, and the whole tent waited."
       ],
       "overrides": {
-        "PICK_UP": "It's the bar. You don't pick up a man's bar. Not here, and not with him watching."
+        "PICK_UP": "That's the bar. You can't go picking up a man's bar, and he's standing right behind it."
       }
     },
     {
       "name": "THE BARRELS",
       "LOOK_AT": [
-        "Two barrels holding up the plank, and a third holding up the rule-keeper.",
-        "WHISKEY, says one. FLOUR, says the other. They've both got whiskey in.",
-        "I tapped one. Full. I tapped the other. Also full. A rich camp drinks from both ends."
+        "That's two of them holding up the plank, and there's one more holding up the rule-keeper.",
+        "That one says WHISKEY, and that one says FLOUR, and there's whiskey in the both of them.",
+        "I gave that one a tap, and it's full. I gave the other one a tap, and it's full too. That's what I call a well-balanced bar."
       ],
       "LISTEN_TO": [
-        "Liquid shifting inside.",
-        "A slow drip from a tap, into a cup kept under it.",
-        "A gurgle, low down. The flour is very wet."
+        "There's something slopping about in there.",
+        "There's a drip, and they've put a cup under it. They don't waste a thing, here.",
+        "That was a gurgle. It was the flour."
       ],
       "overrides": {
-        "OPEN": "I reached for a tap. The keeper cleared his throat in a way that cost a pinch."
+        "OPEN": "I reached for the tap, and the keeper cleared his throat. I think even that cost me a pinch."
       }
     },
     {
       "name": "THE BOTTLES",
       "LOOK_AT": [
-        "Bottles along a shelf, with labels that promise France.",
-        "One says COGNAC. It was filled from the WHISKEY barrel. I watched.",
-        "The prices are chalked on the shelf, by the pinch. A pinch of what isn't in question."
+        "They've got a whole shelf of bottles, and they've all got very French labels on.",
+        "That one says COGNAC. It came out of the barrel that says WHISKEY. I saw it go in.",
+        "It's all chalked up on the shelf, by the pinch. I didn't need to ask what of."
       ],
       "LISTEN_TO": [
-        "Glass clinking when the tent moves.",
-        "A bottle being uncorked by a man in no hurry.",
-        "Clink. Then a sigh from whoever paid."
+        "They clink, whenever the tent moves.",
+        "There's a cork coming out, nice and slow. He knows they're listening.",
+        "Clink. And that's the sigh, from whoever was paying."
       ],
       "overrides": {
-        "PICK_UP": "The prices are by the pinch, and I haven't got one. I put it back, carefully, while he watched."
+        "PICK_UP": "It's all by the pinch, and I haven't got a pinch. I put it back, ever so carefully, and he watched me do it."
       }
     },
     {
@@ -75,30 +75,30 @@
     {
       "name": "THE FIDDLE",
       "LOOK_AT": [
-        "A fiddle on a peg, with the bow tucked in the strings. Fiddler's Gulch, and nobody plays it.",
-        "The pegs have slipped, all four. The strings hang like a wet line.",
-        "I could put it right in a minute. Nobody's asked. Nobody here asks for anything they can't buy."
+        "There's a fiddle, hung up on a peg. It's Fiddler's Gulch, and there's nobody to play it!",
+        "All four of the pegs have slipped. The strings are hanging there like a wet line.",
+        "I could put that right in a minute. Nobody's asked me. They don't ask for things here. They buy them."
       ],
       "LISTEN_TO": [
-        "A string buzzing when the plank shakes. It's flat. They're all flat.",
-        "The E, sagging a good half-tone. It hurts a little.",
-        "Quiet, until someone leans on the plank. Then it moans."
+        "One of the strings buzzes, when the plank shakes. It's flat. They're all flat.",
+        "The E's gone down a good half a tone. I've got my jaw clenched.",
+        "It's quiet till somebody leans on the plank, and then it moans. I very nearly joined in."
       ]
     },
     {
       "name": "THE TENT FLAP",
       "LOOK_AT": [
-        "The flap, tied back, and the camp outside.",
-        "Daylight, and a hundred rich men who don't trust each other.",
-        "A man ducked in under it as I looked, already holding out his pinch."
+        "It's tied back, and that's the camp out there. It's very bright, for so much suspicion.",
+        "That's daylight, and that's a hundred rich men, and there aren't two of them who'd lend each other a shovel.",
+        "A man came in just then, with his pinch held out in front of him. It got here a good second before he did."
       ],
       "LISTEN_TO": [
-        "The river, out past the tents.",
-        "Wind snapping at the flap.",
-        "Canvas cracking in the wind, and shovels beyond."
+        "There's the river, out past the tents.",
+        "The wind's pulling at the flap. It wants to come in. It hasn't got a pinch.",
+        "That's canvas, cracking, and that's shovels."
       ],
       "overrides": {
-        "CLOSE": "I untied it. The whole tent looked at me. I tied it back."
+        "CLOSE": "I untied it, and the whole tent looked at me, and I tied it back up."
       }
     }
   ],

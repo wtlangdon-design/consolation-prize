@@ -11,73 +11,73 @@
     {
       "name": "THE STAKE",
       "LOOK_AT": [
-        "A surveyor's stake, gray with age, driven in by the right-hand opening. More or less by it.",
-        "Somebody surveyed this, once. I can't think what. There's nothing in here a man would want a boundary round.",
-        "I gave it a push. It didn't move. Whoever put it here meant it."
+        "There's a surveyor's stake, gone gray, driven in by the right-hand opening. It's more or less by it.",
+        "Somebody surveyed this, once. I can't think what for. There's nothing in here that you'd want to put a fence round.",
+        "I gave it a push, and it didn't budge. Whoever put it in meant it."
       ],
       "LISTEN_TO": [
-        "A drip landing on its top, every few seconds.",
-        "The drip has worn a little cup in the wood.",
-        "Quiet. It's held its position longer than I've been alive."
+        "There's a drip, landing on the top of it, every few seconds.",
+        "It's been dripping for so long that it's made itself a little cup.",
+        "It's been standing there since before I was born, and nobody's come back to tell it anything."
       ],
       "overrides": {
-        "PICK_UP": "It's driven in to the knee. Taking it would mean digging, and I came here to walk.",
-        "TALK_TO": "I said good morning to it. It's been standing here so long, I felt it was owed."
+        "PICK_UP": "It's in up to the knee. I'd have to dig for it, and I only came in here to walk.",
+        "TALK_TO": "I wished it a good morning. It's been standing there all this time, and I felt that it was owed one."
       }
     },
     {
       "name": "THE LEFT OPENING",
       "LOOK_AT": [
-        "An opening in the rock, timbered, going down into the dark.",
-        "The timbers are good. That tells me someone came back out.",
-        "I've stood in front of it long enough that it's starting to look like a decision."
+        "There's a way in, with timbers, and it goes down into the dark.",
+        "Those are good timbers. So somebody came out again, at least the once.",
+        "I've been standing in front of it for so long that it must look as if I've decided."
       ],
       "LISTEN_TO": [
-        "A drip, somewhere inside.",
-        "Air, moving a little.",
-        "Air, and a drip. The same as the others, near enough."
+        "There's a drip in there, somewhere.",
+        "There's a bit of air, moving.",
+        "There's some air, and there's a drip. It's just like the others."
       ]
     },
     {
       "name": "THE MIDDLE OPENING",
       "LOOK_AT": [
-        "An opening straight ahead, the widest of the three. Wide isn't always a recommendation.",
-        "Somebody's chalked an arrow beside it, pointing at the ground.",
-        "I followed the arrow. It points at the floor, and I'm already on it."
+        "That's the widest of the three, straight ahead. I've been caught out by wide before.",
+        "Somebody's done an arrow next to it, in chalk, and it's pointing at the ground.",
+        "I did what the arrow said. It says the floor. I was on the floor already."
       ],
       "LISTEN_TO": [
-        "Dripping, further off.",
-        "A faint draft, cool on the face.",
-        "The draft again, and a drip somewhere beyond it."
+        "It's dripping, a bit further off.",
+        "There's a bit of a draft. It's cool on your face.",
+        "That's the draft again, and that's a drip, and that's all."
       ]
     },
     {
       "name": "THE RIGHT OPENING",
       "LOOK_AT": [
-        "An opening on the right, low enough that I'd have to stoop.",
-        "I'd go in bent double, like a man looking for a dropped dollar. I've had the practice.",
-        "My back aches already, just from looking at how low it is."
+        "That one's very low. I'd have to fold up.",
+        "I'd have to go in bent over, like a man who's dropped a dollar. I've had the practice.",
+        "My back hurts already, and I've only looked at it."
       ],
       "LISTEN_TO": [
-        "Water, somewhere along it.",
-        "Moving air, not much of it.",
-        "Moving air, and a drip, like the others."
+        "There's water, somewhere along there.",
+        "There's a little air, moving.",
+        "There's some air, and there's a drip. They've all got one."
       ]
     },
     {
       "name": "THE WAY OUT",
       "LOOK_AT": [
-        "Daylight, and the washout, and a mule who's glad I've gone.",
-        "The way I came in. I know where it goes. That's a comfort, down here.",
-        "I can see Grievance's tail flicking, out in the bright. She hasn't followed me. She isn't going to."
+        "That's daylight, and that's the washout, and that's a mule who's enjoying herself.",
+        "It's the way I came in. I know just where it goes. There's a lot to be said for that, down here.",
+        "I can see Grievance's tail, going to and fro. She isn't coming. I don't remember her saying that she was."
       ],
       "LISTEN_TO": [
-        "Grievance, chewing, outside.",
-        "Wind across the mouth of the mine.",
-        "A crow, outside, still laughing."
+        "That's Grievance, eating.",
+        "That's the wind, going by the door.",
+        "It's that crow. He hasn't got over it yet."
       ],
       "overrides": {
-        "TALK_TO": "I called out to Grievance that I was all right. She didn't ask."
+        "TALK_TO": "I called out to Grievance that I was all right. She went on with her lunch."
       }
     }
   ]
