@@ -1453,6 +1453,12 @@
    "date": "2026-12-29",
    "kind": "loosened",
    "why": "The road to the claims from Main Street. The test held its looks before and after the deed to one changed line, the third, in November's words. Tyler approved three new looks for each (errata 404), so it now holds what matters: before the deed he owns nothing, after it he does, and once he has seen the claim he no longer says he hasn't. That third state is new."
+  },
+  {
+   "check": "tests/room-23.test.ts",
+   "date": "2026-12-29",
+   "kind": "loosened",
+   "why": "Not loosened in what it proves: it found the digging line by its old opening, 'Days of it', and that line now opens 'It took days' (errata 406, approved by Tyler 2026-12-29). The lamp must still come before the digging."
   }
  ]
 }
