@@ -188,5 +188,5 @@ onEnter (room 3):
 2. **The undertaker never gets a name.** Everyone else in Consolation is named, several of them absurdly. He is the only person in town whose function is entirely sufficient.
 3. **Vessel's exit line is "Course you will," which is the driver's line from the opening.** Two different men, an hour apart, in the same four words, about the same young man. Nothing points at it.
 4. **Vessel is "watching the door" in his first LOOK.** He is not waiting for a friend.
-5. **The undertaker's LISTEN 3 — "the most restful sound in the territory and I would rather it were anywhere else."** It is the only time in Act I that Thad admits a place is getting to him.
+5. **The undertaker's LISTEN 3 — "It's such a restful noise. I wish it was for a table."** It is the only time in Act I that Thad admits a place is getting to him.
 6. **The clerk's "Then you have four dollars and no room. Those are compatible."** He is not refusing. He is explaining that the situation is consistent.

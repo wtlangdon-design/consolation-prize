@@ -181,14 +181,17 @@
             "when": {
               "T_BORDERS_MOTT": false
             },
-            "say": "That's the claims ledger. It's everybody's claim, in one book, and it's all in his writing.",
+            "say": "That's the claims ledger.",
             "sceneLine": true
           },
           {
-            "say": "That's the claims ledger. It's everybody's claim, in one book, and it's all in his writing.",
+            "say": "That's the claims ledger.",
             "repeat": [
               "There's Claim One! It's right there on the first page, and it's one line long.",
               "There are six thousand more after that one. Every single one of them came out here looking for the first."
+            ],
+            "then": [
+              "It's everybody's claim, in one book, and it's all in his writing."
             ]
           }
         ],

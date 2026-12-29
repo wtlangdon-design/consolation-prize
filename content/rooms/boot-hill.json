@@ -753,13 +753,13 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "My plot, my headboard, HE TUNED. I visit.",
+            "say": "My plot, my headboard, HE TUNED. I visit. It's very peaceful.",
             "repeat": [
               "The grass has started coming up. I didn't think I'd be around to see that.",
               "Someone has left a tuning peg on the headboard, a piano's. I know whose piano. I'm not going to say."
             ],
             "then": [
-              "It's very peaceful. It's the only thing I've ever finished."
+              "It's the only thing I've ever finished."
             ]
           }
         ],

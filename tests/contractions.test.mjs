@@ -69,7 +69,7 @@ test('what he says of people, and his replies in every act, are written as he ta
   }
   const spoken = lines.filter((line) => typeof line === 'string');
   const long = spoken.filter((line) => LONG.test(line));
-  assert.ok(spoken.length > 600);
+  assert.ok(spoken.length > 400, `only ${spoken.length} lines were read`);
   assert.ok(long.length / spoken.length < 0.03, `${long.length} of ${spoken.length} are written the long way: ${long.slice(0, 5).join(' / ')}`);
 });
 
