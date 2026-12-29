@@ -9192,3 +9192,16 @@ Four hundred and eighty-three lines, approved as drafted (project, `claude/lines
 **This ends the voice pass:** no line of narration known to be in the old voice is left, but those named above.
 
 Lesson: `tests/contractions.test.mjs`, his replies and people in every room, and the room's one number; both fail on main.
+
+## 407 · The panel in wood and brass, shadows under people, the lamp on them, and the Colonel's eyes (Tyler, 2026-12-29: "I really want to make sure it feels cohesive and professional", then "Go; and does the colonel not have eyes?")
+
+The look of the game, first batch. Nothing here is a generated picture, and no line changed.
+
+- **The panel, everywhere.** A dark wood bar with a brass rail, a plate for each verb and a brass-edged well for each thing carried. It is one picture, `art/ui/panel.png`, drawn by `tools/art/panel-skin.py` from the geometry in `content/ui/panel.json`: **run it again after changing any of that geometry.** The bar behind the choices and the menu are the same wood. The typeface and its size are as they were (errata 62). Fullscreen is a small button of four corners at the right.
+- **A long sentence steps down a size.** The tray of things carried now stands the whole height of the bar, so a sentence has 1080 of it, not the whole width. A thing carried used on a thing with a very long name is drawn at three, or at two, instead of four (`sentenceScale`): about one pairing in twelve.
+- **The Colonel has eyes.** He did in his drawing. He was brought down to size twice and enlarged once (errata 367), and a face twelve art pixels wide lost them, with the watch in his hand and its chain, and gained a sliver of coat in the air. He is cut once now, from the same approved drawings, at the cast's own grid (`tools/art/fanshawe-recut.py`). Everybody else's face was looked at: he was the only one.
+- **No pale line round anybody.** In every dark room the light's own colour came through the part-transparent pixels of a figure's edge. He is laid over black before the light goes on.
+- **Shadows and lamplight, in three rooms to be ruled on:** the Colonel's office, Main Street and Under Prosperity. A room that declares `grounding` puts each person's shadow on its floor, away from the lamp, and lights the side of him the lamp is on, changing as he walks past. Both are four-pixel squares in flat steps, never a blur. **No other room has it until Tyler has seen these.**
+- A figure is lit once and kept until he changes, so a man standing still costs nothing a frame.
+
+Lesson: `tests/panel-and-light.test.ts` and `tests/colonel-eyes.test.mjs`, which fail on main; doc 55 section 8 has the two about cutting and edges.

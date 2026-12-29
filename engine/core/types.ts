@@ -1385,7 +1385,7 @@ export interface PanelFile {
    * of three, and the fourth row now holds MENU, MAP and this.
    */
   /** Errata 282: at a rect of its own (the sentence line's right end) once the verbs fill the grid. */
-  fullscreenButton?: { note?: string; col?: number; row?: number; rect?: [number, number, number, number] };
+  fullscreenButton?: { note?: string; icon?: boolean; col?: number; row?: number; rect?: [number, number, number, number] };
   inventory: {
     note?: string;
     x: number;
@@ -1394,8 +1394,31 @@ export interface PanelFile {
     cell: [number, number];
     cols: number;
     rows: number;
-    arrows: { x: number; width: number; note?: string };
+    /** `up` and `down` place each arrow (errata 407); omitted, they halve the grid's height between them. */
+    arrows: { x: number; width: number; note?: string; up?: [number, number, number, number]; down?: [number, number, number, number] };
   };
+  /** The panel's picture and its words' colours (errata 407). Omitted: flat boxes in the palette's roles. */
+  skin?: PanelSkin;
+}
+
+type SkinRect = [number, number, number, number];
+
+/** Rects in `sheet`, written by tools/art/panel-skin.py from this file's geometry. */
+export interface PanelSkin {
+  note?: string;
+  sheet: string;
+  base: SkinRect;
+  plain: SkinRect;
+  verb: SkinRect;
+  well: SkinRect;
+  shrink: SkinRect;
+  ink: string;
+  inkBright: string;
+  inkDim: string;
+  shade: string;
+  brass: string;
+  /** The geometry the picture was drawn from (tools/art/panel-skin.py); a test holds it to the file. */
+  drawnFrom?: unknown;
 }
 
 /** content/actors/*.json -- where a character's frames are, never how they look. */
@@ -1762,6 +1785,8 @@ export interface RoomFile {
    * per figure -- nothing is graded that is not named here.
    */
   figureLight?: FigureLight;
+  /** Shadows on the floor and the lamp's side of a figure (errata 407). Omitted: neither, as before. */
+  grounding?: Grounding;
   /**
    * THE ROOM'S LIGHT ON ITS FIGURES, BY STATE (errata 239; Tyler, 2026-11-09, on the tent's dark not reaching Thad:
    * "Fix all the things that are rough"). A room whose picture changes with the story (`plateWhen`) changes its
@@ -3550,6 +3575,24 @@ export interface RoomProp {
    * without it, and the glass he puts back is drawn as he left it. Keys are the figure's frame indices.
    */
   heldBy?: { figure: string; sheets: Record<string, string> };
+  note?: string;
+}
+
+/**
+ * WHERE FIGURES MEET THE ROOM (errata 407). See engine/render/Grounding.ts. The light is the room's own `lamps`, the ones
+ * live now; a room lit by the sky names its side and strength instead.
+ */
+export interface Grounding {
+  /** How dark a shadow is where a sole meets the floor, 0-1. */
+  shadow: number;
+  /** How far the lamp's side and the far side of a figure part, 0-1. 0: shadows only. */
+  side: number;
+  /** How far a lamp's light carries to a figure, in play-area pixels. Omitted: twice the lamp's own radius. */
+  reach?: number;
+  /** Light from no lamp: the moon, the morning. Used where it is stronger than any lamp. */
+  sky?: { side: number; strength: number; colour?: [number, number, number] };
+  /** Figures who cast nothing: in water, on a chair the plate already shades. */
+  except?: string[];
   note?: string;
 }
 

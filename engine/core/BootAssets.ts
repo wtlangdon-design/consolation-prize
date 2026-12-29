@@ -294,6 +294,9 @@ export function planBoot(bundle: ContentBundle, opening: string = bundle.manifes
   // fixture -- inventory full from the first frame -- drew every item as its
   // fallback label box until the queue reached it: on a phone, three boxes
   // reading "THE" (Tyler, Room 4's fixture, 2026-11-01).
+  // And the panel's own picture (errata 407), which is on screen the moment there is a panel.
+  const skin = bundle.panel.skin?.sheet;
+  if (skin) required.set(skin, { key: skin, path: skin });
   required.set(bundle.itemIcons.sheet, { key: bundle.itemIcons.sheet, path: bundle.itemIcons.sheet });
   // DEFERRED, because nobody carries a lamp in the first frame. Hob is placed
   // at beat 7 and the pool simply does not draw until its sprite arrives --

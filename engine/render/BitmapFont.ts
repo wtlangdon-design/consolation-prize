@@ -54,6 +54,16 @@ export const GLYPH_SCALE = 6;
 export const PANEL_GLYPH_SCALE = 4;
 
 /**
+ * THE LARGEST WHOLE SCALE A SENTENCE FITS AT (errata 407). A thing carried used on a thing with a long name can be wider
+ * than the bar has beside the tray; it steps down a whole number, never a fraction, and never below two.
+ */
+export function sentenceScale(widthAtPanelScale: number, room: number): number {
+  const unit = widthAtPanelScale / PANEL_GLYPH_SCALE;
+  for (let scale = PANEL_GLYPH_SCALE; scale > 2; scale -= 1) if (unit * scale <= room) return scale;
+  return 2;
+}
+
+/**
  * WHAT THE RENDERER NEEDS OF A FACE, and nothing more.
  *
  * Written down because there are two faces now: the 1-bit bitmap below, and

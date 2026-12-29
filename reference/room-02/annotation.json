@@ -507,6 +507,21 @@
    "note": "The Improvement Company’s windows. Steady: they can afford good oil."
   }
  ],
+ "grounding": {
+  "shadow": 0.7,
+  "side": 0.55,
+  "reach": 620,
+  "sky": {
+   "side": 0,
+   "strength": 0.2,
+   "colour": [
+    150,
+    170,
+    220
+   ]
+  },
+  "note": "Errata 407: the lit doorways and lanterns, near them; the night sky everywhere else."
+ },
  "figureLight": {
   "figures": [
    "hitching_horses",

@@ -4562,5 +4562,20 @@
     }
   ],
   "zoom": 1.5,
-  "viewFloor": 776
+  "viewFloor": 776,
+  "grounding": {
+    "shadow": 0.7,
+    "side": 0.55,
+    "reach": 620,
+    "sky": {
+      "side": 0,
+      "strength": 0.2,
+      "colour": [
+        150,
+        170,
+        220
+      ]
+    },
+    "note": "Errata 407: the lit doorways and lanterns, near them; the night sky everywhere else."
+  }
 }

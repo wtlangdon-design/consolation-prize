@@ -1,4 +1,4 @@
-import type { PaletteFile, PanelFile } from '../core/types.ts';
+import type { PaletteFile, PanelFile, PanelSkin } from '../core/types.ts';
 
 /**
  * ERRATA 54's geometry. Play area on top, verb panel below.
@@ -104,6 +104,26 @@ export class PanelLayout {
     return this.verbButton(button.col ?? 0, button.row ?? 0);
   }
 
+  /** The panel's picture (errata 407), or null: flat boxes. */
+  get skin(): PanelSkin | null {
+    return this.file.skin ?? null;
+  }
+
+  /** Room left round an icon on the skin, both sides together: the brass well stands this much inside its slot. */
+  get iconInset(): number {
+    return this.file.skin ? this.file.inventory.cell[1] - this.file.skin.well[3] : 0;
+  }
+
+  /** How long a sentence can be before it runs under the tray beside it. */
+  get sentenceWidth(): number {
+    return this.file.skin ? this.file.inventory.x - 12 - this.file.sentence.x : NATIVE_WIDTH - 2 * this.file.sentence.x;
+  }
+
+  /** The fullscreen button is four corners in the skin's picture, not a word. */
+  get fullscreenIsIcon(): boolean {
+    return Boolean(this.file.skin && this.file.fullscreenButton?.icon);
+  }
+
   /** Icons visible at once. Errata 29: six to eight, and this is eight. */
   get visibleRows(): number {
     const { cols, rows } = this.file.inventory;
@@ -130,6 +150,8 @@ export class PanelLayout {
   /** Up and down, stacked over the height of the list. */
   arrow(direction: 'up' | 'down'): Rect {
     const { y, cell, rows, arrows } = this.file.inventory;
+    const own = arrows[direction];
+    if (own) return { x: own[0], y: own[1], width: own[2], height: own[3] };
     const half = Math.floor((cell[1] * rows) / 2);
     return {
       x: arrows.x,

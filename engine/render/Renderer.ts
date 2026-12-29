@@ -9,6 +9,7 @@ import { breakAt, drawnBelowFeet, figureSpeaking } from '../core/Ambient.ts';
 import { hiddenNow } from '../core/Standing.ts';
 import { askedState } from '../dev/RoomState.ts';
 import { applyTint, moverTint, type MoverTint } from './LightFields.ts';
+import { GRAIN, type Block, keyLight, roundedKey, type Shape, shadowShape, sideShape } from './Grounding.ts';
 
 /**
  * Which picture a state draws under the room's current visual state: its
@@ -20,12 +21,12 @@ export function stateImagePath(shown: { image?: string; imageByState?: Record<st
   const state = askedState();
   return (state && shown.imageByState?.[state]) || shown.image;
 }
-import type { ActorFile, AmbientFile, Condition, FigureLight, Interactable, OverlayFile, RoomLamp, RoomProp } from '../core/types.ts';
+import type { ActorFile, AmbientFile, Condition, FigureLight, Grounding, Interactable, OverlayFile, RoomLamp, RoomProp } from '../core/types.ts';
 import { ActorSprite, type DrawnFrame } from './ActorSprite.ts';
 import { depthTies, watch } from '../dev/Watch.ts';
 import type { DrawRecord } from '../dev/Probe.ts';
 import type { TitleItem } from '../core/Bookends.ts';
-import { GLYPH_SCALE, PANEL_GLYPH_SCALE, BitmapFont, type Face } from './BitmapFont.ts';
+import { GLYPH_SCALE, PANEL_GLYPH_SCALE, sentenceScale, BitmapFont, type Face } from './BitmapFont.ts';
 import { IdleLayer } from './IdleLayer.ts';
 import { askedFont, PreviewFont } from './PreviewFont.ts';
 import {
@@ -38,6 +39,44 @@ import {
   type Rect,
   Screen,
 } from './Screen.ts';
+
+/** A figure on the floor of a room that grounds its figures (errata 407): his feet, his size, and the light on him. */
+interface Stand {
+  x: number;
+  y: number;
+  height: number;
+  half: number;
+  key: ReturnType<typeof keyLight>;
+  ground: Grounding;
+}
+
+interface CutShape {
+  canvas: HTMLCanvasElement;
+  left: number;
+  top: number;
+}
+
+/** The part of the room a figure is lit in, in whole room pixels. */
+interface Patch {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+}
+
+function newCanvas(width: number, height: number): CanvasRenderingContext2D | null {
+  if (typeof document === 'undefined') return null;
+  const canvas = document.createElement('canvas');
+  canvas.width = width;
+  canvas.height = height;
+  const context = canvas.getContext('2d');
+  if (context) context.imageSmoothingEnabled = false;
+  return context;
+}
+
+/** Half a man's width at the shoulders, as a share of his height; a figure cut off by a counter is wider for his height. */
+const HALF_MAN = 0.13;
+const HALF_AT_COUNTER = 0.36;
 
 /** Errata 159-160: what a cut-away shows over its room. See `Renderer.drawShot`. */
 export interface ShotFrame {
@@ -783,6 +822,8 @@ export class Renderer {
    * PanelLayout beside it: it is a property of the panel, not of the caller.
    */
   private readonly panelFont: Face;
+  /** The panel's face at two and at three, for a sentence too long for the bar (sentenceScale). */
+  private readonly smallFaces: Face[];
   private readonly state: GameState;
 
   /**
@@ -833,6 +874,10 @@ export class Renderer {
   /** Errata ruling 26's geometry, resolved from content. */
   private readonly panel: PanelLayout;
   private scratchContext: CanvasRenderingContext2D | null = null;
+  private readonly layers = new Map<string, CanvasRenderingContext2D>();
+  private readonly shapes = new Map<string, CutShape>();
+  private readonly landings = new Map<string, DrawnFrame>();
+  private readonly tiles = new Map<string, CanvasRenderingContext2D>();
   /** The zoomed room's view canvas (errata 312). */
   private viewCanvasContext: CanvasRenderingContext2D | null = null;
 
@@ -869,6 +914,7 @@ export class Renderer {
     this.panelFont = candidate
       ? new PreviewFont(state.content.font, candidate.family, candidate.panelPx, candidate.weight)
       : new BitmapFont(state.content.font, PANEL_GLYPH_SCALE);
+    this.smallFaces = [2, 3].map((scale) => new BitmapFont(state.content.font, scale));
   }
 
   /** The animation clock, in seconds. Set once per frame by the scene. */
@@ -1082,7 +1128,11 @@ export class Renderer {
     // own backing after -- and `panelBg` is a shade lighter, so clearing to it
     // would have put a grey bar under the opening that nobody asked for.
     // `drawPanel` paints `panelBg` over this the moment a panel exists.
-    this.screen.fill(0, PANEL_Y, NATIVE_WIDTH, PANEL_HEIGHT, this.screen.role('overlayBg'));
+    // A CONVERSATION KEEPS THE BAR (errata 407): the same wood with nothing on it, under the choices and under every
+    // answer between them, so the band does not change as the list goes and comes back. The coffin stays black.
+    if (!(this.talking && this.drawSkin('plain', 0, PANEL_Y))) {
+      this.screen.fill(0, PANEL_Y, NATIVE_WIDTH, PANEL_HEIGHT, this.screen.role('overlayBg'));
+    }
     if (frame.title) {
       this.drawTitleScreen(frame.title);
       this.drawMenu();
@@ -1788,7 +1838,9 @@ export class Renderer {
     };
     const tint = this.tintAt(pose.x, pose.y);
     const grade = this.gradeFor(npc.id);
-    if (tint || grade) this.drawTinted(tint, [left, top, drawW, drawH], draw, grade);
+    const stand = this.standOf(npc.id, pose.x, pose.y, drawH, drawH * HALF_MAN);
+    this.drawShadow(stand);
+    if (tint || grade || stand) this.drawTinted(tint, [left, top, drawW, drawH], draw, grade, stand);
     else draw();
     this.walkerBounds.set(npc.id, [left, top, drawW, drawH]);
   }
@@ -1883,13 +1935,25 @@ export class Renderer {
     // exactly as before.
     const tint = this.tintAt(feetX, feetY);
     const grade = this.gradeFor(mover.id);
+    const stand = this.standOf(mover.id, feetX, feetY, mover.height, mover.height * HALF_MAN);
     const paint = (go: () => DrawnFrame | null): DrawnFrame | null => {
-      if (!tint && !grade) return go();
+      this.drawShadow(stand);
+      if (!tint && !grade && !stand) return go();
       let landed: DrawnFrame | null = null;
       const half = Math.ceil(mover.height * 0.6);
-      this.drawTinted(tint, [Math.floor(feetX - half), Math.floor(feetY - mover.height - 8), half * 2, mover.height + 16],
-        () => { landed = go(); }, grade);
-      return landed;
+      // Only the man the player walks is named: a mover with a head laid over him changes when he speaks.
+      const name = mover.id === this.state.content.actor.id
+        ? [mover.id, clip, mover.facing, surface, state ?? '', this.frameFor(mover, record, frames), mover.height.toFixed(2)].join(' ') : null;
+      const [x, y] = [Math.round(feetX), Math.round(feetY)];
+      const round: [number, number, number, number] = [x - half, y - Math.ceil(mover.height) - 8, half * 2, Math.ceil(mover.height) + 16];
+      // A sheet that has not arrived draws nothing, and nothing is not a picture to keep.
+      this.drawTinted(tint, round, () => { landed = go(); return landed !== null; }, grade, stand, name);
+      const drew = landed as DrawnFrame | null;
+      if (!name) return drew;
+      if (drew) this.landings.set(name, { ...drew, x: drew.x - x, y: drew.y - y });
+      if (this.landings.size > 400) { this.landings.clear(); this.tiles.clear(); }
+      const at = this.landings.get(name);
+      return drew ?? (at ? { ...at, x: at.x + x, y: at.y + y } : null);
     };
     const drawn = frames > 0 && paint(() => sprite.draw(
       this.screen.context, clip, mover.facing, surface,
@@ -2204,44 +2268,170 @@ export class Renderer {
    * what `draw` put there; the plate under the man is never tinted. Falls
    * back to drawing straight when there is no scratch (tests, no document).
    */
-  private drawTinted(tint: MoverTint | null, bounds: [number, number, number, number], draw: () => void,
-    grade: FigureLight | null = null): void {
-    const scratch = this.scratch();
-    if (!scratch) { draw(); return; }
-    const camera = this.state.cameraX;
-    scratch.setTransform(1, 0, 0, 1, 0, 0);
-    scratch.clearRect(0, 0, NATIVE_WIDTH, PLAY_HEIGHT);
-    scratch.translate(-camera, -this.state.cameraY);
-    const screenContext = this.screen.borrow(scratch);
-    try {
-      // THE ROOM'S GRADE, FIRST. Brightness, contrast and saturation ride on
-      // the draw as a canvas filter -- none of them blurs, so the pixels stay
-      // hard-edged. The light's colour is a multiply over the figure; a
-      // multiply also paints the transparent pixels around him, so his own
-      // silhouette is stamped back in with `destination-in` afterwards.
-      if (grade) scratch.filter = gradeFilter(grade);
-      draw();
-      scratch.filter = 'none';
-      if (grade?.light) {
-        const [r, g, b] = grade.light.map((v) => Math.round(Math.max(0, Math.min(1, v)) * 255));
-        scratch.save();
-        scratch.globalCompositeOperation = 'multiply';
-        scratch.fillStyle = `rgb(${r},${g},${b})`;
-        scratch.fillRect(bounds[0], bounds[1], bounds[2], bounds[3]);
-        scratch.globalCompositeOperation = 'destination-in';
-        // Through the same filter as the first draw, which changes no alpha: a browser may place a filtered picture a
-        // pixel from an unfiltered one, and the light then stood beside him as a thin white line (errata 384).
-        scratch.filter = gradeFilter(grade);
-        draw();
-        scratch.restore();
+  private drawTinted(tint: MoverTint | null, bounds: [number, number, number, number], draw: () => boolean | void,
+    grade: FigureLight | null = null, stand: Stand | null = null, name: string | null = null): void {
+    // HIS OWN PATCH OF ROOM, on canvases of its size: never the layer `masked` is drawing him through (errata 407), and
+    // never the whole play area, most of which he is not in. Wide of him by half his height, for an arm held out.
+    const tall = stand?.height ?? bounds[3];
+    const spare = Math.ceil(tall * 0.5);
+    const patch: Patch = {
+      x: Math.floor(bounds[0]) - spare, y: Math.floor(bounds[1]) - Math.ceil(spare * 0.3),
+      w: Math.ceil(bounds[2]) + spare * 2, h: Math.ceil(bounds[3]) + Math.ceil(spare * 0.6),
+    };
+    // KEPT UNTIL HE CHANGES. A man standing still is the same picture sixty times a second, and lighting him takes a
+    // dozen passes; `name` says what the picture is of, and the light on him is added to it here.
+    const key = name && [name, patch.w, patch.h, grade ? JSON.stringify([gradeFilter(grade), grade.light]) : '',
+      tint ? [tint.alpha.toFixed(2), ...tint.colour] : '',
+      stand ? [stand.key.side, stand.key.strength, ...stand.key.colour, stand.ground.side] : ''].join('|');
+    let tile = key ? this.tiles.get(key) ?? null : null;
+    if (!tile) {
+      tile = this.lightFigure(tint, bounds, patch, draw, grade, stand, key ? null : this.canvas('tile', patch.w, patch.h));
+      if (!tile) { if (typeof document === 'undefined') draw(); return; }
+      if (key) {
+        if (this.tiles.size >= 64) this.tiles.delete(this.tiles.keys().next().value as string);
+        this.tiles.set(key, tile);
       }
+    }
+    this.screen.context.drawImage(tile.canvas, 0, 0, patch.w, patch.h, patch.x, patch.y, patch.w, patch.h);
+  }
+
+  /** The figure in the light he stands in, on a canvas of his patch. `into` is a canvas to use again, or null for a new one. */
+  private lightFigure(tint: MoverTint | null, bounds: [number, number, number, number], patch: Patch, draw: () => boolean | void,
+    grade: FigureLight | null, stand: Stand | null, into: CanvasRenderingContext2D | null): CanvasRenderingContext2D | null {
+    const figure = this.canvas('figure', patch.w, patch.h);
+    const done = into ?? newCanvas(patch.w, patch.h);
+    if (!figure || !done) return null;
+    const { w, h } = patch;
+    figure.translate(-patch.x, -patch.y);
+    const screenContext = this.screen.borrow(figure);
+    let drew: boolean | void;
+    try {
+      drew = draw();
     } finally {
-      scratch.filter = 'none';
       this.screen.borrow(screenContext);
     }
-    if (tint) applyTint(scratch, tint, bounds[0], bounds[1], bounds[2], bounds[3]);
-    scratch.setTransform(1, 0, 0, 1, 0, 0);
-    screenContext.drawImage(scratch.canvas, camera, this.state.cameraY);
+    if (drew === false) return null;
+    // THE ROOM'S GRADE, ON A FINISHED PICTURE OF HIM. Brightness, contrast and saturation ride on the copy as a canvas
+    // filter: the copy is 1:1, so the filter never meets him half scaled.
+    if (grade) done.filter = gradeFilter(grade);
+    done.drawImage(figure.canvas, 0, 0, w, h, 0, 0, w, h);
+    done.filter = 'none';
+    if (grade?.light) {
+      const [r, g, b] = grade.light.map((v) => Math.round(Math.max(0, Math.min(1, v)) * 255));
+      // BLACK UNDER HIM FIRST. A pixel on his edge can be part transparent, and a multiply lets the light's own colour
+      // through whatever is: that was the thin pale line round Thad in every dark room (errata 407). Over black it
+      // comes out dark, as his outline is drawn. Then his own silhouette is stamped back in.
+      done.globalCompositeOperation = 'destination-over';
+      done.fillStyle = '#000';
+      done.fillRect(0, 0, w, h);
+      done.globalCompositeOperation = 'multiply';
+      done.fillStyle = `rgb(${r},${g},${b})`;
+      done.fillRect(0, 0, w, h);
+      done.globalCompositeOperation = 'destination-in';
+      done.drawImage(figure.canvas, 0, 0, w, h, 0, 0, w, h);
+      done.globalCompositeOperation = 'source-over';
+    }
+    done.translate(-patch.x, -patch.y);
+    if (stand) this.lightSide(done, stand, patch);
+    if (tint) applyTint(done, tint, bounds[0], bounds[1], bounds[2], bounds[3]);
+    done.setTransform(1, 0, 0, 1, 0, 0);
+    return done;
+  }
+
+  /** How a figure meets this room (RoomFile.grounding; errata 407), or null: the room says nothing, or not of him. */
+  private standOf(id: string, x: number, y: number, height: number, half: number): Stand | null {
+    const ground = this.state.room.grounding;
+    if (!ground || ground.except?.includes(id)) return null;
+    const live = (this.state.room.lamps ?? []).filter((lamp) => this.lampLive(lamp));
+    return { x, y, height, half, key: roundedKey(keyLight(live, ground, x, y, height)), ground };
+  }
+
+  /** His shadow, laid on the floor before he is drawn. */
+  private drawShadow(stand: Stand | null): void {
+    if (!stand || stand.ground.shadow <= 0) return;
+    const { key, ground } = stand;
+    const height = Math.round(stand.height / 8) * 8;
+    const half = Math.max(GRAIN * 2, Math.round(stand.half / GRAIN) * GRAIN);
+    const shape = this.shape(`shadow ${height} ${half} ${key.side} ${key.strength} ${ground.shadow}`,
+      () => shadowShape(height, half, key, ground.shadow), (made) => [[made.blocks, [8, 5, 6]]]);
+    if (shape) this.layShape(this.screen.context, shape, stand);
+  }
+
+  /** The lamp's side of him and the far side, over his own pixels and nothing else. */
+  private lightSide(layer: CanvasRenderingContext2D, stand: Stand, patch: Patch): void {
+    const { key, ground } = stand;
+    if (ground.side <= 0 || key.side === 0 || key.strength <= 0) return;
+    const height = Math.round(stand.height / 8) * 8;
+    const half = Math.max(GRAIN * 2, Math.round(stand.half / GRAIN) * GRAIN);
+    const name = `${height} ${half} ${key.side} ${key.strength} ${ground.side}`;
+    let made: ReturnType<typeof sideShape> | null = null;
+    const cut = () => (made ??= sideShape(height, half, key, ground.side));
+    const far = this.shape(`far ${name}`, cut, (one) => [[one.blocks, [10, 8, 16]]]);
+    const near = this.shape(`near ${name}`, cut, (one) => [[one.lit, [255, 255, 255]]]);
+    const { w, h } = patch;
+    const glow = this.canvas('glow', w, h);
+    if (!far || !near || !glow) return;
+    // THE NEAR SIDE IS HIS OWN COLOURS, BRIGHTER, not a wash of the lamp's: a flat veil turned the Colonel's black coat
+    // pale. A copy of him in the lamp's colour, kept only where the light falls, is added back to him -- so a white collar
+    // takes a great deal of it and a black coat almost none.
+    glow.drawImage(layer.canvas, 0, 0, w, h, 0, 0, w, h);
+    glow.globalCompositeOperation = 'multiply';
+    glow.fillStyle = `rgb(${key.colour.join(',')})`;
+    glow.fillRect(0, 0, w, h);
+    glow.globalCompositeOperation = 'destination-in';
+    glow.drawImage(layer.canvas, 0, 0, w, h, 0, 0, w, h);
+    glow.translate(-patch.x, -patch.y);
+    this.layShape(glow, near, stand);
+    layer.save();
+    layer.globalCompositeOperation = 'source-atop';
+    this.layShape(layer, far, stand);
+    layer.setTransform(1, 0, 0, 1, 0, 0);
+    layer.globalCompositeOperation = 'lighter';
+    layer.drawImage(glow.canvas, 0, 0, w, h, 0, 0, w, h);
+    layer.restore();
+  }
+
+  private layShape(context: CanvasRenderingContext2D, shape: CutShape, at: { x: number; y: number }): void {
+    context.drawImage(shape.canvas, Math.round(at.x) + shape.left, Math.round(at.y) + shape.top,
+      shape.canvas.width * GRAIN, shape.canvas.height * GRAIN);
+  }
+
+  /** A shape cut once and kept: one canvas pixel a block, drawn out at the grain. The shelf is emptied when it is full. */
+  private shape<T extends Shape>(name: string, make: () => T,
+    layers: (made: T) => [Block[], [number, number, number]][]): CutShape | null {
+    const kept = this.shapes.get(name);
+    if (kept) return kept;
+    if (typeof document === 'undefined') return null;
+    const made = make();
+    const canvas = document.createElement('canvas');
+    canvas.width = made.cols;
+    canvas.height = made.rows;
+    const context = canvas.getContext('2d');
+    if (!context) return null;
+    for (const [blocks, [r, g, b]] of layers(made)) {
+      for (const block of blocks) {
+        context.fillStyle = `rgba(${r},${g},${b},${block.alpha.toFixed(3)})`;
+        context.fillRect(block.x, block.y, 1, 1);
+      }
+    }
+    if (this.shapes.size >= 240) this.shapes.clear();
+    const cut = { canvas, left: made.left, top: made.top };
+    this.shapes.set(name, cut);
+    return cut;
+  }
+
+  /** A working canvas at least this big, by name, wiped and reset. Null where there is no document (tests). */
+  private canvas(name: 'figure' | 'glow' | 'tile', width: number, height: number): CanvasRenderingContext2D | null {
+    const kept = this.layers.get(name);
+    if (kept && kept.canvas.width >= width && kept.canvas.height >= height) {
+      kept.setTransform(1, 0, 0, 1, 0, 0);
+      kept.globalCompositeOperation = 'source-over';
+      kept.clearRect(0, 0, kept.canvas.width, kept.canvas.height);
+      return kept;
+    }
+    const made = newCanvas(Math.max(width, kept?.canvas.width ?? 0), Math.max(height, kept?.canvas.height ?? 0));
+    if (made) this.layers.set(name, made);
+    return made;
   }
 
   /** The zoomed room's view (errata 312): one reusable offscreen canvas, made on first use. */
@@ -2363,8 +2553,15 @@ export class Renderer {
     const opacity = this.ambient.opacity(npc.id);
     const was = this.screen.context.globalAlpha;
     if (opacity < 1) this.screen.context.globalAlpha = was * opacity;
-    if (tint || grade) this.drawTinted(tint, [left, top, drawW, drawH], draw, grade);
-    else draw();
+    const cut = npc.posture !== 'standing' && npc.posture !== 'animal';
+    const tall = npc.posture === 'standing' ? this.state.stagedHeightAt(npc.x, npc.y) ?? drawH : drawH;
+    const stand = this.standOf(npc.id, npc.x, npc.y, tall,
+      npc.posture === 'animal' ? drawW * 0.36 : tall * (cut ? HALF_AT_COUNTER : HALF_MAN));
+    // Only what stands on the floor lies on it: not a man behind his counter, nor a crowd drawn as one picture.
+    if (!cut) this.drawShadow(stand);
+    if (tint || grade || stand) {
+      this.drawTinted(tint, [left, top, drawW, drawH], draw, grade, stand, `${npc.id} ${declared.sheet} ${index} ${drawW} ${drawH}`);
+    } else draw();
     this.screen.context.globalAlpha = was;
     this.drawnFrames.set(npc.id, index);
     return index;
@@ -3031,24 +3228,50 @@ export class Renderer {
     const height = MENU_ROW * (rows.length + 2);
     const box = menuBox(Math.max(this.font.measure(menu.title()), ...rows.map((row) => this.font.measure(row.label))));
 
-    this.screen.fill(box.x, MENU_TOP, box.width, height, this.screen.role('overlayBg'));
-    this.screen.outline(box.x, MENU_TOP, box.width, height, this.screen.role('outline'));
-    this.font.draw(ctx, menu.title(), box.x + 6 * GLYPH_SCALE, MENU_TOP + 3 * GLYPH_SCALE, this.screen.roleColour('inkBright'));
+    if (!this.drawMenuBoard(box.x, MENU_TOP, box.width, height)) {
+      this.screen.fill(box.x, MENU_TOP, box.width, height, this.screen.role('overlayBg'));
+      this.screen.outline(box.x, MENU_TOP, box.width, height, this.screen.role('outline'));
+    }
+    this.font.draw(ctx, menu.title(), box.x + 6 * GLYPH_SCALE, MENU_TOP + 3 * GLYPH_SCALE, this.panelInk('inkBright'));
 
     for (const [index, row] of rows.entries()) {
       const y = MENU_TOP + MENU_ROW * (index + 1);
       // A disabled row is drawn dim and still drawn: a menu that changes
       // length depending on whether a save exists is harder to learn.
-      const colour = this.screen.roleColour(row.enabled ? 'ink' : 'inkDim');
+      const colour = this.panelInk(row.enabled ? 'ink' : 'inkDim');
       this.font.draw(ctx, row.label, box.x + MENU_TEXT_INSET, y + 3 * GLYPH_SCALE, colour);
     }
+  }
+
+  /** The menu on a board of the bar's own wood, brass round it (errata 407). False with no skin: a black box, as before. */
+  private drawMenuBoard(x: number, y: number, width: number, height: number): boolean {
+    const skin = this.panel.skin;
+    const image = skin ? this.sheet(skin.sheet) : null;
+    if (!skin || !image) return false;
+    const context = this.screen.context;
+    const [sx, sy, , tall] = skin.plain;
+    const under = PANEL_GLYPH_SCALE * 6;                     // below the rail and its shade
+    const step = tall - under;
+    for (let at = 0; at < height; at += step) {
+      const rows = Math.min(step, height - at);
+      context.drawImage(image, sx, sy + under, width, rows, x, y + at, width, rows);
+    }
+    const edge = (inset: number, thick: number, colour: string) => {
+      context.fillStyle = colour;
+      context.fillRect(x + inset, y + inset, width - 2 * inset, thick);
+      context.fillRect(x + inset, y + height - inset - thick, width - 2 * inset, thick);
+      context.fillRect(x + inset, y + inset, thick, height - 2 * inset);
+      context.fillRect(x + width - inset - thick, y + inset, thick, height - 2 * inset);
+    };
+    edge(0, 12, skin.shade);
+    edge(4, 4, skin.brass);
+    return true;
   }
 
   private drawDialogue(): void {
     const node = this.state.dialogue.currentNode;
     if (!node) return;
     const ui = this.state.content.ui.dialogue;
-    const ctx = this.screen.context;
 
     // THE CHOICES, AND ONLY THE CHOICES. The node's prompt used to be drawn
     // above the list (after first living in the sentence slot, where it
@@ -3059,19 +3282,20 @@ export class Renderer {
       this.choiceFit(), this.choiceView);
     // On the same black the band shows while an answer is performed, so the
     // area does not change colour each time the list goes and comes back.
-    this.screen.fill(0, backingTop, NATIVE_WIDTH,
-      NATIVE_HEIGHT - backingTop, this.screen.role('overlayBg'));
+    if (!(this.talking && this.drawSkin('plain', 0, PANEL_Y))) {
+      this.screen.fill(0, backingTop, NATIVE_WIDTH,
+        NATIVE_HEIGHT - backingTop, this.screen.role('overlayBg'));
+    }
     for (const line of lines) {
       if (!line.shown) continue;
-      this.panelFont.draw(ctx, line.marker, TEXT_MARGIN, line.y, this.screen.roleColour(line.markerRole));
+      this.panelText(line.marker, TEXT_MARGIN, line.y, line.markerRole);
       line.body.forEach((row, index) => {
-        this.panelFont.draw(ctx, row, line.textX, line.y + index * DIALOGUE_LINE_HEIGHT,
-          this.screen.roleColour(line.role));
+        this.panelText(row, line.textX, line.y + index * DIALOGUE_LINE_HEIGHT, line.role);
       });
     }
     for (const arrow of arrows) {
       this.screen.fill(arrow.x, arrow.y, arrow.width, arrow.height, this.screen.role('buttonBg'));
-      this.drawTriangle(arrow, this.screen.role(arrow.live ? 'ink' : 'inkDim'));
+      this.drawTriangle(arrow, this.panelInk(arrow.live ? 'ink' : 'inkDim'));
     }
   }
 
@@ -3094,10 +3318,10 @@ export class Renderer {
   }
 
   private drawPanel(frame: Frame): void {
-    const ctx = this.screen.context;
     const { verbs } = this.state.content;
 
-    this.screen.fill(0, PANEL_Y, NATIVE_WIDTH, PANEL_HEIGHT, this.screen.role('panelBg'));
+    const skinned = this.drawSkin('base', 0, PANEL_Y);
+    if (!skinned) this.screen.fill(0, PANEL_Y, NATIVE_WIDTH, PANEL_HEIGHT, this.screen.role('panelBg'));
 
     const words = this.state.content.ui.map;
     const travelling = this.state.isMap && frame.hoveredTargetName && words;
@@ -3105,7 +3329,9 @@ export class Renderer {
       ? format(words.travelTemplate, { target: frame.hoveredTargetName as string })
       : (this.state.isMap ? '' : this.sentenceText(frame.hoveredTarget, frame.hoveredTargetName)));
     const { x: sx, y: sy } = this.panel.sentence;
-    this.panelFont.draw(ctx, sentence, sx, sy, this.screen.roleColour('inkBright'));
+    const size = sentenceScale(this.panelFont.measure(sentence), this.panel.sentenceWidth);
+    const face = size === PANEL_GLYPH_SCALE ? this.panelFont : this.smallFaces[size - 2] as Face;
+    this.panelText(sentence, sx, sy + Math.floor((this.panelFont.height - face.height) / 2), 'inkBright', face);
 
     // On the map every verb is inert -- doc 20 rule 5, a click travels and
     // there is nothing to look at, pull or open. They draw dim rather than
@@ -3116,14 +3342,8 @@ export class Renderer {
     for (const verb of verbs.verbs) {
       const rect = this.panel.verbButton(verb.col, verb.row);
       const active = !inert && verb.id === this.state.verbs.selectedVerb;
-      this.screen.fill(rect.x, rect.y, rect.width, rect.height, this.screen.role(active ? 'buttonBgActive' : 'buttonBg'));
-      this.panelFont.draw(
-        ctx,
-        verb.label,
-        rect.x + 3,
-        this.labelY(rect),
-        this.screen.roleColour(inert ? 'inkDim' : (active ? 'inkBright' : 'ink')),
-      );
+      this.plate(rect, active, skinned);
+      this.panelText(verb.label, rect.x + (skinned ? 12 : 3), this.labelY(rect), inert ? 'inkDim' : (active ? 'inkBright' : 'ink'));
     }
 
     this.drawInventory();
@@ -3132,11 +3352,10 @@ export class Renderer {
     // drawn because there are no required keys left to hint at.
     const menu = this.state.menu;
     const button = this.panel.menuButton;
-    this.screen.fill(button.x, button.y, button.width, button.height,
-      this.screen.role(menu.isOpen ? 'buttonBgActive' : 'buttonBg'));
+    this.plate(button, menu.isOpen, skinned);
     const label = menu.buttonLabel;
     const labelX = button.x + Math.floor((button.width - this.panelFont.measure(label)) / 2);
-    this.panelFont.draw(ctx, label, labelX, this.labelY(button), this.screen.roleColour('ink'));
+    this.panelText(label, labelX, this.labelY(button), menu.isOpen ? 'inkBright' : 'ink');
 
     // Doc 20 rule 2. Beside MENU, and it says BACK while the map is open --
     // the same button, because a screen you can enter and not leave by the
@@ -3144,11 +3363,10 @@ export class Renderer {
     const map = this.panel.mapButton;
     if (map && words) {
       const open = this.state.isMap;
-      this.screen.fill(map.x, map.y, map.width, map.height,
-        this.screen.role(open ? 'buttonBgActive' : 'buttonBg'));
+      this.plate(map, open, skinned);
       const text = open ? words.back : words.button;
       const x = map.x + Math.floor((map.width - this.panelFont.measure(text)) / 2);
-      this.panelFont.draw(ctx, text, x, this.labelY(map), this.screen.roleColour('ink'));
+      this.panelText(text, x, this.labelY(map), open ? 'inkBright' : 'ink');
     }
 
     // ERRATA 39's fullscreen toggle, in the panel because the ruling says the
@@ -3156,13 +3374,48 @@ export class Renderer {
     // it goes rather than what it is: FULL while windowed, WINDOW while full.
     const full = this.panel.fullscreenButton;
     const fullWords = this.state.content.ui.fullscreen;
-    if (full && fullWords) {
+    if (full && skinned && this.panel.fullscreenIsIcon) {
+      if (this.fullscreen) this.drawSkin('shrink', full.x, full.y);
+    } else if (full && fullWords) {
       this.screen.fill(full.x, full.y, full.width, full.height,
         this.screen.role(this.fullscreen ? 'buttonBgActive' : 'buttonBg'));
       const text = this.fullscreen ? fullWords.back : fullWords.button;
       const x = full.x + Math.floor((full.width - this.panelFont.measure(text)) / 2);
-      this.panelFont.draw(ctx, text, x, this.labelY(full), this.screen.roleColour('ink'));
+      this.panelText(text, x, this.labelY(full), 'ink');
     }
+  }
+
+  /** Whether the band under the room belongs to a conversation: not in a room that is its own scene (the coffin). */
+  private get talking(): boolean {
+    return (this.state.dialogue.isActive || this.greeting !== null) && !this.state.room.timeline?.length;
+  }
+
+  /** One piece of the panel's picture at a place, or false: no skin, or its picture has not arrived. */
+  private drawSkin(piece: 'base' | 'plain' | 'verb' | 'well' | 'shrink', x: number, y: number): boolean {
+    const skin = this.panel.skin;
+    const image = skin ? this.sheet(skin.sheet) : null;
+    if (!skin || !image) return false;
+    const [sx, sy, width, height] = skin[piece];
+    this.screen.context.drawImage(image, sx, sy, width, height, x, y, width, height);
+    return true;
+  }
+
+  /** A button's plate. The skin has every one of them in its picture already; only the chosen one is drawn over it. */
+  private plate(rect: Rect, active: boolean, skinned: boolean): void {
+    if (!skinned) this.screen.fill(rect.x, rect.y, rect.width, rect.height, this.screen.role(active ? 'buttonBgActive' : 'buttonBg'));
+    else if (active) this.drawSkin('verb', rect.x, rect.y);
+  }
+
+  /** The colour a word on the bar is written in: the skin's own ink, or the palette's. */
+  private panelInk(role: 'ink' | 'inkBright' | 'inkDim'): string {
+    return this.panel.skin?.[role] ?? this.screen.roleColour(role);
+  }
+
+  /** A word on the bar, with its shade under it when the bar is wood. */
+  private panelText(text: string, x: number, y: number, role: 'ink' | 'inkBright' | 'inkDim', face: Face = this.panelFont): void {
+    const shade = this.panel.skin?.shade;
+    if (shade) face.draw(this.screen.context, text, x, y + PANEL_GLYPH_SCALE, shade);
+    face.draw(this.screen.context, text, x, y, this.panelInk(role));
   }
 
   /**
@@ -3214,8 +3467,9 @@ export class Renderer {
     const sheet = this.sheet(table.sheet);
     for (const slot of this.inventoryHitboxes()) {
       const held = this.state.heldItem === slot.id;
-      this.screen.fill(slot.x, slot.y, slot.width, slot.height,
-        this.screen.role(held ? 'buttonBgActive' : 'panelBg'));
+      const skinned = Boolean(this.panel.skin && this.sheet(this.panel.skin.sheet));
+      if (!skinned) this.screen.fill(slot.x, slot.y, slot.width, slot.height, this.screen.role(held ? 'buttonBgActive' : 'panelBg'));
+      else if (held) this.drawSkin('well', slot.x + this.panel.iconInset / 2, slot.y + this.panel.iconInset / 2);
       const cell = table.icons[slot.id];
       if (sheet && cell) {
         // FITTED TO THE SLOT, not drawn at its own size. The icon sheet is
@@ -3225,7 +3479,9 @@ export class Renderer {
         // and is magnified until it is redrawn, rather than sitting in the
         // corner of the space it is supposed to fill. Aspect is preserved and
         // it is centred, so a redrawn icon at slot size is a no-op here.
-        const fit = Math.min(slot.width / cell[2], slot.height / cell[3]);
+        // On the skin it sits inside its brass, and at a whole number always (tests/item-icons-scale.test.ts).
+        const inset = skinned ? this.panel.iconInset : 0;
+        const fit = Math.min((slot.width - inset) / cell[2], (slot.height - inset) / cell[3]);
         const width = Math.round(cell[2] * fit);
         const height = Math.round(cell[3] * fit);
         this.screen.context.drawImage(sheet, cell[0], cell[1], cell[2], cell[3],
@@ -3240,7 +3496,7 @@ export class Renderer {
           slot.x + 2 * PANEL_GLYPH_SCALE, slot.y + 2 * PANEL_GLYPH_SCALE,
           this.screen.roleColour('inkDim'));
       }
-      if (held) this.screen.outline(slot.x, slot.y, slot.width, slot.height,
+      if (held && !skinned) this.screen.outline(slot.x, slot.y, slot.width, slot.height,
         this.screen.role('inkBright'));
     }
 
@@ -3254,22 +3510,27 @@ export class Renderer {
     };
     for (const arrow of this.arrowHitboxes()) {
       const live = canScroll[arrow.direction];
-      this.screen.fill(arrow.x, arrow.y, arrow.width, arrow.height,
-        this.screen.role('buttonBg'));
-      this.drawTriangle(arrow, this.screen.role(live ? 'ink' : 'inkDim'));
+      const skinned = Boolean(this.panel.skin && this.sheet(this.panel.skin.sheet));
+      this.plate(arrow, false, skinned);
+      this.drawTriangle(arrow, this.panelInk(live ? 'ink' : 'inkDim'));
     }
   }
 
   /** A solid triangle, point up or down, centred in its button. */
-  private drawTriangle(arrow: { direction: 'up' | 'down' } & Rect, index: number): void {
+  private drawTriangle(arrow: { direction: 'up' | 'down' } & Rect, colour: string): void {
     // Glyph pixels: a four-row arrow was right beside a seven-row face and
     // is a speck beside a forty-two-row one.
-    const rows = 4 * GLYPH_SCALE;
+    const rows = Math.min(4 * GLYPH_SCALE, arrow.height - 28);
     const centre = arrow.x + Math.floor(arrow.width / 2);
     const top = arrow.y + Math.floor((arrow.height - rows) / 2);
-    for (let row = 0; row < rows; row += 1) {
-      const spread = arrow.direction === 'up' ? row : rows - 1 - row;
-      this.screen.fill(centre - spread, top + row, spread * 2 + 1, 1, index);
+    const context = this.screen.context;
+    context.fillStyle = colour;
+    // In the face's own blocks, so its edge steps as the letters' do.
+    const step = PANEL_GLYPH_SCALE;
+    const count = Math.floor(rows / step);
+    for (let row = 0; row < count; row += 1) {
+      const spread = (arrow.direction === 'up' ? row + 1 : count - row) * step;
+      context.fillRect(centre - spread, top + row * step, spread * 2, step);
     }
   }
 

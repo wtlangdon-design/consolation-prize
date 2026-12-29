@@ -343,5 +343,11 @@
    "T_BROKE_THROUGH": true
   },
   "note": "Errata 356: the seam is said on arrival, not left to a click."
+ },
+ "grounding": {
+  "shadow": 0.85,
+  "side": 1.1,
+  "reach": 1100,
+  "note": "Errata 407: one lamp on a stump, and everything in the mine turned toward it."
  }
 }
