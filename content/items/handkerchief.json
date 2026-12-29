@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "Colonel Fanshawe's handkerchief. I do not remember taking it. I remember him pressing it on me, and then I remember the street.",
+        "say": "It's Colonel Fanshawe's handkerchief. He was so kind about it that I was out in the street before I noticed I'd got it.",
         "repeat": [
-          "I have wiped nothing with it. It is not the kind of thing that wipes.",
-          "I should give it back. He would refuse, warmly, and I would leave with something else of his."
+          "I haven't used it. It's ironed. I'm not.",
+          "I ought to give it back. But he'd only be nice about it, and I'd come out with his hat."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Nothing. It is too fine to make a sound in a pocket.",
+        "say": "It's so fine that it doesn't even rustle. It sort of sighs.",
         "repeat": [
-          "Nothing.",
-          "A faint smell of his cigars. It is still working for him."
+          "There's cigar smoke in it. That's him. You take his handkerchief, and he comes with it.",
+          "It isn't telling me anything. I expect he's had a word with it."
         ]
       }
     ]

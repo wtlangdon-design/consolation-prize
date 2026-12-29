@@ -7,25 +7,25 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "The church's hymnal, with my penciled corrections and somebody's corrections of those.",
+        "say": "It's the church's hymnal. I've corrected it, in pencil, and then somebody's corrected me, in pencil.",
         "repeat": [
-          "A flower pressed at Hymn 41. I have left it where it was. It has seniority.",
-          "Held in front of the chest, it makes a mourner of anybody. That is most of what it is for."
+          "There's a flower pressed in at Hymn 41. I've left it in. It was here first.",
+          "You hold it up in front of you, and you look like a mourner. I've tried it. It's very good for the posture."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Pages, when I riffle them. Every hymn goes by in the right key, for once.",
+        "say": "If you flick through it, all the hymns go by at once, and nobody's flat.",
         "repeat": [
-          "Nothing. It is waiting to be overruled.",
-          "The spine, creaking, at the hymn everybody thinks they know."
+          "It wants a volunteer for the first note. It isn't going to be me.",
+          "The spine creaked. That was the hymn everybody thinks he knows."
         ]
       }
     ],
     "OPEN": [
       {
-        "say": "Every hymn in it is pitched for a choir this town does not have. I have looked."
+        "say": "They've written it for a big choir, and they've all got to be able to sing. I've heard what we've got."
       }
     ]
   }

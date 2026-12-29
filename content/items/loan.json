@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "Two dollars and sixty cents, at ten per cent, from Mr. Sheng. The exact cost of my funeral.",
+        "say": "It's two dollars and sixty cents, from Mr. Sheng, at ten per cent. That's what I cost to bury.",
         "repeat": [
-          "He counted it into my hand twice: once for me, and once for the ledger.",
-          "I have borrowed money to pay for my own burial. I would like this kept out of the letters."
+          "He counted it into my hand, and then he counted it again, for the ledger. I think the ledger was watching.",
+          "I've borrowed money to be buried with. You try asking a bank for that."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Coin. Exactly enough of it.",
+        "say": "That's exactly enough. You can hear that there isn't any over.",
         "repeat": [
-          "Coin.",
-          "Nothing. It knows what it is for."
+          "I can't listen to all of it. Ten per cent of it's his.",
+          "It's very solemn money. It doesn't jingle. It tolls."
         ]
       }
     ]

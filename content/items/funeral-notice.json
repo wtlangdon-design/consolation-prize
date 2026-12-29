@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "'MEMORIAL FOR E. PIKE, LATE. ALL WELCOME. REFRESHMENTS.' The ink is still wet, and so is the sentiment.",
+        "say": "'MEMORIAL FOR E. PIKE, LATE. ALL WELCOME. REFRESHMENTS.' The ink's still wet. It's mostly on me.",
         "repeat": [
-          "REFRESHMENTS is in larger type than PIKE. Mr. Frame knows his readers.",
-          "It does not say who is paying. Notices of mine never do."
+          "They've done REFRESHMENTS bigger than PIKE. Mr. Frame knows what gets people out of the house.",
+          "It doesn't say who's paying. I noticed that straight away."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Wet paper. It sticks to itself like a secret.",
+        "say": "It's wet, and it's stuck to itself. Now it's stuck to me as well.",
         "repeat": [
-          "Nothing. It will be louder on a wall.",
-          "A drip, onto my boot. Mr. Pike is leaving his mark at last."
+          "It's very quiet, for something in capitals.",
+          "It dripped on my boot. I think that was the K."
         ]
       }
     ]

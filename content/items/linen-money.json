@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "Nine funerals' worth of linen money, out of the collection plate. Small coin, and one button somebody gave in good faith.",
+        "say": "It's the money for nine funerals' worth of washing, out of the collection plate. It's all small change, and there's a button.",
         "repeat": [
-          "It is owed to Mr. Sheng. It is in my pocket. I am keeping those two facts in that order.",
-          "The Reverend counted it out with his eyes shut, as though the plate might feel it."
+          "It's Mr. Sheng's money, and it's in my pocket. I keep reminding my pocket.",
+          "The Reverend counted it out with his eyes shut. I think he was hoping that it'd come to less."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Coin, and a button.",
+        "say": "It clinks, and then it clacks. That's the button.",
         "repeat": [
-          "Coin.",
-          "Nothing. It is somebody else's money and it is behaving accordingly."
+          "I've never walked so carefully. It sounds as if I've robbed a church.",
+          "It's trying to sound like less than it is."
         ]
       }
     ]

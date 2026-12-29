@@ -30,8 +30,8 @@ Nothing here touches a load-bearing line. Where a line that exists today is said
 - PICK UP, *again* — "The tin's empty, and I've put the lid back on. They won't know till somebody wins."
 
 **A STUB OF CHALK** *(item)*
-**LOOK** 1 "The judges' chalk, worn to the shape of a thumb. Every lie in Consolation has been scored with it." · 2 "It writes white on anything. It has no other character, and I rather envy it." · 3 "I have stolen the one honest instrument in the Nugget. It kept the score."
-**LISTEN** 1 "Nothing. Chalk at rest has nothing to add." · 2 "A dry squeak, when I try it on my thumbnail. The sound of a number about to be believed." · 3 "Nothing. It is waiting to be put to something."
+**LOOK** 1 "It's the judges' chalk, and it's worn down to the shape of somebody's thumb. Every lie in town's been marked up with this." · 2 "It writes on anything. It isn't fussy. I do like that in a chalk." · 3 "I've pinched the one honest thing in the Nugget. It was only keeping the score."
+**LISTEN** 1 "It's quiet till you press on it. Then it tells everybody." · 2 "I tried it on my thumbnail, and it squeaked, and I thought the whole saloon would come running." · 3 "It's waiting for something to write on. I'm looking."
 
 **`PRA_B1` option 7**, *"Do you know what the Company thinks my claim is worth?", before the figure is chalked*
 > **THAD:** "The Company has my claim on its books at eleven thousand dollars."
@@ -75,8 +75,8 @@ Doc 04's PRA_D5 from "For the mud.", word for word, with its two directions adde
 - PULL, *nothing set* — "The bar is as long as my arm and it is Mr. Frame's. I have nothing I want said that badly."
 
 **THE FUNERAL NOTICE** *(item)*
-**LOOK** 1 "'MEMORIAL FOR E. PIKE, LATE. ALL WELCOME. REFRESHMENTS.' The ink is still wet, and so is the sentiment." · 2 "REFRESHMENTS is in larger type than PIKE. Mr. Frame knows his readers." · 3 "It does not say who is paying. Notices of mine never do."
-**LISTEN** 1 "Wet paper. It sticks to itself like a secret." · 2 "Nothing. It will be louder on a wall." · 3 "A drip, onto my boot. Mr. Pike is leaving his mark at last."
+**LOOK** 1 "'MEMORIAL FOR E. PIKE, LATE. ALL WELCOME. REFRESHMENTS.' The ink's still wet. It's mostly on me." · 2 "They've done REFRESHMENTS bigger than PIKE. Mr. Frame knows what gets people out of the house." · 3 "It doesn't say who's paying. I noticed that straight away."
+**LISTEN** 1 "It's wet, and it's stuck to itself. Now it's stuck to me as well." · 2 "It's very quiet, for something in capitals." · 3 "It dripped on my boot. I think that was the K."
 
 **THE POSTED NOTICES** · USE THE FUNERAL NOTICE
 > "Over a claim for sale. It holds by its own ink."
@@ -110,8 +110,8 @@ Dry, doc 115's line stands.
 - PICK UP — "Management's lamp, turned low. I shall want it where I am going, and management will not. I have left a note. It says KINDLY." → THE HOTEL'S LAMP
 
 **THE HOTEL'S LAMP** *(item)*
-**LOOK** 1 "The hotel's lamp, trimmed low by management and carried off by a guest. I mean to bring it back." · 2 "Half a reservoir of oil. Enough for forty feet down, if I am not sentimental about the way up." · 3 "The notice was tacked beside it, not to it. I have complied with the notice."
-**LISTEN** 1 "The flame, eating quietly. It has better manners than the pickaxe." · 2 "Oil, moving in the glass when I walk." · 3 "A small flutter. It does not care for holes."
+**LOOK** 1 "It's the hotel's lamp, turned down low, the way they like it. I'm going to bring it back." · 2 "It's half full of oil. That'll get me forty feet down. I haven't worked out up." · 3 "There was a notice about it, on the wall. I didn't take the notice."
+**LISTEN** 1 "That's the flame, having its supper. It's got very nice manners." · 2 "The oil slops about when I walk. I'm trying to walk flatter." · 3 "It fluttered. I don't think it likes holes. I've told it that there's only the one."
 
 **THE HOLE** · USE A PICKAXE WITH A LOOSE HEAD, *in Act IV, without the lamp*
 - *without the lamp* — "Forty feet of dark, with a pickaxe that sheds its head. I shall want a light, and I know where one is kept turned down."
@@ -127,8 +127,8 @@ With it, doc 57's three lines stand, "I have borrowed the lamp from my room" amo
 - PICK UP, *again* — "One hymnal is devotion. Two is a choir, and I have heard this town's."
 
 **A HYMNAL** *(item)*
-**LOOK** 1 "The church's hymnal, with my penciled corrections and somebody's corrections of those." · 2 "A flower pressed at Hymn 41. I have left it where it was. It has seniority." · 3 "Held in front of the chest, it makes a mourner of anybody. That is most of what it is for."
-**LISTEN** 1 "Pages, when I riffle them. Every hymn goes by in the right key, for once." · 2 "Nothing. It is waiting to be overruled." · 3 "The spine, creaking, at the hymn everybody thinks they know."
+**LOOK** 1 "It's the church's hymnal. I've corrected it, in pencil, and then somebody's corrected me, in pencil." · 2 "There's a flower pressed in at Hymn 41. I've left it in. It was here first." · 3 "You hold it up in front of you, and you look like a mourner. I've tried it. It's very good for the posture."
+**LISTEN** 1 "If you flick through it, all the hymns go by at once, and nobody's flat." · 2 "It wants a volunteer for the first note. It isn't going to be me." · 3 "The spine creaked. That was the hymn everybody thinks he knows."
 
 **THE TOWN, COMING DOWN** · USE, *after the Reverend is asked, without the hymnal* (replaces doc 115's line for joining the line; with A HYMNAL in hand, doc 115's line stands)
 - *without the hymnal* — "They each have a hymnal held to the chest, like a pass. I have a tuning fork. I would be found out by the first widow."
@@ -146,8 +146,8 @@ With it, doc 57's three lines stand, "I have borrowed the lamp from my room" amo
 - PICK UP, *after* — "Mr. Pike has had the use of it. I know of a funeral coming that has no flowers at all, and the deceased is not proud." → THE COLONEL'S WREATH
 
 **THE COLONEL'S WREATH** *(item)*
-**LOOK** 1 "Colonel Fanshawe's wreath, on my arm, like a wheel going to be mended. SINCERELY, it says." · 2 "It has already been to one funeral for a man the Colonel did not know. It may as well go to another." · 3 "The lilies are wax. I should have guessed. They will outlast us both."
-**LISTEN** 1 "Wire and wax. It creaks like a gate." · 2 "The ribbon, whispering one word." · 3 "Nothing. It is saving itself for the occasion."
+**LOOK** 1 "It's Colonel Fanshawe's wreath. I've got it over my arm, like a wheel I'm taking to be mended. SINCERELY, it says." · 2 "It's been to one funeral already, for a man the Colonel didn't know. It's getting very experienced." · 3 "They're wax, the lilies. I sniffed one. I ought to've known."
+**LISTEN** 1 "It creaks like a gate. That's the wire." · 2 "The ribbon's whispering. It only knows the one word." · 3 "It's saving itself. It's got another one to go to."
 
 **THE COFFIN** · USE THE COLONEL'S WREATH, *at the funeral*
 > "My own wreath, on my own coffin. I have straightened the ribbon."

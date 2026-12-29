@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "The Assay of Record for Claim Two. Document B. It says my claim contains nothing, in a hand nobody in the territory can argue with.",
+        "say": "It's Document B. It says there's nothing in my claim, and it says it in Miss Ledger's writing, so that's that.",
         "repeat": [
-          "'Mud, rock, and a mineral recorded as disappointment.' She has signed it. It is the most authoritative thing anyone has ever said about me.",
-          "Worthless, certified. The form wanted an assay. It did not ask for a good one."
+          "'Mud, rock, and a mineral recorded as disappointment.' She found a new mineral! She named it after how I looked.",
+          "It's worthless, and I've got a certificate. They only wanted an assay. They didn't say it had to be good news."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Paper.",
+        "say": "It's paper. She'll have weighed it.",
         "repeat": [
-          "Nothing.",
-          "Nothing. It has been weighed and found wanting, and it is very calm about it."
+          "It's very calm about the whole thing. I wish I was.",
+          "She doesn't press hard. You can't hear a thing, and you know you're wrong."
         ]
       }
     ]

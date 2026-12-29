@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "The Improvement Company's accounts for eighteen fifty-one, in green morocco. The figures agree with each other so warmly that I feel I am intruding.",
+        "say": "It's the Company's accounts for eighteen fifty-one, bound in green. All the numbers get on so well that I feel I'm interrupting.",
         "repeat": [
-          "The same green as the log, the same thickness, the same gilt. He orders his books by the yard.",
-          "Nobody has read it since it was bound. It sat on that shelf like a guest who was never introduced."
+          "It's the same green as the log, and it's just as thick, and it's got the same gold on it. He must buy them by the yard.",
+          "It's never been read. You can tell. It's all over me."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "It creaks when I open it, like a door nobody uses.",
+        "say": "It creaks when you open it. So would I.",
         "repeat": [
-          "Pages that have never been turned. They part reluctantly.",
-          "Nothing. Twelve months of nothing, added up correctly."
+          "The pages don't want to come apart. They've never had to.",
+          "That's twelve months in there, and it all adds up. You could hear a decimal drop."
         ]
       }
     ],
@@ -28,10 +28,10 @@
         "when": {
           "T_LEDGER_CRACKED": false
         },
-        "say": "It shuts again the moment I take my hand away, as a book will that has never had company. A spine wants weight on it before it learns to stay open."
+        "say": "It shuts itself as soon as I take my hand off. It's never been read, so it's never learned to stay open. It wants something heavy sitting on it."
       },
       {
-        "say": "Twelve months of figures, all agreeing with each other. I would only be interrupting."
+        "say": "It's twelve months of numbers, and they all agree. I'd only get in the way."
       }
     ]
   }

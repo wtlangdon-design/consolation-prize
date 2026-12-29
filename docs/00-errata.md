@@ -9165,3 +9165,16 @@ The first-time player met the stiffest writing first: these three rooms were rew
 - **Fifty-odd phrases** were changed by a word or two after approval, because he already says them in four other places (`tools/check-narration-templates.mjs`) or began one "Nothing." too many. No joke changed but its wording. Seven old allowances came off the list.
 
 Lesson: `tests/act-one-story.test.mjs`, the road's three states, and `tests/true-before-and-after.test.mjs`, what the plates show lit and the milepost says; both fail on main. The three rooms are on `tests/data/voice-passed-rooms.json`, so every check of the voice holds them.
+
+## 405 · What he carries, and what he says when it doesn't work, in Thad's voice (Tyler, 2026-12-29: "Next", then "Approve")
+
+Three hundred and sixty-two lines, approved as drafted (project, `claude/lines-things-he-carries-and-refusals-draft.md`) and in the game word for word: the phrase check was run before he read them, not after. Changed where they stood in docs 07, 13, 23, 24, 54, 57, 113, 118, 120, 121, 127 and 133.
+
+- **What he carries,** in all four acts: the LOOK, LISTEN and OPEN of thirty-nine things.
+- **The general refusals:** the verb pools, the people's, the item pools, and GIVE.
+- **Particular things:** the Colonel's dinner table, the raccoon and the hole, the pianos, and Act I's things tried on things.
+- **Corrected:** he tells Madame Ozymandia the claim is a mile away, as the milepost says, not two.
+- **Kept:** every fact a puzzle leans on (the ledger that wants a weight on it, the lamp's forty feet, four dollars and a five-dollar room), every flag and every pairing.
+- **Still in the older voice:** his replies to particular things in Parts Two to Four.
+
+Lesson: `tests/true-before-and-after.test.mjs` (the distance) and `tests/contractions.test.mjs` (his pockets and his refusals); both fail on main.

@@ -7,25 +7,25 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "A jar of pickled eggs, on account. The brine has followed me home.",
+        "say": "It's a jar of pickled eggs, and I've got them on account. I'm a man who owes for eggs.",
         "repeat": [
-          "They have not got any less pickled.",
-          "I am keeping them for a purpose. I have not decided it is eating."
+          "They're all looking at me. I know they're eggs.",
+          "I've got a plan for these. It isn't supper."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Sloshing, with intent.",
+        "say": "They slosh. They've been in there for years, and they'd like to talk about it.",
         "repeat": [
-          "The brine, settling into its opinions.",
-          "Nothing. Even the eggs are waiting to see what I do."
+          "One of them bumped the side. I said, 'Sorry.'",
+          "They've all sunk to the bottom. I think they're having a meeting."
         ]
       }
     ],
     "OPEN": [
       {
-        "say": "I opened it once, in the street. The street has not forgiven me."
+        "say": "I opened it once, in the street, and the street cleared."
       }
     ]
   }

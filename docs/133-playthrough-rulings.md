@@ -60,21 +60,21 @@ He stands within the piano's own hotspot, so a click on him is a click on the pi
 
 ## WHAT OPENS
 
-*Tyler, 2026-11-14, told that the sealed letter was not the only thing in his pocket that answered OPEN with a line written for scenery ("It doesn't open. Very little here does, but I live in hope."): "Do all 5." Errata 318.*
+*Tyler, 2026-11-14, told that the sealed letter was not the only thing in his pocket that answered OPEN with a line written for scenery ("It doesn't open. I keep hoping, though, with most things."): "Do all 5." Errata 318.*
 
 Each of these is a thing a player would naturally try to open, and opens. Each answers OPEN in its own terms, in Thad's voice, true in every act he carries it. Read by `tools/extract-content.mjs` into the item's file.
 
-- `clarion` — "I've read it. Page one is about me, and I have read page one more than once."
-- `company_ledger` — "Twelve months of figures, all agreeing with each other. I would only be interrupting."
-- `company_ledger` *(until `T_LEDGER_CRACKED`)* — "It shuts again the moment I take my hand away, as a book will that has never had company. A spine wants weight on it before it learns to stay open."
-- `company_map` — "Unrolled: the district, the roads, and Claim Two, circled. It is still circled. I check."
-- `hymnal` — "Every hymn in it is pitched for a choir this town does not have. I have looked."
-- `invitation` — "It is a card, engraved on one side. The other side is blank, which is the most honest thing about it."
-- `obituary` — "I have read my own obituary. Once was moving. Twice would be vanity."
-- `padded_log` — "I have read enough of it. One sample, under a great many names."
-- `watch` — "It tells me the time, eleven minutes early. My father's idea of a kindness."
-- `eggs` — "I opened it once, in the street. The street has not forgiven me."
-- `tonic` — "Not indoors. Not near anyone I like."
+- `clarion` — "I've read it. I've read page one a few times. It's about me!"
+- `company_ledger` — "It's twelve months of numbers, and they all agree. I'd only get in the way."
+- `company_ledger` *(until `T_LEDGER_CRACKED`)* — "It shuts itself as soon as I take my hand off. It's never been read, so it's never learned to stay open. It wants something heavy sitting on it."
+- `company_map` — "There's the town, and there's the road, and there's Claim Two. The ring's still on it. I do check."
+- `hymnal` — "They've written it for a big choir, and they've all got to be able to sing. I've heard what we've got."
+- `invitation` — "It's only a card. There isn't an inside. I looked, in case there was more."
+- `obituary` — "I've read it once. If I read it twice, I'll start to believe it."
+- `padded_log` — "I've seen enough of it. It's one rock, and it's got more names than a duke."
+- `watch` — "It says it's later than it is. That's my father's idea of being kind."
+- `eggs` — "I opened it once, in the street, and the street cleared."
+- `tonic` — "Not indoors! And not outdoors, if there's anybody I like."
 
 ## THE NUGGET'S BACK ROOM
 
@@ -292,7 +292,7 @@ No new drawing: she already has a frame holding a pie out. Thad asks to try a li
 *THE ROAD TO THE CLAIMS, once the deed is his, is in doc 134 since errata 404: all three of its looks change then.*
 
 **THE LETTER** · *used on anything, before he knows Mr. Pike is dead (doc 24's pool line is said after)*
-> *(until `T_PIKE_DEAD`)* "It's sealed, and it's addressed to Mr. Pike. I'm not opening it for this."
+> *(until `T_PIKE_DEAD`)* "It's sealed, and it's for Mr. Pike. I'm not opening it for this."
 
 ## THE ACT ONE REVIEW: CLAIM ONE, KEPT BACK
 
@@ -501,7 +501,7 @@ No new drawing: she already has a frame holding a pie out. Thad asks to try a li
 
 *Errata 355. A LOOK said first while the flag named is unset; the item's own lines follow once it is set.*
 
-- `executor_form` *(until `T_HOB_SIGNED`)* — "Form 31-E, Appointment of Executor. Blank where the executor signs. Mr. Sump wants somebody with no interest in any claim in this town, which in Consolation narrows it to nearly nobody." · "A space for a signature, and beside it, in Mr. Sump's hand, the word EXECUTOR, underlined once." · "The rest is filled in: my name, and DECEASED. All it lacks is a man who wants nothing from me."
+- `executor_form` *(until `T_HOB_SIGNED`)* — "It's Form 31-E, and that's where my executor signs. It's got to be somebody who isn't after anybody's claim. In this town! That's hardly anyone." · "There's a gap for him to sign in, and Mr. Sump's written EXECUTOR next to it, and he's underlined it. I've never known him to get carried away." · "The rest's all filled in. It's got my name, and then it says DECEASED. It only wants a man who doesn't want anything from me."
 
 ## THE ACTS TWO TO FOUR REVIEW: THE LAST ACT, SAID WHERE IT IS PLAYED
 

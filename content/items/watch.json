@@ -7,25 +7,25 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "My father's watch. It runs eleven minutes fast, by his design, so that I would never be late to anything.",
+        "say": "It's my father's watch. He set it eleven minutes ahead, on purpose, so that I'd never be late.",
         "repeat": [
-          "Eleven minutes fast. I could correct it in a moment. That would be correcting him, and I have never once managed that.",
-          "Silver, worn smooth on one side by a thumb. Not mine. I am working on it."
+          "I could set it straight in no time. But then I'd be correcting my father, and I've seen people try.",
+          "It's silver, and there's a smooth place on it, and that's his thumb. It doesn't feel like mine yet. I'm working up to it."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Ticking. Slightly ahead of everything.",
+        "say": "Tick, tick, tick. It's always a bit ahead of everybody.",
         "repeat": [
-          "Still eleven minutes ahead.",
-          "Ticking. Eleven minutes into the future, and in no hurry about it."
+          "It's still eleven minutes fast. It's already had its supper.",
+          "It ticks the way my father walks. You'd better keep up."
         ]
       }
     ],
     "OPEN": [
       {
-        "say": "It tells me the time, eleven minutes early. My father's idea of a kindness."
+        "say": "It says it's later than it is. That's my father's idea of being kind."
       }
     ]
   },

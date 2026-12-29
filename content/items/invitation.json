@@ -7,25 +7,25 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "'Colonel A. Fanshawe requests the pleasure of Mr. Grubb at dinner, this evening.' Engraved. The evening was printed before I was.",
+        "say": "'Colonel A. Fanshawe requests the pleasure of Mr. Grubb at dinner, this evening.' It's engraved! I'm the pleasure!",
         "repeat": [
-          "My name has been written in by hand, in a space left for whichever name it turned out to be.",
-          "It was waiting at the Registrar's before I had finished registering. I am trying to take that as a compliment."
+          "My name's in ink, in a gap. So they'd done all the rest before they knew who was coming.",
+          "It was waiting for me at the Registrar's before I'd finished filing. He must've been very keen."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Heavy card. It does not rustle. It announces.",
+        "say": "It's so thick that it doesn't rustle. It knocks.",
         "repeat": [
-          "Nothing.",
-          "Nothing. It has said 'this evening', and that was all it needed to say."
+          "It goes tock when you flick it. I've been flicking it.",
+          "I put it up to my ear. I could very nearly hear the soup."
         ]
       }
     ],
     "OPEN": [
       {
-        "say": "It is a card, engraved on one side. The other side is blank, which is the most honest thing about it."
+        "say": "It's only a card. There isn't an inside. I looked, in case there was more."
       }
     ]
   },

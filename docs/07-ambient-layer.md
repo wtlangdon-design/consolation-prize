@@ -73,14 +73,14 @@ is the whole of his character.
 
 | Verb | Line |
 |---|---|
-| `LOOK_AT` | "A person! I've decided to be polite about it. I'm polite to everyone; it's half my charm." |
-| `PICK_UP` | "No. I've thought about it for exactly as long as it deserves." |
-| `PUSH` | "I've never pushed anybody in my life, and I'm not starting on a street this muddy." |
-| `PULL` | "Pulling a stranger is how a man ends up known for something." |
-| `OPEN` | "They're already as open as they mean to be." |
-| `CLOSE` | "One does not close a person. One is closed *by* them, usually at cards." |
-| `USE` | "I wouldn't know where to begin, and the beginning is the part people object to." |
-| `LISTEN_TO` | "Breathing, and the particular silence of somebody deciding whether I am worth their afternoon." |
+| `LOOK_AT` | "It's a person! I've smiled. I'm waiting to see if it takes." |
+| `PICK_UP` | "No. We've only just met." |
+| `PUSH` | "I've never pushed anybody in my life. I'd only end up helping them up." |
+| `PULL` | "You can't go about pulling people. They start pulling back." |
+| `OPEN` | "You can't open people. You've got to wait." |
+| `CLOSE` | "I don't know how you'd close a person. I've had it done to me." |
+| `USE` | "I wouldn't know where to start, and they'd want to know why I had." |
+| `LISTEN_TO` | "They're breathing, and they're wondering what I'm doing." |
 
 ---
 

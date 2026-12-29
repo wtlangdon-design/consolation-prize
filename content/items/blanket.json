@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "Grievance's blanket, on loan. She knows.",
+        "say": "It's Grievance's blanket. She's lent it to me, and she told me so with her ears.",
         "repeat": [
-          "It is warmer than my coat and better kept than my room.",
-          "I will bring it back. I would like that written down somewhere she can read it."
+          "It's warmer than my coat, and it's cleaner than I am.",
+          "I'm going to bring it back. I've said so, out loud, in front of her."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Nothing. It smells of mule and moral authority.",
+        "say": "You can't hear a blanket. You can smell this one. It smells as if it's disappointed in me.",
         "repeat": [
-          "Wool, settling. It has been folded by an expert and unfolded by me.",
-          "Nothing. I have the sense of being watched from the stable."
+          "That's wool, settling. She folds it better than I do, and she hasn't got hands.",
+          "I've got the feeling that she can hear me holding it."
         ]
       }
     ]

@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "Colonel Fanshawe's wreath, on my arm, like a wheel going to be mended. SINCERELY, it says.",
+        "say": "It's Colonel Fanshawe's wreath. I've got it over my arm, like a wheel I'm taking to be mended. SINCERELY, it says.",
         "repeat": [
-          "It has already been to one funeral for a man the Colonel did not know. It may as well go to another.",
-          "The lilies are wax. I should have guessed. They will outlast us both."
+          "It's been to one funeral already, for a man the Colonel didn't know. It's getting very experienced.",
+          "They're wax, the lilies. I sniffed one. I ought to've known."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Wire and wax. It creaks like a gate.",
+        "say": "It creaks like a gate. That's the wire.",
         "repeat": [
-          "The ribbon, whispering one word.",
-          "Nothing. It is saving itself for the occasion."
+          "The ribbon's whispering. It only knows the one word.",
+          "It's saving itself. It's got another one to go to."
         ]
       }
     ]

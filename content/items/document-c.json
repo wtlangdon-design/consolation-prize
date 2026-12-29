@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "The Certificate of Contiguity. Document C. It certifies that my mud touches Mr. Mott's mud, which the whole town has known since the day I filed.",
+        "say": "It's the Certificate of Contiguity. It says my mud touches Mr. Mott's mud. Everybody knew that. Now it's got a seal on.",
         "repeat": [
-          "It took three pieces of paper to earn this one. That is the exchange rate here.",
-          "It entitled me to see a sheet of paper that says nothing. I have seen it. It said nothing."
+          "It took three bits of paper to get this one. I'm told that's about the going rate.",
+          "It got me in to see another bit of paper, and there wasn't anything on it. I came all this way with a pencil."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Paper, very stiff. It has been starched by procedure.",
+        "say": "It's so stiff that it won't even bend. Somebody's starched it.",
         "repeat": [
-          "Nothing.",
-          "Nothing. It has done the one thing it was for."
+          "It's had its one big day, and it's having a rest.",
+          "I knocked on it. It's the nearest thing I've got to a door."
         ]
       }
     ]

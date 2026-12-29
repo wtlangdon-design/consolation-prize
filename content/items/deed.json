@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "A deed to forty feet of ground, drawn by hand, the boundary described as 'from the stake, thereabouts.'",
+        "say": "It's the deed to Claim Two! That's forty feet of ground, and it starts 'from the stake, thereabouts.' It's very friendly, for a deed.",
         "repeat": [
-          "Claim Two. I have written Prosperity across the top myself, in pencil, which I am aware changes nothing.",
-          "Signed by Deke Vessel and witnessed by nobody at all."
+          "It only said Claim Two, so I've written PROSPERITY across the top. It's in pencil. I pressed hard.",
+          "Deke Vessel's signed it. There's a space for a witness, and it's still a space."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Paper. It cost me four dollars and my father's watch.",
+        "say": "It's paper. It cost me four dollars and my father's watch, so I'm listening very carefully.",
         "repeat": [
-          "Nothing.",
-          "Nothing. It is a legal document and it is not going to help me."
+          "It crackles. That's my forty feet, crackling!",
+          "It doesn't say much. I've started to wonder about that."
         ]
       }
     ]

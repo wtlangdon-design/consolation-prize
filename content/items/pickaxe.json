@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "A pickaxe. The head is loose, which is the only reason I could afford it.",
+        "say": "It's a pickaxe! The head's loose. That's how I could afford it.",
         "repeat": [
-          "Still loose. I have wedged it with a shim of pine and I am calling that repaired.",
-          "The head has come off twice. Both times it went forwards, which I choose to read as enthusiasm."
+          "It's still loose. I've jammed a bit of pine in, and I'm calling that mended.",
+          "It's come off twice, and it went forward both times. I've decided that it's keen."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "The head, shifting on the haft. It has an opinion about being carried.",
+        "say": "The head's wobbling about on the end. It doesn't like being carried.",
         "repeat": [
-          "Still shifting.",
-          "Nothing. It has settled, which worries me more."
+          "It's still wobbling. It's in F, more or less.",
+          "It's stopped wobbling. That's much worse."
         ]
       }
     ]

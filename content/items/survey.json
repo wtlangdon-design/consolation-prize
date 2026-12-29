@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "Madame Ozymandia's survey of Prosperity, on Form 12-C, in purple ink. It begins at the stake, thereabouts, and goes on with feeling.",
+        "say": "It's Madame Ozymandia's survey, all in purple ink. It starts 'at the stake, thereabouts,' and it only gets more excited from there.",
         "repeat": [
-          "'Thence along the line the rod preferred.' It is the first boundary I have seen with a preference.",
-          "It is nonsense on the correct form. I am told that is the stronger of the two."
+          "'Thence along the line the rod preferred.' I didn't know a rod could have a favorite.",
+          "It's nonsense, and it's on the right form. I'm told it's the form that counts."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "Paper. It smells of incense and two dollars.",
+        "say": "It smells of incense. I think it's still in a trance.",
         "repeat": [
-          "Nothing.",
-          "Nothing. It has said what the rod told it to, and it has no further instructions."
+          "It hums a bit, if you flap it. That might just be me.",
+          "It isn't saying any more. It'd be another two dollars."
         ]
       }
     ]

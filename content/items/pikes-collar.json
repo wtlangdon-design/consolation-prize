@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "A detachable collar, starched to the hardness of a plate. PIKE, E., inked inside it, in two scripts.",
+        "say": "It's a collar, and it's starched so hard that you could eat off it. It says PIKE, E., inside, and then it says it again in Mr. Sheng's writing.",
         "repeat": [
-          "All that while in a box, and not a crease. Mr. Sheng starches for the long term.",
-          "It was washed for a man who never came for it. It is the cleanest thing I carry, and it is not mine."
+          "It's been in a box all this time, and there isn't a crease in it. Mr. Sheng starches a thing so that it'll keep.",
+          "They washed it for him, and he never came. It's the cleanest thing I've got, and it isn't mine."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "It knocks, when I flick it. Linen should not knock.",
+        "say": "I flicked it, and it knocked. A collar oughtn't to knock.",
         "repeat": [
-          "Nothing. It is standing to attention.",
-          "A dry creak, when I bend it. I have stopped bending it."
+          "It's standing to attention. I've straightened up a bit, myself.",
+          "It creaks if you bend it. I've stopped bending it."
         ]
       }
     ]

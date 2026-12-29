@@ -81,8 +81,8 @@ Icons for all seven are asked for in the brief; until they are drawn the panel s
 - PICK UP, *again* — "One nail is a purchase. Two is carpentry, and I have nothing to build."
 
 **A NAIL** *(item)*
-**LOOK** 1 "One nail, out of a keg of every size mixed. I have no idea which size it is. Neither had the keg." · 2 "It is on my account at the mercantile, under EGGS and TONIC. My debts are becoming a household." · 3 "A nail wants a board and a reason. I have been carrying it about until it found both."
-**LISTEN** 1 "Nothing. It expects to be hit, like most of us here." · 2 "A thin note against the tuning fork. Iron, and sharp with it." · 3 "Nothing. One nail does not rattle. It takes company for that."
+**LOOK** 1 "It's a nail. They were all mixed up in the keg, so I don't know what size it is. It doesn't know either." · 2 "It's on my account, under the eggs and the tonic. I'm building up quite a list." · 3 "You can't do a thing with a nail on its own. You want a board, and you want a reason."
+**LISTEN** 1 "It's a nail. It's waiting to be hit. I know a few people like that." · 2 "It goes ting, on the fork. It's very high, and a bit cross." · 3 "It doesn't rattle. You need two."
 
 **PIKE'S MARKER** · USE THE LETTER, *with a nail, the memorial booked*
 - USE THE LETTER, *with a nail* — "A nail through the corner, tapped into Mr. Pike's board with the fork. Each tap is an A." "Delivered. Sealed, as my father sent it, by the hand of his son. It is only late." *"I shall not be wanting an introduction now. The town has met me."* → THE LETTER leaves inventory. A NAIL leaves inventory.
@@ -100,27 +100,27 @@ Icons for all seven are asked for in the brief; until they are drawn the panel s
 - PICK UP, *again* — "She can count. I do not care to learn how high."
 
 **A HANDFUL OF OATS** *(item)*
-**LOOK** 1 "Grievance's oats, a handful, loose in my pocket with everything else I owe for." · 2 "Good oats. She eats better than the hotel serves, and with less comment." · 3 "Fewer than there were. My pocket has a hole in it, and so, I begin to think, has my character."
-**LISTEN** 1 "A dry whisper, like a jury." · 2 "Nothing. Oats are patient. It is the mule who is not." · 3 "A trickle, down the lining of my coat."
+**LOOK** 1 "It's a handful of Grievance's oats. I've got them loose in my pocket, like a horse would." · 2 "They're very good oats. She eats better than I do, and she still complains." · 3 "There were more of these. I've got a hole in my pocket, and I've left a bit of a trail."
+**LISTEN** 1 "They whisper, when I walk. I think they're talking about me." · 2 "I gave my pocket a pat, and it pattered. I'm raining, inside." · 3 "There's a few gone down the lining. They live there now."
 
 **THE HEN** · USE A HANDFUL OF OATS
 - USE A HANDFUL OF OATS — "She eats out of my hand, briskly, like a clerk stamping forms." "She has taken the lot, and looked at the hand afterwards as though it had come up short." → A HANDFUL OF OATS leaves inventory.
 
 **THE CONTRACT** · PICK UP *(in place of doc 120's line)*
-- PICK UP, *the first time* — "A man who picks up a contract at this table has as good as read it aloud. I have picked up the parsley." → A SPRIG OF PARSLEY
-- PICK UP, *again* — "I have left it on its plate. I have left the plate nothing else."
+- PICK UP, *the first time* — "If you pick up a contract at this table, you've as good as signed it. So I've picked up the parsley." → A SPRIG OF PARSLEY
+- PICK UP, *again* — "I've left it on its plate. I've had its parsley."
 
 **A SPRIG OF PARSLEY** *(item)*
-**LOOK** 1 "The parsley off the Colonel's contract. It is the only part of that dinner I got away with." · 2 "Fresh, and curled, and grown under glass somewhere at great expense, to sit on a legal document." · 3 "It has not wilted. Nothing of the Colonel's does."
-**LISTEN** 1 "Nothing. It was a garnish. It was never asked its views." · 2 "A small green squeak, between my fingers." · 3 "Nothing. It is keeping fresh out of spite."
+**LOOK** 1 "It's the parsley off the Colonel's contract. It's the only bit of that dinner I got out with." · 2 "It's fresh, and it's curly, and somebody grew it under glass, to sit next to a signature." · 3 "It hasn't wilted. I don't think he lets things."
+**LISTEN** 1 "It was only there to look nice. Nobody asked it anything. I know how that feels." · 2 "It squeaked, when I pinched it." · 3 "It's still fresh. I think it's doing it on purpose."
 
 **THE TYPE CASE** · *the Clarion*
 - PICK UP, *the first time* — "The B is worn nearly flat, and my name has been spending it. I have taken one of the spent ones. I feel I have paid for it." → A CAPITAL B
 - PICK UP, *again* — "One B is a keepsake. Two is how he spells me already."
 
 **A CAPITAL B** *(item)*
-**LOOK** 1 "A capital B, in lead, cast backward and worn nearly flat. It has been in every edition I have." · 2 "Backward, it looks like nothing at all. That is the whole secret of the trade." · 3 "Lead. It is the weightiest remark the Clarion has made about me."
-**LISTEN** 1 "Nothing. It has been pressed into my name so often it has no more to say." · 2 "A dull click against the tuning fork. Lead does not ring. It was never meant to." · 3 "Nothing. One letter is not yet an opinion."
+**LOOK** 1 "It's a capital B, made of lead, and it's back to front. It's been in every paper I've been in." · 2 "You can't read it, this way on. You've got to hit a newspaper with it first." · 3 "It's lead. That's the heaviest thing anybody's ever said about me."
+**LISTEN** 1 "I asked it a question. It said, 'B.'" · 2 "It goes clunk, on the fork. It isn't musical. It's more of a talker." · 3 "There's only the one of it. You can't start a rumor with one."
 
 **THE COFFIN** · USE A CAPITAL B, *at the funeral*
 - USE A CAPITAL B — "A B for the lid, beside the name plate." "My name has had more B's out of this town than it ever had from my family. I return one, with the rest of me." → A CAPITAL B leaves inventory.
@@ -133,24 +133,24 @@ Icons for all seven are asked for in the brief; until they are drawn the panel s
 - PICK UP, *again* — "The other hundred and ninety-nine have owners with a pulse."
 
 **MR. PIKE'S COLLAR** *(item)*
-**LOOK** 1 "A detachable collar, starched to the hardness of a plate. PIKE, E., inked inside it, in two scripts." · 2 "All that while in a box, and not a crease. Mr. Sheng starches for the long term." · 3 "It was washed for a man who never came for it. It is the cleanest thing I carry, and it is not mine."
-**LISTEN** 1 "It knocks, when I flick it. Linen should not knock." · 2 "Nothing. It is standing to attention." · 3 "A dry creak, when I bend it. I have stopped bending it."
+**LOOK** 1 "It's a collar, and it's starched so hard that you could eat off it. It says PIKE, E., inside, and then it says it again in Mr. Sheng's writing." · 2 "It's been in a box all this time, and there isn't a crease in it. Mr. Sheng starches a thing so that it'll keep." · 3 "They washed it for him, and he never came. It's the cleanest thing I've got, and it isn't mine."
+**LISTEN** 1 "I flicked it, and it knocked. A collar oughtn't to knock." · 2 "It's standing to attention. I've straightened up a bit, myself." · 3 "It creaks if you bend it. I've stopped bending it."
 
 **THE COLLECTION PLATE** · *the church*
 - PICK UP, *the first time* — "It is bolted down, which I take to be doctrine informed by experience. The button in it is not. I have taken the button and left the doctrine." → A BUTTON
 - PICK UP, *again* — "Bolted down, and empty now. We have each been relieved of something."
 
 **A BUTTON** *(item)*
-**LOOK** 1 "A black bone button, out of the church's plate. Somebody gave it in place of a dime and felt every bit as generous." · 2 "Four holes and no coat. It has been in and out of that plate for years, I should think, like a deacon." · 3 "In a poor light the Reverend would have banked it. In this town it very nearly is money."
-**LISTEN** 1 "Nothing. A button says what it has to say by being missing from somewhere." · 2 "A click against the tuning fork. Bone." · 3 "Nothing. It is waiting for a coat."
+**LOOK** 1 "It's a black button, out of the church plate. It went in instead of a dime, and I expect the man looked just as holy." · 2 "It's got all its holes, and it hasn't got a coat. I should think it's been in and out of that plate for years." · 3 "In a bad light, you'd take it for money. That's what he was hoping."
+**LISTEN** 1 "It won't say whose it is. It's being very good about it." · 2 "It goes click, on the fork. That's bone." · 3 "Somewhere there's a man holding his coat shut."
 
 **THE KEY RACK** · *the hotel lobby, once he has a room*
 - PICK UP, *the first time* — "Number nineteen. Mine, by arrangement with a piano. The clerk watched it leave the rack as if it might not come back, which shows how little he knows of my alternatives." → MY ROOM KEY
 - PICK UP, *again* — "The other three belong to men I have never seen. I shall leave them their mystery."
 
 **MY ROOM KEY** *(item)*
-**LOOK** 1 "The key to number three, on a brass tag the size of a saucer, so that no guest may forget whose it is." · 2 "It would open any door in the hotel. I tried it in the wrong one, by accident, and it was delighted." · 3 "A key, to a room, with my things in it. I had not expected to find that affecting."
-**LISTEN** 1 "It swings against its tag. A small, landed sound." · 2 "Nothing. Brass keeps its counsel." · 3 "A chime against the tuning fork. Flat, naturally."
+**LOOK** 1 "It's the key to number three, on a brass tag as big as a saucer. You couldn't steal it. You could hardly carry it." · 2 "I tried it in the wrong door, by mistake, and the door opened! It fits all of them. I haven't told a soul." · 3 "It's my key, to my room, with my things in it. I didn't think a key could do that to a man."
+**LISTEN** 1 "It knocks on its tag when I walk. I sound expected." · 2 "Clunk. That's me, that is. That's the man in number three." · 3 "It rings, if you tap it with the fork. It's flat. It's still my favorite."
 
 **THE WARDROBE** · USE MY ROOM KEY
 - USE MY ROOM KEY, *the first time* — "It fits. It fits everything in this hotel; I have stopped being surprised." "Locked. It may check on somebody else tonight." → `T_WARDROBE_LOCKED`

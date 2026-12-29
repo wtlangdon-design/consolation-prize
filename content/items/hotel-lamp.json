@@ -7,19 +7,19 @@
   "responses": {
     "LOOK_AT": [
       {
-        "say": "The hotel's lamp, trimmed low by management and carried off by a guest. I mean to bring it back.",
+        "say": "It's the hotel's lamp, turned down low, the way they like it. I'm going to bring it back.",
         "repeat": [
-          "Half a reservoir of oil. Enough for forty feet down, if I am not sentimental about the way up.",
-          "The notice was tacked beside it, not to it. I have complied with the notice."
+          "It's half full of oil. That'll get me forty feet down. I haven't worked out up.",
+          "There was a notice about it, on the wall. I didn't take the notice."
         ]
       }
     ],
     "LISTEN_TO": [
       {
-        "say": "The flame, eating quietly. It has better manners than the pickaxe.",
+        "say": "That's the flame, having its supper. It's got very nice manners.",
         "repeat": [
-          "Oil, moving in the glass when I walk.",
-          "A small flutter. It does not care for holes."
+          "The oil slops about when I walk. I'm trying to walk flatter.",
+          "It fluttered. I don't think it likes holes. I've told it that there's only the one."
         ]
       }
     ]
