@@ -29,8 +29,8 @@ One voice, to doc 59. Each is a verb the room has never answered, on a thing tha
 ### F-2 · The chair: the lines
 
 **THE CHAIR** · *the barber's*
-- PULL, *the first time* — "The lever. It went flat at once, like a trap, and came up again slowly, like a trap being set. I have learned the word 'reclines' from the outside. I gather that is a first." → `T_CHAIR_TRIED`
-- PULL, *again* — "It has shown me what it does. I do not need showing whom it does it to."
+- PULL, *the first time* — "I pulled the lever, and the whole chair went flat, all at once, like a trap! Then it went up again, slowly, like a man setting one. I'm so glad I was out here." → `T_CHAIR_TRIED`
+- PULL, *again* — "It's shown me what it does. I don't need to see who it does it to."
 
 ### F-3 · The measuring wall: the lines
 

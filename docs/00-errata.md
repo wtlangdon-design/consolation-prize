@@ -9068,3 +9068,14 @@ The lobby was the November sample (errata 343), written before Thad had loosened
 - **The keys are not counted** (forty said, eight drawn), and the Act III line loses "Forty keys." Its PICK UP no longer says one is his before he has a room.
 
 Lesson: `tests/piano-stays-tuned.test.mjs`, which fails on main; `tests/contractions.test.mjs` holds the lobby too.
+
+## 396 · The boarding house, the barber's and the photographer's in Thad's voice (Tyler, 2026-12-28: "next", then "Approve")
+
+A hundred and thirty-eight lines, approved as drafted (project, `claude/room-lines-boarding-barbers-photographers-draft.md`), changed where they stood in docs 105 and 123. Doc 07's Part Three lines for these rooms are superseded.
+
+- **Corrected to the plates:** the boarding house piano is open; the queen looks aside; the fire is coal; there are no sugar tongs, and there is a second teapot; five boots stand by the stairs, and he counts them. The barber's strop slaps the wall and not the chair; the mirror is not turned; the tray has no cloth. The camera's cap is off, and it is night outside the studio.
+- **The stock portraits are one man,** as the photographer says (doc 07 #10), in every line. They were four dozen strangers in the first.
+
+**The rooms had been called finished when they were not** (errata 393, "the last five rooms"): the tests only looked at rooms already on their list. Every room file is now on one of two lists, and the second says why.
+
+Lesson: `tests/every-room-accounted.test.mjs`, with `tests/data/voice-other-rooms.json`: a room on neither list, or on both, fails.

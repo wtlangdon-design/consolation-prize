@@ -116,25 +116,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A leather strop on a hook, polished to a mirror down the middle by ten thousand strokes.",
+            "say": "There are two straps, a pale one and a dark one.",
             "repeat": [
-              "Two straps, one canvas, one leather. Canvas first, then leather. He showed me, though I hadn't asked.",
-              "The leather is darker where his hand holds it. He has stood in exactly that place for years."
+              "The dark one's gone all shiny down the middle. That's a lot of chins.",
+              "He's hung it where you can see it from the chair. I don't believe that's an accident."
+            ],
+            "then": [
+              "He does the pale one first, and then he does the dark one. He showed me. I hadn't asked."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "It swings a little when the door goes, and slaps the chair once, like a reminder.",
+            "say": "It slapped the wall when the door went. I sat up, and I wasn't even sitting down.",
             "repeat": [
-              "Slap, swing, still.",
-              "Nothing. The strop is between shaves, like the rest of us."
+              "Slap. Then it swings a bit. Then it waits.",
+              "It's stopped. I liked it better when I knew what it was up to."
             ]
           }
         ]
       },
       "overrides": {
-        "PULL": "It pulls back. Strops do. I let go before it made a point of it."
+        "PULL": "I pulled it, and it pulled back! I let go first. I know when I'm outclassed."
       },
       "walkTo": {
         "x": 905,
@@ -155,25 +158,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A jar on the shelf, which I am not going to look in. I have decided.",
+            "say": "There's a jar up there, and I won't be looking in it. I have decided.",
             "repeat": [
-              "I looked in the jar. I'd like to go back to not having looked in the jar.",
-              "The jar. I know what's in it now, and the jar knows I know."
+              "I looked in the jar. I'd like to go back to before I'd looked in the jar.",
+              "We know about each other now, me and the jar."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A faint clink from inside when the floor moves. I'm not going to think about what clinks.",
+            "say": "Something clinked in there when the floor moved.",
             "repeat": [
-              "Clink.",
-              "I'm not listening to the jar any more. The jar has had enough of my attention."
+              "Clink. Buttons.",
+              "I've stopped listening to the jar. It hasn't stopped clinking."
+            ],
+            "then": [
+              "I'm choosing to believe it's buttons."
             ]
           }
         ]
       },
       "overrides": {
-        "OPEN": "No. I have looked in the jar. I am not going in the jar."
+        "OPEN": "No. I've looked. Looking's as far as we go."
       },
       "walkTo": {
         "x": 1595,
@@ -194,19 +200,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "SHAVE 2 BITS. TOOTH 4 BITS. LIMB $1. The limb is the bargain, which worries me.",
+            "say": "SHAVE 2 BITS. TOOTH 4 BITS. LIMB $1.",
             "repeat": [
-              "No price for a haircut. Either it's free, or he doesn't do them, and I'm afraid to find out which.",
-              "Someone has scratched a name under LIMB, and then scratched it out again. I hope he kept the limb."
+              "It doesn't say anything about a haircut. He's a barber! I'd ask, but then we'd be talking about it.",
+              "There's a name scratched in, under LIMB, and then it's been scratched out again. Well done, that man."
+            ],
+            "then": [
+              "The limb's the bargain, and that's what worries me."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. The prices speak for themselves, and loudly.",
+            "say": "It taps on the wall in the draft. Two bits. Four bits. A dollar.",
             "repeat": [
-              "The board tapping against the wall in the draft: two bits, four bits, a dollar.",
-              "Nothing. It's said its prices. It doesn't haggle."
+              "Nothing. It's told me its prices, and it's letting me think.",
+              "It's tapping again. I'm not bidding."
             ]
           }
         ]
@@ -230,19 +239,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A mirror, with a crack running across it at about the height of a nervous man's chin.",
+            "say": "There's a crack in it, right the way across. I'd like to know which customer that was.",
             "repeat": [
-              "Me, in a barber's mirror, looking like a man who needs a shave and is going to think about it first.",
-              "The crack goes right through my reflection's neck. I've decided not to read anything into it."
+              "That's me! I look like a man who needs a shave. I look like a man who's just read the prices, too.",
+              "If I stand just here, the crack goes right across my neck. So I've moved."
+            ],
+            "then": [
+              "No, I wouldn't."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. The mirror keeps its opinions on its face.",
+            "say": "It's very discreet. It's seen every man in this town with his mouth open.",
             "repeat": [
-              "Nothing. It's turned to the wall a little, as if it had seen enough.",
-              "Nothing. Mirrors are the only thing in Consolation that never argue."
+              "Not a sound out of it. It's cracked once already, and it's being careful.",
+              "I listened to a mirror. That's what this room does to a person."
             ]
           }
         ]
@@ -266,25 +278,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Instruments. I have identified the razor. I am choosing not to identify the others.",
+            "say": "There are seven of them, and one's the razor.",
             "repeat": [
-              "Laid out in a row from small to alarming. The razor is at the small end, which is the only comfort the tray offers.",
-              "Everything on it has been cleaned. I can tell, because it has been cleaned the way you clean something you've used."
+              "They're all laid out in a row, from small to dreadful. I'm keeping down the small end.",
+              "They're clean! He's very particular. I do wish I didn't keep wondering what they looked like before."
+            ],
+            "then": [
+              "I'd rather not be introduced to the other six."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. They are extremely still.",
+            "say": "They're lying very still. They've got all the time in the world.",
             "repeat": [
-              "Steel settling on cloth when I lean on the shelf.",
-              "Nothing. I've stepped back. That will do."
+              "One of them rolled. It only went an inch, but it went towards me.",
+              "I've stepped back. I can hear them not minding."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "I'd rather the instruments stayed with a man who knows which is which."
+        "PICK_UP": "I'd only pick up the wrong one. As far as I can tell, there are six wrong ones."
       },
       "walkTo": {
         "x": 1623,
@@ -305,22 +320,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "One chair, for shaves, teeth and limbs alike. The arms have straps.",
+            "say": "It's one chair, and it does for shaves, and teeth, and limbs.",
             "repeat": [
-              "There is a bucket beside it. The bucket is for the teeth, I hope.",
-              "It reclines with a lever. Every man who has sat in it has learned the word 'reclines' the hard way."
+              "There's a bucket next to it. I looked, and it's empty. I've never been so pleased with a bucket.",
+              "There's a rest for your head, and there's a rest for your feet. It's the most comfortable thing I've ever been afraid of."
             ],
             "then": [
-              "I'm told the straps are for the teeth."
+              "There are straps on the arms. I'm told they're for the teeth."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The leather creaking as it settles. It has heard every kind of language a man knows.",
+            "say": "The leather creaked. Nobody's touched it.",
             "repeat": [
-              "A spring, deep inside, sighing at the very idea of me.",
-              "Nothing. It's waiting with the patience of a thing that always gets its man."
+              "Something sighed, deep down in the seat. I'd only walked past!",
+              "Not a sound now. It's very patient, for furniture."
             ]
           }
         ],
@@ -329,7 +344,7 @@
             "when": {
               "T_CHAIR_TRIED": false
             },
-            "say": "The lever. It went flat at once, like a trap, and came up again slowly, like a trap being set. I have learned the word 'reclines' from the outside. I gather that is a first.",
+            "say": "I pulled the lever, and the whole chair went flat, all at once, like a trap! Then it went up again, slowly, like a man setting one. I'm so glad I was out here.",
             "set": {
               "T_CHAIR_TRIED": true
             },
@@ -339,13 +354,13 @@
             "when": {
               "T_CHAIR_TRIED": true
             },
-            "say": "It has shown me what it does. I do not need showing whom it does it to.",
+            "say": "It's shown me what it does. I don't need to see who it does it to.",
             "sceneLine": "docs/123-five-more-things-to-find.md::### F-2 · The chair: the lines · **THE CHAIR** · *the barber's* - PULL, *again*"
           }
         ]
       },
       "overrides": {
-        "USE": "I'd sit in it, but he'd take it as a request."
+        "USE": "I'd sit down, but he'd take it as an order."
       },
       "walkTo": {
         "x": 1053,

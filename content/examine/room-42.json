@@ -11,91 +11,91 @@
     {
       "name": "THE TRAY",
       "LOOK_AT": [
-        "Instruments. I have identified the razor. I am choosing not to identify the others.",
-        "Laid out in a row from small to alarming. The razor is at the small end, which is the only comfort the tray offers.",
-        "Everything on it has been cleaned. I can tell, because it has been cleaned the way you clean something you've used."
+        "There are seven of them, and one's the razor. I'd rather not be introduced to the other six.",
+        "They're all laid out in a row, from small to dreadful. I'm keeping down the small end.",
+        "They're clean! He's very particular. I do wish I didn't keep wondering what they looked like before."
       ],
       "LISTEN_TO": [
-        "Nothing. They are extremely still.",
-        "Steel settling on cloth when I lean on the shelf.",
-        "Nothing. I've stepped back. That will do."
+        "They're lying very still. They've got all the time in the world.",
+        "One of them rolled. It only went an inch, but it went towards me.",
+        "I've stepped back. I can hear them not minding."
       ],
       "overrides": {
-        "PICK_UP": "I'd rather the instruments stayed with a man who knows which is which."
+        "PICK_UP": "I'd only pick up the wrong one. As far as I can tell, there are six wrong ones."
       }
     },
     {
       "name": "THE CHAIR",
       "LOOK_AT": [
-        "One chair, for shaves, teeth and limbs alike. The arms have straps. I'm told the straps are for the teeth.",
-        "There is a bucket beside it. The bucket is for the teeth, I hope.",
-        "It reclines with a lever. Every man who has sat in it has learned the word 'reclines' the hard way."
+        "It's one chair, and it does for shaves, and teeth, and limbs. There are straps on the arms. I'm told they're for the teeth.",
+        "There's a bucket next to it. I looked, and it's empty. I've never been so pleased with a bucket.",
+        "There's a rest for your head, and there's a rest for your feet. It's the most comfortable thing I've ever been afraid of."
       ],
       "LISTEN_TO": [
-        "The leather creaking as it settles. It has heard every kind of language a man knows.",
-        "A spring, deep inside, sighing at the very idea of me.",
-        "Nothing. It's waiting with the patience of a thing that always gets its man."
+        "The leather creaked. Nobody's touched it.",
+        "Something sighed, deep down in the seat. I'd only walked past!",
+        "Not a sound now. It's very patient, for furniture."
       ],
       "overrides": {
-        "USE": "I'd sit in it, but he'd take it as a request."
+        "USE": "I'd sit down, but he'd take it as an order."
       }
     },
     {
       "name": "THE STROP",
       "LOOK_AT": [
-        "A leather strop on a hook, polished to a mirror down the middle by ten thousand strokes.",
-        "Two straps, one canvas, one leather. Canvas first, then leather. He showed me, though I hadn't asked.",
-        "The leather is darker where his hand holds it. He has stood in exactly that place for years."
+        "There are two straps, a pale one and a dark one. He does the pale one first, and then he does the dark one. He showed me. I hadn't asked.",
+        "The dark one's gone all shiny down the middle. That's a lot of chins.",
+        "He's hung it where you can see it from the chair. I don't believe that's an accident."
       ],
       "LISTEN_TO": [
-        "It swings a little when the door goes, and slaps the chair once, like a reminder.",
-        "Slap, swing, still.",
-        "Nothing. The strop is between shaves, like the rest of us."
+        "It slapped the wall when the door went. I sat up, and I wasn't even sitting down.",
+        "Slap. Then it swings a bit. Then it waits.",
+        "It's stopped. I liked it better when I knew what it was up to."
       ],
       "overrides": {
-        "PULL": "It pulls back. Strops do. I let go before it made a point of it."
+        "PULL": "I pulled it, and it pulled back! I let go first. I know when I'm outclassed."
       }
     },
     {
       "name": "THE JAR",
       "LOOK_AT": [
-        "A jar on the shelf, which I am not going to look in. I have decided.",
-        "I looked in the jar. I'd like to go back to not having looked in the jar.",
-        "The jar. I know what's in it now, and the jar knows I know."
+        "There's a jar up there, and I won't be looking in it. I have decided.",
+        "I looked in the jar. I'd like to go back to before I'd looked in the jar.",
+        "We know about each other now, me and the jar."
       ],
       "LISTEN_TO": [
-        "A faint clink from inside when the floor moves. I'm not going to think about what clinks.",
-        "Clink.",
-        "I'm not listening to the jar any more. The jar has had enough of my attention."
+        "Something clinked in there when the floor moved. I'm choosing to believe it's buttons.",
+        "Clink. Buttons.",
+        "I've stopped listening to the jar. It hasn't stopped clinking."
       ],
       "overrides": {
-        "OPEN": "No. I have looked in the jar. I am not going in the jar."
+        "OPEN": "No. I've looked. Looking's as far as we go."
       }
     },
     {
       "name": "THE MIRROR",
       "LOOK_AT": [
-        "A mirror, with a crack running across it at about the height of a nervous man's chin.",
-        "Me, in a barber's mirror, looking like a man who needs a shave and is going to think about it first.",
-        "The crack goes right through my reflection's neck. I've decided not to read anything into it."
+        "There's a crack in it, right the way across. I'd like to know which customer that was. No, I wouldn't.",
+        "That's me! I look like a man who needs a shave. I look like a man who's just read the prices, too.",
+        "If I stand just here, the crack goes right across my neck. So I've moved."
       ],
       "LISTEN_TO": [
-        "Nothing. The mirror keeps its opinions on its face.",
-        "Nothing. It's turned to the wall a little, as if it had seen enough.",
-        "Nothing. Mirrors are the only thing in Consolation that never argue."
+        "It's very discreet. It's seen every man in this town with his mouth open.",
+        "Not a sound out of it. It's cracked once already, and it's being careful.",
+        "I listened to a mirror. That's what this room does to a person."
       ]
     },
     {
       "name": "THE PRICE BOARD",
       "LOOK_AT": [
-        "SHAVE 2 BITS. TOOTH 4 BITS. LIMB $1. The limb is the bargain, which worries me.",
-        "No price for a haircut. Either it's free, or he doesn't do them, and I'm afraid to find out which.",
-        "Someone has scratched a name under LIMB, and then scratched it out again. I hope he kept the limb."
+        "SHAVE 2 BITS. TOOTH 4 BITS. LIMB $1. The limb's the bargain, and that's what worries me.",
+        "It doesn't say anything about a haircut. He's a barber! I'd ask, but then we'd be talking about it.",
+        "There's a name scratched in, under LIMB, and then it's been scratched out again. Well done, that man."
       ],
       "LISTEN_TO": [
-        "Nothing. The prices speak for themselves, and loudly.",
-        "The board tapping against the wall in the draft: two bits, four bits, a dollar.",
-        "Nothing. It's said its prices. It doesn't haggle."
+        "It taps on the wall in the draft. Two bits. Four bits. A dollar.",
+        "Nothing. It's told me its prices, and it's letting me think.",
+        "It's tapping again. I'm not bidding."
       ]
     }
   ]

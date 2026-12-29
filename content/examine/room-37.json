@@ -11,104 +11,104 @@
     {
       "name": "THE ANTIMACASSARS",
       "LOOK_AT": [
-        "Lace, on every chair, four hundred miles from anywhere. Somebody carried these here on purpose.",
-        "Every chair has one, and every one is starched. Two women in a mining camp starch lace. I'd follow them into battle.",
-        "Somebody has darned one, so neatly I only found it by looking for a flaw. There's always one."
+        "That's lace, on both the chairs! Somebody carried that four hundred miles, over a mountain, so that a chair could look nice.",
+        "They've starched it. There are men out there living in holes, and they've starched the lace. I'd follow those two into battle.",
+        "One of them's been darned. I only found it because I was looking for something wrong. I do that. I'm sorry I did."
       ],
       "LISTEN_TO": [
-        "Nothing. This is the quietest room in the territory.",
-        "Nothing. Not even the chairs creak. They wouldn't dare.",
-        "Nothing. This room is quiet on purpose, and it works."
+        "This is the quietest room in the territory. I'm whispering, and I haven't even said anything.",
+        "Not a creak. Those chairs know who's in charge.",
+        "Nothing. I believe they've starched that as well."
       ]
     },
     {
       "name": "THE PIANO",
       "LOOK_AT": [
-        "An upright with its lid shut and a doily on top. It looks like a piano that is kept, not played.",
-        "Rosewood, polished. There is a hymnal on the stand and a vase on the lid, and neither has been moved to play it.",
-        "A tuner's card is tucked in the music rest. Not mine. Somebody out here was in the trade before me, and good at it."
+        "There's lace on top, and there's a vase on the lace, and the keys are as clean as a whistle. That piano's better dressed than I am.",
+        "There's a hymnbook on the stand, and it's shut. They're ready for company. It's the company that isn't ready.",
+        "There's a tuner's card, tucked in the hymnbook. It isn't one of mine. Somebody out here was in the trade before me, and they were good."
       ],
       "LISTEN_TO": [
-        "…It's *correct*. Somebody paid to have this done properly. I may need a moment.",
-        "In tune. I keep checking. It keeps being in tune.",
-        "Nothing out of place in it anywhere. I'd like to shake whoever did it by the hand."
+        "…It's right. It's all right, every string of it. I may need a minute.",
+        "I keep checking. It keeps being in tune.",
+        "I've been listening for what's wrong with it, and there isn't anything! I'd like to shake somebody by the hand."
       ],
       "overrides": {
-        "USE": "It doesn't need me. I've never been so glad to be unnecessary."
+        "USE": "I played one note, and it was perfect. I thanked it, and I put my hands back in my pockets."
       }
     },
     {
       "name": "THE FIRE",
       "LOOK_AT": [
-        "A fire in a grate with a brass fender, and a coal scuttle that has been polished. The coal has not.",
-        "The fire irons hang in order of size. Somebody in this room runs a tight hearth.",
-        "The only fire in town that isn't also cooking something, drying something or melting something down."
+        "That's a proper fire, with a brass rail round it, and they've polished the coal scuttle! They've left the coal as it was.",
+        "The fire irons are all hung up in a row. If I moved one, I believe a bell would ring somewhere.",
+        "Most of the fires I've met out here were cooking something, or drying something. This one's just being a fire."
       ],
       "LISTEN_TO": [
-        "A good fire, ticking. It is the first one I've heard in this town that isn't complaining.",
-        "A log shifting and the flame deciding where to go next.",
-        "Coal settling, warm and unhurried, like a cat."
+        "That's a good fire. It's the first one I've heard out here that isn't complaining.",
+        "The coals shifted, very quietly, and then they waited to see if anybody'd noticed.",
+        "It's settling down, all warm and slow, like a cat. I'd love to be asked to stay."
       ]
     },
     {
       "name": "THE PORTRAIT OF A QUEEN",
       "LOOK_AT": [
-        "A queen, in an oval frame, looking down on the parlor as if she owned the boarding house. She may.",
-        "A print of a painting of a queen, framed, and dusted on top of the frame. That is real devotion.",
-        "She hangs straight. In Consolation that makes her the most upright thing for miles."
+        "It's a queen! She's looking the other way, and I've stood up straight all the same.",
+        "Somebody's dusted the top of that frame. You can't even see the top of that frame. That's devotion.",
+        "She's got her eye on the stairs. I wouldn't care to be late for breakfast."
       ],
       "LISTEN_TO": [
-        "Nothing. She is not amused, and she is not going to say so twice.",
-        "Nothing. Her expression suggests silence is expected.",
-        "The wire behind the frame, ticking against its nail as the fire warms the wall."
+        "Not a word. You can tell she's had lessons.",
+        "The wire's ticking. The wall's got warm, and she's far too well brought up to mention it.",
+        "I said hello. She's considering it."
       ]
     },
     {
       "name": "THE RUG",
       "LOOK_AT": [
-        "A proper rug, red and blue, with a border. I have wiped my boots on the step three times, and I'm still afraid of it.",
-        "A border of flowers nobody in the territory has ever seen growing. It came a long way to be walked round.",
-        "There's a path worn round the edge of it. Everyone in this house walks round the rug."
+        "That's a real rug, red and blue, with a border and everything. I've wiped my boots three times, and I still don't feel I've earned it.",
+        "I don't know those flowers. They don't grow here, and they don't grow in Providence. They've come a very long way to be walked round.",
+        "Everybody goes round it. I meant to, and I forgot, and I've told it I'm sorry."
       ],
       "LISTEN_TO": [
-        "Nothing. A rug this good swallows footsteps whole.",
-        "Nothing. Even my boots are behaving.",
-        "Nothing. I've walked round it too, now."
+        "It swallows a footstep whole. You could lose a man in here, and never hear him go.",
+        "My boots aren't making a sound. They've never done that for me.",
+        "I tried a corner of it, just to see. There wasn't a sound. I got off again."
       ],
       "overrides": {
-        "PICK_UP": "I would sooner pick up a sleeping bear, and with more confidence."
+        "PICK_UP": "I'd sooner pick up a bear. You know where you are with a bear."
       }
     },
     {
       "name": "THE STAIRS",
       "LOOK_AT": [
-        "Stairs to the rooms. Forty men up there at six dollars the week, and not one of them allowed in this parlor.",
-        "A sign at the bottom: GENTLEMEN WILL REMOVE THEIR BOOTS. A row of boots under it, all removed.",
-        "The banister is polished. Nobody leans on it, because the sign says nothing about leaning and nobody wants to find out."
+        "That's where the lodgers go. They're not allowed in here, by the look of it, and I am! Nobody's asked me about money yet.",
+        "GENTLEMEN WILL REMOVE THEIR BOOTS. And they have! There are five boots down here. I've counted them twice.",
+        "The banister's been polished, and there isn't a fingerprint on it. The sign doesn't say you can't. I expect they're all too frightened to ask."
       ],
       "LISTEN_TO": [
-        "Boots overhead, being taken off carefully. The house has rules, and the rules have ears.",
-        "Somebody upstairs, snoring in a respectable way.",
-        "A door closing very gently. The whole house closes doors gently."
+        "That's somebody up there in his socks, being careful.",
+        "There's a snore. It's a very considerate one. It stops at the door.",
+        "A door's just been shut up there, as softly as you could shut one. I do wonder what became of the man who slammed it."
       ],
       "overrides": {
-        "USE": "Lodgers only, and boots off. I am neither, and I'm attached to my boots."
+        "USE": "It's lodgers only, and it's boots off, and I'm attached to my boots. There's a man up there already who can't find his other one."
       }
     },
     {
       "name": "THE TEA THINGS",
       "LOOK_AT": [
-        "A china pot, cups and a sugar bowl with tongs. Tongs. In Consolation.",
-        "The cups are a set. Every one of them matches. I have not seen two things match in this town since I arrived.",
-        "A tea cosy on the pot, knitted, in the shape of a hen. I have never respected a hen so much."
+        "That teapot's wearing a hen! It's knitted, with a little red comb. I've never respected a hen so much.",
+        "There's the big teapot, and there's a small one next to it. I think it's learning.",
+        "The cups match! There are two of them, and they're the same as each other. I'd forgotten things did that."
       ],
       "LISTEN_TO": [
-        "A spoon turning in a cup, and then stopping, because I am being looked at.",
-        "The pot ticking as it cools.",
-        "Nothing. The cups wait in their saucers like guests who know their place."
+        "A cup settled in its saucer, and then it stopped. I'm being looked at.",
+        "It's cooling down in there, under the hen. It ticks.",
+        "There was a chink of china. It's a very small noise, with very good manners."
       ],
       "overrides": {
-        "PICK_UP": "Not without being asked. And I can tell already that I will not be asked."
+        "PICK_UP": "You don't pick up a cup in here. You get offered one. I've been standing near it, in case."
       }
     }
   ]
