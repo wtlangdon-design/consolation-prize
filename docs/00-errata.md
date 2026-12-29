@@ -9058,3 +9058,13 @@ Errata 393 called the room descriptions finished. A count of stiff phrasing foun
 The statute still names three persons who may pass, the scrap in the ash pile still reads BOSTON, and every line gated on a state is untouched. Three retired quotations join `proofs/written-not-built.json` with their reasons.
 
 Lesson: `tests/contractions.test.mjs`: a room on the voice-passed list says "it's". It fails on all three as they were. The hotel lobby, approved as written, is not held to it.
+
+## 395 · The hotel lobby again, and the piano that stayed wrong (Tyler, 2026-12-28: "Hotel lobby", then "Approve")
+
+The lobby was the November sample (errata 343), written before Thad had loosened up, and by errata 394 it sounded stiffer than the rooms round it. Redrafted to match, approved as drafted (project, `claude/room-lines-hotel-lobby-draft.md`) and in the game word for word. It supersedes errata 343's words, not its rules.
+
+- **The parlor piano knows it has been tuned.** Tuning it earns the room (A2), and LISTEN went on saying "Still wrong. The A is the worst." It has three looks and three listens for afterwards (doc 134; `reference/act-line-gates.json`, on `T_ROOM_GRANTED`).
+- **Corrected to the plate:** the stove is lit, and was cold and empty; the settee is green, and was blue; the stairs are carpeted throughout, and the carpet ran out on the fourth; the street door has no bell and no mat; the spittoon stands on boards.
+- **The keys are not counted** (forty said, eight drawn), and the Act III line loses "Forty keys." Its PICK UP no longer says one is his before he has a room.
+
+Lesson: `tests/piano-stays-tuned.test.mjs`, which fails on main; `tests/contractions.test.mjs` holds the lobby too.

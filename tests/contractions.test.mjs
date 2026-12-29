@@ -4,8 +4,7 @@
  * registrar (one in eight). A few are right -- a pause leans on them -- so this is a share, not a ban: in a room on
  * tests/data/voice-passed-rooms.json, fewer than one ungated look or listen in ten is written the long way.
  * Proved against the defect: on main before errata 394 the three fail with 20%, 22% and 18%.
- * The hotel lobby is not held to it: its words are Tyler's approved sample (2026-11-15, "Approve it all"), and nothing
- * approved is reworded to please a count.
+ * The hotel lobby, the November sample, was redrafted to match (errata 395) and is held to it too.
  */
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -26,8 +25,8 @@ export function share(room) {
   return said ? long / said : 0;
 }
 
-const APPROVED_AS_WRITTEN = new Set(['hotel-lobby']);
-for (const file of Object.keys(read('./data/voice-passed-rooms.json')).filter((one) => !APPROVED_AS_WRITTEN.has(one))) {
+
+for (const file of Object.keys(read('./data/voice-passed-rooms.json'))) {
   test(`${file}: Thad talks, he does not recite`, () => {
     const part = share(read(`../content/rooms/${file}.json`));
     assert.ok(part < 0.1, `${Math.round(part * 100)}% of its lines are written the long way`);

@@ -541,6 +541,34 @@
     ],
     "doc": "docs/134-lines-approved-in-december.md"
    }
+  ],
+  "hotel_lobby": [
+   {
+    "target": "parlor_piano",
+    "verb": "LOOK_AT",
+    "when": {
+     "T_ROOM_GRANTED": true
+    },
+    "lines": [
+     "That's my piano. It isn't, but I know every string in it.",
+     "DONATED BY THE CONSOLATION IMPROVEMENT COMPANY. Then there's a bit of room underneath. TUNED BY T. GRUBB would just about go in there.",
+     "The dust's gone off the keys! That was me. I'd like to think that somebody'll come and put some fingerprints on it."
+    ],
+    "doc": "docs/134-lines-approved-in-december.md"
+   },
+   {
+    "target": "parlor_piano",
+    "verb": "LISTEN_TO",
+    "when": {
+     "T_ROOM_GRANTED": true
+    },
+    "lines": [
+     "A cart went by, and they all hummed, and they all agreed! I looked round to see who else had heard.",
+     "That's an A. That's a real one. It's four hundred and forty, and it's mine.",
+     "It's just standing there, being in tune. I could listen to that all night, and I've got a room to do it in."
+    ],
+    "doc": "docs/134-lines-approved-in-december.md"
+   }
   ]
  }
 }

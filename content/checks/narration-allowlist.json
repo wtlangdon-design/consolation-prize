@@ -367,10 +367,6 @@
       "why": "found by the first run, errata 226; awaiting the voice pass"
     },
     {
-      "text": "somebody laughing",
-      "why": "found by the first run, errata 226; awaiting the voice pass"
-    },
-    {
       "text": "thousand miles",
       "why": "found by the first run, errata 226; awaiting the voice pass"
     },
@@ -408,10 +404,6 @@
     },
     {
       "text": "six years",
-      "why": "Found when the check review bounded phrases at commas and stops (Tyler, 2026-11-18: \"do all four\"). Before, a phrase that ended a sentence was found only when the next sentence began with a stopword. Not ruled: waiting for the voice pass to judge."
-    },
-    {
-      "text": "somebody spent",
       "why": "Found when the check review bounded phrases at commas and stops (Tyler, 2026-11-18: \"do all four\"). Before, a phrase that ended a sentence was found only when the next sentence began with a stopword. Not ruled: waiting for the voice pass to judge."
     },
     {
