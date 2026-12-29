@@ -115,27 +115,27 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "An ore cart on its side, one wheel in the air.",
+            "say": "It's a cart, lying on its side with its wheel in the air, like a dog who's pleased to see you.",
             "repeat": [
-              "Empty. Whoever pushed it this far gave up at the same junction I'm standing at.",
-              "There's a name chalked on it: MAY. A woman or a month. Either way, she's gone."
+              "It's empty. He'd pushed it all this way, and he got to just where I'm standing, and he couldn't make up his mind either.",
+              "It's got a name on it, in chalk. MAY. That's either a lady, or it's when they gave up."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The wheel ticking round when I touch it, slower, then stopped.",
+            "say": "The wheel ticks round when you touch it, and then it thinks about it, and then it stops.",
             "repeat": [
-              "Quiet. It's been waiting a long while for somebody to make up their mind.",
-              "A drip into its bed, where the rust has made a little cup."
+              "It's very quiet. It's been a long time waiting for a decision.",
+              "There's a drip, going into it. It sounds like a very small bell."
             ]
           }
         ]
       },
       "overrides": {
-        "PUSH": "I tried to set it on its wheels. It went back on its side, where it's comfortable.",
-        "TALK_TO": "I asked May which way she went. She kept it to herself. I'd want the same, if I were May.",
-        "USE": "I could climb in and go somewhere. It's on its side, and I'm a grown man. Two good reasons."
+        "PUSH": "I got it up on its wheels, and it lay down again. I think it's happier.",
+        "TALK_TO": "I asked May which way she went. She wouldn't tell me. I'd want the same, if I were May.",
+        "USE": "I could get in, and go somewhere. It's on its side, though, and then so would I be."
       },
       "walkTo": {
         "x": 1020,
@@ -159,19 +159,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Back toward the two rocks.",
+            "say": "That's the way back to the two rocks.",
             "repeat": [
-              "I could go back and apologize to the small rock. I won't, but I could.",
-              "Back to the rocks. The small one will be pleased to see me."
+              "I could go back and say sorry to the small one. I won't. But I could.",
+              "The small rock'll be pleased to see me. I think the big one's forgotten."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A trickle of grit, back toward the rocks.",
+            "say": "There's something trickling, back toward the rocks.",
             "repeat": [
-              "Quiet, back there, and getting no louder.",
-              "A drip, back there, keeping time."
+              "It's quiet back there, and it isn't getting any louder.",
+              "There's a drip, back there, keeping time."
             ]
           }
         ]
@@ -199,19 +199,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A passage into the dark, timbered, the width of a man and a half.",
+            "say": "There's a way in, into the dark, with timbers. It's about as wide as a man and a half.",
             "repeat": [
-              "Exactly like the other one. I've checked twice.",
-              "I counted the timbers. Seven. I'm not going to count the other side."
+              "It's just like the other one. I've looked twice.",
+              "There are seven timbers. I'm not going to count the other side."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A drip, somewhere down it.",
+            "say": "There's a drip, somewhere down it.",
             "repeat": [
-              "Still air. It isn't telling.",
-              "Still air, and a drip. Nothing to choose by."
+              "The air's still. It isn't telling.",
+              "It's still air, and it's a drip. That's no help to anybody."
             ]
           }
         ]
@@ -295,19 +295,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A passage into the dark, timbered, the same width as its neighbor.",
+            "say": "There's a way in, into the dark, with timbers, and it's just as wide as the one next to it.",
             "repeat": [
-              "I've compared the two. They're the same passage, as far as I can tell, in two places.",
-              "I counted the timbers. I'd told myself I wouldn't. Seven."
+              "I've compared them very carefully. As far as I can tell, it's the same passage, and they've put it in twice.",
+              "There are seven timbers. I said that I wouldn't count them."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A drip, somewhere down it, at much the same pace.",
+            "say": "There's a drip, somewhere down it, and it's in time with the other.",
             "repeat": [
-              "Still air. It isn't telling either.",
-              "Still air, and a drip. Nothing to choose by either."
+              "The air's still. It isn't telling, either.",
+              "It's still air, and it's a drip. That's no help, either."
             ]
           }
         ]
@@ -344,19 +344,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A passage into the dark, timbered, the same width as its neighbor.",
+            "say": "There's a way in, into the dark, with timbers, and it's just as wide as the one next to it.",
             "repeat": [
-              "I've compared the two. They're the same passage, as far as I can tell, in two places.",
-              "I counted the timbers. I'd told myself I wouldn't. Seven."
+              "I've compared them very carefully. As far as I can tell, it's the same passage, and they've put it in twice.",
+              "There are seven timbers. I said that I wouldn't count them."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A drip, somewhere down it, at much the same pace.",
+            "say": "There's a drip, somewhere down it, and it's in time with the other.",
             "repeat": [
-              "Still air. It isn't telling either.",
-              "Still air, and a drip. Nothing to choose by either."
+              "The air's still. It isn't telling, either.",
+              "It's still air, and it's a drip. That's no help, either."
             ]
           }
         ]

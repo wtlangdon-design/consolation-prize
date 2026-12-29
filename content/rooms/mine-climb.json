@@ -115,29 +115,29 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Pit props holding up the roof.",
+            "say": "Those are holding the roof up.",
             "repeat": [
-              "I counted the props. I wish I hadn't. I'd have liked a round number.",
-              "I tapped one, to see. It's fine. I'm not tapping another."
+              "I've counted them, and I wish I hadn't. I'd been hoping for more.",
+              "I gave one a tap, and it's perfectly all right. I won't be tapping the other."
             ],
             "then": [
-              "Somebody's carved initials in one, and a date, and lower down, SORRY."
+              "Somebody's cut his initials in that one, and the date, and lower down he's put SORRY."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A creak overhead, then nothing.",
+            "say": "There was a creak, up there. I've stopped talking.",
             "repeat": [
-              "Wood settling. It's been settling for years, and it's very nearly comfortable.",
-              "Quiet. I'm holding my breath, and I think the props are too."
+              "It's only the wood, getting comfortable. It's been at it for years.",
+              "I'm holding my breath. I think they are, too."
             ]
           }
         ]
       },
       "overrides": {
-        "PULL": "No. Not even a little. Not even to see.",
-        "TALK_TO": "I thanked them. They hold up a hill all day for nothing, and nobody ever says."
+        "PULL": "No. Not even a bit. Not even to see.",
+        "TALK_TO": "I said thank you to them. They've been holding up a hill all this time, and I don't expect it's ever come up."
       },
       "walkTo": {
         "x": 705,
@@ -158,28 +158,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Daylight, coming down a shaft in the roof in one straight bar.",
+            "say": "There's daylight, coming down through the roof, in one straight bar!",
             "repeat": [
-              "There's a disc of sky at the top, the size of a dollar. I know exactly what a dollar looks like. I had four.",
-              "A pine needle came down it while I watched, and took its time."
+              "There's a bit of sky at the top of it, about the size of a dollar. I know just how big a dollar is. I had four.",
+              "There was a pine needle, coming down it. It took its time. I watched it the whole way."
             ],
             "then": [
-              "The dust in it looks like it's somewhere better."
+              "Even the dust looks happier in it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind over the top, like breath across a bottle. An F, near enough.",
+            "say": "That's the wind, over the top, like blowing on a bottle. It's an F, or it's very nearly.",
             "repeat": [
-              "Birds, far up. Up there it's an ordinary day.",
-              "The F again, a hair flat. I can't fix it from down here."
+              "There are birds, up there. It's just an ordinary day for them.",
+              "It's that F. It's a hair flat, and I can't get at it from down here."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I stood in it for a minute. It's warm. I'd forgotten the sun was still going on, up there."
+        "USE": "I stood in it for a minute, and it was warm. I'd forgotten that they'd left the sun on."
       },
       "walkTo": {
         "x": 965,
@@ -203,19 +203,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Back the way I came, toward the three openings.",
+            "say": "That's the way I came, back to the three openings.",
             "repeat": [
-              "I could go back. I'd only have to come forward again.",
-              "Back there the floor was flat and I knew where I was. I've given that up for now."
+              "I could go back. I'd only have to do all this again.",
+              "It was nice and flat, back there. I knew where I was, as well. I've had to give that up."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The drip on the stake, faint, behind me.",
+            "say": "There's that drip, back there, on that stake.",
             "repeat": [
-              "Quiet, back there.",
-              "A drip, back by the openings."
+              "It's quiet, back where I started.",
+              "That'll be the drip, back by the openings."
             ]
           }
         ]
@@ -243,19 +243,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A passage climbing steeply, with steps cut in it by somebody who hated steps.",
+            "say": "It goes up, very steep, and there are steps. I don't think the man who cut them cared for steps.",
             "repeat": [
-              "It goes up at an angle a mule would refuse. Grievance was right to stay.",
-              "Every step's a different height. Whoever cut them was in a temper, or a hurry, or both."
+              "You'd never get a mule up there. Grievance knew. She always knows.",
+              "There aren't two steps the same height. He was either in a temper, or he was in a hurry."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Grit trickling down the steps.",
+            "say": "There's dirt, trickling down the steps.",
             "repeat": [
-              "Still air, up there.",
-              "A drip, somewhere up there. Much like down here."
+              "The air's very still, up there.",
+              "There's a drip up there. There's a drip everywhere."
             ]
           }
         ]
@@ -283,19 +283,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A level passage going on into the hill. Easy walking, which makes me suspicious.",
+            "say": "It carries on, and it's nice and flat. I don't trust it.",
             "repeat": [
-              "Rails along the floor, rusted to the color of the dark.",
-              "Somebody laid rails along it, and never came back for them."
+              "There are rails on the floor, and they've gone the same color as the dark.",
+              "Somebody laid all that track, and he never came back for it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A drip, steady, somewhere along.",
+            "say": "There's a drip, along there somewhere.",
             "repeat": [
-              "Still air, along there.",
-              "A drip along there too. Every passage has one."
+              "The air's very still, along there.",
+              "There's a drip along there, too. They've shared them out."
             ]
           }
         ]

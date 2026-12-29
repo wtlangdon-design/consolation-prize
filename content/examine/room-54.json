@@ -12,78 +12,78 @@
     {
       "name": "THE STAKES",
       "LOOK_AT": [
-        "Two sets of stakes on the same ground, crossing, each with a notice calling the other a liar.",
-        "One notice is in ink. The other is in larger ink.",
-        "I could settle this with a tape measure. Nobody here wants it settled. They want it won."
+        "There are two lots of stakes, all crossing over each other, and there's a notice on each that says the other one's a liar.",
+        "That one's done in ink. That one's done in bigger ink.",
+        "I could settle that with a bit of string. I don't think they want it settled. I think they want to win."
       ],
       "LISTEN_TO": [
-        "A notice rattling on its stake.",
-        "The other notice, rattling back.",
-        "Wind between the stakes, taking no side."
+        "That's one of the notices, rattling.",
+        "That's the other one, answering back.",
+        "There's the wind, going down the middle. That's very wise."
       ],
       "overrides": {
-        "PULL": "Pull one and I'm on somebody's side. Pull both and I'm on everybody's list."
+        "PULL": "If I pull up one, I've taken a side. If I pull up both, I've made two enemies, and they'd finally have something in common."
       }
     },
     {
       "name": "THE BEST GROUND",
       "LOOK_AT": [
-        "The head of the gulch: the richest ground in the camp, and the most argued over.",
-        "Gold shows in the gravel here without digging. Nobody's digging. They're both guarding it.",
-        "In Consolation this would get a parade. Here it gets a man with a shovel and a grudge."
+        "This is it! It's the best ground in the whole gulch, and it's had the most shouting done over it.",
+        "You can see the gold just lying about. Nobody's digging it up. They're both too busy guarding it.",
+        "They'd have a parade for that, in Consolation. Here it's got a man with a shovel and a grudge."
       ],
       "LISTEN_TO": [
-        "Water running thin over gravel.",
-        "Grit settling, then the river again.",
-        "Quiet ground. The only quiet thing up here."
+        "There's a bit of water, running over it. It sounds expensive.",
+        "A pebble moved. We both looked at it.",
+        "It's the only quiet thing up here."
       ],
       "overrides": {
-        "PICK_UP": "Gold, lying there. I reached. A shovel came down between my hand and it, gently."
+        "PICK_UP": "There's gold, just lying there! I reached for it, and a shovel came down in front of it, quite gently."
       }
     },
     {
       "name": "THE SLUICE",
       "LOOK_AT": [
-        "A sluice, half built, abandoned when the argument started.",
-        "Somebody's nailed a board across it: NOT YET.",
-        "It would make them both richer. Neither will finish it while the other might gain."
+        "They'd got halfway through building it, and then they started arguing, and they've kept that up a lot better.",
+        "Somebody's nailed a board on it that says NOT YET.",
+        "It'd make the both of them richer. That's the trouble with it."
       ],
       "LISTEN_TO": [
-        "Water dribbling through a gap in the boards.",
-        "A loose plank knocking, in no hurry.",
-        "Water going round the sluice instead of through it."
+        "There's a bit of water, getting out through a gap.",
+        "There's a plank knocking. It's got all day.",
+        "The water goes by it, and not through. It's heard about them."
       ],
       "overrides": {
-        "USE": "I'd finish it for them. NOT YET, says the board. I don't know whose 'yet' it is."
+        "USE": "I'd finish it for them. It says NOT YET, though, and I don't know whose 'yet' it is."
       }
     },
     {
       "name": "THE FALLS",
       "LOOK_AT": [
-        "A little waterfall where the gulch ends, no taller than a man.",
-        "Behind it, rock. Above it, more rock. This is as far as the gold goes.",
-        "The man upstream says his claim runs 'to the falls'. The falls haven't agreed to anything."
+        "It's a waterfall! It's only about as tall as I am, but it's giving it everything.",
+        "There's rock behind it, and there's rock on top of it. So that's as far as the gold goes.",
+        "He says that his claim goes 'to the falls.' I wonder if he's mentioned it to the falls."
       ],
       "LISTEN_TO": [
-        "Falling water, loud and close.",
-        "Water on rock, the same note over and over. A low D.",
-        "The D again. Somebody should tell it there are other notes."
+        "It's very loud, for its size. I've been told the same.",
+        "It's the one note, over and over. It's a low D.",
+        "It's D again. Somebody ought to tell it that there are others."
       ],
       "overrides": {
-        "TALK_TO": "I sang it an E, to give it ideas. It stayed on D."
+        "TALK_TO": "I sang it an E, to give it the idea. It's sticking with D."
       }
     },
     {
       "name": "DOWNSTREAM",
       "LOOK_AT": [
-        "Back down the river to the bar and the panners.",
-        "Downstream, where the gold is merely good.",
-        "From up here the panners look small and busy, like men in a painting of a gold rush."
+        "That's the way back down, to the bar, and all the men with pans.",
+        "The gold's only very good, down there.",
+        "They look ever so small from up here, and ever so busy. You could frame it, if one of them would smile."
       ],
       "LISTEN_TO": [
-        "The rocker, faint, downstream.",
-        "The river going away from here, glad to.",
-        "Somebody downstream shouting 'MINE!' again. It's the camp's favorite word."
+        "That's the rocker, a long way down.",
+        "The river's going that way, and it doesn't hang about.",
+        "There's somebody shouting 'MINE!' again. It's their favorite word."
       ]
     }
   ],

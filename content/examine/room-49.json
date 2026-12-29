@@ -11,58 +11,58 @@
     {
       "name": "THE ORE CART",
       "LOOK_AT": [
-        "An ore cart on its side, one wheel in the air.",
-        "Empty. Whoever pushed it this far gave up at the same junction I'm standing at.",
-        "There's a name chalked on it: MAY. A woman or a month. Either way, she's gone."
+        "It's a cart, lying on its side with its wheel in the air, like a dog who's pleased to see you.",
+        "It's empty. He'd pushed it all this way, and he got to just where I'm standing, and he couldn't make up his mind either.",
+        "It's got a name on it, in chalk. MAY. That's either a lady, or it's when they gave up."
       ],
       "LISTEN_TO": [
-        "The wheel ticking round when I touch it, slower, then stopped.",
-        "Quiet. It's been waiting a long while for somebody to make up their mind.",
-        "A drip into its bed, where the rust has made a little cup."
+        "The wheel ticks round when you touch it, and then it thinks about it, and then it stops.",
+        "It's very quiet. It's been a long time waiting for a decision.",
+        "There's a drip, going into it. It sounds like a very small bell."
       ],
       "overrides": {
-        "PUSH": "I tried to set it on its wheels. It went back on its side, where it's comfortable.",
-        "TALK_TO": "I asked May which way she went. She kept it to herself. I'd want the same, if I were May.",
-        "USE": "I could climb in and go somewhere. It's on its side, and I'm a grown man. Two good reasons."
+        "PUSH": "I got it up on its wheels, and it lay down again. I think it's happier.",
+        "TALK_TO": "I asked May which way she went. She wouldn't tell me. I'd want the same, if I were May.",
+        "USE": "I could get in, and go somewhere. It's on its side, though, and then so would I be."
       }
     },
     {
       "name": "THE LEFT PASSAGE",
       "LOOK_AT": [
-        "A passage into the dark, timbered, the width of a man and a half.",
-        "Exactly like the other one. I've checked twice.",
-        "I counted the timbers. Seven. I'm not going to count the other side."
+        "There's a way in, into the dark, with timbers. It's about as wide as a man and a half.",
+        "It's just like the other one. I've looked twice.",
+        "There are seven timbers. I'm not going to count the other side."
       ],
       "LISTEN_TO": [
-        "A drip, somewhere down it.",
-        "Still air. It isn't telling.",
-        "Still air, and a drip. Nothing to choose by."
+        "There's a drip, somewhere down it.",
+        "The air's still. It isn't telling.",
+        "It's still air, and it's a drip. That's no help to anybody."
       ]
     },
     {
       "name": "THE RIGHT PASSAGE",
       "LOOK_AT": [
-        "A passage into the dark, timbered, the same width as its neighbor.",
-        "I've compared the two. They're the same passage, as far as I can tell, in two places.",
-        "I counted the timbers. I'd told myself I wouldn't. Seven."
+        "There's a way in, into the dark, with timbers, and it's just as wide as the one next to it.",
+        "I've compared them very carefully. As far as I can tell, it's the same passage, and they've put it in twice.",
+        "There are seven timbers. I said that I wouldn't count them."
       ],
       "LISTEN_TO": [
-        "A drip, somewhere down it, at much the same pace.",
-        "Still air. It isn't telling either.",
-        "Still air, and a drip. Nothing to choose by either."
+        "There's a drip, somewhere down it, and it's in time with the other.",
+        "The air's still. It isn't telling, either.",
+        "It's still air, and it's a drip. That's no help, either."
       ]
     },
     {
       "name": "THE WAY BACK",
       "LOOK_AT": [
-        "Back toward the two rocks.",
-        "I could go back and apologize to the small rock. I won't, but I could.",
-        "Back to the rocks. The small one will be pleased to see me."
+        "That's the way back to the two rocks.",
+        "I could go back and say sorry to the small one. I won't. But I could.",
+        "The small rock'll be pleased to see me. I think the big one's forgotten."
       ],
       "LISTEN_TO": [
-        "A trickle of grit, back toward the rocks.",
-        "Quiet, back there, and getting no louder.",
-        "A drip, back there, keeping time."
+        "There's something trickling, back toward the rocks.",
+        "It's quiet back there, and it isn't getting any louder.",
+        "There's a drip, back there, keeping time."
       ]
     }
   ]

@@ -9113,3 +9113,13 @@ About three hundred and sixty lines, ways out included, approved as drafted (pro
 - **The register of assays** no longer mentions his letters home (invariant 10). The records room has a mug, and a kettle on the stove, as drawn.
 
 Lesson: `tests/what-is-there.test.mjs`, which fails on main.
+
+## 400 · Fiddler's Gulch in Thad's voice, and the pass is finished (Tyler, 2026-12-28 and 29: "Next and the gulch", then "approve")
+
+Three hundred and fifty-eight lines across the ten screens, approved as drafted (project, `claude/room-lines-fiddlers-gulch-draft.md`), changed where they stood in docs 49, 108 and 109. **Every room the player looks round has now had the pass, but the listening chamber,** which is left alone (invariant 3).
+
+- **Untouched:** the watch and Vessel, the camp's people, the fiddle once tuned, the bar once lost on, riding home, and every flag and gate. Doc 108's rules stand: daylight, and no way through the mine preferred by what he says of it.
+- **The road back** no longer says he won't leave without Vessel, which he went on saying after finding him.
+- **Corrected to the plates:** a pot on the cook fire, not a kettle; neither cabin has a window; GROG is not the camp's only painted word; the climb has two props.
+
+Lesson: `tests/gulch-true-throughout.test.mjs`, whose first half fails on main.

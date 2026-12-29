@@ -31,24 +31,24 @@ Proposed for Tyler and left by him to the writer (doc 107, open question 2). G4 
 **ON FIRST ARRIVAL** — "Daylight. And below it, a whole camp in a ravine, with a river at the bottom. Fiddler's Gulch."
 
 ### THE CAMP BELOW
-**LOOK** 1 "Fiddler's Gulch: tents, cabins, a river, and smoke going straight up. It looks rich from here." · 2 "Every man down there is standing in water or guarding something. Some are doing both." · 3 "I've come all this way to stand on a ledge and look at other men's gold. It's like a shop window."
-**LISTEN** 1 "Water, and shovels, and nobody talking." · 2 "A rocker going, slow, like a tired clock." · 3 "Somebody shouting 'MINE!' at somebody else, faintly."
+**LOOK** 1 "That's Fiddler's Gulch! There's tents, and there's cabins, and there's a river, and the smoke's going straight up. Even the smoke looks well off." · 2 "Every man down there's either standing in the water or guarding something. There's one who's managing both." · 3 "I've come all this way, and I'm standing outside, looking in. It's just like a shop window, only they've got the gold."
+**LISTEN** 1 "There's water, and there's shovels, and nobody's passing the time of day." · 2 "There's something rocking, down there, very slow. It's like a clock that needs a lie-down." · 3 "Somebody shouted, 'MINE!' and somebody else shouted it back."
 
 ### THE CAIRN
-**LOOK** 1 "A heap of stones on the edge, piled on purpose." · 2 "A marker. For what, it doesn't say. Up here a man marks anything he might own later." · 3 "I added a stone. It seemed polite."
-**LISTEN** 1 "Wind in the gaps between the stones." · 2 "A stone settling, then quiet." · 3 "Quiet. It isn't saying what it's for."
+**LOOK** 1 "It's a heap of stones, and it's been built on purpose, right on the edge. I'd have stood further back." · 2 "It means that something's somebody's. It doesn't say what, and it doesn't say whose." · 3 "I put one on the top. It's only polite."
+**LISTEN** 1 "There's wind in between the stones. It's nearly a tune." · 2 "One of them settled. It wasn't mine." · 3 "It won't say what it's for."
 
 ### THE RAVINE
-**LOOK** 1 "The ravine wall, straight down. The path is the only sensible way down, and it isn't very." · 2 "I can see why nobody comes here. A hill has to fall on the road first." · 3 "A long way down. I've decided against finding out how long."
-**LISTEN** 1 "The river, a long way below." · 2 "A pebble I kicked, still going." · 3 "Wind coming up the wall, cold."
+**LOOK** 1 "It drops right down. There's a path, and the path's the sensible way, and it isn't very." · 2 "I can see why nobody comes here. You've got to have a hill fall on your road first." · 3 "It's a long way down. I've decided to go on not knowing how long."
+**LISTEN** 1 "There's a river, right at the bottom. It sounds very busy." · 2 "I kicked a pebble off. It's still going." · 3 "There's wind coming up it, and it's cold, and it smells of other people's breakfast."
 
 ### THE MINE *(the way back)*
-**LOOK** 1 "The mine's far end, a hole in the cliff. It's the only door this town has." · 2 "Back through it are the slide, the road, and Grievance, eating." · 3 "From this side it's just a hole. You'd never know it had opinions about rocks."
-**LISTEN** 1 "Cool air, breathing out." · 2 "A drip, far back in the hill." · 3 "The hill breathing, slow."
+**LOOK** 1 "That's the way back through. It's the only door this town's got." · 2 "Grievance is through there, and so's the road, and so's the hill. She won't have waited up." · 3 "It's just a hole, from this side. You'd never guess what it put me through."
+**LISTEN** 1 "There's cool air coming out. I think it's seeing me off the premises." · 2 "There's that drip, a long way back. I'd got fond of it." · 3 "It's breathing. It sounds pleased with itself."
 
 ### THE PATH DOWN
-**LOOK** 1 "A path down the ravine wall, in zigzags, with a rope along the bad parts." · 2 "Somebody put the rope in. Somebody else, I think, needed it." · 3 "Every turn of it is in view of the camp. They'll see me coming for a quarter of an hour."
-**LISTEN** 1 "Grit trickling down the zigzags." · 2 "The rope creaking against its pegs." · 3 "At the bottom, a man, waiting. I can hear him not moving."
+**LOOK** 1 "There's a path, and it goes down in zigzags, and there's a rope for the bad bits. There's a lot of rope." · 2 "One man put that rope in. I think it was another man who gave him the idea." · 3 "They'll be able to see me on all of those bends. It'll take me a quarter of an hour, and I'll have to look friendly the whole way."
+**LISTEN** 1 "There's some gravel, going on ahead of me." · 2 "The rope's creaking. I'd rather it did that now than later." · 3 "There's a man at the bottom, waiting. I can hear him not moving."
 
 ---
 
@@ -58,36 +58,36 @@ Proposed for Tyler and left by him to the writer (doc 107, open question 2). G4 
 **STOPPED BY THE LOOKOUT** *(walking toward the river or the grog tent before G3; one a time, in order, then the third again)* — **LOOKOUT:** 1 "Stop there. That's far enough for a claim jumper." · 2 "Not past me. I've a pan, and I know how to hold it." · 3 "Still not past me. I'll stand here all day. I can afford to."
 
 ### THE COOK FIRE
-**LOOK** 1 "A cook fire with a kettle on it and somebody's dinner in a pan. Nobody's watching it. Everybody's watching me." · 2 "Beans, with something better than beans in them. They eat well here. They can afford to." · 3 "I'm not going to steal a man's dinner. I've thought it through, and I'm not."
-**LISTEN** 1 "Beans, ticking in the pan." · 2 "The kettle working up to something." · 3 "Fat spitting. The best sound in days."
+**LOOK** 1 "There's a pot on, and there's somebody's dinner in a pan, and there's nobody watching it. They're all watching me." · 2 "It's beans, and there's something in with the beans that's better than beans. They do eat well here." · 3 "I'm not going to steal a man's dinner. I've gone into it very thoroughly, and I'm not."
+**LISTEN** 1 "That's beans. I'd know that anywhere." · 2 "The pot's working up to something." · 3 "There's a bit of fat, spitting. I haven't heard anything so lovely in days."
 
 ### THE WASHING LINE
-**LOOK** 1 "Shirts on a line between two tents. Every one has a padlock on the pocket." · 2 "Good shirts, too. Store-bought. Washed by somebody else, I'd bet." · 3 "One shirt has a padlock and no buttons. A man has his priorities."
-**LISTEN** 1 "Shirts flapping." · 2 "A padlock knocking against a peg." · 3 "Washing, drying, with nothing to add."
+**LOOK** 1 "There are shirts on the line, and they've all got padlocks on the pockets. On the washing!" · 2 "They're good shirts, as well. They're from a shop. I don't think he washes them himself." · 3 "There's one that's got a padlock, and it hasn't got a button on it. He knows what matters to him."
+**LISTEN** 1 "That's shirts, flapping. They clank a bit." · 2 "That's a padlock, knocking on a peg." · 3 "It's only washing. I didn't know that washing could be so careful."
 
 ### THE CABINS
-**LOOK** 1 "Log cabins with chimneys of sticks and mud. The doors have more bolts than the walls have logs." · 2 "One cabin has three locks and no window. Whoever's inside has done well." · 3 "I knocked on one, to be friendly. A bolt went across inside. Then a second."
-**LISTEN** 1 "A bolt sliding home." · 2 "Inside one, a man counting under his breath." · 3 "Counting again. He's lost his place and started over."
+**LOOK** 1 "Those are proper log cabins, with chimneys! There are more bolts on the doors than there are logs in the walls." · 2 "There isn't a window in either of them. I suppose you'd only see people." · 3 "I knocked, to be neighborly. There was a bolt, and then there was another bolt."
+**LISTEN** 1 "That's a bolt, going across." · 2 "There's a man in there, counting under his breath. I think he's in the thousands." · 3 "He's lost his place. He's had to start again. I feel terrible."
 
 ### THE TENTS
-**LOOK** 1 "Canvas tents, every one pegged down twice and guyed like a ship." · 2 "One tent has a sign on it: KNOCK. You can't knock on a tent. That's the idea." · 3 "In Consolation the tents are full of hope. These are full of gold, and it's made them twitchy."
-**LISTEN** 1 "Canvas breathing in the wind." · 2 "Behind one flap, coins being stacked, carefully." · 3 "Somebody snoring lightly, like a man ready to wake."
+**LOOK** 1 "They've pegged every one of them down twice, and they've roped them up like ships. I don't think it's the wind they're worried about." · 2 "That one's got a sign on it that says KNOCK. You can't knock on a tent. I did try." · 3 "In Consolation the tents are full of hope. These are full of gold, and nobody in them's had a wink of sleep."
+**LISTEN** 1 "It's only the canvas, going in and out." · 2 "There's somebody in there putting coins on top of other coins, very, very quietly." · 3 "Somebody's snoring. He's doing it with one eye open. You can tell."
 
 ### THE NOTICE
-**LOOK** 1 "A notice nailed to a stump: CLAIM JUMPERS WILL BE SPOKEN TO. Underlined twice." · 2 "Underneath, in another hand: FIRMLY." · 3 "It's the most threatening thing I've read since Mr. Sump's forms."
-**LISTEN** 1 "A nail working loose." · 2 "The notice flapping at one corner." · 3 "Quiet. It's said its piece, firmly."
+**LOOK** 1 "CLAIM JUMPERS WILL BE SPOKEN TO. It's underlined twice. I nearly apologized." · 2 "And somebody else has written underneath, FIRMLY." · 3 "It's the most frightening thing I've read since Mr. Sump's forms."
+**LISTEN** 1 "There's a nail coming loose. It'll be spoken to." · 2 "It's flapping at the one corner." · 3 "It's said it. It said it firmly."
 
 ### THE PATH UP *(to the ledge)*
-**LOOK** 1 "The path back up the ravine to the ledge and the mine." · 2 "Up there is the way home, eventually, and a mule." · 3 "The rope's worn bright on the bends, where everybody holds on hardest."
-**LISTEN** 1 "Grit coming down the path." · 2 "Wind on the ledge, high up." · 3 "The rope creaking, high up."
+**LOOK** 1 "That's the way back up, to the ledge, and the mine, and a mule who won't be pleased." · 2 "It looks a lot longer from down here. I don't know how I was so brave." · 3 "The rope's all shiny on the corners. That's everybody, in just the same place, having the same thought."
+**LISTEN** 1 "There's something small coming down after me. It's only gravel." · 2 "It's windy, up on that ledge. It's best done quickly." · 3 "That's the rope, creaking, right up at the top. There's nobody on it."
 
 ### THE GROG TENT *(the way in)*
-**LOOK** 1 "A big tent with the flap tied back and a sign: GROG. The only word anybody bothered to paint." · 2 "Men go in looking worried and come out poorer and less worried." · 3 "A man came out, looked at the sky, and went back in. It's that kind of tent."
-**LISTEN** 1 "Glasses, low talk, and a man laughing a little too long." · 2 "A plank creaking under somebody's elbows." · 3 "A cork, and somebody laughing at nothing."
+**LOOK** 1 "There's a great big tent, and it says GROG. I do admire a short menu." · 2 "They go in there looking worried, and they come out looking poorer, and they don't seem so worried." · 3 "A man came out, and he had a look at the sky, and he went back in. I suppose he'd seen it."
+**LISTEN** 1 "There's glasses, and there's talking, and there's a man who's been laughing a bit too long." · 2 "That's a lot of elbows, on not very much wood." · 3 "A cork went. Everybody sounded better."
 
 ### THE RIVER *(the way down)*
-**LOOK** 1 "Down to the river, where the men are standing in it." · 2 "The bank's churned to mud by a hundred pairs of rich boots." · 3 "From here every man in the river looks as if he's dropped something small."
-**LISTEN** 1 "Water over stones, and shovels." · 2 "Shovels, and a rocker, down the bank." · 3 "The rocker, and the river, going about their business."
+**LOOK** 1 "That's the way down to the river. They're all standing in it." · 2 "It's all been trodden to mud, by about a hundred pairs of very good boots." · 3 "They all look as if they'd dropped something small. Well, somebody did."
+**LISTEN** 1 "That's water, and that's shovels. There isn't any talking." · 2 "There's something rocking, down the bank. It's got a bit of a limp." · 3 "The river's getting on with it, and so are they."
 
 ---
 
@@ -97,16 +97,16 @@ Proposed for Tyler and left by him to the writer (doc 107, open question 2). G4 
 **ON FIRST ENTERING** — "A grog tent, with a plank for a bar. The man behind it looks at me as if he's been expecting me."
 
 ### THE PLANK
-**LOOK** 1 "A plank across two barrels: the bar. Elbows have polished it to a shine." · 2 "A brass plate is screwed to it: GOLD ON THE PLANK. Even the furniture has rules." · 3 "I put my elbow on it. The keeper looked at my elbow until I took it off."
-**LISTEN** 1 "Glasses set down, one at a time." · 2 "The plank creaking as a man leans." · 3 "A coin spinning on the wood, then lying still."
+**LOOK** 1 "It's a plank, on two barrels, and it's had so many elbows on it that it shines. I believe that's how you get mahogany." · 2 "There's a brass plate on it that says GOLD ON THE PLANK. It's the first time I've been told what to do by a piece of wood." · 3 "I put my elbow on it. He looked at my elbow, and I took it off."
+**LISTEN** 1 "That's glasses, going down, one at a time." · 2 "It creaks when anybody leans on it. Everybody leans on it." · 3 "Somebody's spinning a coin. It went round, and round, and the whole tent waited."
 
 ### THE BARRELS
-**LOOK** 1 "Two barrels holding up the plank, and a third holding up the rule-keeper." · 2 "WHISKEY, says one. FLOUR, says the other. They've both got whiskey in." · 3 "I tapped one. Full. I tapped the other. Also full. A rich camp drinks from both ends."
-**LISTEN** 1 "Liquid shifting inside." · 2 "A slow drip from a tap, into a cup kept under it." · 3 "A gurgle, low down. The flour is very wet."
+**LOOK** 1 "That's two of them holding up the plank, and there's one more holding up the rule-keeper." · 2 "That one says WHISKEY, and that one says FLOUR, and there's whiskey in the both of them." · 3 "I gave that one a tap, and it's full. I gave the other one a tap, and it's full too. That's what I call a well-balanced bar."
+**LISTEN** 1 "There's something slopping about in there." · 2 "There's a drip, and they've put a cup under it. They don't waste a thing, here." · 3 "That was a gurgle. It was the flour."
 
 ### THE BOTTLES
-**LOOK** 1 "Bottles along a shelf, with labels that promise France." · 2 "One says COGNAC. It was filled from the WHISKEY barrel. I watched." · 3 "The prices are chalked on the shelf, by the pinch. A pinch of what isn't in question."
-**LISTEN** 1 "Glass clinking when the tent moves." · 2 "A bottle being uncorked by a man in no hurry." · 3 "Clink. Then a sigh from whoever paid."
+**LOOK** 1 "They've got a whole shelf of bottles, and they've all got very French labels on." · 2 "That one says COGNAC. It came out of the barrel that says WHISKEY. I saw it go in." · 3 "It's all chalked up on the shelf, by the pinch. I didn't need to ask what of."
+**LISTEN** 1 "They clink, whenever the tent moves." · 2 "There's a cork coming out, nice and slow. He knows they're listening." · 3 "Clink. And that's the sigh, from whoever was paying."
 
 ### THE WATCH
 *G4. The first LOOK is the find. LISTEN never says whose it is.*
@@ -127,8 +127,8 @@ Proposed for Tyler and left by him to the writer (doc 107, open question 2). G4 
 
 ### THE FIDDLE
 *G5.*
-**LOOK** 1 "A fiddle on a peg, with the bow tucked in the strings. Fiddler's Gulch, and nobody plays it." · 2 "The pegs have slipped, all four. The strings hang like a wet line." · 3 "I could put it right in a minute. Nobody's asked. Nobody here asks for anything they can't buy."
-**LISTEN** 1 "A string buzzing when the plank shakes. It's flat. They're all flat." · 2 "The E, sagging a good half-tone. It hurts a little." · 3 "Quiet, until someone leans on the plank. Then it moans."
+**LOOK** 1 "There's a fiddle, hung up on a peg. It's Fiddler's Gulch, and there's nobody to play it!" · 2 "All four of the pegs have slipped. The strings are hanging there like a wet line." · 3 "I could put that right in a minute. Nobody's asked me. They don't ask for things here. They buy them."
+**LISTEN** 1 "One of the strings buzzes, when the plank shakes. It's flat. They're all flat." · 2 "The E's gone down a good half a tone. I've got my jaw clenched." · 3 "It's quiet till somebody leans on the plank, and then it moans. I very nearly joined in."
 *After G5:* **LOOK** "In tune. Nobody here can play it, but now they can't play it properly." · **LISTEN** "Quiet, and in tune. It's the best-kept thing in the camp now."
 
 **THE FIDDLE** · USE THE TUNING FORK — *(Thad strikes the fork on the plank, holds it to the fiddle's body, and turns the pegs one at a time. The rule-keeper puts his glass down.)*
@@ -139,8 +139,8 @@ Proposed for Tyler and left by him to the writer (doc 107, open question 2). G4 
 *After G5:* **THE FIDDLE** · USE THE TUNING FORK — "It's right. If I tune it again, he'll pay me again, and that would be taking advantage. I'm tempted."
 
 ### THE TENT FLAP *(the way out)*
-**LOOK** 1 "The flap, tied back, and the camp outside." · 2 "Daylight, and a hundred rich men who don't trust each other." · 3 "A man ducked in under it as I looked, already holding out his pinch."
-**LISTEN** 1 "The river, out past the tents." · 2 "Wind snapping at the flap." · 3 "Canvas cracking in the wind, and shovels beyond."
+**LOOK** 1 "It's tied back, and that's the camp out there. It's very bright, for so much suspicion." · 2 "That's daylight, and that's a hundred rich men, and there aren't two of them who'd lend each other a shovel." · 3 "A man came in just then, with his pinch held out in front of him. It got here a good second before he did."
+**LISTEN** 1 "There's the river, out past the tents." · 2 "The wind's pulling at the flap. It wants to come in. It hasn't got a pinch." · 3 "That's canvas, cracking, and that's shovels."
 
 ---
 
@@ -148,29 +148,29 @@ Proposed for Tyler and left by him to the writer (doc 107, open question 2). G4 
 *Men knee-deep with pans, a rocker and a long tom. A gravel bar mid-stream, with a ring of stones and a stump on it. The panner stands in the water.*
 
 ### THE BAR
-**LOOK** 1 "A gravel bar in the middle of the river, dry and flat: the bar." · 2 "The camp holds its Assay out there. A man has to wade to lose." · 3 "A ring of stones and a stump to stand on. It's a courtroom, if you squint."
+**LOOK** 1 "There's a bit of dry gravel, out in the middle of the river. That's what they call the bar. I'd been expecting stools." · 2 "That's where they hold their Assay. You've got to get your feet wet before you can even lose." · 3 "There's a ring of stones, and there's a stump to stand on. If you half shut your eyes, it's a courtroom."
 *After Duel One:* **LOOK** "The bar. I lost five times on it, in front of men standing in a river."
-**LISTEN** 1 "Water going round it on both sides." · 2 "Gravel shifting under the current." · 3 "The river arguing with the bar, as it always does."
+**LISTEN** 1 "The river goes by it on both sides. It's being very fair." · 2 "That's the gravel, moving about underneath. You don't want that, in a courtroom." · 3 "They've been at it for years, those two, the river and the bar."
 
 ### THE LONG TOM
-**LOOK** 1 "A long wooden trough with water running down it, and riffles to catch the gold." · 2 "Two men feed it gravel and a third guards it with a shovel." · 3 "There's color in the riffles. Real gold, in a box, in the open. I've never been so close."
-**LISTEN** 1 "Water and gravel rattling down it." · 2 "A shovel scraping, and a man counting shovelfuls." · 3 "The rattle stops, and three men lean in, breathing."
+**LOOK** 1 "It's a long wooden trough with the river going down it, and little bars across, to catch the gold." · 2 "It takes two of them to fill it up, and it takes one more to stand there with a shovel and not trust them." · 3 "There's gold in it. You can see it. It's just sitting there, in a box, outdoors! I've never been so near it in my life."
+**LISTEN** 1 "That's water and gravel, rattling all the way down." · 2 "There's a man counting the shovelfuls. There's another man counting as well, and they've got different numbers." · 3 "It's stopped, and they've all leaned in, and nobody's breathing."
 
 ### THE ROCKER
-**LOOK** 1 "A rocker: a box on curved feet, rocked like a cradle, full of mud." · 2 "A man in a good hat is rocking it, scowling, as if the gold had insulted him." · 3 "He's rocked it so long the feet have worn hollows in the bank."
-**LISTEN** 1 "Chunk. Chunk. Chunk." · 2 "Water sloshing, and gravel sliding." · 3 "The man rocking it, swearing in time."
+**LOOK** 1 "It's a box, and you rock it, like a cradle. It's full of mud. I've known babies like that." · 2 "He's got a lovely hat on, and he's scowling at it as if it owed him money. It's been paying him all day." · 3 "It's been rocked for so long that it's worn itself two grooves in the bank."
+**LISTEN** 1 "Chunk. Chunk. Chunk. You could waltz to it." · 2 "That's water, and that's gravel, all going over to the one side." · 3 "He swears on the beat. He's very good."
 
 ### THE WATER
-**LOOK** 1 "A cold, fast river, with rich men standing in it to the knee." · 2 "The water's brown with everybody's digging. Downstream it's somebody else's problem." · 3 "I put a hand in. I took it out again. They stand in this all day."
-**LISTEN** 1 "Fast water over stones." · 2 "Teeth chattering, out in the river." · 3 "The river, loud, not caring who's rich."
+**LOOK** 1 "It's fast, and it's freezing, and it's full of rich men up to their knees." · 2 "It's gone brown with everybody's digging. That's somebody else's drinking water, further down." · 3 "I tried it with one hand. I've got it back now. They stand in that all day!"
+**LISTEN** 1 "That's very quick water. It's got somewhere better to be." · 2 "Somebody's teeth are chattering, out there. He's keeping very good time." · 3 "It's very loud, and it doesn't care who anybody is."
 
 ### THE TENTS *(the way back)*
-**LOOK** 1 "Back up the bank to the tents." · 2 "Back to the tents, where it's dry and nobody trusts me any less." · 3 "Smoke from the cook fire, going straight up. Somebody's dinner, and nobody watching it."
-**LISTEN** 1 "The cook fire, faintly." · 2 "Canvas flapping, up the bank." · 3 "A bolt sliding home, up among the cabins."
+**LOOK** 1 "That's the way back up to the tents." · 2 "It's dry up there, and they don't trust me up there either." · 3 "There's the smoke, from the cook fire. That's somebody's dinner, and nobody's watching it. I'm only saying."
+**LISTEN** 1 "You can just hear the fire. I can hear the beans. I've got a very good ear." · 2 "That's canvas, up the bank, flapping." · 3 "That was a bolt. That'll be the cabins."
 
 ### UPSTREAM *(the way on)*
-**LOOK** 1 "The river bends up the gulch, toward the best ground." · 2 "There's a man up there on his own, shouting at a stake." · 3 "The gulch narrows up there. The ground gets better and the people get worse."
-**LISTEN** 1 "Water coming down faster, from up the gulch." · 2 "A man upstream, shouting at nobody." · 3 "Falling water, faint, a long way up."
+**LOOK** 1 "The river goes round a bend, up there. They say that's where the best of it is." · 2 "There's a man up there all by himself, and he's shouting at a stake." · 3 "It gets narrower, as you go up. The ground gets better, and the people get worse."
+**LISTEN** 1 "It's coming down faster, from up there." · 2 "That's a man, shouting. I can't hear anybody shouting back." · 3 "There's a waterfall, a long way up. It's stuck on the one note."
 
 ---
 
@@ -178,24 +178,24 @@ Proposed for Tyler and left by him to the writer (doc 107, open question 2). G4 
 *The head of the gulch: the best ground, staked twice over, a half-built sluice, a little waterfall, and the man upstream.*
 
 ### THE STAKES
-**LOOK** 1 "Two sets of stakes on the same ground, crossing, each with a notice calling the other a liar." · 2 "One notice is in ink. The other is in larger ink." · 3 "I could settle this with a tape measure. Nobody here wants it settled. They want it won."
-**LISTEN** 1 "A notice rattling on its stake." · 2 "The other notice, rattling back." · 3 "Wind between the stakes, taking no side."
+**LOOK** 1 "There are two lots of stakes, all crossing over each other, and there's a notice on each that says the other one's a liar." · 2 "That one's done in ink. That one's done in bigger ink." · 3 "I could settle that with a bit of string. I don't think they want it settled. I think they want to win."
+**LISTEN** 1 "That's one of the notices, rattling." · 2 "That's the other one, answering back." · 3 "There's the wind, going down the middle. That's very wise."
 
 ### THE BEST GROUND
-**LOOK** 1 "The head of the gulch: the richest ground in the camp, and the most argued over." · 2 "Gold shows in the gravel here without digging. Nobody's digging. They're both guarding it." · 3 "In Consolation this would get a parade. Here it gets a man with a shovel and a grudge."
-**LISTEN** 1 "Water running thin over gravel." · 2 "Grit settling, then the river again." · 3 "Quiet ground. The only quiet thing up here."
+**LOOK** 1 "This is it! It's the best ground in the whole gulch, and it's had the most shouting done over it." · 2 "You can see the gold just lying about. Nobody's digging it up. They're both too busy guarding it." · 3 "They'd have a parade for that, in Consolation. Here it's got a man with a shovel and a grudge."
+**LISTEN** 1 "There's a bit of water, running over it. It sounds expensive." · 2 "A pebble moved. We both looked at it." · 3 "It's the only quiet thing up here."
 
 ### THE SLUICE
-**LOOK** 1 "A sluice, half built, abandoned when the argument started." · 2 "Somebody's nailed a board across it: NOT YET." · 3 "It would make them both richer. Neither will finish it while the other might gain."
-**LISTEN** 1 "Water dribbling through a gap in the boards." · 2 "A loose plank knocking, in no hurry." · 3 "Water going round the sluice instead of through it."
+**LOOK** 1 "They'd got halfway through building it, and then they started arguing, and they've kept that up a lot better." · 2 "Somebody's nailed a board on it that says NOT YET." · 3 "It'd make the both of them richer. That's the trouble with it."
+**LISTEN** 1 "There's a bit of water, getting out through a gap." · 2 "There's a plank knocking. It's got all day." · 3 "The water goes by it, and not through. It's heard about them."
 
 ### THE FALLS
-**LOOK** 1 "A little waterfall where the gulch ends, no taller than a man." · 2 "Behind it, rock. Above it, more rock. This is as far as the gold goes." · 3 "The man upstream says his claim runs 'to the falls'. The falls haven't agreed to anything."
-**LISTEN** 1 "Falling water, loud and close." · 2 "Water on rock, the same note over and over. A low D." · 3 "The D again. Somebody should tell it there are other notes."
+**LOOK** 1 "It's a waterfall! It's only about as tall as I am, but it's giving it everything." · 2 "There's rock behind it, and there's rock on top of it. So that's as far as the gold goes." · 3 "He says that his claim goes 'to the falls.' I wonder if he's mentioned it to the falls."
+**LISTEN** 1 "It's very loud, for its size. I've been told the same." · 2 "It's the one note, over and over. It's a low D." · 3 "It's D again. Somebody ought to tell it that there are others."
 
 ### DOWNSTREAM *(the way back)*
-**LOOK** 1 "Back down the river to the bar and the panners." · 2 "Downstream, where the gold is merely good." · 3 "From up here the panners look small and busy, like men in a painting of a gold rush."
-**LISTEN** 1 "The rocker, faint, downstream." · 2 "The river going away from here, glad to." · 3 "Somebody downstream shouting 'MINE!' again. It's the camp's favorite word."
+**LOOK** 1 "That's the way back down, to the bar, and all the men with pans." · 2 "The gold's only very good, down there." · 3 "They look ever so small from up here, and ever so busy. You could frame it, if one of them would smile."
+**LISTEN** 1 "That's the rocker, a long way down." · 2 "The river's going that way, and it doesn't hang about." · 3 "There's somebody shouting 'MINE!' again. It's their favorite word."
 
 ---
 

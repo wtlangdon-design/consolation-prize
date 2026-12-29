@@ -11,73 +11,73 @@
     {
       "name": "THE BIG ROCK",
       "LOOK_AT": [
-        "A boulder the size of a stagecoach, sitting in the middle of the chamber as if it had paid for the seat.",
-        "A passage goes round behind it. Everything in here goes round it. It's used to that.",
-        "I put my shoulder to it, for no reason I can defend. It didn't notice."
+        "There's a rock as big as a stagecoach, sitting there as if it'd paid for both seats.",
+        "There's a way round behind it. Everybody has to go the long way about. It's never had to ask.",
+        "I put my shoulder to it. I couldn't tell you why. It didn't notice."
       ],
       "LISTEN_TO": [
-        "Not a whisper. It's very big and very quiet, and those go together.",
-        "A drip running down its side, finding the path it always finds.",
-        "The silence of something that will be here after everyone."
+        "There's not a whisper. It's very big, and it's very quiet, and I think the one goes with the other.",
+        "There's a drip, running down the side of it, the way it always goes.",
+        "It was here before any of us, and I think it's waiting for us to finish."
       ],
       "overrides": {
-        "TALK_TO": "I asked it to move, politely. It's been asked before, by better men, with dynamite."
+        "TALK_TO": "I asked it to move, ever so politely. It's been asked before, by better men than me, and they had dynamite."
       }
     },
     {
       "name": "THE OTHER ROCK",
       "LOOK_AT": [
-        "A second boulder, smaller. In any other chamber it would be the big one.",
-        "It's a perfectly good rock. It's just been standing next to that one for ten thousand years.",
-        "I've decided to like this one best. Somebody should."
+        "There's another rock, a bit smaller. It'd be the big one, in any other room.",
+        "It's a perfectly good rock. It's only that it's had to stand next to that one for ten thousand years.",
+        "I've decided that I like this one best. Somebody ought to."
       ],
       "LISTEN_TO": [
-        "Grit running off it.",
-        "Water ticking on it, slower than on the big one.",
-        "Not a sound. It knows it's being compared."
+        "There's some dust, running off it.",
+        "There's water dripping on it. The big one gets more.",
+        "It's very quiet. It knows that it's being compared."
       ],
       "overrides": {
-        "PICK_UP": "I tried. It's the small one, and it still beat me. I won't be telling the big one.",
-        "TALK_TO": "I told it I liked it best. I whispered, so the big one wouldn't hear."
+        "PICK_UP": "I had a go. It's the small one, and it still beat me. I won't be telling the other one.",
+        "TALK_TO": "I told it that I liked it best. I whispered, so that the big one wouldn't hear."
       }
     },
     {
       "name": "THE WAY PAST THE BIG ROCK",
       "LOOK_AT": [
-        "A passage behind the big rock, going on.",
-        "I'd have to squeeze past the rock to take it. The rock won't move for me. Few things do.",
-        "Dark beyond the rock, the same dark as everywhere."
+        "There's a way on, behind the big one.",
+        "I'd have to squeeze by it. It isn't going to budge up.",
+        "It's dark back there. It's just the same dark as everywhere else."
       ],
       "LISTEN_TO": [
-        "Dark, and a drip in it.",
-        "Quiet air, along it.",
-        "A drip, and air. The same as the other way."
+        "It's dark, and there's a drip in it.",
+        "It's quiet air, down there.",
+        "There's a drip, and there's air. It's the same as the other way."
       ]
     },
     {
       "name": "THE WAY PAST THE OTHER ROCK",
       "LOOK_AT": [
-        "A passage beyond the smaller rock, going on.",
-        "An easy walk past it. The small rock is accommodating. It has had to be.",
-        "It goes on into the dark, like everything down here that isn't a rock."
+        "There's a way on, just past the small one.",
+        "You can walk straight by it. It's very obliging. It's had to be.",
+        "It goes off into the dark. Everything does that, down here, unless it's a rock."
       ],
       "LISTEN_TO": [
-        "Dark, with a drip in it somewhere.",
-        "Quiet air, that way too.",
-        "Air, and a drip. The same as past the big one."
+        "It's dark, and there's a drip in it somewhere.",
+        "It's quiet air, that way, as well.",
+        "There's air, and there's a drip. It's the same as past the big one."
       ]
     },
     {
       "name": "THE WAY BACK",
       "LOOK_AT": [
-        "Back toward the climb and the bar of daylight.",
-        "Back. I've grown fond of that shaft of light. It's the only thing down here with a view.",
-        "Back where the roof has a hole in it, and the hole has a sky."
+        "That's the way back, to the steps, and that bar of daylight.",
+        "I've got very fond of that bit of light. It's the only thing down here with a view.",
+        "There's a hole in the roof, back there, and there's some sky in it."
       ],
       "LISTEN_TO": [
-        "The wind over the shaft, faint, behind me.",
-        "Nothing much. A drip, back the way I came.",
-        "A creak from the props, back there, then nothing."
+        "There's the wind, over that shaft, very faint.",
+        "It's nothing much. It's a drip, back the way I came.",
+        "One of those props creaked, back there. I'm glad that I'm in here."
       ]
     }
   ]
