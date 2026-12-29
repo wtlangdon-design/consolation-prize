@@ -15,28 +15,28 @@
 *Six subjects, and the barber-dentist-surgeon (doc 07 #9). Off the Lane, under the pole.*
 
 **THE TRAY**
-> **LOOK:** "Instruments. I have identified the razor. I am choosing not to identify the others."
-> **LISTEN:** "Nothing. They are extremely still."
+> **LOOK:** "There are seven of them, and one's the razor. I'd rather not be introduced to the other six."
+> **LISTEN:** "They're lying very still. They've got all the time in the world."
 
 **THE CHAIR**
-> **LOOK:** "One chair, for shaves, teeth and limbs alike. The arms have straps. I'm told the straps are for the teeth."
-> **LISTEN:** "The leather creaking as it settles. It has heard every kind of language a man knows."
+> **LOOK:** "It's one chair, and it does for shaves, and teeth, and limbs. There are straps on the arms. I'm told they're for the teeth."
+> **LISTEN:** "The leather creaked. Nobody's touched it."
 
 **THE STROP**
-> **LOOK:** "A leather strop on a hook, polished to a mirror down the middle by ten thousand strokes."
-> **LISTEN:** "It swings a little when the door goes, and slaps the chair once, like a reminder."
+> **LOOK:** "There are two straps, a pale one and a dark one. He does the pale one first, and then he does the dark one. He showed me. I hadn't asked."
+> **LISTEN:** "It slapped the wall when the door went. I sat up, and I wasn't even sitting down."
 
 **THE JAR**
-> **LOOK:** "A jar on the shelf, which I am not going to look in. I have decided."
-> **LISTEN:** "A faint clink from inside when the floor moves. I'm not going to think about what clinks."
+> **LOOK:** "There's a jar up there, and I won't be looking in it. I have decided."
+> **LISTEN:** "Something clinked in there when the floor moved. I'm choosing to believe it's buttons."
 
 **THE MIRROR**
-> **LOOK:** "A mirror, with a crack running across it at about the height of a nervous man's chin."
-> **LISTEN:** "Nothing. The mirror keeps its opinions on its face."
+> **LOOK:** "There's a crack in it, right the way across. I'd like to know which customer that was. No, I wouldn't."
+> **LISTEN:** "It's very discreet. It's seen every man in this town with his mouth open."
 
 **THE PRICE BOARD**
-> **LOOK:** "SHAVE 2 BITS. TOOTH 4 BITS. LIMB $1. The limb is the bargain, which worries me."
-> **LISTEN:** "Nothing. The prices speak for themselves, and loudly."
+> **LOOK:** "SHAVE 2 BITS. TOOTH 4 BITS. LIMB $1. The limb's the bargain, and that's what worries me."
+> **LISTEN:** "It taps on the wall in the draft. Two bits. Four bits. A dollar."
 
 ---
 
@@ -44,32 +44,32 @@
 *Seven subjects, and the two women (doc 07 #14–15). On the map.*
 
 **THE ANTIMACASSARS**
-> **LOOK:** "Lace, on every chair, four hundred miles from anywhere. Somebody carried these here on purpose."
-> **LISTEN:** "Nothing. This is the quietest room in the territory."
+> **LOOK:** "That's lace, on both the chairs! Somebody carried that four hundred miles, over a mountain, so that a chair could look nice."
+> **LISTEN:** "This is the quietest room in the territory. I'm whispering, and I haven't even said anything."
 
 **THE PIANO**
-> **LOOK:** "An upright with its lid shut and a doily on top. It looks like a piano that is kept, not played."
-> **LISTEN:** "…It's *correct*. Somebody paid to have this done properly. I may need a moment."
+> **LOOK:** "There's lace on top, and there's a vase on the lace, and the keys are as clean as a whistle. That piano's better dressed than I am."
+> **LISTEN:** "…It's right. It's all right, every string of it. I may need a minute."
 
 **THE FIRE**
-> **LOOK:** "A fire in a grate with a brass fender, and a coal scuttle that has been polished. The coal has not."
-> **LISTEN:** "A good fire, ticking. It is the first one I've heard in this town that isn't complaining."
+> **LOOK:** "That's a proper fire, with a brass rail round it, and they've polished the coal scuttle! They've left the coal as it was."
+> **LISTEN:** "That's a good fire. It's the first one I've heard out here that isn't complaining."
 
 **THE PORTRAIT OF A QUEEN**
-> **LOOK:** "A queen, in an oval frame, looking down on the parlor as if she owned the boarding house. She may."
-> **LISTEN:** "Nothing. She is not amused, and she is not going to say so twice."
+> **LOOK:** "It's a queen! She's looking the other way, and I've stood up straight all the same."
+> **LISTEN:** "Not a word. You can tell she's had lessons."
 
 **THE RUG**
-> **LOOK:** "A proper rug, red and blue, with a border. I have wiped my boots on the step three times, and I'm still afraid of it."
-> **LISTEN:** "Nothing. A rug this good swallows footsteps whole."
+> **LOOK:** "That's a real rug, red and blue, with a border and everything. I've wiped my boots three times, and I still don't feel I've earned it."
+> **LISTEN:** "It swallows a footstep whole. You could lose a man in here, and never hear him go."
 
 **THE STAIRS**
-> **LOOK:** "Stairs to the rooms. Forty men up there at six dollars the week, and not one of them allowed in this parlor."
-> **LISTEN:** "Boots overhead, being taken off carefully. The house has rules, and the rules have ears."
+> **LOOK:** "That's where the lodgers go. They're not allowed in here, by the look of it, and I am! Nobody's asked me about money yet."
+> **LISTEN:** "That's somebody up there in his socks, being careful."
 
 **THE TEA THINGS**
-> **LOOK:** "A china pot, cups and a sugar bowl with tongs. Tongs. In Consolation."
-> **LISTEN:** "A spoon turning in a cup, and then stopping, because I am being looked at."
+> **LOOK:** "That teapot's wearing a hen! It's knitted, with a little red comb. I've never respected a hen so much."
+> **LISTEN:** "A cup settled in its saucer, and then it stopped. I'm being looked at."
 
 ---
 
@@ -77,36 +77,36 @@
 *Eight subjects, and the photographer (doc 07 #10). Off the Lane, behind the window.*
 
 **THE STOCK PORTRAIT BOX**
-> **LOOK:** "Four dozen strangers in good collars, sold as anybody you like."
-> **LISTEN:** "Nothing. Four dozen men in Ohio, not saying anything."
+> **LOOK:** "It's a whole box of gentlemen in good collars! You buy one, and he's anybody you like."
+> **LISTEN:** "They've got OHIO stamped on their backs, and they're not saying a word about it."
 
 **THE CAMERA**
-> **LOOK:** "A plate camera on a tripod, with a black cloth over the back for the photographer's head. The brass is the best-kept thing in the room."
-> **LISTEN:** "Nothing. It's waiting for someone to hold still, which in this town could take a while."
+> **LOOK:** "Look at that! It's all brass and mahogany, and it's been polished, and it's pointing at an empty chair. I could be in that chair."
+> **LISTEN:** "It wants somebody to hold still. It's come to the wrong town."
 
 **THE HEADREST CLAMP**
-> **LOOK:** "An iron stand with a clamp at the top, to hold a sitter's head still for the exposure. It looks like it would hold anything still."
-> **LISTEN:** "A screw creaking as I touch it. It has held a great many heads, and given every one of them a headache."
+> **LOOK:** "That's for your head. It holds you still till the picture's done, and you come out looking like a man with a clamp on his head."
+> **LISTEN:** "It creaked when I touched it. There've been a lot of heads in that, and I don't believe one of them enjoyed it."
 
 **THE PAINTED BACKDROP**
-> **LOOK:** "A Grecian colonnade, painted on canvas. Through the real window beside it: mud. The colonnade is winning."
-> **LISTEN:** "The canvas stirring in the draft. Ancient Greece, rustling."
+> **LOOK:** "It's Greece! It's got columns, and it's got sunshine, and right next to it there's a real window, and that's got Consolation."
+> **LISTEN:** "It's rustling. That's ancient Greece, in a draft."
 
 **THE CHEMICALS**
-> **LOOK:** "Brown bottles on a shelf, labelled in a careful hand. One says COLLODION, and one says POISON, and they are next to each other."
-> **LISTEN:** "Nothing. A small stopper ticking in the heat. I am keeping my distance."
+> **LOOK:** "That one says COLLODION, and that one says POISON, and they're next to each other, and they're exactly the same brown."
+> **LISTEN:** "One of the stoppers ticked. I'm over here, and I'm staying over here."
 
 **THE WINDOW DISPLAY**
-> **LOOK:** "The back of the window display, from inside: the gentleman in the good collar, facing the Lane. From here he's only cardboard."
-> **LISTEN:** "The Lane through the glass, faintly. Nobody in it is stopping to look at him."
+> **LOOK:** "That's the gentleman in the good collar, from behind. He's got his face to the Lane. From in here he's only a bit of board."
+> **LISTEN:** "You can hear the Lane, through the glass. Nobody's stopping."
 
 **THE SITTING CHAIR**
-> **LOOK:** "A carved chair for sitters, with a cushion and a small table for one hand to rest on, thoughtfully. Everyone sits in the same pose here."
-> **LISTEN:** "Nothing. It has had more distinguished men in it than the territory has produced."
+> **LOOK:** "That's a throne! It's carved, and it's red leather, and anybody can have it for fifty cents."
+> **LISTEN:** "It creaked at me, so I stood up straight, and it stopped."
 
 **THE PRICE CARD**
-> **LOOK:** "PORTRAITS 50¢. SITTING INCLUDED. CABINET CARDS BY THE DOZEN. Somebody has added, in pencil: LIKENESS NOT GUARANTEED."
-> **LISTEN:** "Nothing. The card is pinned and says what it has to say."
+> **LOOK:** "PORTRAITS 50¢. SITTING INCLUDED. CABINET CARDS BY THE DOZEN. And somebody's put in pencil, LIKENESS NOT GUARANTEED. Well, that's honest."
+> **LISTEN:** "It flaps when anybody goes by. Nothing else in here's allowed to move."
 
 ---
 
@@ -196,24 +196,24 @@
 
 ## Repeats
 
-**THE TRAY** — LOOK 2 "Laid out in a row from small to alarming. The razor is at the small end, which is the only comfort the tray offers." · 3 "Everything on it has been cleaned. I can tell, because it has been cleaned the way you clean something you've used." | LISTEN 2 "Steel settling on cloth when I lean on the shelf." · 3 "Nothing. I've stepped back. That will do."
+**THE TRAY** — LOOK 2 "They're all laid out in a row, from small to dreadful. I'm keeping down the small end." · 3 "They're clean! He's very particular. I do wish I didn't keep wondering what they looked like before." | LISTEN 2 "One of them rolled. It only went an inch, but it went towards me." · 3 "I've stepped back. I can hear them not minding."
 
-**THE CHAIR** — LOOK 2 "There is a bucket beside it. The bucket is for the teeth, I hope." · 3 "It reclines with a lever. Every man who has sat in it has learned the word 'reclines' the hard way." | LISTEN 2 "A spring, deep inside, sighing at the very idea of me." · 3 "Nothing. It's waiting with the patience of a thing that always gets its man."
+**THE CHAIR** — LOOK 2 "There's a bucket next to it. I looked, and it's empty. I've never been so pleased with a bucket." · 3 "There's a rest for your head, and there's a rest for your feet. It's the most comfortable thing I've ever been afraid of." | LISTEN 2 "Something sighed, deep down in the seat. I'd only walked past!" · 3 "Not a sound now. It's very patient, for furniture."
 
-**THE STROP** — LOOK 2 "Two straps, one canvas, one leather. Canvas first, then leather. He showed me, though I hadn't asked." · 3 "The leather is darker where his hand holds it. He has stood in exactly that place for years." | LISTEN 2 "Slap, swing, still." · 3 "Nothing. The strop is between shaves, like the rest of us."
+**THE STROP** — LOOK 2 "The dark one's gone all shiny down the middle. That's a lot of chins." · 3 "He's hung it where you can see it from the chair. I don't believe that's an accident." | LISTEN 2 "Slap. Then it swings a bit. Then it waits." · 3 "It's stopped. I liked it better when I knew what it was up to."
 
-**THE JAR** — LOOK 2 "I looked in the jar." *(beat)* "I'd like to go back to not having looked in the jar." · 3 "The jar. I know what's in it now, and the jar knows I know." | LISTEN 2 "Clink." · 3 "I'm not listening to the jar any more. The jar has had enough of my attention."
+**THE JAR** — LOOK 2 "I looked in the jar." *(beat)* "I'd like to go back to before I'd looked in the jar." · 3 "We know about each other now, me and the jar." | LISTEN 2 "Clink. Buttons." · 3 "I've stopped listening to the jar. It hasn't stopped clinking."
 
-**THE MIRROR** — LOOK 2 "Me, in a barber's mirror, looking like a man who needs a shave and is going to think about it first." · 3 "The crack goes right through my reflection's neck. I've decided not to read anything into it." | LISTEN 2 "Nothing. It's turned to the wall a little, as if it had seen enough." · 3 "Nothing. Mirrors are the only thing in Consolation that never argue."
+**THE MIRROR** — LOOK 2 "That's me! I look like a man who needs a shave. I look like a man who's just read the prices, too." · 3 "If I stand just here, the crack goes right across my neck. So I've moved." | LISTEN 2 "Not a sound out of it. It's cracked once already, and it's being careful." · 3 "I listened to a mirror. That's what this room does to a person."
 
-**THE PRICE BOARD** — LOOK 2 "No price for a haircut. Either it's free, or he doesn't do them, and I'm afraid to find out which." · 3 "Someone has scratched a name under LIMB, and then scratched it out again. I hope he kept the limb." | LISTEN 2 "The board tapping against the wall in the draft: two bits, four bits, a dollar." · 3 "Nothing. It's said its prices. It doesn't haggle."
+**THE PRICE BOARD** — LOOK 2 "It doesn't say anything about a haircut. He's a barber! I'd ask, but then we'd be talking about it." · 3 "There's a name scratched in, under LIMB, and then it's been scratched out again. Well done, that man." | LISTEN 2 "Nothing. It's told me its prices, and it's letting me think." · 3 "It's tapping again. I'm not bidding."
 
 ## Overrides
 
-> **THE TRAY** · PICK UP — "I'd rather the instruments stayed with a man who knows which is which."
-> **THE CHAIR** · USE — "I'd sit in it, but he'd take it as a request."
-> **THE JAR** · OPEN — "No. I have looked in the jar. I am not going in the jar."
-> **THE STROP** · PULL — "It pulls back. Strops do. I let go before it made a point of it."
+> **THE TRAY** · PICK UP — "I'd only pick up the wrong one. As far as I can tell, there are six wrong ones."
+> **THE CHAIR** · USE — "I'd sit down, but he'd take it as an order."
+> **THE JAR** · OPEN — "No. I've looked. Looking's as far as we go."
+> **THE STROP** · PULL — "I pulled it, and it pulled back! I let go first. I know when I'm outclassed."
 
 ---
 
@@ -221,26 +221,26 @@
 
 ## Repeats
 
-**THE ANTIMACASSARS** — LOOK 2 "Every chair has one, and every one is starched. Two women in a mining camp starch lace. I'd follow them into battle." · 3 "Somebody has darned one, so neatly I only found it by looking for a flaw. There's always one." | LISTEN 2 "Nothing. Not even the chairs creak. They wouldn't dare." · 3 "Nothing. This room is quiet on purpose, and it works."
+**THE ANTIMACASSARS** — LOOK 2 "They've starched it. There are men out there living in holes, and they've starched the lace. I'd follow those two into battle." · 3 "One of them's been darned. I only found it because I was looking for something wrong. I do that. I'm sorry I did." | LISTEN 2 "Not a creak. Those chairs know who's in charge." · 3 "Nothing. I believe they've starched that as well."
 
-**THE PIANO** — LOOK 2 "Rosewood, polished. There is a hymnal on the stand and a vase on the lid, and neither has been moved to play it." · 3 "A tuner's card is tucked in the music rest. Not mine. Somebody out here was in the trade before me, and good at it." | LISTEN 2 "In tune. I keep checking. It keeps being in tune." · 3 "Nothing out of place in it anywhere. I'd like to shake whoever did it by the hand."
+**THE PIANO** — LOOK 2 "There's a hymnbook on the stand, and it's shut. They're ready for company. It's the company that isn't ready." · 3 "There's a tuner's card, tucked in the hymnbook. It isn't one of mine. Somebody out here was in the trade before me, and they were good." | LISTEN 2 "I keep checking. It keeps being in tune." · 3 "I've been listening for what's wrong with it, and there isn't anything! I'd like to shake somebody by the hand."
 
-**THE FIRE** — LOOK 2 "The fire irons hang in order of size. Somebody in this room runs a tight hearth." · 3 "The only fire in town that isn't also cooking something, drying something or melting something down." | LISTEN 2 "A log shifting and the flame deciding where to go next." · 3 "Coal settling, warm and unhurried, like a cat."
+**THE FIRE** — LOOK 2 "The fire irons are all hung up in a row. If I moved one, I believe a bell would ring somewhere." · 3 "Most of the fires I've met out here were cooking something, or drying something. This one's just being a fire." | LISTEN 2 "The coals shifted, very quietly, and then they waited to see if anybody'd noticed." · 3 "It's settling down, all warm and slow, like a cat. I'd love to be asked to stay."
 
-**THE PORTRAIT OF A QUEEN** — LOOK 2 "A print of a painting of a queen, framed, and dusted on top of the frame. That is real devotion." · 3 "She hangs straight. In Consolation that makes her the most upright thing for miles." | LISTEN 2 "Nothing. Her expression suggests silence is expected." · 3 "The wire behind the frame, ticking against its nail as the fire warms the wall."
+**THE PORTRAIT OF A QUEEN** — LOOK 2 "Somebody's dusted the top of that frame. You can't even see the top of that frame. That's devotion." · 3 "She's got her eye on the stairs. I wouldn't care to be late for breakfast." | LISTEN 2 "The wire's ticking. The wall's got warm, and she's far too well brought up to mention it." · 3 "I said hello. She's considering it."
 
-**THE RUG** — LOOK 2 "A border of flowers nobody in the territory has ever seen growing. It came a long way to be walked round." · 3 "There's a path worn round the edge of it. Everyone in this house walks round the rug." | LISTEN 2 "Nothing. Even my boots are behaving." · 3 "Nothing. I've walked round it too, now."
+**THE RUG** — LOOK 2 "I don't know those flowers. They don't grow here, and they don't grow in Providence. They've come a very long way to be walked round." · 3 "Everybody goes round it. I meant to, and I forgot, and I've told it I'm sorry." | LISTEN 2 "My boots aren't making a sound. They've never done that for me." · 3 "I tried a corner of it, just to see. There wasn't a sound. I got off again."
 
-**THE STAIRS** — LOOK 2 "A sign at the bottom: GENTLEMEN WILL REMOVE THEIR BOOTS. A row of boots under it, all removed." · 3 "The banister is polished. Nobody leans on it, because the sign says nothing about leaning and nobody wants to find out." | LISTEN 2 "Somebody upstairs, snoring in a respectable way." · 3 "A door closing very gently. The whole house closes doors gently."
+**THE STAIRS** — LOOK 2 "GENTLEMEN WILL REMOVE THEIR BOOTS. And they have! There are five boots down here. I've counted them twice." · 3 "The banister's been polished, and there isn't a fingerprint on it. The sign doesn't say you can't. I expect they're all too frightened to ask." | LISTEN 2 "There's a snore. It's a very considerate one. It stops at the door." · 3 "A door's just been shut up there, as softly as you could shut one. I do wonder what became of the man who slammed it."
 
-**THE TEA THINGS** — LOOK 2 "The cups are a set. Every one of them matches. I have not seen two things match in this town since I arrived." · 3 "A tea cosy on the pot, knitted, in the shape of a hen. I have never respected a hen so much." | LISTEN 2 "The pot ticking as it cools." · 3 "Nothing. The cups wait in their saucers like guests who know their place."
+**THE TEA THINGS** — LOOK 2 "There's the big teapot, and there's a small one next to it. I think it's learning." · 3 "The cups match! There are two of them, and they're the same as each other. I'd forgotten things did that." | LISTEN 2 "It's cooling down in there, under the hen. It ticks." · 3 "There was a chink of china. It's a very small noise, with very good manners."
 
 ## Overrides
 
-> **THE TEA THINGS** · PICK UP — "Not without being asked. And I can tell already that I will not be asked."
-> **THE PIANO** · USE — "It doesn't need me. I've never been so glad to be unnecessary."
-> **THE RUG** · PICK UP — "I would sooner pick up a sleeping bear, and with more confidence."
-> **THE STAIRS** · USE — "Lodgers only, and boots off. I am neither, and I'm attached to my boots."
+> **THE TEA THINGS** · PICK UP — "You don't pick up a cup in here. You get offered one. I've been standing near it, in case."
+> **THE PIANO** · USE — "I played one note, and it was perfect. I thanked it, and I put my hands back in my pockets."
+> **THE RUG** · PICK UP — "I'd sooner pick up a bear. You know where you are with a bear."
+> **THE STAIRS** · USE — "It's lodgers only, and it's boots off, and I'm attached to my boots. There's a man up there already who can't find his other one."
 
 ---
 
@@ -248,28 +248,28 @@
 
 ## Repeats
 
-**THE STOCK PORTRAIT BOX** — LOOK 2 "Every card the same gentleman, the same collar, the same steady gaze, on the same good card stock." · 3 "The box says FOUR DOZEN. There are thirty-one. Somebody's been buying gentlemen." | LISTEN 2 "Card on card, sliding, when I tip the box." · 3 "Nothing. Thirty-one men holding very still."
+**THE STOCK PORTRAIT BOX** — LOOK 2 "They're all the same man! It's the same collar, and it's the same steady look, every time. He never blinked once." · 3 "FOUR DOZEN, it says. I make it thirty-one. So there are seventeen people out there who've bought themselves a gentleman." | LISTEN 2 "They slide about when I tip the box. It sounds like somebody dealing." · 3 "That's thirty-one men, and not a cough. It's the best-behaved crowd in town."
 
-**THE CAMERA** — LOOK 2 "The lens is capped. The photographer only uncaps it for paying customers, and for dogs, once." · 3 "Brass and mahogany, and a bellows like an accordion. It would make a very sad accordion." | LISTEN 2 "The bellows breathing a little as the room warms." · 3 "Nothing. A camera is the opposite of an ear. It only takes what holds still."
+**THE CAMERA** — LOOK 2 "The cap's off. I've been holding my chin up since I came in." · 3 "It's got a bellows, like an accordion. I looked for the keys. I always look." | LISTEN 2 "The bellows let out a breath. I'd been holding mine, too." · 3 "It doesn't make a sound, and it doesn't miss a thing. I'm the other way about."
 
-**THE HEADREST CLAMP** — LOOK 2 "It adjusts for height. It is currently set for a man exactly my height, which I find unsettling." · 3 "A small brass plate on it: PATENT APPLIED FOR. In this town, that counts as a guarantee." | LISTEN 2 "The screw, settling a quarter turn on its own." · 3 "Nothing. It holds its peace the way it holds a head."
+**THE HEADREST CLAMP** — LOOK 2 "It goes up and down, and it's set for a man exactly my height. I don't remember being measured." · 3 "There's a bit of brass on it that says PATENT APPLIED FOR. I expect he's still holding still for the answer." | LISTEN 2 "The screw turned a bit, all by itself. I'm keeping my neck to myself." · 3 "Not a squeak. It practises what it preaches."
 
-**THE PAINTED BACKDROP** — LOOK 2 "The columns are painted with a great deal of confidence and no knowledge of columns." · 3 "A sitter in front of this looks like a man who has been to Athens. Nobody here has been to Athens." | LISTEN 2 "Canvas flexing against its frame. The Parthenon, settling." · 3 "Nothing. Greece is quieter than I'd imagined."
+**THE PAINTED BACKDROP** — LOOK 2 "Whoever painted that was very fond of clouds. It's a lot of sky for fifty cents." · 3 "You'd stand in front of that, and everybody at home would think you'd got as far as Athens. I'd have some explaining to do." | LISTEN 2 "The canvas gave a flap. I think one of those columns is loose." · 3 "It's very peaceful, Greece. I'd been expecting more of a crowd."
 
-**THE CHEMICALS** — LOOK 2 "There are brown stains on the shelf in the shape of every bottle. They've been put back in exactly the same place for years." · 3 "A sharp smell, like a hospital that has been told a joke." | LISTEN 2 "A tiny pop as one stopper eases." · 3 "Nothing. I've moved to the far side of the room, which helps."
+**THE CHEMICALS** — LOOK 2 "There are five of them, from the biggest to the smallest, like a family. You'd want to know which uncle not to visit." · 3 "It's a sharp sort of smell. It goes straight up your nose, and it doesn't knock." | LISTEN 2 "Pop. That was a small one. I don't want to hear the big one." · 3 "They've settled down. I'm breathing out, but only a little."
 
-**THE WINDOW DISPLAY** — LOOK 2 "He's propped on a little easel, at an angle chosen to catch the lamplight from the Lane. Somebody thought hard about the angle." · 3 "From the back he has no face at all, just card and a maker's stamp. The stamp is from Ohio." | LISTEN 2 "The glass ticking as it cools." · 3 "Feet on the Lane, going past. Nobody stops for him."
+**THE WINDOW DISPLAY** — LOOK 2 "He's up on an easel, tipped just so, to catch the lamplight. Somebody's gone to a lot of trouble over him. I hope he's grateful." · 3 "There's a stamp on the back of him, and it's from Ohio. There isn't a name. There's only Ohio." | LISTEN 2 "The glass ticked. It's colder on his side." · 3 "There go some boots, right past him. He took it very well."
 
-**THE SITTING CHAIR** — LOOK 2 "The cushion is flat in the middle, where a great many respectable men have sat very still." · 3 "There is a book on the little table, for the sitter's hand. The book is a ledger, and it is blank. It photographs as learning." | LISTEN 2 "A creak, when I lean on the back. It disapproves of slouching." · 3 "Nothing. The chair is holding still for a picture nobody is taking."
+**THE SITTING CHAIR** — LOOK 2 "The seat's gone flat in the middle. That's a lot of important men, keeping very still." · 3 "There's a book to put your hand on, so you'll look as if you read. I opened it. It's blank." | LISTEN 2 "It's had grander men than me in it, and it's being kind about it." · 3 "We've both gone very still. Nobody's taking a picture."
 
-**THE PRICE CARD** — LOOK 2 "Fifty cents, sitting included. I wasn't aware sitting was ever excluded." · 3 "Under the prices, in very small print: DECEASED BY ARRANGEMENT. I'm not going to ask how that's arranged." | LISTEN 2 "The pin, loose in the board, ticking against it in the draft." · 3 "Nothing. It's a card. It doesn't negotiate."
+**THE PRICE CARD** — LOOK 2 "Fifty cents! I'd send one straight home to my father. I'd want a better collar first." · 3 "There's something down at the bottom, very small. DECEASED BY ARRANGEMENT. I'd like to know who does the arranging." | LISTEN 2 "The pin's ticking in the wall." · 3 "It's said what it costs. I'm the one with nothing to say."
 
 ## Overrides
 
-> **THE STOCK PORTRAIT BOX** · PICK UP — "They're twenty-five cents apiece, and I'd only be buying a stranger."
-> **THE CAMERA** · USE — "I wouldn't know which end was the front. I'd photograph my own eye."
-> **THE HEADREST CLAMP** · USE — "My head is fine where it is. It's the only thing in town I'm sure of."
-> **THE CHEMICALS** · PICK UP — "One of them says POISON. I don't know which of the others are just being modest."
+> **THE STOCK PORTRAIT BOX** · PICK UP — "He's twenty-five cents. I could have him, or I could have supper."
+> **THE CAMERA** · USE — "I don't know which end you look in. I'd only finish up with a very good picture of my own eye."
+> **THE HEADREST CLAMP** · USE — "My head's doing very well where it is, thank you."
+> **THE CHEMICALS** · PICK UP — "One of them says POISON. I'd be trusting the other four not to be shy about it."
 
 ---
 
