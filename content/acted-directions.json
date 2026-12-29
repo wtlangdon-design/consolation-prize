@@ -496,16 +496,54 @@
       "words": "The cloth settles. A long pause. The raccoon emerges, gives Thad one look of complete contempt, and leaves at a walk.",
       "where": "combinations (blanket on hole, with the raccoon in)",
       "performedBy": [
+        "thad:blanket/back",
         "raccoon"
       ],
       "frames": [
-        0,
-        0,
+        1,
+        1,
         2,
         2,
-        2
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "seconds": 4
+      "framesBy": [
+        [
+          1,
+          1,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          4,
+          4,
+          5,
+          5,
+          6,
+          6,
+          6
+        ]
+      ],
+      "seconds": 6
     },
     {
       "n": 79,
@@ -1185,6 +1223,56 @@
         ]
       ],
       "seconds": 1.6
+    },
+    {
+      "n": 177,
+      "class": "A",
+      "speaker": "thad",
+      "words": "Thad sounds the fork at the keyboard and leans in over the hotel piano's pins, one after another.",
+      "where": "combinations (tuning_fork on parlor_piano, A2)",
+      "performedBy": [
+        "thad:wrench/back"
+      ],
+      "frames": [
+        0,
+        0,
+        1,
+        1,
+        5,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        5
+      ],
+      "seconds": 7.5
+    },
+    {
+      "n": 178,
+      "class": "A",
+      "speaker": "thad",
+      "words": "Thad holds the fork to his ear and goes along the Nugget piano, pin by pin.",
+      "where": "combinations (tuning_fork on piano, A8)",
+      "performedBy": [
+        "thad:wrench/back"
+      ],
+      "frames": [
+        0,
+        0,
+        1,
+        1,
+        5,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        5
+      ],
+      "seconds": 7.5
     }
   ]
 }

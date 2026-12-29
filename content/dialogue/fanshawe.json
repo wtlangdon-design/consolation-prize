@@ -154,7 +154,10 @@
           ],
           "puzzle": {
             "A4": "complete"
-          }
+          },
+          "notAfter": [
+            "fanshawe2"
+          ]
         },
         {
           "id": "fanshawe2",
@@ -180,7 +183,10 @@
           ],
           "puzzle": {
             "A4": "complete"
-          }
+          },
+          "notAfter": [
+            "fanshawe1"
+          ]
         },
         {
           "id": "fanshawe3",

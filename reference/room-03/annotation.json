@@ -667,6 +667,11 @@
    "x": 1610,
    "y": 826,
    "facing": "back"
+  },
+  "piano": {
+   "x": 512,
+   "y": 606,
+   "facing": "back"
   }
  },
  "inFront": {
@@ -803,5 +808,11 @@
     "T_ASSAY_KNOWN": true
    }
   }
- }
+ },
+ "inFrontWith": {
+  "piano": [
+   "tuning_fork"
+  ]
+ },
+ "inFrontWithNote": "Errata 403: at the piano's open end to tune it, clear of the fiddler and the man at the keys. He tuned it from the window."
 }

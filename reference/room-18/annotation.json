@@ -444,5 +444,18 @@
    "seed": 40,
    "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
   }
- ]
+ ],
+ "hotspotWalkTo": {
+  "parlor_piano": {
+   "x": 800,
+   "y": 694,
+   "facing": "back"
+  }
+ },
+ "hotspotWalkToNote": "Errata 403: at the keyboard. He stood at the walk band's near edge and tuned the piano from across the carpet.",
+ "inFrontWith": {
+  "parlor_piano": [
+   "tuning_fork"
+  ]
+ }
 }

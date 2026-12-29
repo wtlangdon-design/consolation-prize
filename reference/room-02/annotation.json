@@ -147,9 +147,9 @@
   ],
   "to_back_alley": [
    0,
-   300,
-   58,
-   420
+   440,
+   98,
+   280
   ]
  },
  "exitWalkTo": {
@@ -189,7 +189,7 @@
    "facing": "back"
   },
   "to_back_alley": {
-   "x": 66,
+   "x": 84,
    "y": 700,
    "facing": "left"
   }
@@ -1583,6 +1583,36 @@
    "castAmount": 0.6,
    "seed": 92,
    "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
+  },
+  {
+   "kind": "glow",
+   "id": "lantern_lane",
+   "rect": [
+    58,
+    430,
+    46,
+    56
+   ],
+   "rate": 0.155,
+   "seed": 29,
+   "amount": 0.5,
+   "flame": true,
+   "halo": 80,
+   "note": "Errata 403: the Lane's signpost at the street's west end (tools/art/lane-signpost.py)."
+  },
+  {
+   "kind": "fire",
+   "id": "flame_9",
+   "rect": [
+    78,
+    451,
+    9,
+    20
+   ],
+   "cast": 130,
+   "castAmount": 0.6,
+   "seed": 23,
+   "note": "Errata 403: the Lane's signpost at the street's west end (tools/art/lane-signpost.py)."
   }
  ],
  "boardwalkLip": false,

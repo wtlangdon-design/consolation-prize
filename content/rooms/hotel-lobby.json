@@ -531,6 +531,9 @@
         255
       ],
       "defaultVerb": "LOOK_AT",
+      "inFrontWith": [
+        "tuning_fork"
+      ],
       "responses": {
         "LOOK_AT": [
           {
@@ -574,8 +577,8 @@
         ]
       },
       "walkTo": {
-        "x": 790,
-        "y": 817,
+        "x": 800,
+        "y": 694,
         "facing": "back"
       }
     },

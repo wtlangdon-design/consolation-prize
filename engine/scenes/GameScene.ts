@@ -1976,6 +1976,7 @@ export class GameScene extends Phaser.Scene {
   private besideIt(target: Interactable, verb: string, staging: { x: number; y: number; facing: Facing } | null):
       { x: number; y: number; facing: Facing } | null {
     if (verb === 'WALK_TO' || target.inFrontWhy) return staging;
+    if (this.state.heldItem && target.inFrontWith?.includes(this.state.heldItem)) return staging;
     if ((target as { kind?: string }).kind === 'npc' || (target as { kind?: string }).kind === 'exit' || target.heldBy) return staging;
     const at = staging ?? { x: this.actor.x, y: this.actor.y };
     const height = this.state.actorHeightAt(at.x, at.y) ?? this.actor.height;

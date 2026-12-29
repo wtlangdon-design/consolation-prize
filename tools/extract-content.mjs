@@ -130,8 +130,21 @@ function openLines() {
   itemOpensUntil = new Map([...body.matchAll(/^- `([a-z_]+)` \*\(until `([A-Z0-9_]+)`\)\* — "([^"]+)"$/gm)].map((m) => [m[1], { until: m[2], say: m[3] }]));
   return itemOpens;
 }
+// ONE THING IS HANDED OVER ONCE (errata 403): where two options of a node complete the same puzzle and give the same
+// thing, taking either withdraws the other. The Colonel gave his map to a man who named his claim, and again when the
+// same man would rather not say.
+function givenOnce(tree) {
+  for (const node of Object.values(tree.nodes ?? {})) {
+    const key = (one) => (one.gives?.length && one.puzzle ? JSON.stringify([one.gives, one.puzzle]) : null);
+    for (const option of node.options ?? []) {
+      const others = (node.options ?? []).filter((one) => one !== option && key(one) && key(one) === key(option)).map((one) => one.id);
+      if (others.length) option.notAfter = others;
+    }
+  }
+  return tree;
+}
 function write(relative, data, indent = 2) {
-  if (relative.startsWith('content/dialogue/') && data && typeof data === 'object' && data.nodes) data = assayOnceKnown(menuFirstSentence(asMonkeyIslandRan(assayAtOnce(greetOnce(quietExits(performDirections(data)))))));
+  if (relative.startsWith('content/dialogue/') && data && typeof data === 'object' && data.nodes) data = givenOnce(assayOnceKnown(menuFirstSentence(asMonkeyIslandRan(assayAtOnce(greetOnce(quietExits(performDirections(data))))))));
   if (relative.startsWith('content/items/') && data?.id && data.responses && openLines().has(data.id)) {
     const before = itemOpensUntil.get(data.id);
     data = { ...data, responses: { ...data.responses, OPEN: [...(before ? [{ when: { [before.until]: false }, say: before.say }] : []), { say: openLines().get(data.id) }] } };
@@ -1425,17 +1438,19 @@ function combinations() {
       const spoken = m[2].split('→')[0];
       const quotes = [...spoken.matchAll(/"([^"]+)"/g)].map((q) => q[1]);
       if (!quotes.length) throw new Error(`doc 57 A8: "${m[1]}" has no line`);
-      found.set(m[1], quotes);
+      // What he does comes before what he says of it (errata 403): the direction opens the case, and is acted (doc 95).
+      found.set(m[1], { quotes, act: /^\*\(([^)]+)\)\*/.exec(spoken)?.[1] });
     }
     return A8_CASES.map(([label, routing]) => {
-      const quotes = found.get(label);
-      if (!quotes) throw new Error(`doc 57 A8: no case "${label}"`);
+      if (!found.has(label)) throw new Error(`doc 57 A8: no case "${label}"`);
+      const { quotes, act } = found.get(label);
+      if (act) return { case: label, ...routing, say: act, direction: true, then: quotes };
       return { case: label, ...routing, say: quotes[0], ...(quotes.length > 1 ? { then: quotes.slice(1) } : {}) };
     });
   })();
   for (const pair of rebuilt) {
     if (pair.item === 'tuning_fork' && pair.room === 'nugget' && pair.target === 'piano') {
-      if (pair.say !== a8.find((rule) => rule.case === 'first time').say) throw new Error('doc 57 A8: the first time does not open on doc 24\'s line');
+      if (pair.say !== a8.find((rule) => rule.case === 'first time').then[0]) throw new Error('doc 57 A8: the first time does not open on doc 24\'s line');
       pair.rules = a8;
     }
   }
@@ -1641,14 +1656,15 @@ function combinations() {
     const success = caseOf('after `T_TUNES_PIANOS`');
     const clerk = /\*\*CLERK:\*\* "([^"]+)"/.exec(success)?.[1];
     const after = quoted(caseOf('after A2'))[0];
+    const act = /^\*\(([^)]+)\)\*/.exec(success)?.[1];         // he is seen to do it (errata 403)
     const pair = rebuilt.find((one) => one.item === 'tuning_fork' && one.room === 'hotel_lobby' && one.target === 'parlor_piano');
-    if (!pair || !before || !clerk || !after) throw new Error('doc 57 A2: the piano\'s cases do not read');
+    if (!pair || !before || !clerk || !after || !act) throw new Error('doc 57 A2: the piano\'s cases do not read');
     if (!success.includes(pair.say)) throw new Error('doc 57 A2: the success is not doc 24\'s line');
     pair.puzzle = 'A2';
     pair.rules = [
       { case: 'after A2', when: { T_ROOM_GRANTED: true }, say: after },
-      { case: 'after T_TUNES_PIANOS', when: { T_TUNES_PIANOS: true }, say: pair.say,
-        then: [{ speaker: 'hotel_clerk', line: clerk }], set: { T_ROOM_GRANTED: true }, completes: 'A2' },
+      { case: 'after T_TUNES_PIANOS', when: { T_TUNES_PIANOS: true }, say: act, direction: true,
+        then: [pair.say, { speaker: 'hotel_clerk', line: clerk }], set: { T_ROOM_GRANTED: true }, completes: 'A2' },
       { case: 'before T_TUNES_PIANOS', when: { T_TUNES_PIANOS: false }, say: before },
     ];
   }

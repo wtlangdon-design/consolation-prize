@@ -139,6 +139,8 @@ function gateHolds(option: DialogueOption, flags: FlagStore, held: boolean, aske
   if ((option.lacks ?? []).length > 0 && held) return false;
   // Doc 111: offered once any one of these has been asked (DialogueOption.afterAny).
   if ((option.afterAny ?? []).length > 0 && !option.afterAny!.some(asked)) return false;
+  // Errata 403: withdrawn once its alternative has been asked (DialogueOption.notAfter).
+  if ((option.notAfter ?? []).some(asked)) return false;
   return (option.after ?? []).every(asked);
 }
 
