@@ -441,7 +441,7 @@ Asking anyone else to be executor is answered by the interest rule:
 
 **Room 34 to Room 33** is THE GAP, where the tunnel broke into a hollow:
 
-> **THE GAP** — LOOK 1 "Where my tunnel broke into a hollow in the rock. The warm air comes out of it." · 2 "Wide enough for a man who has stopped minding his coat." · 3 "Dark beyond. Not the dark of a tunnel. The dark of a room." | LISTEN 1 "A long, low hum, very faint. The rock is listening back." · 2 "The hum again. It does not change when I do." · 3 "Nothing I can name. I am going in to name it."
+> **THE GAP** — LOOK 1 "That's where I came through, into a hollow in the rock. That's where the warm's coming from." · 2 "It's wide enough for a man who's stopped worrying about his coat." · 3 "It's dark in there. It isn't dark like a tunnel. It's dark like a room." | LISTEN 1 "A long, low hum, very faint. The rock is listening back." · 2 "The hum again. It does not change when I do." · 3 "Nothing I can name. I am going in to name it."
 
 ## F2 · The Listening
 

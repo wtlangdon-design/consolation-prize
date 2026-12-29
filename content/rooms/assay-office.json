@@ -60,19 +60,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A steel pen, nib down in its stand, cleaned. It has been cleaned today.",
+            "say": "That's the spare. It's got its own stand, and she's cleaned it today.",
             "repeat": [
-              "There isn't a blot anywhere on this counter. I've looked. I'd have liked to find one, just for company.",
-              "She writes down what she knows. That's apparently the entire discipline. I've been doing it backwards."
+              "There isn't a blot on that counter. I've looked. I'd have liked to find one, for company.",
+              "She only writes down what she knows. I've been doing it the other way about."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. A pen, at rest.",
+            "say": "It's keeping quiet. It's waiting for a fact.",
             "repeat": [
-              "Still nothing. It's waiting for a fact.",
-              "Nothing. It's a pen, between sentences."
+              "It hasn't had one yet. They're rarer than you'd think.",
+              "That's the other one, scratching. This one's listening too."
             ]
           }
         ]
@@ -109,25 +109,28 @@
             "say": "THIS WINDOW CLOSES AT FOUR. In a town built on a story, it's the one sign that's never once exaggerated."
           },
           {
-            "say": "THIS WINDOW CLOSES AT FOUR. Handwritten. The ink has faded but the sentiment has not.",
+            "say": "THIS WINDOW CLOSES AT FOUR.",
             "repeat": [
-              "Years old, by the ink, and nobody's needed to read it in a long time.",
-              "THIS WINDOW CLOSES AT FOUR. It closes at four."
+              "It's been up there for years. I don't think anybody reads it. They just start to hurry.",
+              "THIS WINDOW CLOSES AT FOUR. I haven't liked to ask her which four."
+            ],
+            "then": [
+              "The ink's gone brown, and I don't believe she's changed her mind."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. It's been saying the same thing for years, and it needs no help.",
+            "say": "It doesn't need to raise its voice.",
             "repeat": [
-              "Nothing. It's said its piece.",
-              "Silence. It made its point years ago."
+              "It said it once. I expect that was enough.",
+              "It's very quiet. I still felt told."
             ]
           }
         ]
       },
       "overrides": {
-        "TALK_TO": "I ask the sign whether it ever stays open late. It doesn't answer. It doesn't need to."
+        "TALK_TO": "I asked it if it ever stayed open late. I could feel her not looking up."
       },
       "walkTo": {
         "x": 358,
@@ -156,10 +159,10 @@
             "say": "Three weeks! It was eight months before that log was read. I've never been so popular with a book."
           },
           {
-            "say": "Eight months of names. Two-thirds of them in the same hand.",
+            "say": "There are eight months of names in here, and two out of every three are in the same handwriting.",
             "repeat": [
-              "Two-thirds of these entries are in the same hand and the same ink.",
-              "Eight months. I've counted forward. I arrive in March, unless I think of something, and I always think of something."
+              "It's the same hand, and it's the same ink. Whoever he is, he's very keen.",
+              "I've counted it up, and I get in to see her in March. That's unless I think of something, and I always think of something."
             ]
           }
         ],
@@ -172,16 +175,16 @@
             "say": "Paper, and a lot less patience needed."
           },
           {
-            "say": "Paper.",
+            "say": "That's a lot of paper, being patient.",
             "repeat": [
-              "Paper.",
-              "Paper, and eight months of patience."
+              "The chain clinked. They've had to chain up a list.",
+              "That's eight months, all waiting at once."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "That's the queue. Men have killed over less orderly things."
+        "PICK_UP": "That's the queue! Men have come to blows over less. It's on a chain, as well."
       },
       "walkTo": {
         "x": 1200,
@@ -203,28 +206,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A territorial commission, framed, appointing W. LEDGER acting assayer.",
+            "say": "That's from the territory, in a frame. It says W. LEDGER, ACTING ASSAYER.",
             "repeat": [
-              "Acting. Nine years of acting.",
-              "Somebody in a capital four hundred miles away has never got round to the other word. I know the feeling. Providence never got round to the other word for me, either."
+              "It's been nine years! That's a very long time to be in the one play.",
+              "There's somebody in an office, four hundred miles off, who still hasn't got round to the other word. They're still thinking about it for me in Providence, too."
             ],
             "then": [
-              "The word acting has been there nine years."
+              "The 'acting' has been there nine years."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Paper and glass.",
+            "say": "It's said 'acting,' and it's left it at that.",
             "repeat": [
-              "Not a sound from W. Ledger's commission.",
-              "Nothing at all. It's waiting for the other word too."
+              "The glass ticked. I don't suppose anybody's had more out of it than that.",
+              "It's waiting for the other word. I've started waiting for it as well."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "It's screwed to the wall, and it's hers."
+        "PICK_UP": "It's screwed to the wall, and it's hers. That's two good reasons."
       },
       "walkTo": {
         "x": 1448,
@@ -256,25 +259,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "An oil lamp hung directly over the ledger. Centered, naturally.",
+            "say": "There's a lamp up there somewhere. All you ever see of it is her work, lit up.",
             "repeat": [
-              "The light falls on the book and almost nowhere else.",
-              "It's hung exactly where the work is. So is she."
+              "It's all on the book, and it's hardly on anything else. I've tried standing in the edge of it.",
+              "It's hung just where the work is. So's she."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A small flame. Steady.",
+            "say": "There's a little flame up there, and it's as steady as she is.",
             "repeat": [
-              "Barely anything.",
-              "A faint wick hiss."
+              "You can barely hear it. I don't think it likes to interrupt.",
+              "There was a bit of a hiss. I think it was the lamp."
             ]
           }
         ]
       },
       "overrides": {
-        "PULL": "It's hung dead center over her ledger. Moving it an inch would be a personal remark."
+        "PULL": "It's hung dead center, over her book. If I moved it an inch, she'd know."
       },
       "walkTo": {
         "x": 973,
@@ -332,25 +335,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A floorboard. It sits a little proud of the others.",
+            "say": "There's a floorboard here that sits up a bit higher than the rest.",
             "repeat": [
-              "Proud by about the width of a nail head.",
-              "Every other board in this room is flush. She has not fixed this one."
+              "It's only by about a nail head. You'd have to be looking at the floor. I was looking at the floor, because she was looking at me.",
+              "All the others are dead level. She must've missed this one."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Loose. There's a space under it.",
+            "say": "It's loose. There's a space under it.",
             "repeat": [
-              "Still loose.",
-              "Loose. And nothing under it that rattles."
+              "It's still loose.",
+              "It's loose, and there's nothing rattling about under there."
             ]
           }
         ]
       },
       "overrides": {
-        "PULL": "It gives, and stops. Somebody has arranged for it to give and stop.",
+        "PULL": "It gives a little, and then it stops. I'd say somebody's seen to it that it stops.",
         "OPEN": "Not with her at the counter."
       },
       "walkTo": {
@@ -373,26 +376,29 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A balance, in a glass case, so accurate that men have wept in front of it. Not for joy.",
+            "say": "There's a balance, under a glass, and it's so exact that men have cried in front of it.",
             "repeat": [
-              "Under glass. Nobody touches it but her.",
-              "I've watched a man watch this scale without breathing for longer than a man can. I've been that man."
+              "Nobody gets to touch it but her. I've got my hands behind my back, and I'm nowhere near it.",
+              "I saw a man look at that without breathing for longer than you'd think you could. I was timing him, and then I found I'd stopped as well."
+            ],
+            "then": [
+              "It wasn't because they were happy."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing at all. It's the only instrument in Consolation that can't be argued with.",
+            "say": "There isn't a sound out of it. You can't argue with that. I'm told they've tried.",
             "repeat": [
-              "Perfectly still.",
-              "Nothing at all. It can't be argued with, and it knows it."
+              "It's perfectly still. I've never been that sure of anything.",
+              "That's how I am about an A. I felt we understood each other."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "I'm not touching it. I've seen the look she gives a man who breathes on it.",
-        "PICK_UP": "It's under glass, and I wouldn't touch it if it weren't."
+        "USE": "I won't touch it. I've seen how she looks at a man who breathes on it.",
+        "PICK_UP": "It's under a glass, and I still wouldn't if it weren't. There are limits."
       },
       "walkTo": {
         "x": 1303,
@@ -424,20 +430,20 @@
               "T_LOG_WITH_WINNIE": false
             },
             "sceneLine": true,
-            "say": "It seats nine, and there are two on it. The other seven only exist in the book.",
+            "say": "It seats nine, and there's nobody on it. The whole queue's in the book.",
             "repeat": [
-              "Nine places. I'd like one, and I'd like the names in front of me to come and sit in theirs.",
-              "The two men on it haven't moved. I think they've been hired."
+              "There are nine places! I'd like one, and I'd like all those names to come and sit in the others, so that I could have a look at them.",
+              "It's empty. I've never been so far behind so few people."
             ]
           },
           {
-            "say": "The bench seats nine and holds two.",
+            "say": "It seats nine, and there's nobody on it, and now the book agrees.",
             "repeat": [
-              "Seven empty places. The bench hasn't adjusted to the improvement.",
-              "Still built for nine. The queue, for once, isn't."
+              "It's a good long bench. It doesn't look as if it's heard.",
+              "It was made for nine. I've got my pick!"
             ],
             "then": [
-              "The queue has been on a diet since a certain log was read aloud."
+              "The queue's been on a diet since that log got read out."
             ]
           }
         ],
@@ -447,20 +453,20 @@
               "T_LOG_WITH_WINNIE": false
             },
             "sceneLine": true,
-            "say": "Two men, waiting for nine."
+            "say": "That's a very long queue, and there isn't anybody in it."
           },
           {
-            "say": "Two people shifting. There is room between them.",
+            "say": "It creaked, and there's nobody on it. It's only stretching.",
             "repeat": [
-              "A board creaks. Nobody answers it.",
-              "Almost nothing. Waiting is quieter in small numbers."
+              "It's very quiet, for a bench with a past.",
+              "There isn't anybody waiting, and you can hear them not doing it."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "It seats nine. I've been all nine, on different days.",
-        "PUSH": "Moving the bench does not move the queue. The queue is a spiritual object; the bench is merely where it condenses."
+        "USE": "It seats nine. I've sat in all nine, to see if any of them were quicker.",
+        "PUSH": "You can move the bench, and it doesn't move the queue. I did ask."
       }
     },
     {
@@ -487,28 +493,28 @@
             "say": "The stove, the kettle, the work. My funeral didn't stop any of it, and I find that very reassuring."
           },
           {
-            "say": "A small stove, lit, with a kettle on it that isn't for tea. It's for the work.",
+            "say": "There's a little stove, and it's lit, and there's a kettle on it. It isn't for tea.",
             "repeat": [
-              "The only warm thing in a cold room, and it's warm for the ore's sake, not anybody's.",
-              "Somebody has swept the ash. Of course somebody has swept the ash."
+              "It's the only warm thing in the room, and it's warm for the rocks.",
+              "She's swept up the ash. Of course she has."
             ],
             "then": [
-              "I asked."
+              "It's for the work. I did ask."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Ticking. Working.",
+            "say": "It ticks, and it gets on with it.",
             "repeat": [
-              "Ticking.",
-              "Settling. Even the stove in here keeps to a schedule."
+              "It's still ticking.",
+              "It's settling, and I'd say it's right on time."
             ]
           }
         ]
       },
       "overrides": {
-        "OPEN": "That's the work's fire. I'm not opening it. I'm not even standing that close."
+        "OPEN": "That's for the work. I'm not opening it. I'm not even standing very near it."
       },
       "walkTo": {
         "x": 608,
@@ -530,25 +536,25 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Vials, labelled, in rows, in order. Nine years of them and not one out of place.",
+            "say": "There are little bottles, all in rows, and they've all got labels, and there's nine years of them.",
             "repeat": [
-              "Each one is somebody's morning. Somebody carried that up here in a fold of paper and waited.",
-              "I've looked for a gap. There's no gap. I looked quite hard."
+              "Every one of those is somebody's morning. He carried it up here in a twist of paper, and he stood where I'm standing.",
+              "I've been looking for a crooked one. I've been looking for some time."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Nine years of finished work, and it isn't asking for anything.",
+            "say": "That's nine years of work, and it isn't asking for a thing.",
             "repeat": [
-              "Not a clink.",
-              "Glass, in order, with nothing to add."
+              "There isn't a clink. I'm walking very carefully, though.",
+              "I coughed, and about thirty bottles noticed."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "Nine years, in order. I'm not going to be the man who moves one."
+        "PICK_UP": "There's nine years there, all in order. I won't be the man who moved one."
       },
       "walkTo": {
         "x": 1131,
@@ -572,19 +578,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The door out, plain, with a step worn pale in the middle.",
+            "say": "That's the way out. The step's gone pale in the middle, from all the leaving.",
             "repeat": [
-              "The only unornamented front on the street, seen from the inside.",
-              "It shuts properly. Almost nothing in Consolation shuts properly."
+              "There's no gold paint on it, and there are no curly bits. It's just a door. I felt I could believe it.",
+              "It shuts properly! I've tried it twice. You don't know how rare that is out here."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The street, muffled. From in here it almost sounds like a town.",
+            "say": "That's the street. From in here it nearly sounds like a town.",
             "repeat": [
-              "Still the street.",
-              "Somebody arguing about a boundary, a long way off."
+              "It's still out there.",
+              "There's somebody arguing about a boundary, a long way off. I'd say he's got all night."
             ]
           }
         ]
@@ -613,19 +619,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A door behind the counter. Records, presumably, and the presumption is doing some work.",
+            "say": "There's a door behind the counter. I suppose it's records. She hasn't said it isn't.",
             "repeat": [
-              "It's shut, and it isn't locked. Those are different facts.",
-              "There is a cot in there. I have seen the corner of it."
+              "It's shut, and it isn't locked. I know, because I looked, and she knows, because she saw me.",
+              "There's a cot in there. I saw the corner of it. I hadn't thought of her being tired."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing.",
+            "say": "Nothing. It's shut, and it's good at it.",
             "repeat": [
-              "Nothing from behind the door.",
-              "Nothing. She isn't in there, and she isn't going to be."
+              "There isn't a sound in there.",
+              "She isn't in there. She's out here, and she's heard me listening."
             ]
           }
         ]

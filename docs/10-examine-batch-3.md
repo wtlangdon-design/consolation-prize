@@ -133,7 +133,7 @@
 *Eight hotspots. LOOK is beginning to run out; LISTEN is beginning to take over. This room is the transition into the listening chamber.*
 
 **THE TUNNEL**
-> **LOOK:** "Forty feet of my own digging. It isn't square and it isn't swept, and Nickel Pratt would weep."
+> **LOOK:** "That's forty feet, and I dug it! It isn't square, and it isn't swept, and Nickel Pratt would weep."
 > **LISTEN:** "Air. Still moving. Still going somewhere."
 
 **THE ROCK FACE**
@@ -141,19 +141,19 @@
 > **LISTEN:** "…Different. Not by much."
 
 **THE DRAUGHT**
-> **LOOK:** "Nothing to look at. There has never been anything to look at."
+> **LOOK:** "There's nothing to look at. There never has been."
 > **LISTEN:** "Warmer. It has been warmer every foot."
 
 **THE LAMP**
-> **LOOK:** "One lamp, and not a great deal of oil in it."
+> **LOOK:** "I've got one lamp, and there isn't a great deal of oil in it."
 > **LISTEN:** "Burning."
 
 **THE TUNING FORK**
-> **LOOK:** "My father thought this was a sensible investment. He was, on the evidence, the only person in my family who has ever been right about anything."
-> **LISTEN:** "A. Four hundred and forty. It is still the only correct thing within a hundred miles."
+> **LOOK:** "My father thought that was a sensible thing to spend money on. He's the only one of us who's ever been right about anything."
+> **LISTEN:** "A. That's four hundred and forty. It's still the only thing for a hundred miles that's right."
 
 **THE WAY BACK** · **THE FLOOR** · **THE TIMBERING**
-> *(The way back — **LOOK:** "Daylight, a long way up, the size of a coin." **LISTEN:** "The town. Very faint. Somebody is arguing about a boundary.")*
+> *(The way back — **LOOK:** "It's a very long way up. You could cover it with your thumb." **LISTEN:** "I can hear the town, very faint. There's somebody arguing about a boundary.")*
 
 ---
 

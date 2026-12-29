@@ -342,7 +342,7 @@ No new drawing: she already has a frame holding a pie out. Thad asks to try a li
 
 - `archive` · `executors_ledger` · click 1 — "The binding ticked. Every one of them opened it just the once."
 - `archive` · `dust` · click 1 — "A hiss, where my sleeve went by. That's the dust, putting itself back."
-- `assay_records` · `register_of_assays` · click 2 — "My own breath on the open page, and nothing coming back off it. Nineteen names make a very small sound."
+- `assay_records` · `register_of_assays` · click 2 — "I held my breath. It felt like that sort of a book."
 - `back_alley` · `ash_pile` · click 1 — "It sank a bit, right down in the middle. It's lower every time I come by."
 - `church` · `collection_plate` · click 2 — "It doesn't say anything till you give it something. I've known people like that."
 - `church` · `window_glass` · click 2 — "There's a fly in here, and he's trying to get out by the light. I showed him the door. He's a window man."
@@ -513,11 +513,11 @@ No new drawing: she already has a frame holding a pie out. Thad asks to try a li
 **ON ARRIVAL, AT DAWN** — "Morning, and not a pick going in the hills. The mud is where I left it. It held my boot the first night and the truth the whole time."
 
 **THE WALLS** · *under Prosperity, before the wall gives*
-- LOOK — "Clay, then rock, then more rock. The lamp finds nothing it cares to point out."
+- LOOK — "It's clay, and then it's rock, and then it's more rock."
 
 **THE WAY BACK UP** · *before the wall gives*
-- LOOK — "The rope to the surface, and the coin of gray light at the top of it. Up there it is still the worthless claim, and so far down here it agrees."
-- LISTEN — "Somebody up there laughing, very far off. Not at me, for once."
+- LOOK — "There's my rope, with some gray light at the top of it, about as big as a coin. They all think this claim's worthless, up there. Down here, I can see their point."
+- LISTEN — "Somebody laughed, up there, ever so far off. It wasn't at me, for once."
 
 **THE WINDOW** · *the watchman's shack, in Act IV*
 - LOOK — "It faces the Improvement Company, as it always has. Nobody is standing at it now."
@@ -549,10 +549,10 @@ No new drawing: she already has a frame holding a pie out. Thad asks to try a li
 - LOOK — "My stake, still standing, still mine. I've come to say goodbye to it, and it's taking it better than I am."
 
 **THE LAMP** · *on the stump under Prosperity, where I set it down*
-- PICK UP — "Not yet. I set it there to see by, and I'm still looking."
+- PICK UP — "Not yet. I put it there to see by, and I'm still looking."
 
 **THE TUNING FORK** · *on the stump under Prosperity, where I set it down*
-- PICK UP — "I'll take it up when I want it. It's where I'll find it."
+- PICK UP — "I'll have it when I want it. I know where it is."
 
 **WINNIE LEDGER** · *at her window, once she has run my assay*
 - LOOK — "Winnie, at the window, with a number she believes written in her book. She looks, for once, like somebody who has been paid."

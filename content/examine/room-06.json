@@ -15,30 +15,30 @@
         "THE OFFICIAL LEDGER"
       ],
       "LOOK_AT": [
-        "Every ounce of color ever brought in, weighed and named. Nineteen names in nine years. It is a shorter book than the town believes.",
-        "Nine years of assays, in a hand that hasn't varied once. Not one crossing-out. My letters home are mostly crossing-out.",
-        "The columns are ruled by hand, every page, every year. She has never once bought ruled paper."
+        "That's every bit of gold that anybody's ever brought in here. There are nineteen names, and it's taken nine years. It's a much thinner book than you'd think, to hear them talk.",
+        "It's nine years, all in the one hand, and there isn't a crossing-out in it. I can't do my own name without one.",
+        "She's ruled all the lines herself. You can buy it ruled. I don't think she'd have trusted the lines."
       ],
       "LISTEN_TO": [
-        "Pages. Very few of them turn.",
+        "The pages don't get turned very often. There isn't much to turn them for.",
         "Nothing.",
-        "A page lifting in the draft from the door and lying down again exactly where it was."
+        "A page lifted up, and then it lay down again, just where it was. Even the draft's careful in here."
       ]
     },
     {
       "name": "THE NINETEEN NAMES",
       "LOOK_AT": [
-        "The nineteen. Some are dead, some left, one runs the bakehouse now. Not one of them found enough to matter, and every one of them is famous for it.",
-        "Each name has a date beside it, and the dates are spread across nine years like a slow leak.",
-        "I've read them often enough to know any of them if I met him. I'm not going to meet most of them."
+        "There they are, all nineteen. Some of them are dead, and some of them left, and one runs the bakehouse now. Not one of them found enough to matter, and the whole town can say them off by heart.",
+        "They've all got a date, and the dates go right across nine years. It's about two a year. You wouldn't build a town on it.",
+        "I've read them so often that I'd know them to nod to. I don't think I'll get the chance, with most of them."
       ],
       "LISTEN_TO": [
-        "Nothing. Fame this size is very quiet.",
-        "Nothing. Nineteen men, filed quietly.",
-        "Nothing. A short list keeps a long silence."
+        "It's very quiet, for fame.",
+        "It's only nineteen men. It doesn't take long to listen to.",
+        "Nothing. I left a gap after each one, in case."
       ],
       "overrides": {
-        "TALK_TO": "I read them aloud once, quietly. It felt like a roll call. Nobody answered, which is the point of the list."
+        "TALK_TO": "I read them out, not very loud. It felt like calling the register, and nobody said, 'Here.'"
       }
     },
     {
@@ -47,104 +47,104 @@
         "THE SAMPLE WALL"
       ],
       "LOOK_AT": [
-        "Rows of little bottles, each holding a pinch of the territory. Labeled in a hand that gets smaller as the years go on.",
-        "Every sample assayed in nine years, in labeled vials. It is beautiful, in the way that only a completed thing is beautiful.",
-        "There are gaps where bottles were taken out and never returned. Some men took their pinch home to remember it by."
+        "They go all the way up, and there's a pinch of something in every one. The writing gets smaller as you go along. She must've been saving room.",
+        "That's everything anybody's brought her, for nine years. It's the loveliest thing in the room, and it's mostly dirt.",
+        "There are one or two gone. I think some of them asked for their bit back, to remember it by."
       ],
       "LISTEN_TO": [
-        "Glass, shoulder to shoulder. A faint ring when the floor moves.",
-        "Nothing. Nine years of work, and not one bottle asking for anything.",
-        "The ring again, very faint, as I step back. Glass, sorry to see me go."
+        "They're shoulder to shoulder. They ring a little, when you walk by.",
+        "It's nine years' work, and it hasn't said one word about itself.",
+        "There it goes again, as I step away. I'd call that a fond farewell."
       ],
       "overrides": {
-        "PICK_UP": "Every bottle is somebody's whole year. I'm not qualified to hold a year."
+        "PICK_UP": "That's somebody's whole year, in there. I'm not the man to hold it."
       }
     },
     {
       "name": "THE CRUCIBLE",
       "LOOK_AT": [
-        "The crucible that has judged every hope in the district. It is the size of a teacup and twice as final.",
-        "Its inside is glazed by fire to a dull gold that has nothing to do with gold.",
-        "Tongs hang beside it, long enough to keep a hand well away from the truth."
+        "That's what decides it. Every hope in the district's been in that, and it's about the size of a teacup.",
+        "It's gone a sort of dull gold inside, from the fire. It isn't gold. It's only met a great many men who thought so.",
+        "There are tongs to go with it, nice and long, so that you needn't get too near the answer."
       ],
       "LISTEN_TO": [
-        "Cold. A crucible only speaks at temperature.",
-        "Nothing. It's waiting for a fire and a question.",
-        "A faint tick as it settles on its stand. Even cold, it has weight."
+        "It's cold. It doesn't say anything till it's hot, and then it only says the one thing.",
+        "It's waiting for a fire and a question. I've got plenty of questions.",
+        "It ticked, and I apologized. I don't know what for."
       ],
       "overrides": {
-        "USE": "Cold, and not mine to fire. Some instruments you earn."
+        "USE": "It's cold, and it isn't mine to light. You've got to earn some things."
       }
     },
     {
       "name": "THE SCALES CABINET",
       "LOOK_AT": [
-        "The good scales, behind glass, level to a hair. The one instrument in Consolation nobody has ever accused of anything.",
-        "The glass door has a brass lock. The key, I'm told, is on a ribbon round her neck.",
-        "Beside the scales, a set of weights in a velvet tray, each in its own hollow, none missing."
+        "Those are the good scales. Nobody in this town's ever called them a liar, and they've called most of the town one.",
+        "It's got a brass lock. I'm told the key's on a ribbon, round her neck. I looked at my boots, when I was told.",
+        "There are the weights, all along the bottom, from small to smaller. They're all there. You'd know, if they weren't. She'd have told somebody."
       ],
       "LISTEN_TO": [
-        "Nothing at all. Precision resting.",
-        "Precision doesn't hum.",
-        "The glass door ticking very slightly in its frame when the street door goes."
+        "There isn't a sound. It's being exact.",
+        "I hummed at it. I don't think it was impressed.",
+        "The glass ticks when the front door goes. That's as excited as it gets."
       ],
       "overrides": {
-        "OPEN": "Locked, and the key is Winnie, and Winnie is the lock."
+        "OPEN": "It's locked, and she's got the key. I think she is the key."
       }
     },
     {
       "name": "THE MAP OF CLAIMS",
       "LOOK_AT": [
-        "The district in pencil, each claim a small rectangle of intention. Mine is there. It is drawn slightly crooked, which feels personal.",
-        "The claims along the creek are drawn in a careful hand, the ones up the hill in a quicker one, as if the town got ahead of her.",
-        "Claim One is drawn in ink and labeled. Every other claim is pencil."
+        "It's all the claims, done in pencil, and there's mine! It isn't drawn quite straight. I'm trying not to take it to heart.",
+        "The ones down by the creek are done ever so carefully. The ones up the hill are quicker. You can see the town getting ahead of her.",
+        "Claim One's done in ink. All the rest of us are in pencil."
       ],
       "LISTEN_TO": [
-        "Paper on a damp wall, easing.",
-        "A pin working loose somewhere in the damp.",
-        "Nothing. The district, flat and quiet, the way it never is."
+        "It's only paper, on a damp wall. It's letting its belt out a bit.",
+        "There's a pin working loose. I pushed it back in. I hope that was all right.",
+        "It's the whole district, and nobody's shouting. It's a very good likeness, apart from that."
       ]
     },
     {
       "name": "THE STOOL",
       "LOOK_AT": [
-        "A high stool worn by the assayer's particular way of sitting, which is mostly leaning.",
-        "One leg has been mended with wire. She mended it herself, by the look of the wire.",
-        "It stands exactly where the window light falls on the ledger. Not an inch to the left."
+        "It's all worn down on the one side. She doesn't sit. She leans.",
+        "She's mended the leg with a bit of wire. I know it was her. It's the neatest bit of wire I ever saw.",
+        "It's just where the lamplight falls on the book, and it isn't an inch out."
       ],
       "LISTEN_TO": [
-        "One loose joint. It announces her.",
-        "The loose joint again, when I set a hand on it. It is used to one weight only.",
-        "Nothing. It's waiting for her."
+        "It's got one loose joint, and it tells everybody when she moves.",
+        "I put my hand on it, and it squeaked. It's only used to the one person.",
+        "It's waiting for her. I'm not her. It's noticed."
       ],
       "overrides": {
-        "USE": "I sat on it. It announced me. I got down."
+        "USE": "I sat on it, and it told the whole building. I've got down."
       }
     },
     {
       "name": "THE ACID BOTTLES",
       "LOOK_AT": [
-        "Aqua fortis, in brown glass, with a stopper the shape of regret. It tells gold from everything that wishes it were.",
-        "Each bottle carries a printed label, POISON, and beneath it, in her hand: ALSO TRUTH.",
-        "One drop has eaten into the bench, a small brown crater. It was a test somebody failed."
+        "That's aqua fortis, in the brown glass. It can tell real gold from anything that's only hoping. I've kept well back.",
+        "There's a label that says POISON, and she's written underneath it, ALSO TRUTH. I do like her.",
+        "There's a hole in the bench, no bigger than a pea, where some got out. It was only the one drop."
       ],
       "LISTEN_TO": [
-        "A hiss so small it may be memory.",
-        "A tiny ping of glass as the shelf takes the weight of the morning.",
-        "Nothing. It does its work in silence. I respect that more than I can say, and I've tried."
+        "There's a hiss, so small that I may have brought it with me.",
+        "There was a ping. It was only the glass. I'm over by the door now.",
+        "It does its work, and it doesn't talk about it. I do admire that. I've tried it."
       ]
     },
     {
       "name": "THE FILED CERTIFICATES",
       "LOOK_AT": [
-        "Certificates of assay, filed by year. The folders get thinner toward the present, like the town is holding its breath.",
-        "Each certificate is stamped, signed and dated, and most of them say nothing worth stamping.",
-        "The folders are tied with tape, and every bow is the same size."
+        "They're all in here, every answer she's ever given, by the year. The drawers get emptier as you go along.",
+        "They're all stamped, and signed, and dated, and nearly all of them come to nothing. She's filled them in as if they hadn't.",
+        "They're tied up in tape, and every bow's the same size. I've been and checked."
       ],
       "LISTEN_TO": [
-        "Paper, in quantity. A dry sea.",
-        "Nothing. Certainty, in folders, makes no sound.",
-        "Paper settling in a drawer, a long, dry exhale."
+        "That's a great deal of paper, all breathing out.",
+        "There's no arguing in there. It's all been answered.",
+        "Something slid down, at the back of a drawer. It's only getting comfortable."
       ]
     },
     {
@@ -153,92 +153,92 @@
         "THE HIGH WINDOW"
       ],
       "LOOK_AT": [
-        "It looks up the diggings. From here you can watch men carry hope in and results out.",
-        "It's set high, so nobody passing can see in. She can only see out by standing on the stool. I tried it. The stool announced me.",
-        "From up here the diggings look like a page of arithmetic, and none of it adds up."
+        "If you're tall, you can see the diggings out of that. I'm not tall enough. I could tell you all about the sky.",
+        "She'd have to stand on the stool to see out. I tried it. The stool told on me.",
+        "It's set up high, so that nobody can look in. There's nothing to see. It's only somebody doing her job."
       ],
       "LISTEN_TO": [
-        "Picks, far off. The hills, being asked.",
-        "A pick, then another, then a man laughing at something that was probably not funny.",
-        "The wind across the glass, come down from the diggings with nothing in its hands."
+        "There are picks going, a long way off. That's the hills, being asked again.",
+        "That's a pick, and that's another one, and that's a man laughing. He can't have found anything, or he'd have kept it quiet.",
+        "That's the wind, on the glass. It's come all the way down from the diggings, and it hasn't brought anything."
       ]
     },
     {
       "name": "THE STAIN ON THE FLOOR",
       "LOOK_AT": [
-        "An old acid burn, scrubbed at for years and settled into the grain. Some result somebody took badly.",
-        "Someone has laid a mat over the edge of it. The mat is not quite big enough.",
-        "It's the shape of a hand, if you look at it the wrong way. I looked at it the wrong way."
+        "There's an old burn on the floor. It's acid, and it's been scrubbed at for years. I think somebody got an answer he didn't like.",
+        "She's put a mat down over the edge of it, and it isn't quite big enough. I expect that annoys her.",
+        "It's the shape of a hand, if you look at it wrong. I've looked at it wrong."
       ],
       "LISTEN_TO": [
-        "Nothing. Whatever happened here is finished happening.",
-        "Nothing. The floor has forgiven it.",
-        "Even the boards around it are quiet."
+        "Whatever it was, it's over.",
+        "I think the floor's forgiven him.",
+        "It doesn't even creak. I went the long way about, all the same."
       ]
     },
     {
       "name": "THE STOVE",
       "LOOK_AT": [
-        "A small stove, lit low, with a kettle on it and a pan of something that might be supper or might be glue.",
-        "The fender is polished. Everything in this room is looked after, and the stove is looked after twice.",
-        "Her shawl is drying on the rail. She works here, and lives a good part of the rest of the time here too."
+        "There's a kettle on, and this one is for tea! I knew there'd be one.",
+        "It's been blacked, and it's been polished. Everything gets looked after in here. I do wonder who looks after her.",
+        "It's only a small one. You'd have to sit right up close to it, of a night. I expect she brings her work."
       ],
       "LISTEN_TO": [
-        "A low ticking, like a clock that has been told to keep its voice down.",
-        "The kettle, thinking about it.",
-        "Coals shifting, settling, staying in."
+        "It's ticking very softly, as if there were somebody asleep.",
+        "The kettle's thinking about it.",
+        "The coals settled down. I very nearly did, too."
       ]
     },
     {
       "name": "THE COT IN THE CORNER",
       "LOOK_AT": [
-        "A cot. Used. She has slept in this building, and recently, and more than once.",
-        "One blanket, folded square, and a pillow with the shape of a head still in it.",
-        "From it you can see the street door. She sleeps facing the way she might be needed."
+        "There's a cot. She's slept in it, and not only the once. I don't think there's a house. I think this is it.",
+        "There's one blanket, folded up square, and there's a dent in the pillow. I'm going to look at something else.",
+        "You can see the door from it. So she sleeps facing it, in case she's wanted."
       ],
       "LISTEN_TO": [
-        "Nothing.",
-        "Nothing. It's very carefully not being slept in, just now.",
-        "A spring easing in the frame, long after anyone sat on it."
+        "It isn't saying. I'd feel the same.",
+        "It's very carefully not being slept in.",
+        "A spring went off, down there. I never touched it!"
       ]
     },
     {
       "name": "THE SPARE APRON",
       "LOOK_AT": [
-        "A spare apron on a peg, starched and pressed, with acid holes along the hem in a neat row.",
-        "The pocket holds a pencil sharpened at one end only, which in this town is a sign of good character.",
-        "It matches the one she's wearing, stain for stain. She keeps a spare of everything except time."
+        "It's a spare apron, all starched, with a row of little burns along the hem. Even the burns are in a line.",
+        "There's a pencil in the pocket, and it's only sharp at the one end. That's somebody who's made up her mind.",
+        "She's got a spare of everything, I'd think, apart from a day off."
       ],
       "LISTEN_TO": [
-        "Nothing. Linen, on a peg.",
-        "The peg creaking very slightly when the door opens.",
-        "It's ready for tomorrow, and the day after."
+        "It's only an apron, on a peg. It hangs very straight.",
+        "The peg creaked when I shut the door.",
+        "It's all ready for tomorrow. It makes me feel I should be."
       ]
     },
     {
       "name": "THE SHELF OF REFERENCE VOLUMES",
       "LOOK_AT": [
-        "Assaying manuals, a chemistry, a German dictionary and the territorial statutes, all with their spines broken in the right places.",
-        "One manual is annotated in her hand. In three places she has corrected the author.",
-        "The German dictionary is the most used. I can't think what for, and I'm afraid to ask."
+        "They're all about rocks, apart from a German dictionary, and the laws of the territory. She's broken all their backs in the right places.",
+        "She's written in this one. She's put the author right, on nearly every page. I hope he never finds out.",
+        "It's the German dictionary that's had the most use. I can't think why, and I'm frightened to ask."
       ],
       "LISTEN_TO": [
-        "Nothing. Knowledge, resting.",
-        "A spine creaking as the shelf takes the damp.",
-        "They've been read thoroughly, and they have nothing new to say."
+        "They're having a rest. I'd say they've earned it.",
+        "One of the spines creaked. It's the damp. It isn't anything I did.",
+        "They've told her everything they know. They look a bit tired."
       ]
     },
     {
       "name": "HER TEA THINGS",
       "LOOK_AT": [
-        "A cup, a saucer, a tin of tea and a spoon, arranged on a tray as exactly as everything else she keeps.",
-        "One cup. She doesn't entertain.",
-        "The tin's label is from Canton by way of San Francisco by way of Sheng. Even her tea has a paper trail."
+        "There's a mug, on a little table of its own. I think that's all the sitting down she does.",
+        "There's only the one mug. I suppose she doesn't get callers. I'm a caller!",
+        "I had a sniff. That's Canton tea, and it's come by way of San Francisco, and then by way of Sheng. Even her tea's got its papers in order."
       ],
       "LISTEN_TO": [
-        "A faint clink of spoon on saucer as the floor moves.",
-        "Nothing. The cup is clean and dry and upside down.",
-        "Nothing. Tea for one makes the smallest sound in the world."
+        "There was a bit of a ring out of it, when I walked by.",
+        "It's gone cold. She must've been in the middle of something. She's always in the middle of something.",
+        "It's very quiet, tea for one."
       ]
     }
   ]

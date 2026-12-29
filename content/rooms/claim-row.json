@@ -24,19 +24,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "One boot. Good quality, once. It is not paired with anything.",
+            "say": "There's one boot. It was a good one. It hasn't got a friend.",
             "repeat": [
-              "A left boot. I looked at the other markers for a right one. There isn't one.",
-              "Good stitching, gone gray. Somebody paid a month's wages for this boot and walked out of it."
+              "It's a left. I went all along the row, looking for the right.",
+              "That's good stitching. That was a month's pay, and somebody walked out of it, and he kept on walking."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing.",
+            "say": "It isn't going to tell me how.",
             "repeat": [
-              "Wind across the top of it, a hollow little hoot.",
-              "Nothing. It is waiting for the other one, and so, a little, am I."
+              "The wind's got across the top of it. It hoots, very softly.",
+              "It's waiting for the other one. So am I, a bit, now."
             ]
           }
         ]
@@ -60,22 +60,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The first marker in the row. EUREKA, it says, dated the spring of the rush.",
+            "say": "EUREKA, it says! It's the first one in the row, and it's from the first spring of the rush. He'd found the name, and he never found anything else.",
             "repeat": [
-              "Dated the spring of the rush. He was among the first, and the first to be wrong.",
-              "Someone has scratched a small question mark after it. Not the same hand. A later, sadder hand."
-            ],
-            "then": [
-              "He found the name and nothing else."
+              "He was one of the first ones here. So he was one of the first to be wrong. You've got to admire how quick he was.",
+              "There's a little question mark after it. It isn't the same paint. I think he had another look."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind on split wood. The exclamation has weathered off.",
+            "say": "It's only the wind, in the wood. It was the exclamation mark that went first.",
             "repeat": [
-              "The board ticks in the sun. It has dried out, like the word.",
-              "Nothing. Eureka is a word you only get to say once."
+              "The board ticked. It's dried right out, like the word.",
+              "It isn't a thing you can say twice, is it?"
             ]
           }
         ]
@@ -99,22 +96,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "PROVIDENCE. A Rhode Island man, then.",
+            "say": "PROVIDENCE! That's home. That's a Rhode Island man.",
             "repeat": [
-              "The lettering is careful, the hand schooled. Somebody's mother taught him that hand, in the same town as mine.",
-              "I find I've stood here longer than at the others. I'm not going to examine why. I'm going to go and dig."
+              "That's school handwriting. I know that school. He's got the same loop on his P that I've got.",
+              "I've been standing here longer than I stood at the others. I'm not going to go into it. I'm going to go and get on."
             ],
             "then": [
-              "We are three thousand miles from the reference and it did not help him either."
+              "We're three thousand miles from anybody who'd know, and it didn't help him."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. Providence has moved on.",
+            "say": "There's nobody home.",
             "repeat": [
-              "Wind across the face of it. It sounds like a Sunday afternoon a long way off.",
-              "Nothing. The reference is lost on the territory."
+              "The wind goes across it, and it sounds like a Sunday afternoon, a long way off.",
+              "I asked it which street. It was worth a try."
             ]
           }
         ]
@@ -138,19 +135,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "THE SURE THING. The paint outlasted the certainty.",
+            "say": "THE SURE THING. The paint's lasted longer than he did.",
             "repeat": [
-              "Beneath the name, smaller, a date, and smaller still, a second date. On the second, he was sure of something else.",
-              "It is the best-made marker in the row. He was sure of the carpentry, at least."
+              "There's a date on it, and there's another date, smaller. He was sure of something else by then.",
+              "It's the best-made sign in the row. He was right about the carpentry."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A loose nail, ringing faintly. The one sure thing on the claim.",
+            "say": "There's a nail, ringing. It's the one sure thing on the place.",
             "repeat": [
-              "The nail again, ringing when the wind leans.",
-              "The nail, and then nothing. Even the one sure thing is working loose."
+              "There's that nail again, whenever the wind leans on it.",
+              "It's working its way out. Even that."
             ]
           }
         ]
@@ -174,22 +171,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "PATIENCE. Abandoned second in the row, the register says.",
+            "say": "PATIENCE. The register says he was the second one to give up.",
             "repeat": [
-              "The paint is thick and careful, laid on in three coats. He had time for that, at the beginning.",
-              "Nobody has filed on it since. The town learned something here and will not say what."
+              "It's got three coats of paint on it. So he had plenty, to begin with.",
+              "It's never been taken on since. I think they're all worried that it's catching."
             ],
             "then": [
-              "There is a lesson and nobody wants it."
+              "I'm sure there's a lesson in it, and I'm sure I don't want it."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing at all. It ran out.",
+            "say": "It's run out.",
             "repeat": [
-              "Nothing. Not even the wind waits here long.",
-              "Nothing. It was very patient, and then it was not."
+              "The wind doesn't stop here very long, either.",
+              "I listened for as long as I could. I do see how it happened."
             ]
           }
         ]
@@ -213,28 +210,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "THE MOTHERLODE, in letters that used up two boards. Ambition at marker scale.",
+            "say": "THE MOTHERLODE! It's so big that he had to use two boards.",
             "repeat": [
-              "He painted the O's as nuggets. He had the whole thing planned, except the gold.",
-              "Knee deep. I measured it against my own knee. The hole never came up to the name."
+              "He's done both the O's as nuggets. He'd got it all planned, apart from the gold.",
+              "I've measured it, and it's only the knee. I'd say he spent longer on the sign."
             ],
             "then": [
-              "The hole behind it is knee deep."
+              "The hole behind it comes up to my knee."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Both boards knock in the wind, out of time with each other.",
+            "say": "The two boards knock together in the wind, and they can't get in time.",
             "repeat": [
-              "The two boards knocking, one for MOTHER and one for LODE, and they have never agreed.",
-              "A slow double knock, like someone at a door who does not expect an answer."
+              "One's for MOTHER, and one's for LODE, and they don't get on.",
+              "There's a knock, and then there's another knock. I very nearly answered it."
             ]
           }
         ]
       },
       "overrides": {
-        "PUSH": "Both boards knocked, out of time. Even leaning on it, you can hear the argument the name lost."
+        "PUSH": "I leaned on it, and both the boards knocked, and they still couldn't agree."
       },
       "walkTo": {
         "x": 380,
@@ -255,25 +252,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "LUCKY DAN'S. Dan, the story goes, left the territory with money — from selling this marker's claim to the next optimist. The luck was real. It was just all in the leaving.",
+            "say": "LUCKY DAN'S. They say he's the only man on this row who made any money. He sold it.",
             "repeat": [
-              "DAN'S is in bigger letters than LUCKY. He knew which part he could count on.",
-              "Three men bought this claim from each other after Dan. None of them changed the marker. It was the only thing on it with any value."
+              "He's done the DAN'S bigger than the LUCKY. He knew which one he could rely on.",
+              "Three men have had it since, and they bought it off each other, and they all kept the sign. It was the only thing on it that was worth anything."
+            ],
+            "then": [
+              "That was the lucky part."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "A creak with a rhythm to it. Almost a chuckle.",
+            "say": "It's got a creak with a bit of a rhythm to it. It's very nearly a chuckle.",
             "repeat": [
-              "The creak again, with its rhythm. Dan, laughing all the way to Sacramento.",
-              "Nothing. The joke has been told, and Dan has gone with the punchline."
+              "There it goes again. That's Dan, all the way to Sacramento.",
+              "It's stopped. He's had his joke."
             ]
           }
         ]
       },
       "overrides": {
-        "PICK_UP": "I considered taking the marker as a lesson. But the lesson is load-bearing where it stands."
+        "PICK_UP": "I thought about taking it with me, as a lesson. It's doing more good where it is."
       },
       "walkTo": {
         "x": 1108,
@@ -294,22 +294,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "BONANZA, misspelled BONANSA, corrected, the correction misspelled.",
+            "say": "BONANSA, it says. He's put it right, underneath, and he's got it wrong again.",
             "repeat": [
-              "The last attempt is the smallest, squeezed in at the edge. He ran out of board and patience together.",
-              "Somebody has since corrected it a fourth time, in chalk, and got it right. Too late to matter to anyone."
+              "The last go's the smallest, right up against the edge. He ran out of board. It happens to the best of us.",
+              "Somebody's come by since, and done it properly, in chalk. I hope he never saw."
             ],
             "then": [
-              "He fought that word to a draw and the ground beat him."
+              "I'd call it a draw."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nothing. The argument is over.",
+            "say": "It's all over now. Nobody won.",
             "repeat": [
-              "Nothing. Neither side is talking.",
-              "Wind in the letters. Even it cannot decide on the Z."
+              "Neither of them's speaking.",
+              "That's the wind, going over the letters. It slows down at the Z."
             ]
           }
         ]
@@ -333,19 +333,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "GLORY HOLE. A mining term, I'm assured. The hole is there. The glory is on back order.",
+            "say": "GLORY HOLE. I'm told that it's a mining word. Well, there's the hole.",
             "repeat": [
-              "The shaft goes deeper than any other on the row. He was the most certain or the most stubborn, and out here they look the same.",
-              "His initials are cut into the lip of the shaft, at the height of a man sitting on the edge. By the wear, he sat there a long time."
+              "It's deeper than any of the others. He was either the surest or the stubbornest, and I can't tell them apart out here.",
+              "He's cut his initials, right on the edge, just where your hand would be if you were sitting down. I think he did a lot of sitting down."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind across the shaft mouth below. A low note, held.",
+            "say": "The wind's going over the top of it.",
             "repeat": [
-              "The low note again, held as long as the wind holds it.",
-              "The note, falling away. The shaft lets it go, the way it let everything go."
+              "There it is again. It'll hold it for just as long as there's any wind.",
+              "It's put it down again. It did it very nicely."
+            ],
+            "then": [
+              "It's one long note, right at the bottom, and it holds it."
             ]
           }
         ]
@@ -369,22 +372,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "THE WIDOW'S MITE. Small letters, careful hand.",
+            "say": "THE WIDOW'S MITE. It's small, careful writing.",
             "repeat": [
-              "The workings are no wider than her shoulders. She dug them to fit herself, exactly.",
-              "Somebody keeps the marker upright. Not straightened — kept. A stone has been set at its foot, and replaced."
+              "It's only as wide as her shoulders. She made it to fit, like a dress.",
+              "Somebody keeps it standing up. There's a stone at the bottom, and it's a new stone, and it isn't the first."
             ],
             "then": [
-              "Whoever she was, she dug it herself; the workings are narrow and exact."
+              "She dug it herself, and it's very neat, and it's very narrow."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The quietest marker in the row. Even the wind lowers its voice.",
+            "say": "It's the quietest one. Even the wind takes its hat off.",
             "repeat": [
-              "Very quiet. The wind goes round it.",
-              "Nothing, and a different nothing from the others. It sounds attended to."
+              "The wind goes round it.",
+              "It's quiet in a different way from the others. It's how a room is, when somebody's just been in."
             ]
           }
         ]
@@ -408,22 +411,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "NEW CANAAN. The promised land, claimed and quit inside one summer.",
+            "say": "NEW CANAAN. That's the promised land, and he was in and out of it by the end of the summer. There's some scripture on the back, and it's worn down to 'AND THE LORD.'",
             "repeat": [
-              "On the back, under AND THE LORD, the ghost of more words, gone too pale to follow.",
-              "Claimed and quit in one summer. The promised land took less time to leave than to reach."
-            ],
-            "then": [
-              "The scripture on the reverse has weathered down to 'AND THE LORD.'"
+              "There was more of it, under AND THE LORD, and it's gone too pale to read. I'd have liked to know what He did.",
+              "It took Moses forty years, and he didn't get in. This one got in, and he left."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Split wood, breathing with the heat. The sermon continues at a whisper.",
+            "say": "The wood's muttering a bit. It's very like a sermon, from outside.",
             "repeat": [
-              "Split wood, ticking. The sermon has reached a pause.",
-              "Nothing. The congregation has gone home."
+              "It's got to a pause. I didn't like to cough.",
+              "They've all gone home."
             ]
           }
         ]
@@ -447,13 +447,13 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The last marker has no name at all. Either he never chose one or he took it with him.",
+            "say": "This one hasn't got a name. Either he couldn't think of one, or he took it with him.",
             "repeat": [
-              "Not weathered off. Never painted. The wood is as clean as the day it was set.",
-              "The workings behind it are the deepest on the row. Whoever he was, he did not need a name to dig."
+              "It hasn't worn off. There was never anything on it. It's as clean as the day he put it in.",
+              "There's a lot of digging behind it. Whoever he was, he didn't need a name to do it."
             ],
             "then": [
-              "Of the eleven, this is the one I think about."
+              "There are eleven of them, and this is the one I think about."
             ]
           }
         ],
@@ -468,7 +468,7 @@
         ]
       },
       "overrides": {
-        "TALK_TO": "I asked its name. The wind declined on its behalf. Of the eleven, it is still the one I think about."
+        "TALK_TO": "I asked it what its name was. I waited, too. It's still the one I think about."
       },
       "walkTo": {
         "x": 1858,
@@ -489,22 +489,22 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The frames of old sluices, their boards long since borrowed for something else.",
+            "say": "Those are old sluices, up there, and somebody's borrowed all the boards.",
             "repeat": [
-              "One still has its riffles, nailed in hope and left in place.",
-              "The water they were built for went somewhere else a season later. Even the creek left the row."
+              "There's one with a few of the slats still nailed in. He must've been expecting some.",
+              "The water went somewhere else, the year after. Even the creek gave up on this row."
             ],
             "then": [
-              "The skeleton of an idea about water."
+              "It's what's left of an idea about water."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind through the frames, a dry rattle where water should be.",
+            "say": "The wind's rattling them. There ought to be water in that.",
             "repeat": [
-              "A loose board tapping, as if asking to be used.",
-              "Nothing. They have been dry long enough to forget."
+              "There's a loose board, tapping. I think it's after a job.",
+              "They've stopped. It's been so long that they've forgotten what they were for."
             ]
           }
         ]
@@ -528,10 +528,10 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Eleven holes. Some of them are forty feet deep. Somebody dug forty feet by hand and then stopped and walked away, and I'd like to know which day he decided.",
+            "say": "There are eleven holes, and some of them are forty feet deep. Somebody dug down forty feet, by hand, and then he stopped, and he walked away. I'd like to know which day it was.",
             "repeat": [
-              "Every hole on the row is a different depth, and every depth is a different day somebody gave up.",
-              "Some were filled back in, neatly. Most were not. You can tell the tidy men from here."
+              "They're all different depths. That's eleven different days of giving up.",
+              "One or two of them have been filled in again, all neat. I think I'd have got on with those men."
             ]
           }
         ],
@@ -539,8 +539,8 @@
           {
             "say": "Wind, in the holes. It's a low sound.",
             "repeat": [
-              "Wind in the holes, eleven notes, none of them in tune with another.",
-              "Nothing, in a lull. Eleven holes, holding their breath."
+              "It's eleven notes, and there aren't two of them in tune with each other.",
+              "The wind's dropped. That's eleven holes, all holding their breath."
             ],
             "then": [
               "It is almost the same sound as my hole and it is not the same sound at all."
@@ -567,22 +567,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "A path, worn deep, between eleven claims that produced nothing.",
+            "say": "It's worn right down, and it goes by eleven claims, and not one of them ever came to anything. Somebody walked this every single day.",
             "repeat": [
-              "Worn down past the topsoil to the hardpan. A great many days went into this path.",
-              "It is the one thing on the row that was finished."
-            ],
-            "then": [
-              "Somebody walked this every day for a long time."
+              "It's down through the soft stuff, to where it's like brick. That's a lot of mornings.",
+              "It's the only thing on the row that anybody finished."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Nobody walks it now but me, and the two who argue at the near end.",
+            "say": "There's nobody walks it now but me, and the two who argue at the near end.",
             "repeat": [
-              "My own boots on it, and nobody else's.",
-              "Nothing. The path has outlasted every reason to walk it."
+              "That's only me.",
+              "It's very quiet, for something that's had so many boots on it."
             ]
           }
         ]
@@ -601,28 +598,28 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "Eleven claims along the ridge, eleven markers, eleven names.",
+            "say": "There are eleven claims, and there are eleven signs.",
             "repeat": [
-              "From the path you can see every claim on it at once. I expect that was the selling point.",
-              "Any of them could be mine for the price of a form. I find I'd rather keep Prosperity, and I didn't think anything could make me say that."
+              "You can see every one of them at once, from here. It must've looked like a street, to start with.",
+              "I could have any of them for the price of a form. I'd sooner keep Prosperity! I didn't expect to hear myself say it."
             ],
             "then": [
-              "Read from one end, it's a sentence that never gets to its verb."
+              "If you read them all the way along, you'd think it was going to turn into a story."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "Wind along the ridge, taking the markers one at a time, like a man reading out names.",
+            "say": "The wind comes along and does them one at a time, like a man reading out names.",
             "repeat": [
-              "Nothing from the row as a whole. It has said what it had to say eleven times.",
-              "The wind again, down the row and back. It doesn't stop at any of them either."
+              "It's said all it had to say, eleven times over.",
+              "There it goes, down the row and back. It doesn't stop at any of them, either."
             ]
           }
         ]
       },
       "overrides": {
-        "USE": "Eleven claims, free for the re-filing, and no takers in years. The row is used daily: as a warning, by everyone, on the way past."
+        "USE": "You could take any of these, for nothing but the filing, and it's been years since anybody did. They do get used, though. People walk by them, and think it over."
       },
       "walkTo": {
         "x": 960,
@@ -646,19 +643,19 @@
       "responses": {
         "LOOK_AT": [
           {
-            "say": "The way back down to the road. From this end of the row it is the most hopeful thing in sight.",
+            "say": "That's the way back down to the road. It's the most hopeful thing you can see from here.",
             "repeat": [
-              "Scrub on both sides and the road somewhere below. Everyone who ever filed on this row walked down it eventually.",
-              "Nobody put a marker on the way out. It's the one piece of the row nobody claimed."
+              "Everybody who ever had a claim on this row went down there, in the end. I'm only going for my supper.",
+              "There isn't a sign on the way out. It's the one bit that nobody claimed."
             ]
           }
         ],
         "LISTEN_TO": [
           {
-            "say": "The road below, very faint: a cart, or the wind pretending to be one.",
+            "say": "That's the road, down there, very faint. That's a cart, or else it's the wind, doing a cart.",
             "repeat": [
-              "Scrub brushing against itself in the wind.",
-              "Wind going down the path ahead of me, as though it had somewhere to be."
+              "That's only the scrub, rubbing its hands together.",
+              "The wind's gone on down ahead of me. It must have somewhere to be."
             ]
           }
         ]

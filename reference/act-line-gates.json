@@ -340,21 +340,21 @@
   ],
   "under_prosperity": [
    {
-    "says": "Clay, then rock, then a seam of something the lamp takes an interest in.",
+    "says": "It's clay, and then it's rock, and then there's something the lamp likes the look of.",
     "flag": "T_BROKE_THROUGH",
-    "otherwise": "Clay, then rock, then more rock. The lamp finds nothing it cares to point out.",
+    "otherwise": "It's clay, and then it's rock, and then it's more rock.",
     "doc": "docs/133-playthrough-rulings.md"
    },
    {
-    "says": "The rope to the surface, and the coin of gray light at the top of it. Up there this is still the worthless claim. I'm in no hurry to correct anyone.",
+    "says": "There's my rope, with some gray light at the top of it, about as big as a coin. Up there, this is still the worthless claim. I'm in no hurry to tell them.",
     "flag": "T_BROKE_THROUGH",
-    "otherwise": "The rope to the surface, and the coin of gray light at the top of it. Up there it is still the worthless claim, and so far down here it agrees.",
+    "otherwise": "There's my rope, with some gray light at the top of it, about as big as a coin. They all think this claim's worthless, up there. Down here, I can see their point.",
     "doc": "docs/133-playthrough-rulings.md"
    },
    {
-    "says": "Somebody up there laughing, very far off. They don't know yet.",
+    "says": "Somebody laughed, up there, ever so far off. They don't know yet.",
     "flag": "T_BROKE_THROUGH",
-    "otherwise": "Somebody up there laughing, very far off. Not at me, for once.",
+    "otherwise": "Somebody laughed, up there, ever so far off. It wasn't at me, for once.",
     "doc": "docs/133-playthrough-rulings.md"
    }
   ]
@@ -455,9 +455,9 @@
      "T_LOG_WITH_WINNIE": false
     },
     "lines": [
-     "It seats nine, and there are two on it. The other seven only exist in the book.",
-     "Nine places. I'd like one, and I'd like the names in front of me to come and sit in theirs.",
-     "The two men on it haven't moved. I think they've been hired."
+     "It seats nine, and there's nobody on it. The whole queue's in the book.",
+     "There are nine places! I'd like one, and I'd like all those names to come and sit in the others, so that I could have a look at them.",
+     "It's empty. I've never been so far behind so few people."
     ],
     "doc": "docs/134-lines-approved-in-december.md"
    },
@@ -479,7 +479,7 @@
      "T_LOG_WITH_WINNIE": false
     },
     "lines": [
-     "Two men, waiting for nine."
+     "That's a very long queue, and there isn't anybody in it."
     ],
     "doc": "docs/134-lines-approved-in-december.md"
    }
