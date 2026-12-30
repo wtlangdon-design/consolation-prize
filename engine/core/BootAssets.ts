@@ -396,6 +396,11 @@ export function planNear(bundle: ContentBundle, roomId: string, heading: string 
   if (here) withCast(here);
   for (const asset of actorFrames(bundle, bundle.actor.id)) add(asset);
   for (const room of neighbours) withCast(room);
+  // ERRATA 417: the close-ups drawn for lines said here and next door, after the rooms themselves. Not in `planRoom`:
+  // a room is never held black for a picture that may be hours of play away, and a line without its picture is said.
+  for (const room of here ? [here, ...neighbours] : neighbours) {
+    for (const one of bundle.closeups ?? []) if (one.room === room.id) add({ key: one.image, path: one.image });
+  }
   add({ key: TITLE_LOGO, path: TITLE_LOGO });
   const stamp = bundle.title?.stamp?.sheet;
   if (stamp) add({ key: stamp, path: stamp });

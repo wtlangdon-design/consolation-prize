@@ -406,9 +406,9 @@ async function clickItem(page, item) {
     if (!p.inventory.includes(item)) throw new StepError(`he is not carrying "${item}" (carrying: ${p.inventory.join(', ')})`);
     // Down first, then up: the grid scrolls by rows and the item is somewhere on it.
     const inv = PANEL.inventory;
-    const half = Math.floor((inv.cell[1] * inv.rows) / 2);
-    const down = tries < 6;
-    await clickScreen(page, inv.arrows.x + inv.arrows.width / 2, inv.y + (down ? half + half / 2 : half / 2));
+    // The arrows' own boxes (errata 407). Half the strip each was where they were, and is FULL SCREEN now.
+    const [x, y, width, height] = tries < 6 ? inv.arrows.down : inv.arrows.up;
+    await clickScreen(page, x + width / 2, y + height / 2);
     await page.waitForTimeout(150);
   }
   throw new StepError(`"${item}" never showed in the inventory grid`);
@@ -663,10 +663,10 @@ async function main() {
       (async () => {
         while (filming && !page.isClosed()) {
           const seen = await probe(page).catch(() => null);
-          if (seen?.acting?.length) {
+          if (seen?.acting?.length || seen?.closeup) {
             filmed += 1;
-            await page.screenshot({ path: resolve(FILM, `${String(filmed).padStart(4, '0')}-${filmStep}-${seen.acting.join('+')}.jpg`), type: 'jpeg', quality: 72,
-              clip: { x: 0, y: 0, width: 1920, height: 864 } }).catch(() => {});
+            await page.screenshot({ path: resolve(FILM, `${String(filmed).padStart(4, '0')}-${filmStep}-${[...(seen.acting ?? []), ...(seen.closeup ? [seen.closeup] : [])].join('+')}.jpg`), type: 'jpeg', quality: 72,
+              ...(seen.closeup ? {} : { clip: { x: 0, y: 0, width: 1920, height: 864 } }) }).catch(() => {});
           }
           await new Promise((wake) => setTimeout(wake, 180));
         }

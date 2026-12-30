@@ -58,6 +58,8 @@ export interface Utterance {
    * shown on the speech channel, and `rest` says how long the beat lasts.
    */
   silent?: boolean;
+  /** The close-up shown while this is up (errata 417; Closeups.ts). */
+  closeup?: string;
   /** Figures holding one of their frames through this line: an acted beat, or a frame kept while speaking (doc 95 Holds). */
   poses?: HeldPose[];
 }
@@ -236,7 +238,8 @@ export class DialoguePerformance {
 
   /** Whether input may dismiss the current line yet. Doc 30 section 4.2. */
   acceptsInput(now: number): boolean {
-    if (this.current?.rest !== undefined) return false;
+    // A CLOSE-UP'S SILENCE MAY BE CLICKED THROUGH (errata 417): it is seconds long, and a held beat is a moment.
+    if (this.current?.rest !== undefined && this.current.closeup === undefined) return false;
     return !this.done && now >= this.shownAt + INPUT_GUARD;
   }
 

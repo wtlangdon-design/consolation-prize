@@ -9304,3 +9304,17 @@ CONSOLATION was eight bars, played twice to a 25-second file, and more than half
 - `reference/town-tune-long/` is the sample he heard; the score is in `proofs/audio/consolation-audio-proof.html`.
 
 Lesson: `tests/long-tune.test.mjs`: every arrangement over two minutes, and of one length.
+
+## 417 · Three close-ups (Tyler, 2026-12-30: "Music and close ups"; of the three drawings: "approve")
+
+The Colonel had the game's one close-up (errata 159). There are three more, each inside a scene Thad is standing in, on a line that was already there. Nothing is said that was not said before.
+
+- **Winnie signs.** She bends to the certificate in the room, as she did; the view cuts to her and goes slowly in while she writes, six seconds with nothing said; it cuts back for "That's the first honest transaction at this window in nine years."
+- **Hob says "Yes."** Asked whether it is Claim One in his hand, he is held in silence, and says it to the camera.
+- **Thad and the gold.** Through the wall, the seam is seen on his face before he has a word for it. Then the room, and his line.
+
+A click goes through any of them. The words are never on a face: a line said over a picture has its own place in it. Under a picture the bar is plain wood, as it is under a cut-away. A picture that has not arrived is left out and the line is said in the room; no room is held black for one. Which line, how long and where the view goes are `closeups()` in `tools/extract-content.mjs`.
+
+Also: the full-game player clicked FULL SCREEN when it meant the bag's down arrow, since errata 407 moved it, and could not reach anything past the first eight things.
+
+Lesson: `tests/closeups.test.mjs`.

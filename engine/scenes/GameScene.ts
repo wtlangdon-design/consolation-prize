@@ -19,6 +19,7 @@ import { BodyOwners, SequenceWorld } from '../core/SequenceWorld.ts';
 import { assertRequiredClip } from '../core/Assertions.ts';
 import { AmbientLayer, SaidLately, spokenBreakKey } from '../core/Ambient.ts';
 import { watch } from '../dev/Watch.ts';
+import { closeupFor, withCloseup, withCloseups } from '../core/Closeups.ts';
 import { actOf, heldThrough, performedLine, performersWith, shownText, type HeldPose } from '../core/ActedDirections.ts';
 import { StepTriggers, type StepEvent } from '../core/StepTriggers.ts';
 import { DialoguePerformance, barkHold, holdTimingFor, readingHold, type HoldTiming, type Utterance } from '../core/DialoguePerformance.ts';
@@ -88,6 +89,10 @@ interface QueuedLine {
   holdsAfter?: HeldPose[];
   /** An acted beat in which he walks to a hotspot's stand (doc 54 A5's retreat; ActStep.walk). */
   walk?: { id: string; to: string };
+  /** The close-up shown while this is up (errata 417; core/Closeups.ts). */
+  closeup?: string;
+  /** Its close-up has been staged, so it is not staged again. */
+  pictured?: boolean;
 }
 
 /**
@@ -292,6 +297,10 @@ export class GameScene extends Phaser.Scene {
   private itemTaker: Interactable | null = null;
   /** The frames an acted direction holds while it plays from the queue (doc 95; errata 141). */
   private queuedPoses: HeldPose[] | null = null;
+  /** The close-up the queue's line is shown with (errata 417). An exchange's own is on its utterance. */
+  private queuedCloseup: string | null = null;
+  /** The close-up on screen and since when, so its push runs on through the line that stays over it. */
+  private closeupUp: { id: string; from: number } | null = null;
   /** An acted beat's walk is under way, and the beat waits for it (ActStep.walk). */
   private actWalking = false;
   /** His frame while a line of a rule that `holds` is up (ResponseRule.holds). */
@@ -788,7 +797,8 @@ export class GameScene extends Phaser.Scene {
     this.tickRoomFade(now);
     this.tickEntry(now);
     this.tickCutaway(now);
-    if (this.panning) this.markDirty();
+    // A picture creeping in is drawn every frame (errata 417).
+    if (this.panning || this.closeupUp) this.markDirty();
     this.tickListening();
     this.tickEnding(now);
     // AN EXIT'S BEAT, PLAYED WHERE IT WENT (errata 121 B): its first line once the pause is over.
@@ -1042,6 +1052,7 @@ export class GameScene extends Phaser.Scene {
     if (!this.dirty) return;
     this.dirty = false;
     this.frameCount += 1;
+    const roomShot = this.lineCloseup();
     this.view.drawFrame({
       hoveredTarget: this.hovered,
       hoveredTargetName: this.hoveredName,
@@ -1075,7 +1086,7 @@ export class GameScene extends Phaser.Scene {
       // use, since a click then only reads the line on. In both SCUMM games
       // the area stays the conversation's from the greeting to the last word.
       showPanel: this.panelDrawn = panelShows({ opening: this.opening !== null, conversation: this.conversationOpen(),
-        panelHidden: this.panelHidden, cutscene: this.carriedCutscene() }),
+        panelHidden: this.panelHidden || roomShot !== null, cutscene: this.carriedCutscene() }),
       // While he walks the map the place's big label is held back: the road he walks runs under it, and a
       // figure thirty pixels tall vanished behind the words (Tyler, 2026-11-11: "What happened to him?").
       hoveredLocation: this.mapWalk ? null : this.hoveredLocation,
@@ -1113,8 +1124,8 @@ export class GameScene extends Phaser.Scene {
       // ERRATA 158: in a cut-away's room he is not there, nor anyone who moves with him.
       moversHidden: this.state.inCutaway,
       // The bar under a cut-away is the bar with nothing on it, from its first fade to its last (errata 413).
-      bareBar: this.cut !== null && !this.overBlack,
-      shot: this.cutawayShot(),
+      bareBar: (this.cut !== null && !this.overBlack) || roomShot !== null,
+      shot: this.cutawayShot() ?? roomShot,
       page: this.overBlack && this.page.length ? this.page : null,
       pageAlpha: this.pageAlpha,
     });
@@ -1491,6 +1502,13 @@ export class GameScene extends Phaser.Scene {
       }
       if (this.advanceSay()) return;
       this.onDialogueClick(x, y);
+      return;
+    }
+
+    // A CLOSE-UP TAKES THE CLICK (errata 417): it ends its silence, and nothing in the room under it can be clicked.
+    if (this.queuedCloseup !== null) {
+      if (!this.advanceSay()) this.setSay(null);
+      this.markDirty();
       return;
     }
 
@@ -3001,7 +3019,7 @@ export class GameScene extends Phaser.Scene {
       })),
     ]);
     this.performance = new DialoguePerformance(
-      exchange, echo, replies, this.holdTiming(), this.lastFrameAt);
+      exchange, echo, withCloseups(this.state.content.closeups, this.state.roomId, replies, (one) => this.textures.exists(one.image)), this.holdTiming(), this.lastFrameAt);
     this.showPerformance();
   }
 
@@ -3353,6 +3371,15 @@ export class GameScene extends Phaser.Scene {
       return false;
     }
     if (next.overBlack) this.overBlack = true;
+    // A LINE WITH A CLOSE-UP (errata 417): its silent beat goes in front of it, if the picture is here.
+    if (!next.silent && next.closeup === undefined && !next.pictured) {
+      const one = closeupFor(this.state.content.closeups, this.state.roomId, next);
+      if (one && this.textures.exists(one.image)) {
+        const [beat, line] = withCloseup(one, next);
+        this.pendingSay.unshift(beat!, { ...next, ...line!, pictured: true });
+        return this.advanceSay();
+      }
+    }
     // THE LETTER BUILDS ON ONE PAGE in a room that ends the game (errata 128).
     if (next.overBlack && this.state.room.endsGame) this.page.push(next.line);
     // A DIRECTION A FIGURE ACTS (doc 95; errata 141): Sump stamps the deed
@@ -3370,6 +3397,7 @@ export class GameScene extends Phaser.Scene {
     }
     if (next.silent) {
       this.setSay(null);
+      this.queuedCloseup = next.closeup ?? null;
       this.sayingActor = next.speaker;
       this.queuedPoses = next.poses ?? null;
       // AND WHAT IT LEAVES HELD (doc 95 Holds): Grievance out of her stall through "Twelve years." (errata 197).
@@ -3393,6 +3421,7 @@ export class GameScene extends Phaser.Scene {
       return true;
     }
     this.setSay(next.direction ? GameScene.asDirection(next.line) : next.line, next.speaker, next.direction === true);
+    this.queuedCloseup = next.closeup ?? null;
     this.spokenPose = next.pose ?? null;
     this.markDirty();
     return true;
@@ -3461,6 +3490,7 @@ export class GameScene extends Phaser.Scene {
     this.soundedWords = words;
     // Whatever is said next, an acted beat from the queue is over, and so is a held picture.
     this.queuedPoses = null;
+    this.queuedCloseup = null;
     this.spokenPose = null;
     this.sayIsDirection = text !== null && direction;
     // DOC 30 SECTION 5'S BLOCK WIDTH, WHICH NOTHING HAD EVER USED. "Spoken
@@ -3517,7 +3547,7 @@ export class GameScene extends Phaser.Scene {
    */
   private onVerbKey(event: KeyboardEvent): void {
     if (event.ctrlKey || event.metaKey || event.altKey || event.repeat) return;
-    if (this.panelHidden || this.state.menu.isOpen || this.state.dialogue.isActive || this.state.isMap) return;
+    if (this.panelHidden || this.closeupUp !== null || this.state.menu.isOpen || this.state.dialogue.isActive || this.state.isMap) return;
     if (this.actCardUntil !== null || this.beginCard || this.roomFade !== null || this.entry !== null || this.cut !== null
       || this.carriedCutscene() || this.arrivalHold.holding) return;
     const pressed = event.key.toUpperCase();
@@ -3637,6 +3667,7 @@ export class GameScene extends Phaser.Scene {
       cues: { ...this.cuesFired },
       steps: this.steps?.report() ?? {},
       says: this.sayLines.length > 0 ? this.sayingActor : null,
+      closeup: this.closeupUp?.id ?? null,
       options: this.state.dialogue.isActive
         ? this.state.dialogue.presentOptions().length : 0,
       // Exactly the renderer's own condition: the list is hidden while an
@@ -4263,6 +4294,22 @@ export class GameScene extends Phaser.Scene {
     const image = talking ? close.frames[1] : blinking ? close.frames[2] : close.frames[0];
     return { image: image ?? close.frames[0]!, sx: 0, zoom: 1 + (close.push ?? 0) * ease(since / (close.pushSeconds ?? 20)),
       focus: close.focus ?? [960, 432], lamp: close.lamp, clock: now };
+  }
+
+  /**
+   * THE CLOSE-UP ON THE LINE BEING SAID (errata 417), or null for the room.
+   * Its clock starts when it goes up and runs on until it comes down, so the
+   * view goes on creeping in through a line said over it.
+   */
+  private lineCloseup(): ShotFrame | null {
+    const id = this.performance ? this.performance.current?.closeup ?? null : this.queuedCloseup;
+    const one = id === null ? undefined : this.state.content.closeups.find((each) => each.id === id);
+    if (!one) { this.closeupUp = null; return null; }
+    const now = this.time.now / 1000;
+    if (this.closeupUp?.id !== one.id) this.closeupUp = { id: one.id, from: now };
+    const u = Math.min(1, (now - this.closeupUp.from) / one.pushSeconds);
+    return { image: one.image, sx: 0, zoom: 1 + one.push * u * u * (3 - 2 * u), focus: one.focus, lamp: one.lamp, say: one.say,
+      clock: now };
   }
 
   /**

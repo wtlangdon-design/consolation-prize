@@ -6916,7 +6916,31 @@ function cutaways() {
       + 'Thad, says its lines, and comes back exactly where it was; it plays once, at the first quiet moment after `when` '
       + 'holds, with Thad in another room, and writes `done` and nothing else. Change a line in doc 96 and re-extract.',
     cutaways: out.filter(Boolean),
+    closeups: closeups(),
   });
+}
+
+/**
+ * THE CLOSE-UPS INSIDE A SCENE (errata 417; Tyler, 2026-12-30: "Music and close ups", then "approve" to these three
+ * drawings). Each is one line of a scene, and the line is its document's: this is staging, and writes no word.
+ * `lead` is how long the picture is held in silence before the line; `stays` says the line over it, at `say`.
+ */
+function closeups() {
+  return [
+    // She has bent to the paper in the room (doc 95's act); the view goes in on her signing it, and comes back for her line.
+    { id: 'winnie_signs', room: 'assay_office', speaker: 'winnie',
+      line: "That's the first honest transaction at this window in nine years.",
+      image: 'art/cutaways/winnie-closeup.png', lead: 6, push: 0.3, pushSeconds: 6.5, focus: [1000, 300] },
+    // Asked if it is Claim One in his hand. His moustache hides his mouth, so one drawing says "Yes."
+    { id: 'hob_yes', room: 'watchmans_shack', speaker: 'hob', line: 'Yes.',
+      image: 'art/cutaways/hob-closeup.png', lead: 2.6, stays: true, say: [1560, 330], push: 0.08, pushSeconds: 9, focus: [960, 260],
+      lamp: { x: 130, y: 840, radius: 620, strength: 0.2 } },
+    // The seam, on his face, before he has a word for it.
+    { id: 'thad_seam', room: 'under_prosperity', speaker: 'thad',
+      line: "The wall gave way, and I came round through the dark, and I was at the back of my own tunnel. And there's a seam, right across it, and the lamp won't look at anything else. Mott said it was here. He was right, and he never knew.",
+      image: 'art/cutaways/thad-closeup.png', lead: 5, push: 0.1, pushSeconds: 6, focus: [980, 230],
+      lamp: { x: 1560, y: 420, radius: 640, strength: 0.24 } },
+  ];
 }
 
 /**

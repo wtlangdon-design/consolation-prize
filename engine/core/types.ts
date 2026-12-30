@@ -3124,6 +3124,8 @@ export interface ContentBundle {
   actCards: Map<number, string>;
   /** Errata 158: the cut-aways, in doc 96's order. Empty when the manifest names none. */
   cutaways: Cutaway[];
+  /** Errata 417: the close-ups inside a room's own lines. */
+  closeups: RoomCloseup[];
   /** Errata 218: what loading a save written under an earlier version rewrites. Empty when the manifest names none. */
   saveMigrations: SaveMigration[];
   /** Act openings, by act (ActCardsFile.openings). */
@@ -3709,6 +3711,28 @@ export interface CutawayCloseup {
 }
 
 /**
+ * Errata 417: a close-up inside the room he is in, on one line of it
+ * (engine/core/Closeups.ts). `lead` is the silent beat before the line;
+ * `stays` keeps the picture up while the line is said, at `say` (its centre
+ * and top, in the play area) so the words are never on the face.
+ */
+export interface RoomCloseup {
+  id: string;
+  room: string;
+  speaker: string;
+  line: string;
+  image: string;
+  lead: number;
+  stays?: boolean;
+  say?: [number, number];
+  cue?: string;
+  push: number;
+  pushSeconds: number;
+  focus: [number, number];
+  lamp?: { x: number; y: number; radius: number; strength: number };
+}
+
+/**
  * ONE REWRITE OF AN OLD SAVE (errata 218): when every condition holds for the
  * save as it stands -- its flags (`when`, as any condition), its puzzles, the
  * items it holds and lacks -- its writes are applied. Rules apply in order.
@@ -3748,6 +3772,7 @@ export interface CutawaysFile {
   schema: number;
   note?: string;
   cutaways: Cutaway[];
+  closeups?: RoomCloseup[];
 }
 
 /** content/act-cards.json: the card shown when ACT rises to a key in play. */
