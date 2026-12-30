@@ -507,7 +507,7 @@ No new drawing: she already has a frame holding a pie out. Thad asks to try a li
 
 *Errata 356. Act IV's lines that every player walks past, said where the act is played; and the room under Prosperity before the wall gives.*
 
-**ON ARRIVAL, AFTER THE BREAKTHROUGH** — "The wall gave way, and I came round through the dark, and I was at the back of my own tunnel. And there's a seam, right across it, and the lamp won't look at anything else. Mott said it was here. He was right, and he never knew."
+**ON ARRIVAL, AFTER THE BREAKTHROUGH** — "The wall gave way, and I came round through the dark, and I was at the back of my own tunnel." then "And there's a seam, right across it, and the lamp won't look at anything else." then "Mott said it was here. He was right, and he never knew."
 
 **ON ARRIVAL, AT DAWN** — "Morning, and not a pick going in the hills. The mud is where I left it. It held my boot the first night and the truth the whole time."
 

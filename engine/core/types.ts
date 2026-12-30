@@ -3124,6 +3124,8 @@ export interface ContentBundle {
   actCards: Map<number, string>;
   /** Errata 158: the cut-aways, in doc 96's order. Empty when the manifest names none. */
   cutaways: Cutaway[];
+  /** Errata 417: the close-ups inside a room's own lines. */
+  closeups: RoomCloseup[];
   /** Errata 218: what loading a save written under an earlier version rewrites. Empty when the manifest names none. */
   saveMigrations: SaveMigration[];
   /** Act openings, by act (ActCardsFile.openings). */
@@ -3709,6 +3711,50 @@ export interface CutawayCloseup {
 }
 
 /**
+ * Errata 417: a close-up inside the room he is in (engine/core/Closeups.ts),
+ * the way Monkey Island did it: a hard cut to a face, a camera that does not
+ * move, and a face that does. `lead` is the silent beat before the first of
+ * `lines`. A line with a `say` (its centre and top, in the play area) is said
+ * over the picture; one without is said back in the room.
+ */
+export interface RoomCloseup {
+  id: string;
+  room: string;
+  lines: { speaker: string; line: string; say?: [number, number] }[];
+  image: string;
+  /**
+   * Where the picture is the first thing seen of a room he has been carried
+   * into: from which room, how long the screen is black between the two, and
+   * how many of his steps are heard in it. Without it the cut would put him,
+   * in one frame, somewhere he was not standing.
+   */
+  through?: { from: string; black: number; steps: number;
+    /** Where he is standing, and which way he looks, when the view goes back to the room: as he was in the picture. */
+    stand?: { x: number; y: number; facing: Facing } };
+  lead: number;
+  cue?: string;
+  parts: CloseupPart[];
+  lamp?: { x: number; y: number; radius: number; strength: number };
+}
+
+/**
+ * What moves in the picture: a patch laid over it at `at`. `blink` shows its
+ * frame for a moment, first at `first` seconds and then every `every`; `talk`
+ * swaps through its frames, and none, while `who` is speaking; `loop` goes
+ * round its frames for as long as the picture is up. '' is the bare picture.
+ */
+export interface CloseupPart {
+  kind: 'blink' | 'talk' | 'loop';
+  at: [number, number];
+  frames: string[];
+  /** Seconds a frame (talk, loop), or how long the lids are down (blink). */
+  hold: number;
+  first?: number;
+  every?: number;
+  who?: string;
+}
+
+/**
  * ONE REWRITE OF AN OLD SAVE (errata 218): when every condition holds for the
  * save as it stands -- its flags (`when`, as any condition), its puzzles, the
  * items it holds and lacks -- its writes are applied. Rules apply in order.
@@ -3748,6 +3794,7 @@ export interface CutawaysFile {
   schema: number;
   note?: string;
   cutaways: Cutaway[];
+  closeups?: RoomCloseup[];
 }
 
 /** content/act-cards.json: the card shown when ACT rises to a key in play. */

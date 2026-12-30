@@ -2642,6 +2642,12 @@ for (const [spec, rule] of personBullets) {
       const first = labelled ?? /^\s*> "([^"]+)"(?:\s*→.*)?$/m.exec(body) ?? /^"([^"]+)"\s*$/m.exec(body);
       if (!first) fail(`onEnterSay: ${fromRef} has no quoted line`);
       said = [first[1]];
+      // `"..." then "..."`: the lines after it, one at a time (errata 417).
+      let after = labelled ? body.slice(labelled.index + labelled[0].length) : '';
+      for (let next = /^ then "([^"]+)"/.exec(after); next; next = /^ then "([^"]+)"/.exec(after)) {
+        said.push(next[1]);
+        after = after.slice(next[0].length);
+      }
     }
     built.onEnter = { ...(built.onEnter ?? {}), ...rest, ...(said ? { say: said } : {}) };
   }

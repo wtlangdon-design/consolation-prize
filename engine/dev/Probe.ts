@@ -108,6 +108,8 @@ export interface FrameReport {
   steps: Record<string, { armed: boolean; pressed: boolean }>;
   /** The speaker of the line on screen, or null. Never the words. */
   says: string | null;
+  /** The close-up on screen, by id, or null for the room (errata 417). */
+  closeup: string | null;
   /** How many dialogue options are on offer. Errata 37 is revoked: none vanish. */
   options: number;
   /**

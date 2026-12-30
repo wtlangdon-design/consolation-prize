@@ -6916,7 +6916,58 @@ function cutaways() {
       + 'Thad, says its lines, and comes back exactly where it was; it plays once, at the first quiet moment after `when` '
       + 'holds, with Thad in another room, and writes `done` and nothing else. Change a line in doc 96 and re-extract.',
     cutaways: out.filter(Boolean),
+    closeups: closeups(),
   });
+}
+
+/**
+ * THE CLOSE-UPS INSIDE A SCENE (errata 417; Tyler, 2026-12-30: "Music and close ups", then "approve" to these three
+ * drawings; of the slow zoom they first had: "Is that in line with how the close ups were utilized in Monkey Island?").
+ * A hard cut to the face, a still camera, and the face alive. The lines are their documents': this is staging, and
+ * writes no word. `lead` is the silence before the first line; a line with a `say` is said over the picture, there.
+ * The moving parts and where they lie are tools/art/closeup-life.py's, which prints them.
+ */
+function closeups() {
+  const at = (name) => `art/cutaways/${name}.png`;
+  const pen = [0, 1, 2, 1, 2, 3, 4, 3, 5, 6, 5, 5, 3, 0].map((n) => (n ? at(`winnie-closeup-write-${n}`) : ''));
+  return [
+    // She has bent to the paper in the room (doc 95's act); then her, writing; then the room, for her line.
+    { id: 'winnie_signs', room: 'assay_office', image: at('winnie-closeup'), lead: 5,
+      lines: [{ speaker: 'winnie', line: "That's the first honest transaction at this window in nine years." }],
+      parts: [
+        { kind: 'loop', at: [740, 530], frames: pen, hold: 0.17 },
+        { kind: 'blink', at: [933, 272], frames: [at('winnie-closeup-blink')], hold: 0.16, first: 1.7, every: 2.6 },
+      ] },
+    // Asked if it is Claim One in his hand. The view stays on him to "There isn't any."; Thad, out of the picture, is
+    // heard from the bottom of it.
+    { id: 'hob_yes', room: 'watchmans_shack', image: at('hob-closeup'), lead: 2.2,
+      lines: [
+        { speaker: 'hob', line: 'Yes.', say: [1560, 330] },
+        { speaker: 'thad', line: "Where's the gold, Mr. Mott?", say: [960, 760] },
+        { speaker: 'hob', line: "There isn't any.", say: [1560, 330] },
+      ],
+      parts: [
+        { kind: 'talk', who: 'hob', at: [868, 444], hold: 0.13,
+          frames: [at('hob-closeup-talk-half'), at('hob-closeup-talk-open'), at('hob-closeup-talk-half'), '', at('hob-closeup-talk-open'), ''] },
+        { kind: 'blink', at: [857, 239], frames: [at('hob-closeup-blink')], hold: 0.16, first: 1.1, every: 3.4 },
+      ],
+      // The lantern in his hand, below the frame: its light only.
+      lamp: { x: 470, y: 960, radius: 760, strength: 0.24 } },
+    // The seam, on his face, before he has a word for it.
+    { id: 'thad_seam', room: 'under_prosperity', image: at('thad-closeup'), lead: 5.5,
+      // He is at one wall and then at another: the screen goes dark between, and his steps go round in it (Tyler, 2026-12-30:
+      // "The jump between Thad looking at the wall and then appearing up close next to it is a bit jarring").
+      through: { from: 'listening_chamber', black: 2.6, steps: 5,
+        // On the left of the seam and looking right at it, as he is in the picture.
+        stand: { x: 1190, y: 770, facing: 'right' } },
+      lines: [{ speaker: 'thad',
+        line: "The wall gave way, and I came round through the dark, and I was at the back of my own tunnel." }],
+      parts: [
+        { kind: 'loop', at: [1420, 0], frames: [0, 1, 2, 3, 4, 5].map((n) => at(`thad-closeup-gold-${n}`)), hold: 0.2 },
+        { kind: 'blink', at: [930, 139], frames: [at('thad-closeup-blink')], hold: 0.16, first: 1.5, every: 1.9 },
+      ],
+      lamp: { x: 1560, y: 420, radius: 900, strength: 0.24 } },
+  ];
 }
 
 /**

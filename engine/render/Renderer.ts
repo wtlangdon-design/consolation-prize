@@ -86,6 +86,10 @@ export interface ShotFrame {
   zoom: number;
   focus: [number, number];
   lamp?: { x: number; y: number; radius: number; strength: number };
+  /** Errata 417: the parts of the picture that move, each where it is laid. */
+  over?: { image: string; at: [number, number] }[];
+  /** Errata 417: the centre and top of a line said over the picture. */
+  say?: [number, number];
   clock: number;
 }
 
@@ -1106,6 +1110,7 @@ export class Renderer {
     this.choiceView = frame.choiceView ?? {};
     this.greeting = frame.greeting ?? null;
     this.moversHidden = frame.moversHidden === true;
+    this.shotSay = frame.shot?.say ?? null;
     // THE PANEL BAND IS CLEARED EVERY FRAME, WHETHER OR NOT A PANEL GOES IN IT.
     //
     // Nothing else repaints it. `drawPlate` covers the PLAY AREA -- rows 0 to
@@ -2910,6 +2915,11 @@ export class Renderer {
     const sx = shot.sx + fx - fx / zoom;
     const sy = fy - fy / zoom;
     ctx.drawImage(image, sx, sy, width, height, 0, 0, NATIVE_WIDTH, PLAY_HEIGHT);
+    for (const part of shot.over ?? []) {
+      const patch = this.sheet(part.image) as (CanvasImageSource & { width?: number; height?: number }) | null;
+      if (!patch?.width || !patch.height) continue;
+      ctx.drawImage(patch, (part.at[0] - sx) * zoom, (part.at[1] - sy) * zoom, patch.width * zoom, patch.height * zoom);
+    }
     const lamp = shot.lamp;
     if (lamp) {
       const t = shot.clock;
@@ -2929,6 +2939,8 @@ export class Renderer {
   }
   /** Errata 158: set per frame from `Frame.moversHidden`. */
   private moversHidden = false;
+  /** Errata 417: where a line over the frame's close-up goes, set per frame from `Frame.shot`. */
+  private shotSay: [number, number] | null = null;
 
   /** Where each title item is clickable: its row, a little wider than its words. */
   titleHitboxes(items: TitleItem[]): { id: string; x: number; y: number; width: number; height: number }[] {
@@ -3008,6 +3020,8 @@ export class Renderer {
     // rule and every opening line in the game (the one-strike man's, the card
     // sharp's, Vessel's "You're the piano man.") printed top-centre instead of
     // over the person saying it. Found by Deke Vessel's proof, 2026-10-31.
+    // ERRATA 417: over a close-up there is no head in the room to hang the words on; the picture says where they go.
+    if (this.shotSay) return { x: clampSpeechX(this.shotSay[0], half, right), y: this.shotSay[1] };
     if (!this.performing && !this.state.dialogue.isActive && this.greeting === null) {
       return { x: NATIVE_WIDTH / 2, y: SAY_TOP };
     }

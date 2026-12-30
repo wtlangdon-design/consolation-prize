@@ -219,7 +219,13 @@ export async function loadContent(read: JsonReader, manifestPath = MANIFEST_PATH
   }
 
   // ERRATA 158: the cut-aways, each checked against the rooms it names.
-  const cutaways = manifest.cutaways ? ((await read(manifest.cutaways)) as CutawaysFile).cutaways : [];
+  const cutawaysFile = manifest.cutaways ? (await read(manifest.cutaways)) as CutawaysFile : null;
+  const cutaways = cutawaysFile?.cutaways ?? [];
+  // ERRATA 417: the close-ups inside a room's own lines, checked the same way.
+  const closeups = cutawaysFile?.closeups ?? [];
+  for (const one of closeups) {
+    if (!rooms.has(one.room)) throw new Error(`Close-up ${one.id}: no room ${one.room}`);
+  }
   for (const cut of cutaways) {
     if (!rooms.has(cut.room)) throw new Error(`Cut-away ${cut.id}: no room ${cut.room}`);
   }
@@ -241,7 +247,7 @@ export async function loadContent(read: JsonReader, manifestPath = MANIFEST_PATH
     verbFallbacks, ambient, rooms, dialogue, actor, actors, overlays, carriedLight, sounds, paths,
     speechColours, assay, items, fixtures, panel, title, actedDirections, exitPool,
     combinations, itemIcons,
-    sequences, actCards, actOpenings, cutaways, saveMigrations,
+    sequences, actCards, actOpenings, cutaways, closeups, saveMigrations,
   };
 }
 

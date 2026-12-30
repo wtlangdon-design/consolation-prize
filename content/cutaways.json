@@ -114,5 +114,187 @@
         }
       ]
     }
+  ],
+  "closeups": [
+    {
+      "id": "winnie_signs",
+      "room": "assay_office",
+      "image": "art/cutaways/winnie-closeup.png",
+      "lead": 5,
+      "lines": [
+        {
+          "speaker": "winnie",
+          "line": "That's the first honest transaction at this window in nine years."
+        }
+      ],
+      "parts": [
+        {
+          "kind": "loop",
+          "at": [
+            740,
+            530
+          ],
+          "frames": [
+            "",
+            "art/cutaways/winnie-closeup-write-1.png",
+            "art/cutaways/winnie-closeup-write-2.png",
+            "art/cutaways/winnie-closeup-write-1.png",
+            "art/cutaways/winnie-closeup-write-2.png",
+            "art/cutaways/winnie-closeup-write-3.png",
+            "art/cutaways/winnie-closeup-write-4.png",
+            "art/cutaways/winnie-closeup-write-3.png",
+            "art/cutaways/winnie-closeup-write-5.png",
+            "art/cutaways/winnie-closeup-write-6.png",
+            "art/cutaways/winnie-closeup-write-5.png",
+            "art/cutaways/winnie-closeup-write-5.png",
+            "art/cutaways/winnie-closeup-write-3.png",
+            ""
+          ],
+          "hold": 0.17
+        },
+        {
+          "kind": "blink",
+          "at": [
+            933,
+            272
+          ],
+          "frames": [
+            "art/cutaways/winnie-closeup-blink.png"
+          ],
+          "hold": 0.16,
+          "first": 1.7,
+          "every": 2.6
+        }
+      ]
+    },
+    {
+      "id": "hob_yes",
+      "room": "watchmans_shack",
+      "image": "art/cutaways/hob-closeup.png",
+      "lead": 2.2,
+      "lines": [
+        {
+          "speaker": "hob",
+          "line": "Yes.",
+          "say": [
+            1560,
+            330
+          ]
+        },
+        {
+          "speaker": "thad",
+          "line": "Where's the gold, Mr. Mott?",
+          "say": [
+            960,
+            760
+          ]
+        },
+        {
+          "speaker": "hob",
+          "line": "There isn't any.",
+          "say": [
+            1560,
+            330
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "kind": "talk",
+          "who": "hob",
+          "at": [
+            868,
+            444
+          ],
+          "hold": 0.13,
+          "frames": [
+            "art/cutaways/hob-closeup-talk-half.png",
+            "art/cutaways/hob-closeup-talk-open.png",
+            "art/cutaways/hob-closeup-talk-half.png",
+            "",
+            "art/cutaways/hob-closeup-talk-open.png",
+            ""
+          ]
+        },
+        {
+          "kind": "blink",
+          "at": [
+            857,
+            239
+          ],
+          "frames": [
+            "art/cutaways/hob-closeup-blink.png"
+          ],
+          "hold": 0.16,
+          "first": 1.1,
+          "every": 3.4
+        }
+      ],
+      "lamp": {
+        "x": 470,
+        "y": 960,
+        "radius": 760,
+        "strength": 0.24
+      }
+    },
+    {
+      "id": "thad_seam",
+      "room": "under_prosperity",
+      "image": "art/cutaways/thad-closeup.png",
+      "lead": 5.5,
+      "through": {
+        "from": "listening_chamber",
+        "black": 2.6,
+        "steps": 5,
+        "stand": {
+          "x": 1190,
+          "y": 770,
+          "facing": "right"
+        }
+      },
+      "lines": [
+        {
+          "speaker": "thad",
+          "line": "The wall gave way, and I came round through the dark, and I was at the back of my own tunnel."
+        }
+      ],
+      "parts": [
+        {
+          "kind": "loop",
+          "at": [
+            1420,
+            0
+          ],
+          "frames": [
+            "art/cutaways/thad-closeup-gold-0.png",
+            "art/cutaways/thad-closeup-gold-1.png",
+            "art/cutaways/thad-closeup-gold-2.png",
+            "art/cutaways/thad-closeup-gold-3.png",
+            "art/cutaways/thad-closeup-gold-4.png",
+            "art/cutaways/thad-closeup-gold-5.png"
+          ],
+          "hold": 0.2
+        },
+        {
+          "kind": "blink",
+          "at": [
+            930,
+            139
+          ],
+          "frames": [
+            "art/cutaways/thad-closeup-blink.png"
+          ],
+          "hold": 0.16,
+          "first": 1.5,
+          "every": 1.9
+        }
+      ],
+      "lamp": {
+        "x": 1560,
+        "y": 420,
+        "radius": 900,
+        "strength": 0.24
+      }
+    }
   ]
 }

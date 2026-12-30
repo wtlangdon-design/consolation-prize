@@ -9304,3 +9304,21 @@ CONSOLATION was eight bars, played twice to a 25-second file, and more than half
 - `reference/town-tune-long/` is the sample he heard; the score is in `proofs/audio/consolation-audio-proof.html`.
 
 Lesson: `tests/long-tune.test.mjs`: every arrangement over two minutes, and of one length.
+
+## 417 · Three close-ups (Tyler, 2026-12-30: "Music and close ups"; of the three drawings: "approve")
+
+The Colonel had the game's one close-up (errata 159). There are three more, each inside a scene Thad is standing in, on lines that were already there. Nothing is said that was not said before.
+
+**The first cut of them was three still pictures with a slow zoom,** and Tyler asked: "They're still frames that slowly get zoomed in on? Is that in line with how the close ups were utilized in Monkey Island?" It was not. Monkey Island cut hard to a face, held the camera still, let the face move, and stayed on it while it talked. So do these.
+
+- **Winnie signs.** She bends to the certificate in the room, as she did; the view cuts to her writing, the pen going along the line, five seconds with nothing said; it cuts back for "That's the first honest transaction at this window in nine years."
+- **Hob, from "Yes." to "There isn't any."** Asked whether it is Claim One in his hand, he is held in silence, blinks, and says it, his mouth going under the moustache. Thad, out of the picture, is heard from the bottom of it.
+- **Thad and the gold.** Through the wall, the seam glitters on his face before he has a word for it. Then the room, and his line. He is at one wall and then at another, so the screen goes dark between them, his steps are heard going round, and the light comes up on the gold; when the view goes back to the room he is on the same side of it, looking the same way, and what he says of it comes in three lines, the same words, because in one it covered the gold and reached his head (Tyler: "The jump between Thad looking at the wall and then appearing up close next to it is a bit jarring").
+
+**She writes in her ledger** (Tyler: "Winnie's book looks different in the closeup than the still frame", and of the first answer to it, "There's a random paper on top of the book that isn't in the wide shot"). In the room the big ledger is open in front of her and there is no sheet; the drawing had a sheet and only the closed blue book. The sheet is out and the ledger is in, in the drawing's own cells. Held against their rooms after that, the drawings also had an ink bottle that is not on her counter and a lit town behind her bars, where there is a wall, and Hob had lost his badge and his buttons: put right the same way. His lantern stood beside him as if on a table (Tyler: "Hob is holding the lantern in the wide shot"); it is in his hand, below the frame, and only its light is in the picture. What is on a counter, a wall or a man in a close-up is what is there in the room.
+
+The parts that move are made from the three approved drawings' own cells (`tools/art/closeup-life.py`): nothing was generated. A click goes through any of the pictures. The words are never on a face: a line said over a picture has its own place in it. Under a picture the bar is plain wood, as it is under a cut-away. A picture that has not arrived is left out and the line is said in the room; no room is held black for one. Which lines, and what moves, are `closeups()` in `tools/extract-content.mjs`.
+
+Also: the full-game player clicked FULL SCREEN when it meant the bag's down arrow, since errata 407 moved it, and could not reach anything past the first eight things.
+
+Lesson: `tests/closeups.test.mjs`.
