@@ -143,6 +143,12 @@ test('his lantern is in his hand, below the picture, and not beside him on a tab
   assert.ok(lamp.y > 864, 'its light comes from under the frame');
 });
 
+test('what he says of the seam does not cover the seam, or him: three lines, none over three rows', () => {
+  const said = content.rooms.get('under_prosperity').onEnter.say;
+  assert.equal(said.length, 3);
+  for (const line of said) assert.ok(line.length <= 100, line);
+});
+
 test('nobody is in two places in one frame: a close-up in a room he is carried to has the dark between (Tyler)', () => {
   // Any close-up on a room's arrival line is the first thing seen of it.
   for (const one of content.closeups) {

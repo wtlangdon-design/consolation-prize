@@ -6961,7 +6961,7 @@ function closeups() {
         // On the left of the seam and looking right at it, as he is in the picture.
         stand: { x: 1190, y: 770, facing: 'right' } },
       lines: [{ speaker: 'thad',
-        line: "The wall gave way, and I came round through the dark, and I was at the back of my own tunnel. And there's a seam, right across it, and the lamp won't look at anything else. Mott said it was here. He was right, and he never knew." }],
+        line: "The wall gave way, and I came round through the dark, and I was at the back of my own tunnel." }],
       parts: [
         { kind: 'loop', at: [1420, 0], frames: [0, 1, 2, 3, 4, 5].map((n) => at(`thad-closeup-gold-${n}`)), hold: 0.2 },
         { kind: 'blink', at: [930, 139], frames: [at('thad-closeup-blink')], hold: 0.16, first: 1.5, every: 1.9 },

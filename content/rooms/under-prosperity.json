@@ -928,7 +928,9 @@
     },
     "note": "Errata 356: the seam is said on arrival, not left to a click.",
     "say": [
-      "The wall gave way, and I came round through the dark, and I was at the back of my own tunnel. And there's a seam, right across it, and the lamp won't look at anything else. Mott said it was here. He was right, and he never knew."
+      "The wall gave way, and I came round through the dark, and I was at the back of my own tunnel.",
+      "And there's a seam, right across it, and the lamp won't look at anything else.",
+      "Mott said it was here. He was right, and he never knew."
     ]
   },
   "grounding": {
