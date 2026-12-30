@@ -337,5 +337,16 @@
    "head": "**THE DOG'S OWNER**",
    "bullet": "- LOOK"
   }
- ]
+ ],
+ "grounding": {
+  "shadow": 0.7,
+  "side": 0.6,
+  "reach": 700,
+  "sky": {
+   "side": 0,
+   "strength": 0.2,
+   "colour": [150, 170, 220]
+  },
+  "note": "Errata 409: the back door and the gap to the street."
+ }
 }

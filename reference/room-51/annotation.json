@@ -527,5 +527,23 @@
    "seed": 20,
    "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
   }
- ]
+ ],
+ "grounding": {
+  "shadow": 0.6,
+  "side": 0.5,
+  "sky": {
+   "side": -0.25,
+   "strength": 0.4,
+   "colour": [255, 236, 200]
+  },
+  "from": [
+   {
+    "id": "campfire",
+    "at": [860, 480],
+    "reach": 420,
+    "colour": [255, 176, 92]
+   }
+  ],
+  "note": "Errata 409: daylight, and the fire close to."
+ }
 }

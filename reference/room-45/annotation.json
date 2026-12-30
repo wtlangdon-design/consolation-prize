@@ -350,5 +350,15 @@
    "head": "**GRIEVANCE** · *at the washout*",
    "bullet": "- LOOK"
   }
- ]
+ ],
+ "grounding": {
+  "shadow": 0.65,
+  "side": 0.5,
+  "sky": {
+   "side": -0.5,
+   "strength": 0.5,
+   "colour": [255, 236, 200]
+  },
+  "note": "Errata 409: the sun, high and to the left."
+ }
 }

@@ -402,5 +402,16 @@
    "T_LAMP_TAKEN": false
   }
  },
- "hotspotWhenNote": "Errata 363: THE LAMP is not there once it is taken."
+ "hotspotWhenNote": "Errata 363: THE LAMP is not there once it is taken.",
+ "grounding": {
+  "shadow": 0.8,
+  "side": 0.9,
+  "reach": 1400,
+  "sky": {
+   "side": 0,
+   "strength": 0.3,
+   "colour": [255, 236, 200]
+  },
+  "note": "Errata 409: his lamp while it is lit, and the plain light of morning after."
+ }
 }

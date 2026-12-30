@@ -477,5 +477,15 @@
    "head": "**THE ONE WHO KNOWS** · *at my funeral, by the far stones*",
    "bullet": "- TALK TO"
   }
- ]
+ ],
+ "grounding": {
+  "shadow": 0.65,
+  "side": 0.4,
+  "sky": {
+   "side": 0,
+   "strength": 0.25,
+   "colour": [150, 170, 220]
+  },
+  "note": "Errata 409: the night sky over the grave."
+ }
 }

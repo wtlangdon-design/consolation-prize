@@ -845,5 +845,19 @@
       "rate": 1,
       "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the lights come and go."
     }
-  ]
+  ],
+  "grounding": {
+    "shadow": 0.65,
+    "side": 0.4,
+    "sky": {
+      "side": 0,
+      "strength": 0.25,
+      "colour": [
+        150,
+        170,
+        220
+      ]
+    },
+    "note": "Errata 409: the night sky."
+  }
 }

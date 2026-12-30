@@ -327,5 +327,23 @@
   "brightness": 0.8,
   "saturate": 0.85,
   "note": "Errata 345: the night's light on the figures drawn in even light. The Act I review's art director found Thad standing in the night exteriors as bright as he stands indoors. A cool dim, as errata 198's on Main Street's horses."
+ },
+ "grounding": {
+  "shadow": 0.7,
+  "side": 0.8,
+  "sky": {
+   "side": 0,
+   "strength": 0.2,
+   "colour": [150, 170, 220]
+  },
+  "from": [
+   {
+    "id": "campfire",
+    "at": [880, 490],
+    "reach": 900,
+    "colour": [255, 176, 92]
+   }
+  ],
+  "note": "Errata 409: the fire under his pot."
  }
 }

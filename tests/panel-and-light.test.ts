@@ -100,3 +100,10 @@ test('a shadow is hard squares in a few flat steps, never a blur', () => {
   assert.ok(shadow.blocks.every((b) => Number.isInteger(b.x) && Number.isInteger(b.y)));
   assert.ok(new Set(shadow.blocks.map((b) => b.alpha.toFixed(3))).size <= 6);
 });
+
+test('a light the plate paints lights him as a lamp does', () => {
+  const window = { shadow: 0.7, side: 0.9, from: [{ id: 'w', at: [200, 300] as [number, number], reach: 1500 }] };
+  const key = keyLight([], window, 900, 700, 400);
+  assert.equal(key.side, -1);
+  assert.ok(key.strength > 0.4);
+});

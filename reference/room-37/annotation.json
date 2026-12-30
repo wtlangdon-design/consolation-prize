@@ -285,5 +285,16 @@
    "head": "**THE OTHER BOARDING HOUSE WOMAN**",
    "bullet": "- LOOK"
   }
- ]
+ ],
+ "grounding": {
+  "shadow": 0.75,
+  "side": 0.8,
+  "reach": 1100,
+  "sky": {
+   "side": 0,
+   "strength": 0.15,
+   "colour": [255, 214, 160]
+  },
+  "note": "Errata 409: the fire and the lamp above it."
+ }
 }

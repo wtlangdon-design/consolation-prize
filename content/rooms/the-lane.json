@@ -1459,5 +1459,20 @@
       },
       "note": "Errata 361: THE SÉANCE SIGN, chalked SÉANCE TONIGHT and $2 (doc 111, B), out while the séance is on; drawn by the image session against the Lane with Thad (reference/acts-two-to-four-art/handback.md, item 3), 0.44 of the man where it stands. Bottom-centre on its feet."
     }
-  ]
+  ],
+  "grounding": {
+    "shadow": 0.7,
+    "side": 0.55,
+    "reach": 620,
+    "sky": {
+      "side": 0,
+      "strength": 0.2,
+      "colour": [
+        150,
+        170,
+        220
+      ]
+    },
+    "note": "Errata 409: the lit window and the tent, near them."
+  }
 }

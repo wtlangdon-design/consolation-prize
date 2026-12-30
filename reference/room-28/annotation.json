@@ -457,5 +457,23 @@
    "seed": 121,
    "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the wind has it."
   }
- ]
+ ],
+ "grounding": {
+  "shadow": 0.8,
+  "side": 0.9,
+  "sky": {
+   "side": 0,
+   "strength": 0.15,
+   "colour": [255, 214, 160]
+  },
+  "from": [
+   {
+    "id": "boiler_fires",
+    "at": [430, 560],
+    "reach": 1100,
+    "colour": [255, 176, 92]
+   }
+  ],
+  "note": "Errata 409: the fires under the three coppers."
+ }
 }

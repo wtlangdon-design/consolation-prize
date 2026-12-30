@@ -478,5 +478,34 @@
       "id": "window_dust",
       "note": "Errata 273: the room's own small motion (engine/render/MotionLayer.ts). Placed by eye on the plate; nothing here waits on a puzzle's flag."
     }
-  ]
+  ],
+  "grounding": {
+    "shadow": 0.75,
+    "side": 0.9,
+    "sky": {
+      "side": 0,
+      "strength": 0.15,
+      "colour": [
+        255,
+        236,
+        200
+      ]
+    },
+    "from": [
+      {
+        "id": "window",
+        "at": [
+          480,
+          250
+        ],
+        "reach": 1500,
+        "colour": [
+          255,
+          226,
+          184
+        ]
+      }
+    ],
+    "note": "Errata 409: the light through the broken window."
+  }
 }

@@ -1109,5 +1109,20 @@
       "seed": 40,
       "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): the painted flame burns."
     }
-  ]
+  ],
+  "grounding": {
+    "shadow": 0.75,
+    "side": 0.8,
+    "reach": 1000,
+    "sky": {
+      "side": 0,
+      "strength": 0.15,
+      "colour": [
+        255,
+        214,
+        160
+      ]
+    },
+    "note": "Errata 409: the lamps at the door and the desk, and the stove."
+  }
 }

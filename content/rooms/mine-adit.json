@@ -621,5 +621,34 @@
       "id": "daylight_dust",
       "note": "Errata 273: the room's own small motion (engine/render/MotionLayer.ts). Placed by eye on the plate; nothing here waits on a puzzle's flag."
     }
-  ]
+  ],
+  "grounding": {
+    "shadow": 0.75,
+    "side": 0.9,
+    "sky": {
+      "side": 0,
+      "strength": 0.2,
+      "colour": [
+        255,
+        236,
+        200
+      ]
+    },
+    "from": [
+      {
+        "id": "mouth",
+        "at": [
+          110,
+          260
+        ],
+        "reach": 1700,
+        "colour": [
+          255,
+          236,
+          200
+        ]
+      }
+    ],
+    "note": "Errata 409: daylight through the mine mouth."
+  }
 }

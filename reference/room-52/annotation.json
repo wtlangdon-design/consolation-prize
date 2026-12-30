@@ -401,5 +401,23 @@
   "brightness": 0.95,
   "note": "Errata 260: Thad takes this room's light. Derived from the plate by tools/art/thad-room-light.py (the tint from its mean colour, the brightness from its luminance), as the Nugget's ruled grade is of the Nugget's plate."
  },
- "hotspotWalkToNote": "Errata 266: filmed in the real build, he stood at the fiddle on top of the rule-keeper, whose acted beats (the dust, the fiddle played) were half behind his back; and at the plank and the watch on the Deacon. The fiddle's stand is to the left of its post (450), clear of the man on the barrel; the plank's and the watch's are left of the Deacon (1000, 1040)."
+ "hotspotWalkToNote": "Errata 266: filmed in the real build, he stood at the fiddle on top of the rule-keeper, whose acted beats (the dust, the fiddle played) were half behind his back; and at the plank and the watch on the Deacon. The fiddle's stand is to the left of its post (450), clear of the man on the barrel; the plank's and the watch's are left of the Deacon (1000, 1040).",
+ "grounding": {
+  "shadow": 0.7,
+  "side": 0.8,
+  "sky": {
+   "side": 0,
+   "strength": 0.25,
+   "colour": [255, 236, 200]
+  },
+  "from": [
+   {
+    "id": "flap",
+    "at": [110, 330],
+    "reach": 1700,
+    "colour": [255, 236, 200]
+   }
+  ],
+  "note": "Errata 409: daylight through the open flap."
+ }
 }

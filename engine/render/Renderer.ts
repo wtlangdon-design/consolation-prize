@@ -2343,7 +2343,9 @@ export class Renderer {
     const ground = this.state.room.grounding;
     if (!ground || ground.except?.includes(id)) return null;
     const live = (this.state.room.lamps ?? []).filter((lamp) => this.lampLive(lamp));
-    return { x, y, height, half, key: roundedKey(keyLight(live, ground, x, y, height)), ground };
+    const from = (ground.from ?? []).filter((light) => !light.when || this.state.flags.test(light.when));
+    const cast = ground.noShadow?.includes(id) ? { ...ground, shadow: 0 } : ground;
+    return { x, y, height, half, key: roundedKey(keyLight(live, { ...ground, from }, x, y, height)), ground: cast };
   }
 
   /** His shadow, laid on the floor before he is drawn. */
@@ -2553,12 +2555,12 @@ export class Renderer {
     const opacity = this.ambient.opacity(npc.id);
     const was = this.screen.context.globalAlpha;
     if (opacity < 1) this.screen.context.globalAlpha = was * opacity;
-    const cut = npc.posture !== 'standing' && npc.posture !== 'animal';
+    const cut = !['standing', 'animal', 'child'].includes(npc.posture ?? '');
     const tall = npc.posture === 'standing' ? this.state.stagedHeightAt(npc.x, npc.y) ?? drawH : drawH;
     const stand = this.standOf(npc.id, npc.x, npc.y, tall,
       npc.posture === 'animal' ? drawW * 0.36 : tall * (cut ? HALF_AT_COUNTER : HALF_MAN));
     // Only what stands on the floor lies on it: not a man behind his counter, nor a crowd drawn as one picture.
-    if (!cut) this.drawShadow(stand);
+    if (!cut && !declared.emptyFrames?.includes(index)) this.drawShadow(stand);
     if (tint || grade || stand) {
       this.drawTinted(tint, [left, top, drawW, drawH], draw, grade, stand, `${npc.id} ${declared.sheet} ${index} ${drawW} ${drawH}`);
     } else draw();

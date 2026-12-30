@@ -9216,3 +9216,14 @@ Amends errata 407's panel.
 - The panel and the tray end on the same line.
 
 Lesson: `tests/panel-and-light.test.ts`, the sentence's air and no line between two things or two verbs; it fails on errata 407's panel.
+
+## 409 · Shadows and lamplight in every room (Tyler, 2026-12-29: "In every room as they are, but I trust your judgement if it doesn't seem to land anywhere")
+
+Ends errata 407's trial. Every room he walks in declares `grounding`; each was photographed with its people in it, and the scenes that come later (the procession, the stone, the séance, the morning, the way out of the grave).
+
+- **As strong as in the three** wherever a lamp lights the room. **Softer on purpose** under the open sky, by night or day, where there is no one lamp to turn toward: the claims, the hill, the creek, the Gulch, the dawn. The Clarion's lamp is softer too, since Frame works beside it in a white shirt.
+- **A light the plate paints and nothing breathes** can be named (`grounding.from`): the laundry's fires, Mr. Pratt's fire, the storefront's window, the schoolhouse's, the mine's mouth and shaft, the grog tent's flap. It adds no glow to the picture.
+- **Lit, but no shadow** (`noShadow`): the mules behind the rail and the half door, whose floor is not the one in front; the Reverend in his pulpit; the panner in the river; the raccoon and the hen in the hole.
+- **The coffin has none.** Nothing there changes.
+
+Lesson: `tests/room-light.test.mjs`: every walked room, no shadow from an empty frame (the mule not yet out of her stall threw one on the straw), and no shadow from a figure anchored off his feet.

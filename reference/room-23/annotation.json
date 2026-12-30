@@ -739,5 +739,16 @@
    }
   }
  },
- "overrideSetsNote": "Errata 340: a try at shifting the raccoon that fails is what opens the livery man's blanket question (LIV_A1 option 5). The eggs and the tonic on the hole set it too (content/combinations.json). Nothing is set by LISTENING to the hole (doc 54, A5; invariant 3)."
+ "overrideSetsNote": "Errata 340: a try at shifting the raccoon that fails is what opens the livery man's blanket question (LIV_A1 option 5). The eggs and the tonic on the hole set it too (content/combinations.json). Nothing is set by LISTENING to the hole (doc 54, A5; invariant 3).",
+ "grounding": {
+  "shadow": 0.65,
+  "side": 0.4,
+  "sky": {
+   "side": -0.25,
+   "strength": 0.3,
+   "colour": [150, 170, 220]
+  },
+  "noShadow": ["raccoon", "raccoon_back", "raccoon_meeting", "hen_at_the_hole"],
+    "note": "Errata 409: the night sky."
+ }
 }

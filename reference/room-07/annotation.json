@@ -569,5 +569,16 @@
     "WINNIE": "winnie_registrar"
    }
   }
- ]
+ ],
+ "grounding": {
+  "shadow": 0.75,
+  "side": 0.9,
+  "reach": 1100,
+  "sky": {
+   "side": 0,
+   "strength": 0.15,
+   "colour": [255, 214, 160]
+  },
+  "note": "Errata 409: the two counter lamps, whichever is nearer."
+ }
 }
