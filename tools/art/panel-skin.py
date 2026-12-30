@@ -27,7 +27,7 @@ rng = np.random.default_rng(1858)
 gw, gh = W // B, H // B
 
 
-def wood(tone, planks=18):
+def wood(tone, planks=18, cuts=((0, 306), (1, 96), (2, 402))):
     """Planks lying along the bar: a long grain, a knot here and there, a dark seam with a lit lower lip."""
     img = np.zeros((gh, gw, 3))
     grain = ndi.gaussian_filter(rng.random((gh * 3, gw + 400)), (0.5, 15))
@@ -44,7 +44,7 @@ def wood(tone, planks=18):
         elif y % planks == 1:
             v = v * 1.22
         img[y] = v[:, None] * np.array(tone)
-    for p, cut in ((0, 306), (1, 96), (2, 402)):                                   # where one board ends and the next begins
+    for p, cut in cuts:                                   # where one board ends and the next begins
         a, b = p * planks + 1, min(gh, (p + 1) * planks)
         img[a:b, cut] *= 0.45
         img[a:b, cut + 1] *= 1.18
@@ -120,7 +120,7 @@ def geometry(p):
 verbs, inv = panel['verbs'], panel['inventory']
 base = wood((66, 42, 27))
 rail(base)
-plain = wood((40, 26, 18))
+plain = wood((40, 26, 18), cuts=((0, 446), (1, 426), (2, 440)))        # the choices are written on it: no joint under a word
 rail(plain)
 # ONE PANEL FOR ALL OF THEM, as the tray is one tray (Tyler, 2026-12-29, errata 408)
 vx, vy = verbs['cols'][0], verbs['rows'][0] - 4

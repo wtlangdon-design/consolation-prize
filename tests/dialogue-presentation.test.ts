@@ -9,7 +9,7 @@ import { GameState } from '../engine/core/GameState.ts';
 import { MemoryStorage } from '../engine/core/SaveManager.ts';
 import { BitmapFont, GLYPH_SCALE, PANEL_GLYPH_SCALE } from '../engine/render/BitmapFont.ts';
 import {
-  CHOICE_ARROW_X, CHOICE_LIST_TOP, CHOICE_ROWS, CHOICE_WIDTH, CONTINUE_MARK_EXTENT, choiceLines, clampSpeechX,
+  CHOICE_ARROW_X, CHOICE_LIST_TOP, CHOICE_ROWS, CHOICE_WIDTH, PANEL_RAIL, CONTINUE_MARK_EXTENT, choiceLines, clampSpeechX,
   panelShows, type ChoiceFit,
 } from '../engine/render/Renderer.ts';
 import { NATIVE_HEIGHT, NATIVE_WIDTH, PANEL_Y } from '../engine/render/Screen.ts';
@@ -249,4 +249,13 @@ test('THE PANEL STAYS AWAY FOR ALL OF A CONVERSATION, as the list replaces it', 
   assert.equal(panelShows({ opening: false, conversation: true, panelHidden: false, cutscene: false }), false);
   assert.equal(panelShows({ opening: false, conversation: false, panelHidden: false, cutscene: false }), true);
   assert.equal(panelShows({ opening: true, conversation: false, panelHidden: false, cutscene: false }), false);
+});
+
+test('no choice is written across the brass rail, nor off the bottom of the screen (errata 412)', () => {
+  // The rail came in with errata 407 and the list stayed where it was: the first choice of every conversation ran
+  // through it. Found by going through the whole story scene by scene, not by a check.
+  assert.ok(CHOICE_LIST_TOP + 4 >= PANEL_Y + PANEL_RAIL + 6, `the first row starts ${CHOICE_LIST_TOP + 4 - PANEL_Y - PANEL_RAIL} under the rail`);
+  assert.equal(CHOICE_ROWS, 5);
+  const lines = 28; const pitch = 38;
+  assert.ok(CHOICE_LIST_TOP + 4 + pitch * (CHOICE_ROWS - 1) + lines <= NATIVE_HEIGHT - 8);
 });
