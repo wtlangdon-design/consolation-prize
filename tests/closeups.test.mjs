@@ -142,3 +142,24 @@ test('his lantern is in his hand, below the picture, and not beside him on a tab
   const lamp = content.closeups[1].lamp;
   assert.ok(lamp.y > 864, 'its light comes from under the frame');
 });
+
+test('nobody is in two places in one frame: a close-up in a room he is carried to has the dark between (Tyler)', () => {
+  // Any close-up on a room's arrival line is the first thing seen of it.
+  for (const one of content.closeups) {
+    const arrival = content.rooms.get(one.room).onEnter?.say ?? [];
+    if (![arrival].flat().includes(one.lines[0].line)) continue;
+    assert.ok(one.through, `${one.id}: cut to straight from another room`);
+    assert.ok(one.through.black >= 1.5 && one.through.black <= 4, `${one.id}: long enough to have walked, short enough to wait for`);
+    assert.ok(0.3 + one.through.steps * 0.43 <= one.through.black, `${one.id}: his steps are over before the light comes up`);
+    const from = JSON.stringify(content.combinations.pairs.filter((pair) => pair.room === one.through.from));
+    assert.ok(from.includes(`"goto":"${one.room}"`), `${one.id}: that is the way he comes`);
+    // And when the view goes back he is where the picture had him: on its side of what he is looking at, facing it.
+    const { x, y, facing } = one.through.stand;
+    const [left, , width] = content.rooms.get(one.room).hotspots.find((each) => each.id === 'seam').rect;
+    assert.ok(facing === 'right' ? x < left : x > left + width, `${one.id}: on the side the picture shows`);
+    assert.ok(content.rooms.get(one.room).walkBoxes.some((box) => {
+      const xs = box.points.map((point) => point.x); const ys = box.points.map((point) => point.y);
+      return x >= Math.min(...xs) && x <= Math.max(...xs) && y >= Math.min(...ys) && y <= Math.max(...ys);
+    }), `${one.id}: on the floor`);
+  }
+});

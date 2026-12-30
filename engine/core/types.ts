@@ -3722,6 +3722,15 @@ export interface RoomCloseup {
   room: string;
   lines: { speaker: string; line: string; say?: [number, number] }[];
   image: string;
+  /**
+   * Where the picture is the first thing seen of a room he has been carried
+   * into: from which room, how long the screen is black between the two, and
+   * how many of his steps are heard in it. Without it the cut would put him,
+   * in one frame, somewhere he was not standing.
+   */
+  through?: { from: string; black: number; steps: number;
+    /** Where he is standing, and which way he looks, when the view goes back to the room: as he was in the picture. */
+    stand?: { x: number; y: number; facing: Facing } };
   lead: number;
   cue?: string;
   parts: CloseupPart[];

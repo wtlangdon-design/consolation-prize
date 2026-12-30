@@ -252,7 +252,9 @@ export class GameScene extends Phaser.Scene {
   private page: string[] = [];
   private pageAlpha = 1;
   /** A room handing on by a fade (errata 133): when it began, and whether the new room is in. */
-  private roomFade: { after: { goto: string }; from: number; enteredAt: number | null; upFrom: number | null } | null = null;
+  private roomFade: { after: { goto: string }; from: number; enteredAt: number | null; upFrom: number | null;
+    /** The black between, where the way there says how long, and his steps in it (errata 417). */
+    through?: NonNullable<RoomCloseup['through']>; ticked?: number } | null = null;
   private fadeBlack = 0;
   /**
    * EVERY ARRIVAL WAITS FOR ITS ROOM (errata 223): an exit, the map, a goto or
@@ -766,10 +768,15 @@ export class GameScene extends Phaser.Scene {
     if (this.travelAfterSay !== null && this.sayingActor === null && this.pendingSay.length === 0) {
       const destination = this.travelAfterSay;
       this.travelAfterSay = null;
-      this.state.enterRoom(destination);
       this.hovered = null;
       this.hoveredName = null;
-      this.enterRoomPerformance();
+      const through = this.state.content.closeups
+        .find((one) => one.room === destination && one.through?.from === this.state.roomId)?.through;
+      if (through) this.roomFade = { after: { goto: destination }, from: now, enteredAt: null, upFrom: null, through };
+      else {
+        this.state.enterRoom(destination);
+        this.enterRoomPerformance();
+      }
       this.markDirty();
     }
     // A TIMELINE ROOM THAT IS OVER HANDS ON (RoomFile.afterTimeline). Room 32:
@@ -4434,7 +4441,7 @@ export class GameScene extends Phaser.Scene {
     if (!fade) return;
     const timing = this.state.content.ui.timing;
     const out = timing?.roomFadeOutSeconds ?? 1;
-    const hold = timing?.roomFadeHoldSeconds ?? 1;
+    const hold = fade.through?.black ?? timing?.roomFadeHoldSeconds ?? 1;
     const up = timing?.roomFadeInSeconds ?? 1.5;
     if (fade.enteredAt === null) {
       const t = now - fade.from;
@@ -4447,9 +4454,25 @@ export class GameScene extends Phaser.Scene {
         this.enterRoomPerformance();
         // Timed from AFTER the room change: loading the next plate can stall a frame for the whole hold.
         fade.enteredAt = this.time.now / 1000;
+        const stand = fade.through?.stand;
+        if (stand) {
+          this.actor.placeAt(stand.x, stand.y);
+          this.actor.setFacing(stand.facing);
+        }
+        // HE IS HEARD WALKING ROUND IN THE DARK (errata 417), on the floor of the room he is coming to.
+        for (let step = 0; step < (fade.through?.steps ?? 0); step += 1) {
+          this.time.delayedCall(300 + step * 430, () => { if (this.roomFade === fade) this.footstepNow(); });
+        }
       }
     } else if (fade.upFrom === null) {
       this.fadeBlack = 1;
+      // NOTHING IS SAID OR HELD UP TO THE BLACK: a close-up's silence starts when it can be seen.
+      if (fade.through) {
+        const since = now - (fade.ticked ?? fade.enteredAt);
+        fade.ticked = now;
+        if (this.sayUntil !== null) this.sayUntil += since;
+        this.closeupUp = null;
+      }
       // HELD IN THE BLACK until the hold is over and the street's plate has arrived, so it fades UP on it.
       // AND THE WHOLE ROOM, not only its plate (errata 157): the cast arriving
       // a beat after the street is the same pieces Tyler saw out of the title.
@@ -4722,6 +4745,11 @@ export class GameScene extends Phaser.Scene {
     const first = this.lastFoot < 0;
     this.lastFoot = foot;
     if (first) return;
+    this.footstepNow();
+  }
+
+  /** One footfall, on the floor he is on, and never the take before again. */
+  private footstepNow(): void {
     const steps = this.state.content.sounds?.footsteps;
     if (!steps) return;
     const underfoot = this.state.surfaceAt(Math.round(this.actor.x), Math.round(this.actor.y));

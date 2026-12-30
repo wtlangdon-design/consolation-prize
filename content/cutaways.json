@@ -241,7 +241,17 @@
       "id": "thad_seam",
       "room": "under_prosperity",
       "image": "art/cutaways/thad-closeup.png",
-      "lead": 4.5,
+      "lead": 5.5,
+      "through": {
+        "from": "listening_chamber",
+        "black": 2.6,
+        "steps": 5,
+        "stand": {
+          "x": 1190,
+          "y": 770,
+          "facing": "right"
+        }
+      },
       "lines": [
         {
           "speaker": "thad",

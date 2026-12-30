@@ -6954,7 +6954,12 @@ function closeups() {
       // The lantern in his hand, below the frame: its light only.
       lamp: { x: 470, y: 960, radius: 760, strength: 0.24 } },
     // The seam, on his face, before he has a word for it.
-    { id: 'thad_seam', room: 'under_prosperity', image: at('thad-closeup'), lead: 4.5,
+    { id: 'thad_seam', room: 'under_prosperity', image: at('thad-closeup'), lead: 5.5,
+      // He is at one wall and then at another: the screen goes dark between, and his steps go round in it (Tyler, 2026-12-30:
+      // "The jump between Thad looking at the wall and then appearing up close next to it is a bit jarring").
+      through: { from: 'listening_chamber', black: 2.6, steps: 5,
+        // On the left of the seam and looking right at it, as he is in the picture.
+        stand: { x: 1190, y: 770, facing: 'right' } },
       lines: [{ speaker: 'thad',
         line: "The wall gave way, and I came round through the dark, and I was at the back of my own tunnel. And there's a seam, right across it, and the lamp won't look at anything else. Mott said it was here. He was right, and he never knew." }],
       parts: [
