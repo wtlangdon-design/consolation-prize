@@ -1,0 +1,15 @@
+{
+ "assetId": "closeup-hob",
+ "subject": "closeup-hob",
+ "role": "canonical-design",
+ "promptFile": "reference/closeups-2/hob-op-1.txt",
+ "out": "art/staging/closeup-hob/source.png",
+ "size": "1536x1024",
+ "quality": "high",
+ "images": [
+  "reference/closeups-2/the-colonels-close-up.png",
+  "reference/closeups-2/hob-x3.png",
+  "reference/closeups-2/hob-in-his-shack-at-game-size.png"
+ ],
+ "authorizedBy": "Tyler, 2026-12-30: \"I authorize two image operations for each of the three close-ups: one drawing and, if it misses, one correction\" (reference/closeups-2/brief.md; closeup-hob, cap 2)"
+}

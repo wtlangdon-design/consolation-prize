@@ -1,0 +1,17 @@
+{
+ "assetId": "closeup-thad",
+ "subject": "closeup-thad",
+ "role": "derived-state",
+ "promptFile": "reference/closeups-2/thad-op-2.txt",
+ "out": "art/staging/closeup-thad/source-op-2.png",
+ "size": "1536x1024",
+ "quality": "high",
+ "images": [
+  "art/staging/closeup-thad/source.png",
+  "art/staging/closeup-thad/op-1-framing-miss.png",
+  "reference/closeups-2/the-colonels-close-up.png",
+  "reference/closeups-2/thad-x3.png"
+ ],
+ "authorizedBy": "Tyler, 2026-12-30: \"I authorize two image operations for each of the three close-ups: one drawing and, if it misses, one correction\" (reference/closeups-2/brief.md; closeup-thad, cap 2); the correction: operation 1 put the face too high (head at the top edge of the 1920 x 864 frame)",
+ "derivedFrom": 1
+}

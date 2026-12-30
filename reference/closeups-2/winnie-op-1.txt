@@ -1,0 +1,9 @@
+Image 1 is a CLOSE-UP from my pixel-art adventure game: Colonel Fanshawe at his desk at night. It is THE STANDARD for this picture: draw in exactly its hand -- the same size of square pixel, the same dark outline, the same soft, flat shading, the same amount of detail in a face, the same simple dark background. Not sharper, not smoother. Image 2 is WINNIE LEDGER as she is drawn in the game, enlarged; image 3 is her at her window in the game at game size. She must be exactly that woman: her age, her hair, her dress and its colour.
+
+Draw a CLOSE-UP of WINNIE LEDGER signing a death certificate, at night. She is thirty-four, her brown hair pinned up, in a plain high-necked slate-grey dress. She stands behind her counter, seen from the front and a little above, her head bent over a single sheet of paper on the counter, a pen in her right hand, just finishing her signature. Her eyes are on the page. Her mouth is closed and level. She is composed, a working official doing it properly; what it costs her shows only in how still she is. No tears, no smile, no pout, no glamour.
+
+LIGHT: one warm brass hanging lamp, out of frame above left, lights her brow, her hand and the paper. The paper is the brightest thing in the picture; the rest is dark. BEHIND HER: dark and simple, shelves of small glass bottles and a brass bar or two of her window, with less detail than she has.
+
+FRAMING: landscape. Her FACE is at the horizontal centre, at about x 768, y 470 of the 1536 x 1024 picture. Keep her face, her hands and the paper inside the band between y 220 and y 800: the top and bottom 170 rows will be cropped, so put only shelves above and counter below. The page may show ruled lines and scribble that is not writing.
+
+No text, letters, numbers, signature you can read, watermark or border. One frame.

@@ -58248,6 +58248,323 @@
    "gates": null,
    "promoted": false,
    "recordedAt": "2026-11-19T19:45:32.916Z"
+  },
+  {
+   "attempt": 1,
+   "role": "canonical-design",
+   "assetId": "closeup-winnie",
+   "subject": "closeup-winnie",
+   "operation": "edit",
+   "model": "gpt-image-2",
+   "parameters": {
+    "size": "1536x1024",
+    "quality": "high",
+    "stream": true,
+    "partial_images": 2
+   },
+   "prompt": null,
+   "promptFile": "reference/closeups-2/winnie-op-1.txt",
+   "promptHash": "2318c6dbb135c7c26fdabc3a7bf457e5c1fe9faa3abdd2e166c2f82728b6fba6",
+   "references": [
+    {
+     "path": "reference/closeups-2/the-colonels-close-up.png",
+     "hash": "6ff1698d0b8c7dd7fd1b120e9c94831aa7e4e92a26471d1d299d931c1b508d6a",
+     "transmitted": true
+    },
+    {
+     "path": "reference/closeups-2/winnie-x4.png",
+     "hash": "46ab85c33470ad2b8ddc6f7c3fdfc0a0ed6d5819afa02f8dca9f2b104ff54400",
+     "transmitted": true
+    },
+    {
+     "path": "reference/closeups-2/winnie-at-her-window-at-game-size.png",
+     "hash": "ccf8329d6e13e45e0722400d3cebf73db3f2534ea4a56c9a186f148360391a3d",
+     "transmitted": true
+    }
+   ],
+   "baseline": null,
+   "mask": null,
+   "sourceHash": "6ff1698d0b8c7dd7fd1b120e9c94831aa7e4e92a26471d1d299d931c1b508d6a",
+   "sourcePath": "reference/closeups-2/the-colonels-close-up.png",
+   "out": "art/staging/closeup-winnie/source.png",
+   "outputHash": "24dc2faa8afe577dceaccea68518189d60e670557db78690e90fd8ea2a8e69e2",
+   "bytes": 1620134,
+   "usage": {
+    "input_tokens": 4599,
+    "input_tokens_details": {
+     "image_tokens": 4156,
+     "text_tokens": 443
+    },
+    "output_tokens": 5667,
+    "output_tokens_details": {
+     "image_tokens": 5667,
+     "text_tokens": 0
+    },
+    "total_tokens": 10266
+   },
+   "revisedPrompt": null,
+   "at": "2026-12-30T15:57:52.721Z",
+   "auth": "environment network secret attached by the agent proxy; no key in the session",
+   "authorizedBy": "Tyler, 2026-12-30: \"I authorize two image operations for each of the three close-ups: one drawing and, if it misses, one correction\" (reference/closeups-2/brief.md; closeup-winnie, cap 2)",
+   "gates": null,
+   "promoted": false,
+   "recordedAt": "2026-12-30T15:57:52.743Z"
+  },
+  {
+   "attempt": 1,
+   "role": "canonical-design",
+   "assetId": "closeup-hob",
+   "subject": "closeup-hob",
+   "operation": "edit",
+   "model": "gpt-image-2",
+   "parameters": {
+    "size": "1536x1024",
+    "quality": "high",
+    "stream": true,
+    "partial_images": 2
+   },
+   "prompt": null,
+   "promptFile": "reference/closeups-2/hob-op-1.txt",
+   "promptHash": "6c146119c108c04fbc2a8778da026c72db5f6a08a435500daee02e52f76eb47b",
+   "references": [
+    {
+     "path": "reference/closeups-2/the-colonels-close-up.png",
+     "hash": "6ff1698d0b8c7dd7fd1b120e9c94831aa7e4e92a26471d1d299d931c1b508d6a",
+     "transmitted": true
+    },
+    {
+     "path": "reference/closeups-2/hob-x3.png",
+     "hash": "6d12a766f3f5d7c82791e7e09c711ddd7f5b1a4b51f025c66efebdb5af111e2e",
+     "transmitted": true
+    },
+    {
+     "path": "reference/closeups-2/hob-in-his-shack-at-game-size.png",
+     "hash": "ede524cfec743f6e1cb684f070fdc4446099f3dc7be17b747f11c4e94c0d14a0",
+     "transmitted": true
+    }
+   ],
+   "baseline": null,
+   "mask": null,
+   "sourceHash": "6ff1698d0b8c7dd7fd1b120e9c94831aa7e4e92a26471d1d299d931c1b508d6a",
+   "sourcePath": "reference/closeups-2/the-colonels-close-up.png",
+   "out": "art/staging/closeup-hob/source.png",
+   "outputHash": "e5e25f5ac0947e8767209651faae6406e2111e53075cce4c8234e34d98d5aad1",
+   "bytes": 1807201,
+   "usage": {
+    "input_tokens": 4606,
+    "input_tokens_details": {
+     "image_tokens": 4191,
+     "text_tokens": 415
+    },
+    "output_tokens": 5667,
+    "output_tokens_details": {
+     "image_tokens": 5667,
+     "text_tokens": 0
+    },
+    "total_tokens": 10273
+   },
+   "revisedPrompt": null,
+   "at": "2026-12-30T15:59:13.709Z",
+   "auth": "environment network secret attached by the agent proxy; no key in the session",
+   "authorizedBy": "Tyler, 2026-12-30: \"I authorize two image operations for each of the three close-ups: one drawing and, if it misses, one correction\" (reference/closeups-2/brief.md; closeup-hob, cap 2)",
+   "gates": null,
+   "promoted": false,
+   "recordedAt": "2026-12-30T15:59:13.721Z"
+  },
+  {
+   "attempt": 1,
+   "role": "canonical-design",
+   "assetId": "closeup-thad",
+   "subject": "closeup-thad",
+   "operation": "edit",
+   "model": "gpt-image-2",
+   "parameters": {
+    "size": "1536x1024",
+    "quality": "high",
+    "stream": true,
+    "partial_images": 2
+   },
+   "prompt": null,
+   "promptFile": "reference/closeups-2/thad-op-1.txt",
+   "promptHash": "e6af128c06a9b8cb2051d13bdda6a8c35848a2f4a41248ef4d20e8b2c0967188",
+   "references": [
+    {
+     "path": "reference/closeups-2/the-colonels-close-up.png",
+     "hash": "6ff1698d0b8c7dd7fd1b120e9c94831aa7e4e92a26471d1d299d931c1b508d6a",
+     "transmitted": true
+    },
+    {
+     "path": "reference/closeups-2/thad-x3.png",
+     "hash": "eb3a583739a2b6a9c15588b6e7e0d5ac3ec1c712c2d53706c726178fda2eb7b0",
+     "transmitted": true
+    },
+    {
+     "path": "reference/closeups-2/thad-at-the-seam-at-game-size.png",
+     "hash": "587889538bb341055d5cd1c401762b7501136c1c5467534330176f6d685699ac",
+     "transmitted": true
+    }
+   ],
+   "baseline": null,
+   "mask": null,
+   "sourceHash": "6ff1698d0b8c7dd7fd1b120e9c94831aa7e4e92a26471d1d299d931c1b508d6a",
+   "sourcePath": "reference/closeups-2/the-colonels-close-up.png",
+   "out": "art/staging/closeup-thad/source.png",
+   "outputHash": "2a8f50345071760ea3c13b481f28024ec16282ac8572d229120596db497865db",
+   "bytes": 1826666,
+   "usage": {
+    "input_tokens": 4935,
+    "input_tokens_details": {
+     "image_tokens": 4516,
+     "text_tokens": 419
+    },
+    "output_tokens": 5667,
+    "output_tokens_details": {
+     "image_tokens": 5667,
+     "text_tokens": 0
+    },
+    "total_tokens": 10602
+   },
+   "revisedPrompt": null,
+   "at": "2026-12-30T16:00:37.911Z",
+   "auth": "environment network secret attached by the agent proxy; no key in the session",
+   "authorizedBy": "Tyler, 2026-12-30: \"I authorize two image operations for each of the three close-ups: one drawing and, if it misses, one correction\" (reference/closeups-2/brief.md; closeup-thad, cap 2)",
+   "gates": null,
+   "promoted": false,
+   "recordedAt": "2026-12-30T16:00:37.919Z"
+  },
+  {
+   "attempt": 2,
+   "role": "derived-state",
+   "assetId": "closeup-winnie",
+   "subject": "closeup-winnie",
+   "operation": "edit",
+   "model": "gpt-image-2",
+   "derivedFrom": 1,
+   "parameters": {
+    "size": "1536x1024",
+    "quality": "high",
+    "stream": true,
+    "partial_images": 2
+   },
+   "prompt": null,
+   "promptFile": "reference/closeups-2/winnie-op-2.txt",
+   "promptHash": "2250b85d06f818d99535462f6cbf59b80c7f28feb3fb9a854ca82f6445baabf3",
+   "references": [
+    {
+     "path": "art/staging/closeup-winnie/source.png",
+     "hash": "24dc2faa8afe577dceaccea68518189d60e670557db78690e90fd8ea2a8e69e2",
+     "transmitted": true
+    },
+    {
+     "path": "art/staging/closeup-winnie/op-1-framing-miss.png",
+     "hash": "9d8ff535a6583d4c44e9560977e43b5f2a0af15453df485f32470e9bb641e219",
+     "transmitted": true
+    },
+    {
+     "path": "reference/closeups-2/the-colonels-close-up.png",
+     "hash": "6ff1698d0b8c7dd7fd1b120e9c94831aa7e4e92a26471d1d299d931c1b508d6a",
+     "transmitted": true
+    },
+    {
+     "path": "reference/closeups-2/winnie-x4.png",
+     "hash": "46ab85c33470ad2b8ddc6f7c3fdfc0a0ed6d5819afa02f8dca9f2b104ff54400",
+     "transmitted": true
+    }
+   ],
+   "baseline": null,
+   "mask": null,
+   "sourceHash": "24dc2faa8afe577dceaccea68518189d60e670557db78690e90fd8ea2a8e69e2",
+   "sourcePath": "art/staging/closeup-winnie/source.png",
+   "out": "art/staging/closeup-winnie/source-op-2.png",
+   "outputHash": "389d0dd07ecabf1127143163931970764965eabcf62ec7cd727b568f3f9e47b7",
+   "bytes": 1715193,
+   "usage": {
+    "input_tokens": 5980,
+    "input_tokens_details": {
+     "image_tokens": 5692,
+     "text_tokens": 288
+    },
+    "output_tokens": 5667,
+    "output_tokens_details": {
+     "image_tokens": 5667,
+     "text_tokens": 0
+    },
+    "total_tokens": 11647
+   },
+   "revisedPrompt": null,
+   "at": "2026-12-30T16:03:03.647Z",
+   "auth": "environment network secret attached by the agent proxy; no key in the session",
+   "authorizedBy": "Tyler, 2026-12-30: \"I authorize two image operations for each of the three close-ups: one drawing and, if it misses, one correction\" (reference/closeups-2/brief.md; closeup-winnie, cap 2); the correction: operation 1 put the face too high (head at the top edge of the 1920 x 864 frame)",
+   "gates": null,
+   "promoted": false,
+   "recordedAt": "2026-12-30T16:03:03.655Z"
+  },
+  {
+   "attempt": 2,
+   "role": "derived-state",
+   "assetId": "closeup-thad",
+   "subject": "closeup-thad",
+   "operation": "edit",
+   "model": "gpt-image-2",
+   "derivedFrom": 1,
+   "parameters": {
+    "size": "1536x1024",
+    "quality": "high",
+    "stream": true,
+    "partial_images": 2
+   },
+   "prompt": null,
+   "promptFile": "reference/closeups-2/thad-op-2.txt",
+   "promptHash": "a8277ed58eaede7cd826279251a286f24b5bb51ec0aa8be396f830054b5cfd6a",
+   "references": [
+    {
+     "path": "art/staging/closeup-thad/source.png",
+     "hash": "2a8f50345071760ea3c13b481f28024ec16282ac8572d229120596db497865db",
+     "transmitted": true
+    },
+    {
+     "path": "art/staging/closeup-thad/op-1-framing-miss.png",
+     "hash": "7c186a1b275e1031427cd0fc20a8d4ff3c1221c69cf1cb22853eab0ec8faf289",
+     "transmitted": true
+    },
+    {
+     "path": "reference/closeups-2/the-colonels-close-up.png",
+     "hash": "6ff1698d0b8c7dd7fd1b120e9c94831aa7e4e92a26471d1d299d931c1b508d6a",
+     "transmitted": true
+    },
+    {
+     "path": "reference/closeups-2/thad-x3.png",
+     "hash": "eb3a583739a2b6a9c15588b6e7e0d5ac3ec1c712c2d53706c726178fda2eb7b0",
+     "transmitted": true
+    }
+   ],
+   "baseline": null,
+   "mask": null,
+   "sourceHash": "2a8f50345071760ea3c13b481f28024ec16282ac8572d229120596db497865db",
+   "sourcePath": "art/staging/closeup-thad/source.png",
+   "out": "art/staging/closeup-thad/source-op-2.png",
+   "outputHash": "18114fd171b5d68da79e83d15fdff33f6567ba4f21e55c8018d1194c0c77f9c2",
+   "bytes": 2013096,
+   "usage": {
+    "input_tokens": 6363,
+    "input_tokens_details": {
+     "image_tokens": 6052,
+     "text_tokens": 311
+    },
+    "output_tokens": 5667,
+    "output_tokens_details": {
+     "image_tokens": 5667,
+     "text_tokens": 0
+    },
+    "total_tokens": 12030
+   },
+   "revisedPrompt": null,
+   "at": "2026-12-30T16:04:25.877Z",
+   "auth": "environment network secret attached by the agent proxy; no key in the session",
+   "authorizedBy": "Tyler, 2026-12-30: \"I authorize two image operations for each of the three close-ups: one drawing and, if it misses, one correction\" (reference/closeups-2/brief.md; closeup-thad, cap 2); the correction: operation 1 put the face too high (head at the top edge of the 1920 x 864 frame)",
+   "gates": null,
+   "promoted": false,
+   "recordedAt": "2026-12-30T16:04:25.888Z"
   }
  ],
  "promotions": [

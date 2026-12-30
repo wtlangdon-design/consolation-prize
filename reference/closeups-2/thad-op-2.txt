@@ -1,0 +1,7 @@
+Image 1 is a close-up from my pixel-art adventure game: Thaddeus Grubb underground at night, looking up in wonder at a seam of gold ore. KEEP IT: the same man, the same pose and expression, the same coat, the rock dust, the same lamp light, the same pixel-art hand. Only the FRAMING and the gold change.
+
+Image 2 is Image 1 as the game shows it (the top and bottom are cropped off): HIS FACE IS TOO HIGH. The top of his head is cut off. The red mark shows where his face must be.
+
+Redraw the same picture with the camera a little further back and lower: his whole head inside the picture with dark rock above his hair, his FACE at about x 768, y 470 of the 1536 x 1024 picture (the red mark in image 2), still looking up and to the right at the seam. THE GOLD: a band of rough gold ore in black rock, lit only by the lamp, low on the left out of frame: dull, warm metal catching the light, NOT sparkling -- no glitter, no bright specks, no rays, no glow. Image 3 is the Colonel's close-up, the standard for the hand: the same size of pixel, the same dark outline and soft shading. Image 4 is Thad in the game: he stays exactly that man.
+
+No text, letters, numbers, signature, watermark or border. One frame.

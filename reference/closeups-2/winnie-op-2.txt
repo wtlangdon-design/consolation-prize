@@ -1,0 +1,7 @@
+Image 1 is a close-up from my pixel-art adventure game: Winnie Ledger signing a paper behind her counter at night. KEEP IT: the same woman, the same pose, the same dress, the same light, the same bottles and window bars, the same pixel-art hand. Only the FRAMING changes.
+
+Image 2 is Image 1 as the game shows it (the top and bottom are cropped off): HER FACE IS TOO HIGH. Her hair touches the top edge, and the paper she signs is cut off at the bottom. The red mark shows where her face must be.
+
+Redraw the same picture with the camera a little further back and lower: her whole head inside the picture with dark shelf above her hair, her FACE at about x 768, y 470 of the 1536 x 1024 picture (the red mark in image 2), and her hands, the pen and the whole sheet of paper inside the band between y 220 and y 800. The paper, lit by the lamp above left, stays the brightest thing in the picture. Image 3 is the Colonel's close-up, the standard for the hand: the same size of pixel, the same dark outline and soft shading. Image 4 is Winnie in the game: she stays exactly that woman.
+
+No text, letters, numbers, readable signature, watermark or border. One frame.
