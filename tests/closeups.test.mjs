@@ -128,3 +128,17 @@ test('she writes in her open ledger, as she does in the room, and there is no lo
   assert.ok(mean(shown, 906, 800) < mean(shown, 800, 780) * 0.7, 'the spine, and nothing lying over it');
   for (const [name, x, y] of [['her face', 980, 280], ['the blue book', 1600, 740]]) assert.equal(mean(shown, x, y), mean(drawn, x, y), name);
 });
+
+test('his lantern is in his hand, below the picture, and not beside him on a table (Tyler)', () => {
+  const read = (path) => readPng(readFileSync(resolve(ROOT, path)));
+  // The bottle-dark and flame-bright of a lantern make its corner uneven; bare plank is not.
+  const spread = ({ width, height, pixels }) => {
+    const channels = pixels.length / (width * height); const seen = [];
+    for (let y = 700; y < 860; y += 3) for (let x = 30; x < 240; x += 3) seen.push(pixels[(y * width + x) * channels]);
+    const mean = seen.reduce((a, b) => a + b) / seen.length;
+    return Math.sqrt(seen.reduce((a, b) => a + (b - mean) ** 2, 0) / seen.length);
+  };
+  assert.ok(spread(read('art/cutaways/hob-closeup.png')) < spread(read('art/staging/closeup-hob/closeup.png')) * 0.6);
+  const lamp = content.closeups[1].lamp;
+  assert.ok(lamp.y > 864, 'its light comes from under the frame');
+});

@@ -75,6 +75,14 @@ def brass(frame, col, row, art, shade=1.0):
 
 brass(hob, 33, 46, ['hhmm ', 'hmmdk', 'mmddk', ' kkk '], 0.92)     # the badge
 brass(hob, 4, 56, ['hm ', 'mdk'], 0.95)                             # the top button, where the coat closes
+# HIS LANTERN IS IN HIS HAND (Tyler: "Hob is holding the lantern in the wide shot and it's on the table in the closeup"). In the
+# room his hand is a head's height below his chin, which is under the bottom of this frame: so it is out of the picture, and
+# only its light comes up. The plank behind it is the plank beside it, moved along whole cells and lit as the wall is there.
+x0, x1, y0, dx = 21, 244, 676, 223
+plank = hob[y0:, x0 + dx:x1 + dx].astype(float)
+ends = [hob[y0:, a:b].mean((0, 1)) / hob[y0:, c:d].mean((0, 1)) for a, b, c, d in ((0, 21, 244, 265), (244, 265, 467, 488))]
+t = np.linspace(0, 1, x1 - x0)[None, :, None]
+hob[y0:, x0:x1] = np.clip(plank * (ends[0] * (1 - t) + ends[1] * t), 0, 255).astype(np.uint8)
 Image.fromarray(hob).save(os.path.join(OUT, 'hob-closeup.png'), optimize=True)
 f = hob.copy()
 lid(f, hob, (857, 239, 43, 22), (867, 230, 30, 7), 10.6)   # his right eye: the lid down over it

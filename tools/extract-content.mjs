@@ -6951,7 +6951,8 @@ function closeups() {
           frames: [at('hob-closeup-talk-half'), at('hob-closeup-talk-open'), at('hob-closeup-talk-half'), '', at('hob-closeup-talk-open'), ''] },
         { kind: 'blink', at: [857, 239], frames: [at('hob-closeup-blink')], hold: 0.16, first: 1.1, every: 3.4 },
       ],
-      lamp: { x: 130, y: 840, radius: 620, strength: 0.2 } },
+      // The lantern in his hand, below the frame: its light only.
+      lamp: { x: 470, y: 960, radius: 760, strength: 0.24 } },
     // The seam, on his face, before he has a word for it.
     { id: 'thad_seam', room: 'under_prosperity', image: at('thad-closeup'), lead: 4.5,
       lines: [{ speaker: 'thad',
