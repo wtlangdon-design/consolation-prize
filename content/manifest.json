@@ -330,7 +330,7 @@
  "actorsNote": "EXPLICIT, AS RULED, and not convention discovery from content/actors/*.json. A directory listing silently picks up whatever happens to be on disk -- a half-written record, something copied in to look at -- and then the game loads it or does not depending on somebody's afternoon. A list is checkable, and check-asset-paths already earned that argument by failing loudly on a path nobody declared. `actor` below stays: it names which of these is the protagonist, which is a different fact from which records exist.",
  "music": {
   "title": {
-   "src": "audio/consolation-title.wav",
+   "src": "audio/consolation-title.ogg",
    "gain": 0.8
   },
   "rooms": {
@@ -339,7 +339,7 @@
     "gain": 0.7,
     "layers": [
      {
-      "src": "audio/consolation-distant-piano.wav",
+      "src": "audio/consolation-distant-piano.ogg",
       "gain": 0.4
      }
     ],
@@ -352,7 +352,7 @@
       "gain": 0.7,
       "layers": [
        {
-        "src": "audio/consolation-distant-piano-tuned.wav",
+        "src": "audio/consolation-distant-piano-tuned.ogg",
         "gain": 0.4
        }
       ]
@@ -366,23 +366,23 @@
     "why": "Doc 28 Part Five; errata 70 C: THADDEUS, complete."
    },
    "main_street": {
-    "src": "audio/consolation-title.wav",
+    "src": "audio/consolation-title.ogg",
     "gain": 0.65,
     "why": "Doc 28 Room 2: CONSOLATION, Main Street full."
    },
    "nugget": {
-    "src": "audio/consolation-nugget-piano.wav",
+    "src": "audio/consolation-nugget-piano.ogg",
     "gain": 0.75,
     "variants": [
      {
       "when": {
        "T_NUGGET_PIANO_TUNED": true
       },
-      "src": "audio/consolation-nugget-piano-tuned.wav",
+      "src": "audio/consolation-nugget-piano-tuned.ogg",
       "gain": 0.75,
       "layers": [
        {
-        "src": "audio/consolation-nugget-fiddle.wav",
+        "src": "audio/consolation-nugget-fiddle.ogg",
         "gain": 0.95,
         "whenPresent": "fiddler"
        }
@@ -393,13 +393,13 @@
     "why": "Doc 28 Room 3: CONSOLATION played diegetically on the room's own piano, broken C-sharp and all, until Thad tunes it. The fiddler joins it with the theme's own fiddle part while he is in the room (doc 07 #11; doc 28: 'Piano-led, fiddle joining'; errata 116).",
     "layers": [
      {
-      "src": "audio/consolation-nugget-fiddle.wav",
+      "src": "audio/consolation-nugget-fiddle.ogg",
       "gain": 0.95,
       "whenPresent": "fiddler"
      }
     ],
     "tempo": 152,
-    "tempoNote": "CONSOLATION's tempo, 152 in 4/4 (proofs/audio/consolation-audio-proof.html TEMPO; the stem is two loops of eight bars, 25.26 s). The bar grid the fiddler keeps time with, and the fiddle layer plays in it (errata 118)."
+    "tempoNote": "CONSOLATION's tempo, 152 in 4/4 (proofs/audio/consolation-audio-proof.html TEMPO; the stem is eighty bars, 126.3 s; errata 416). The bar grid the fiddler keeps time with, and the fiddle layer plays in it (errata 118)."
    },
    "assay_office": {
     "src": "audio/winnie.wav",
@@ -433,12 +433,12 @@
    },
    "undertaker": null,
    "hotel_lobby": {
-    "src": "audio/consolation-through-wall.wav",
+    "src": "audio/consolation-through-wall.ogg",
     "gain": 0.7,
     "why": "Doc 28 Rooms 18/19: CONSOLATION, heard faintly through a wall, as if from the street."
    },
    "thads_room": {
-    "src": "audio/consolation-through-wall.wav",
+    "src": "audio/consolation-through-wall.ogg",
     "gain": 0.7,
     "why": "Doc 28 Rooms 18/19: CONSOLATION, heard faintly through a wall, as if from the street."
    },
@@ -486,27 +486,27 @@
     "why": "Doc 28 Room 36: CONSOLATION, in tune, thin, one instrument -- carried on to the coach stop, Room 36's close (errata 121 B): the same file, so it continues rather than restarting."
    },
    "mercantile": {
-    "src": "audio/consolation-dawn.wav",
+    "src": "audio/consolation-fiddle.ogg",
     "gain": 0.55,
     "why": "Errata 104, the Woodtick way (Tyler: \"Yes\" to Monkey Island 2's approach): CONSOLATION, the tune on fiddle alone. The same stem as Room 36's dawn; there it is in tune, here it is not."
    },
    "laundry": {
-    "src": "audio/consolation-laundry.wav",
+    "src": "audio/consolation-laundry.ogg",
     "gain": 0.5,
     "why": "Errata 104, the Woodtick way (Tyler: \"Yes\" to Monkey Island 2's approach): CONSOLATION, the tune on harmonica alone."
    },
    "livery": {
-    "src": "audio/consolation-livery.wav",
+    "src": "audio/consolation-livery.ogg",
     "gain": 0.6,
     "why": "Errata 104, the Woodtick way (Tyler: \"Yes\" to Monkey Island 2's approach): CONSOLATION, fiddle over the jaw harp's offbeats."
    },
    "clarion": {
-    "src": "audio/consolation-clarion.wav",
+    "src": "audio/consolation-clarion.ogg",
     "gain": 0.5,
     "why": "Errata 104, the Woodtick way (Tyler: \"Yes\" to Monkey Island 2's approach): CONSOLATION, harmonica over the jaw harp's offbeats."
    },
    "ozymandias_tent": {
-    "src": "audio/consolation-tent.wav",
+    "src": "audio/consolation-tent.ogg",
     "gain": 0.5,
     "why": "Errata 104, the Woodtick way (Tyler: \"Yes\" to Monkey Island 2's approach): CONSOLATION, harmonica at half speed against the fiddle's counter-line."
    },
@@ -527,131 +527,131 @@
     "why": "Errata 104, the Woodtick way (Tyler: \"Yes\" to Monkey Island 2's approach): the funeral's music: CONSOLATION slow on the bell's pitch, the bell tolling under it."
    },
    "nugget_back": {
-    "src": "audio/consolation-nugget-piano-wall.wav",
+    "src": "audio/consolation-nugget-piano-wall.ogg",
     "gain": 0.75,
     "variants": [
      {
       "when": {
        "T_NUGGET_PIANO_TUNED": true
       },
-      "src": "audio/consolation-nugget-piano-wall-tuned.wav",
+      "src": "audio/consolation-nugget-piano-wall-tuned.ogg",
       "gain": 0.75
      }
     ],
     "why": "Errata 104, the Woodtick way (Tyler: \"Yes\" to Monkey Island 2's approach): the saloon piano through the back room's wall."
    },
    "lower_street": {
-    "src": "audio/consolation-title.wav",
+    "src": "audio/consolation-title.ogg",
     "gain": 0.5,
     "why": "Doc 28 rooms 2 / 2b / 2c: CONSOLATION, varying orchestration by street. Lower Street is Main Street's piece, quieter; there is no separate arrangement for it (errata 161)."
    },
    "the_lane": {
-    "src": "audio/consolation-distant-piano.wav",
+    "src": "audio/consolation-distant-piano.ogg",
     "gain": 0.6,
     "variants": [
      {
       "when": {
        "T_NUGGET_PIANO_TUNED": true
       },
-      "src": "audio/consolation-distant-piano-tuned.wav",
+      "src": "audio/consolation-distant-piano-tuned.ogg",
       "gain": 0.6
      }
     ],
     "why": "Doc 28 rooms 2 / 2b / 2c: the Lane down to piano alone -- the back alley's distant piano, tuned when the Nugget's is (errata 161)."
    },
    "schoolhouse": {
-    "src": "audio/consolation-distant-piano.wav",
+    "src": "audio/consolation-distant-piano.ogg",
     "gain": 0.25,
     "variants": [
      {
       "when": {
        "T_NUGGET_PIANO_TUNED": true
       },
-      "src": "audio/consolation-distant-piano-tuned.wav",
+      "src": "audio/consolation-distant-piano-tuned.ogg",
       "gain": 0.25
      }
     ],
     "why": "Errata 183: the town's distant piano, very faint (0.25) through the clean window, the town far off -- tuned when the Nugget's is. Not silence: doc 28 keeps the undertaker's the only silent room until the coffin."
    },
    "bakehouse": {
-    "src": "audio/consolation-distant-piano.wav",
+    "src": "audio/consolation-distant-piano.ogg",
     "gain": 0.3,
     "variants": [
      {
       "when": {
        "T_NUGGET_PIANO_TUNED": true
       },
-      "src": "audio/consolation-distant-piano-tuned.wav",
+      "src": "audio/consolation-distant-piano-tuned.ogg",
       "gain": 0.3
      }
     ],
     "why": "Errata 183: the town's distant piano, faint (0.3) through the open back door, tuned when the Nugget's is, as the parlour's. Not silence: doc 28 keeps the undertaker's the only silent room until the coffin."
    },
    "boarding_house_parlour": {
-    "src": "audio/consolation-distant-piano.wav",
+    "src": "audio/consolation-distant-piano.ogg",
     "gain": 0.3,
     "variants": [
      {
       "when": {
        "T_NUGGET_PIANO_TUNED": true
       },
-      "src": "audio/consolation-distant-piano-tuned.wav",
+      "src": "audio/consolation-distant-piano-tuned.ogg",
       "gain": 0.3
      }
     ],
     "why": "Errata 183: the town's distant piano, far off and faint (0.3) through the parlour's walls, tuned when the Nugget's is. The parlour's own piano is kept, not played (doc 105), so it gives no music of its own. Not silence: doc 28 keeps the undertaker's the only silent room until the coffin."
    },
    "photographers_studio": {
-    "src": "audio/consolation-distant-piano.wav",
+    "src": "audio/consolation-distant-piano.ogg",
     "gain": 0.4,
     "variants": [
      {
       "when": {
        "T_NUGGET_PIANO_TUNED": true
       },
-      "src": "audio/consolation-distant-piano-tuned.wav",
+      "src": "audio/consolation-distant-piano-tuned.ogg",
       "gain": 0.4
      }
     ],
     "why": "Errata 183: the studio opens off the Lane, so it hears the Lane's distant piano through its door and window, quieter (0.4), tuned when the Nugget's is, as the barber's does."
    },
    "empty_storefront": {
-    "src": "audio/consolation-distant-piano.wav",
+    "src": "audio/consolation-distant-piano.ogg",
     "gain": 0.4,
     "variants": [
      {
       "when": {
        "T_NUGGET_PIANO_TUNED": true
       },
-      "src": "audio/consolation-distant-piano-tuned.wav",
+      "src": "audio/consolation-distant-piano-tuned.ogg",
       "gain": 0.4
      }
     ],
     "why": "Errata 183: the storefront opens off the Lane, so it hears the Lane's distant piano, quieter (0.4), as the barber's and the studio do."
    },
    "barbers": {
-    "src": "audio/consolation-distant-piano.wav",
+    "src": "audio/consolation-distant-piano.ogg",
     "gain": 0.4,
     "variants": [
      {
       "when": {
        "T_NUGGET_PIANO_TUNED": true
       },
-      "src": "audio/consolation-distant-piano-tuned.wav",
+      "src": "audio/consolation-distant-piano-tuned.ogg",
       "gain": 0.4
      }
     ],
     "why": "Errata 183: the barber's opens off the Lane, so it hears the Lane's distant piano through its door, quieter (0.4 against the Lane's 0.6), tuned when the Nugget's is -- as Lower Street plays Main Street's piece quieter (errata 161). Not silence: doc 28 keeps the undertaker's the only silent room until the coffin."
    },
    "back_alley": {
-    "src": "audio/consolation-distant-piano.wav",
+    "src": "audio/consolation-distant-piano.ogg",
     "gain": 0.6,
     "variants": [
      {
       "when": {
        "T_NUGGET_PIANO_TUNED": true
       },
-      "src": "audio/consolation-distant-piano-tuned.wav",
+      "src": "audio/consolation-distant-piano-tuned.ogg",
       "gain": 0.6
      }
     ],
@@ -734,7 +734,7 @@
     "why": "Errata 104, the Woodtick way (Tyler: \"Yes\" to Monkey Island 2's approach): the diggings take Prosperity's mix (doc 28 Rooms 23/24): THADDEUS and THE STRIKE, two loops on their own clocks."
    },
    "town_map": {
-    "src": "audio/consolation-title.wav",
+    "src": "audio/consolation-title.ogg",
     "gain": 0.6,
     "why": "Errata 104, the Woodtick way (Tyler: \"Yes\" to Monkey Island 2's approach): the district map plays the town theme, full, as Monkey Island's map screen plays its own."
    },
@@ -744,47 +744,47 @@
     "why": "Doc 45 R45-M (errata 195): THADDEUS, as Room 1's stem, WITHOUT Room 1's distant-piano layer -- the road out as Room 1 is the road in. The mine's entry cuts it off, as a door does."
    },
    "mine_adit": {
-    "src": "audio/consolation-mine.wav",
+    "src": "audio/consolation-mine.ogg",
     "gain": 0.5,
     "why": "Doc 45 R46-49-M (errata 195): CONSOLATION, harmonica alone, slow, distant -- the town he has left. ONE file and ONE gain for all four mine rooms, carried across them, never restarted (tests/gulch-mine.test.ts)."
    },
    "mine_climb": {
-    "src": "audio/consolation-mine.wav",
+    "src": "audio/consolation-mine.ogg",
     "gain": 0.5,
     "why": "Doc 45 R46-49-M (errata 195): CONSOLATION, harmonica alone, slow, distant -- the town he has left. ONE file and ONE gain for all four mine rooms, carried across them, never restarted (tests/gulch-mine.test.ts)."
    },
    "mine_two_rocks": {
-    "src": "audio/consolation-mine.wav",
+    "src": "audio/consolation-mine.ogg",
     "gain": 0.5,
     "why": "Doc 45 R46-49-M (errata 195): CONSOLATION, harmonica alone, slow, distant -- the town he has left. ONE file and ONE gain for all four mine rooms, carried across them, never restarted (tests/gulch-mine.test.ts)."
    },
    "mine_line": {
-    "src": "audio/consolation-mine.wav",
+    "src": "audio/consolation-mine.ogg",
     "gain": 0.5,
     "why": "Doc 45 R46-49-M (errata 195): CONSOLATION, harmonica alone, slow, distant -- the town he has left. ONE file and ONE gain for all four mine rooms, carried across them, never restarted (tests/gulch-mine.test.ts)."
    },
    "ledge": {
-    "src": "audio/consolation-gulch.wav",
+    "src": "audio/consolation-gulch.ogg",
     "gain": 0.6,
     "why": "Doc 45 R50-54-M (errata 195): CONSOLATION in the minor, jaw harp and harmonica. No piano, because the camp has none; no fiddle, because nobody in Fiddler's Gulch plays one."
    },
    "gulch_tents": {
-    "src": "audio/consolation-gulch.wav",
+    "src": "audio/consolation-gulch.ogg",
     "gain": 0.6,
     "why": "Doc 45 R50-54-M (errata 195): the ledge's mix, carried down the path into the camp at the same gain."
    },
    "grog_tent": {
-    "src": "audio/consolation-gulch-canvas.wav",
+    "src": "audio/consolation-gulch-canvas.ogg",
     "gain": 0.6,
     "why": "Doc 45 R52-M (errata 195): R50-54-M carried into the tent, through canvas -- the same jaw harp and harmonica, filtered and lower."
    },
    "gulch_river": {
-    "src": "audio/consolation-gulch.wav",
+    "src": "audio/consolation-gulch.ogg",
     "gain": 0.6,
     "why": "Doc 45 R50-54-M (errata 195): the ledge's mix, carried down the bank to the river at the same gain."
    },
    "upstream": {
-    "src": "audio/consolation-gulch.wav",
+    "src": "audio/consolation-gulch.ogg",
     "gain": 0.6,
     "why": "Doc 45 R50-54-M (errata 195): the ledge's mix, carried up the river to the head of the gulch at the same gain."
    }

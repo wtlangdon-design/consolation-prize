@@ -7,7 +7,8 @@ agree today and drift a semitone apart in a month.
 
 | file | cue | length | content |
 |---|---|---|---|
-| `consolation-title.wav` | **O-01-M** | 25.26s | CONSOLATION, full, piano-led — doc 28's title mix. Two statements of 32 beats at 152. |
+| `consolation-title.ogg` | **O-01-M** | 126.32s | CONSOLATION, the whole of it (errata 416): eighty bars, full, piano-led. Heard and chosen by Tyler. |
+| `consolation-*.ogg` | **the room mixes** | 126.32s; the tent and the mine 252.63s | The same eighty bars in each room's own instruments (`tools/render-music.mjs`). One length, so the tune goes on through a door. Ogg Vorbis: a two-minute WAV is 22 MB. |
 | `thaddeus-room-01.wav` | **O-02-M** | 37.89s | THADDEUS, Room 1. Solo, unaccompanied. Four bars of 3/4 at 76, four times. |
 | `thaddeus-complete-room-33.wav` | **R33-M** | 37.89s | THADDEUS, complete — Room 33. The same four bars, the fourth resolved to the tonic (errata 99 L). Composed by the builder and approved by ear: it is the score (errata 257). Rendered alone with `--only thaddeus-complete-room-33.wav`. |
 | `the-strike.wav` | **THE STRIKE** | 7.95s | Three notes, harmonica, distant. A one-shot, rung out rather than looped (errata 102). Composed by the builder and approved by ear: it is the score (errata 257). |

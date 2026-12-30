@@ -45,7 +45,9 @@
  * the diff would say nothing but "4 MB changed". Pass --force when the music
  * has actually changed and you mean to audition the result.
  */
-import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { browser as launch } from './lib/chromium.mjs';
@@ -72,6 +74,8 @@ const RATE = 44100;
  * tool already claimed to do.
  */
 const TAIL_SECONDS = 1.2;
+/** CONSOLATION's own tempo, for the one place this file counts its beats (`ease`). */
+const PIECE_TEMPO = 152;
 
 /**
  * WHAT GETS RENDERED, and each one is a doc 45 cue rather than a convenience.
@@ -86,7 +90,7 @@ const TAIL_SECONDS = 1.2;
  * needs an encoder and a manifest change, and it is not this.
  */
 const STEMS = [
-  { file: 'consolation-title.wav', piece: 'THEME_LA', loops: 2,
+  { file: 'consolation-title.ogg', piece: 'LONG_TOWN_LA', loops: 1, ease: { fromBeat: 288, db: -1.3 },
     note: 'O-01-M — CONSOLATION, the title mix. Doc 28: full, piano-led.' },
   { file: 'thaddeus-room-01.wav', piece: 'THADDEUS_LA', loops: 4,
     note: 'O-02-M — THADDEUS, Room 1. Four bars of 3/4, solo, unaccompanied.' },
@@ -109,16 +113,18 @@ const STEMS = [
   // `distance` puts a stem somewhere else: `far` (from up the road), `wall`
   // (through a hotel wall) -- filtering done here, after the synthesis, so the
   // proof keeps one performance and the room decides where it is heard from.
-  { file: 'consolation-nugget-piano.wav', piece: 'CONSOLATION_PIANO_LA', loops: 2,
+  { file: 'consolation-nugget-piano.ogg', piece: 'LONG_PIANO_LA', loops: 1,
     note: 'R03-M — the Nugget piano, untuned: CONSOLATION on the upright alone. Also the Lane.' },
-  { file: 'consolation-nugget-piano-tuned.wav', piece: 'CONSOLATION_PIANO_LA', loops: 2, pianoTuned: true,
+  { file: 'consolation-nugget-piano-tuned.ogg', piece: 'LONG_PIANO_LA', loops: 1, pianoTuned: true,
     note: 'R03-M after T_NUGGET_PIANO_TUNED: the same performance with the C-sharp mended.' },
-  { file: 'consolation-distant-piano.wav', piece: 'CONSOLATION_PIANO_LA', loops: 2, distance: 'far',
+  { file: 'consolation-distant-piano.ogg', piece: 'LONG_PIANO_LA', loops: 1, distance: 'far',
     note: 'O-07-M — the Nugget piano from the stage road.' },
-  { file: 'consolation-distant-piano-tuned.wav', piece: 'CONSOLATION_PIANO_LA', loops: 2, distance: 'far', pianoTuned: true,
+  { file: 'consolation-distant-piano-tuned.ogg', piece: 'LONG_PIANO_LA', loops: 1, distance: 'far', pianoTuned: true,
     note: 'O-07-M after the piano is tuned.' },
-  { file: 'consolation-through-wall.wav', piece: 'THEME_LA', loops: 2, distance: 'wall',
+  { file: 'consolation-through-wall.ogg', piece: 'LONG_TOWN_LA', loops: 1, ease: { fromBeat: 288, db: -1.3 }, distance: 'wall',
     note: 'Rooms 18/19 — CONSOLATION faintly through a wall, as if from the street.' },
+  { file: 'consolation-fiddle.ogg', piece: 'LONG_FIDDLE_LA', loops: 1,
+    note: 'The Mercantile — the tune on one fiddle, the whole of it (errata 416). The dawn keeps its eight bars: the close plays its file out.' },
   { file: 'consolation-dawn.wav', piece: 'CONSOLATION_DAWN_LA', loops: 2,
     note: 'Room 36 — CONSOLATION, thin, one instrument (in tune by the bus, not the stem).' },
   { file: 'consolation-funeral.wav', piece: 'CONSOLATION_FUNERAL_LA', loops: 1,
@@ -129,23 +135,23 @@ const STEMS = [
     note: 'Rooms 23/24 — THE STRIKE every 29 seconds, the layer under THADDEUS.' },
   // ERRATA 104: the Woodtick way -- the buildings doc 28 does not name, each
   // with CONSOLATION (or its neighbour's music) in its own orchestration.
-  { file: 'consolation-laundry.wav', piece: 'CONSOLATION_LAUNDRY_LA', loops: 2,
+  { file: 'consolation-laundry.ogg', piece: 'LONG_LAUNDRY_LA', loops: 1,
     note: 'Sheng\'s laundry — the tune on harmonica, alone.' },
-  { file: 'consolation-livery.wav', piece: 'CONSOLATION_LIVERY_LA', loops: 2,
+  { file: 'consolation-livery.ogg', piece: 'LONG_LIVERY_LA', loops: 1,
     note: 'The livery — fiddle over the jaw harp\'s offbeats.' },
-  { file: 'consolation-clarion.wav', piece: 'CONSOLATION_CLARION_LA', loops: 2,
+  { file: 'consolation-clarion.ogg', piece: 'LONG_CLARION_LA', loops: 1,
     note: 'The Clarion — harmonica over the jaw harp\'s offbeats.' },
-  { file: 'consolation-tent.wav', piece: 'CONSOLATION_TENT_LA', loops: 1,
+  { file: 'consolation-tent.ogg', piece: 'LONG_TENT_LA', loops: 1,
     note: 'Madame Ozymandia\'s tent — harmonica at half speed, the fiddle\'s counter-line against it.' },
-  { file: 'consolation-mine.wav', piece: 'CONSOLATION_MINE_LA', loops: 1, distance: 'far',
+  { file: 'consolation-mine.ogg', piece: 'LONG_MINE_LA', loops: 1, distance: 'far',
     note: 'R46-49-M -- the mine (Rooms 46-49): CONSOLATION on harmonica alone, slow, far off; one stem for all four rooms (doc 45).' },
-  { file: 'consolation-gulch.wav', piece: 'CONSOLATION_GULCH_LA', loops: 2,
+  { file: 'consolation-gulch.ogg', piece: 'LONG_GULCH_LA', loops: 1,
     note: 'R50-54-M -- the ledge and the Gulch: CONSOLATION in D minor, harmonica over the jaw harp (doc 45, errata 195).' },
-  { file: 'consolation-gulch-canvas.wav', piece: 'CONSOLATION_GULCH_LA', loops: 2, distance: 'wall',
+  { file: 'consolation-gulch-canvas.ogg', piece: 'LONG_GULCH_LA', loops: 1, distance: 'wall',
     note: 'R52-M -- the grog tent: the Gulch\'s mix heard through canvas (doc 45).' },
-  { file: 'consolation-nugget-piano-wall.wav', piece: 'CONSOLATION_PIANO_LA', loops: 2, distance: 'wall',
+  { file: 'consolation-nugget-piano-wall.ogg', piece: 'LONG_PIANO_LA', loops: 1, distance: 'wall',
     note: 'The Nugget back room — the saloon piano through the wall.' },
-  { file: 'consolation-nugget-piano-wall-tuned.wav', piece: 'CONSOLATION_PIANO_LA', loops: 2, distance: 'wall', pianoTuned: true,
+  { file: 'consolation-nugget-piano-wall-tuned.ogg', piece: 'LONG_PIANO_LA', loops: 1, distance: 'wall', pianoTuned: true,
     note: 'The Nugget back room after the piano is tuned.' },
   { file: 'the-company-wall.wav', piece: 'COMPANY_LA', loops: 2, distance: 'wall',
     note: 'The Company vault — THE COMPANY through the wall from the offices.' },
@@ -157,7 +163,7 @@ const STEMS = [
   { file: 'sfx/piano-tuned.wav', piece: 'TUNING_LA', loops: 1, oneShot: true, pianoTuned: true,
     note: 'A2/A8 — the same notes on the mended piano.' },
   // ERRATA 115: the fiddler (doc 07 #11).
-  { file: 'consolation-nugget-fiddle.wav', piece: 'CONSOLATION_NUGGET_FIDDLE_LA', loops: 2,
+  { file: 'consolation-nugget-fiddle.ogg', piece: 'LONG_NUGGET_FIDDLE_LA', loops: 1,
     note: 'The Nugget fiddler: CONSOLATION\'s own fiddle part, with the piano, while he is in the room.' },
   { file: 'sfx/fiddler-faster.wav', piece: 'FIDDLER_FASTER_LA', loops: 1, oneShot: true,
     note: 'R_BORDERS_MOTT: "He plays something faster. Still flat."' },
@@ -285,14 +291,22 @@ for (const stem of STEMS) {
     engine.open(0);
     engine.scheduleSpan(0, beats, 0);
     const buffer = await ctx.startRendering();
+    // As base64 of its own bytes: two minutes of samples is eleven million numbers, and a list of them is not carried.
+    const packed = (data) => { const bytes = new Uint8Array(data.buffer, data.byteOffset, data.byteLength); let out = '';
+      for (let i = 0; i < bytes.length; i += 32768) out += String.fromCharCode(...bytes.subarray(i, i + 32768)); return btoa(out); };
     return {
-      left: Array.from(buffer.getChannelData(0)),
-      right: Array.from(buffer.getChannelData(1)),
+      left: packed(buffer.getChannelData(0)),
+      right: packed(buffer.getChannelData(1)),
       seconds: buffer.duration,
       bodyFrames: Math.round(beats * beat * rate),
     };
   }, { piece: stem.piece, loops: stem.loops, rate: RATE, tail: stem.oneShot ? ONE_SHOT_TAIL_SECONDS : TAIL_SECONDS,
        pianoTuned: Boolean(stem.pianoTuned), inTune: Boolean(stem.inTune) });
+
+  for (const side of ['left', 'right']) {
+    const bytes = Buffer.from(rendered[side], 'base64');
+    rendered[side] = new Float32Array(bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength));
+  }
 
   // A one-shot ends where its sound does, plus a breath: the first render of
   // THE STRIKE carried 3.15s of digital silence after its tail.
@@ -303,8 +317,28 @@ for (const stem of STEMS) {
     ? [rendered.left, rendered.right].map((data) => Float32Array.from(data.slice(0, oneShotEnd)))
     : [rendered.left, rendered.right].map((data) => fold(data, rendered.bodyFrames));
   if (stem.distance) channels.forEach((data, i) => { channels[i] = placeAt(data, DISTANCE[stem.distance], data.length); });
+  // The last sections, with everyone in, brought down a little (errata 416), and back up by the time it goes round.
+  if (stem.ease) {
+    const beatFrames = 60 / PIECE_TEMPO * RATE, from = stem.ease.fromBeat * beatFrames, ramp = 0.4 * RATE, low = 10 ** (stem.ease.db / 20);
+    for (const data of channels) for (let i = Math.floor(from - ramp); i < data.length; i += 1) {
+      const into = Math.min(1, Math.max(0, (i - from + ramp) / ramp)), out = Math.min(1, (data.length - i) / ramp);
+      data[i] *= 1 + (low - 1) * Math.min(into, out);
+    }
+  }
   const path = resolve(OUT, stem.file);
-  writeFileSync(path, wav(channels, RATE));
+  // Two minutes of WAV is 22 MB. These are Ogg Vorbis, which loops on the sample as WAV does and is smaller than the
+  // 25 seconds it replaces.
+  if (stem.file.endsWith('.ogg')) {
+    const made = spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', 'pipe:0', '-c:a', 'libvorbis', '-q:a', '6', path], { input: wav(channels, RATE) });
+    if (made.status !== 0) throw new Error(`ffmpeg could not write ${stem.file}: ${made.stderr}`);
+    // Its loudness, both sides as one, beside it: the level check is plain Node and does not decode Vorbis.
+    let power = 0;
+    for (let i = 0; i < channels[0].length; i += 1) power += ((channels[0][i] + channels[1][i]) / 2) ** 2;
+    const kept = resolve(OUT, 'levels.json');
+    const levels = existsSync(kept) ? JSON.parse(readFileSync(kept, 'utf8')) : { note: 'Written by tools/render-music.mjs: the loudness of each Ogg Vorbis bed, for tools/check-sound-levels.mjs, and the file it was measured on.', files: {} };
+    levels.files[`audio/${stem.file}`] = { rms: Number(Math.sqrt(power / channels[0].length).toFixed(5)), sha256: createHash('sha256').update(readFileSync(path)).digest('hex') };
+    writeFileSync(kept, `${JSON.stringify(levels, null, 1)}\n`);
+  } else writeFileSync(path, wav(channels, RATE));
   const held = stem.oneShot ? oneShotEnd / RATE : rendered.bodyFrames / RATE;
   process.stdout.write(`${stem.file}  ${held.toFixed(2)}s `
     + (stem.oneShot ? '(one-shot, rung out)  ' : `(${(rendered.seconds - held).toFixed(2)}s of release folded back)  `)

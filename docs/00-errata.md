@@ -9292,3 +9292,15 @@ Doc 134's last section, with one word of doc 118's and one of doc 04's. What the
 - **Sheng**'s second answer to "I'm good with money." answers it.
 
 Lesson: `tests/first-time-player-acts-2-4.test.mjs`, each held by playing it.
+
+## 416 · The town's tune is two minutes long (Tyler, 2026-12-30: "Music and close ups"; heard it: "use it")
+
+CONSOLATION was eight bars, played twice to a 25-second file, and more than half the rooms of the game play it. It is eighty bars now, on the same instruments at the same tempo and tuning: the tune and its fiddle; a second tune in G; the tune on the fiddle; the town after dark in B minor on harmonica; a stop-time where the piano and the fiddle finish each other's sentences; the tune, with everyone in. It ends on the dominant and goes round (doc 28).
+
+- **Everywhere it is played, it is the whole of it,** in that room's own instruments: the streets, the map and the title; the hotel through the wall; the Nugget's piano, near, far and through the wall, before and after it is tuned; the Nugget's fiddler, who never puts his bow down; the laundry, the livery, the Clarion, the tent, the mine and the Gulch. All one length (the tent and the mine at half speed), so the tune goes on through a door as it did.
+- **The Mercantile** has its own file, one fiddle. It shared the dawn's.
+- **Kept short:** the dawn, because the close plays its file out to the end, and the graveside, slow and tolled under.
+- **Ogg Vorbis, not WAV.** Each file is smaller than the 25 seconds it replaces. Loudness is within 0.6 dB of the old file, room by room.
+- `reference/town-tune-long/` is the sample he heard; the score is in `proofs/audio/consolation-audio-proof.html`.
+
+Lesson: `tests/long-tune.test.mjs`: every arrangement over two minutes, and of one length.

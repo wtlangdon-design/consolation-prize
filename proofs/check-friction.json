@@ -1501,6 +1501,12 @@
     "date": "2026-12-30",
     "kind": "loosened",
     "why": "Errata 415: it counted every pair of the executor's form as a refusal. Holding the form out to Hob now opens the conversation where he says yes, and that pair refuses nothing. The refusals are still counted against doc 57."
+  },
+  {
+    "check": "tools/check-sound-levels.mjs",
+    "date": "2026-12-30",
+    "kind": "loosened",
+    "why": "Errata 416: the town's beds are Ogg Vorbis, which this check cannot decode. It reads the loudness their renderer measured, kept with the file's hash (audio/levels.json); tests/long-tune.test.mjs fails if the file and the measurement part. Every sound is still held to its place."
   }
  ]
 }

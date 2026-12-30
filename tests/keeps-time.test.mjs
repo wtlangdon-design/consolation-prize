@@ -1,3 +1,4 @@
+import { audioSeconds } from './lib/audio-length.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -71,18 +72,7 @@ for (const npc of keepers) {
   });
 }
 
-/** A WAV's length in seconds, from its header: the data chunk over the byte rate. */
-const wavSeconds = (path) => {
-  const bytes = readFileSync(resolve(ROOT, path));
-  const byteRate = bytes.readUInt32LE(28);
-  for (let at = 12; at < bytes.length - 8;) {
-    const id = bytes.toString('ascii', at, at + 4);
-    const size = bytes.readUInt32LE(at + 4);
-    if (id === 'data') return size / byteRate;
-    at += 8 + size + (size % 2);
-  }
-  throw new Error(`${path} has no data chunk`);
-};
+const wavSeconds = (path) => audioSeconds(resolve(ROOT, path));
 
 for (const npc of keepers) {
   test(`${npc.id}'s breaks keep twelve-bar time across the bed's loops (review on #182, errata 119)`, () => {

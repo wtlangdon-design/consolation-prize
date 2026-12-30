@@ -39,6 +39,8 @@ The main theme, and the one heard most. **Cheerful, and slightly too fast for it
 
 *Heard: the title, Main Street, Lower Street, the Lane, the Nugget.*
 
+*(Errata 416: it is eighty bars and two minutes long, not eight bars and twelve seconds: the tune, a second tune in G, the town after dark in B minor, a stop-time, and the tune again. It still ends unresolved and goes round.)*
+
 ## 2 · THADDEUS — the protagonist theme
 **Earnest, plain, and in a different metre from everything else in the score.** Thad is not from here and the music says so before anyone does. Solo fiddle, unaccompanied, four bars.
 
