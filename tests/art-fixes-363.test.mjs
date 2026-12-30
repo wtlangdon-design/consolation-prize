@@ -49,14 +49,15 @@ test('the dawn ridge is not an emerald band', () => {
 
 test('the dawn steeple is whole on both sides', () => {
   const img = png('art/backgrounds/room-36-main-street-dawn.png');
-  const axis = 1577 / 2;
+  // Its axis on the night plate (788 to 795 at the tip); 788.5 was the old dawn's, whose left side ran wide (errata 411).
+  const axis = 791.5;
   let ragged = 0;
-  for (let y = 50; y < 125; y += 1) {
+  for (let y = 50; y < 110; y += 1) {           // below this the hills are behind it, not the sky
     const sky = at(img, 700, y);
     const off = [];
     for (let x = 740; x < 840; x += 1) {
       const p = at(img, x, y);
-      if (Math.abs(p[0] - sky[0]) + Math.abs(p[1] - sky[1]) + Math.abs(p[2] - sky[2]) > 60) off.push(x);
+      if (Math.abs(p[0] - sky[0]) + Math.abs(p[1] - sky[1]) + Math.abs(p[2] - sky[2]) > 30) off.push(x);
     }
     if (!off.length) continue;
     if (Math.abs((axis - off[0]) - (off[off.length - 1] - axis)) > 3) ragged += 1;

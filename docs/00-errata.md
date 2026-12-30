@@ -9237,3 +9237,13 @@ The three murkiest rooms. The light painted in each (the lamp by the archive's d
 - Thad's own light in the three goes up to match, by errata 260's rule.
 
 Lesson: `tests/brighter-rooms.test.mjs`, a floor under how dark the three may be, and no lamp burnt to white (the archive's was, on the first try).
+
+## 411 · The two dawns, redone from what was already drawn (Tyler, 2026-12-29: "Go")
+
+The last two pictures in the game were its weakest. No image operation, no line changed, nothing moved. Supersedes the look of errata 263, 265 and the dawn half of the Main Street redraw.
+
+- **Main Street at dawn** (`tools/art/dawn-street.py`). It was the night's pixels times a ratio, and a ratio keeps the night's lamps: they came out as green lanterns, yellow panes and orange pools on the mud, under a torn ridge. Now the night's light is taken off first, so a board is a board and a lamp's pool is nothing; the panes and lanterns are put out; and the colours are those of the small first-light picture made for it in November (room-36 operation 1).
+- **The coach stop at dawn** (`tools/art/dawn-coach-stop.py`). Operation 3 had drawn it whole and only its light was used, over the night's town, where every lit window became a speck. The picture itself is used now, in the game's four-pixel grain. The sign's lettering is still the approved one. `tools/art/coach-stop-first-light.py` is retired.
+- **One hour:** mean light 82 and 82 (they were 65 and 74). The rail and the figures follow.
+
+Lesson: `tests/dawn.test.mjs`, no lamp burning at dawn, nor its light on the mud; it fails on the old plate.
