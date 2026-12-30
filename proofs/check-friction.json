@@ -1477,6 +1477,12 @@
       "date": "2026-12-29",
       "kind": "loosened",
       "why": "Errata 407: the panel has three rows of verbs, the fourth unused since errata 282 and now gone. Every row the file declares is still measured."
-    }
-  ]
+    },
+  {
+    "check": "tests/art-fixes-363.test.mjs",
+    "date": "2026-12-29",
+    "kind": "loosened",
+    "why": "Errata 411: the steeple's axis was 788.5, measured on the old dawn plate whose left side ran wide; on the night plate it is 791.5. It now reads a finer edge (30, was 60) and stops at row 110, where hills and not sky are behind the spire. It still fails on the old plate."
+  }
+ ]
 }
