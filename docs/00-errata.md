@@ -9227,3 +9227,13 @@ Ends errata 407's trial. Every room he walks in declares `grounding`; each was p
 - **The coffin has none.** Nothing there changes.
 
 Lesson: `tests/room-light.test.mjs`: every walked room, no shadow from an empty frame (the mule not yet out of her stall threw one on the straw), and no shadow from a figure anchored off his feet.
+
+## 410 · The archive, the empty storefront and the schoolhouse, lit (Tyler, 2026-12-29: "Go")
+
+The three murkiest rooms. The light painted in each (the lamp by the archive's door, the storefront's boarded window, the schoolhouse's night) reaches further, on the same drawing. No new picture, and no line changed.
+
+- `tools/art/brighter-rooms.py`, always from the plates as they were (`art/staging/brighter-rooms/`), then `tools/art/room-grade.py`: a room with a colour of its own is lit under that colour.
+- **Nothing goes to fog:** what is nearly black stays so, and the archive's far stacks are still the darkest thing in it (doc 08). The schoolhouse's stove is still out.
+- Thad's own light in the three goes up to match, by errata 260's rule.
+
+Lesson: `tests/brighter-rooms.test.mjs`, a floor under how dark the three may be, and no lamp burnt to white (the archive's was, on the first try).
