@@ -1,0 +1,15 @@
+{
+ "assetId": "closeup-thad",
+ "subject": "closeup-thad",
+ "role": "canonical-design",
+ "promptFile": "reference/closeups-2/thad-op-1.txt",
+ "out": "art/staging/closeup-thad/source.png",
+ "size": "1536x1024",
+ "quality": "high",
+ "images": [
+  "reference/closeups-2/the-colonels-close-up.png",
+  "reference/closeups-2/thad-x3.png",
+  "reference/closeups-2/thad-at-the-seam-at-game-size.png"
+ ],
+ "authorizedBy": "Tyler, 2026-12-30: \"I authorize two image operations for each of the three close-ups: one drawing and, if it misses, one correction\" (reference/closeups-2/brief.md; closeup-thad, cap 2)"
+}

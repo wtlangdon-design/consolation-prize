@@ -1,0 +1,9 @@
+Image 1 is a CLOSE-UP from my pixel-art adventure game: Colonel Fanshawe at his desk at night. It is THE STANDARD for this picture: draw in exactly its hand -- the same size of square pixel, the same dark outline, the same soft, flat shading, the same amount of detail in a face, the same simple dark background. Not sharper, not smoother. Image 2 is HOB, the night watchman, as he is drawn in the game, enlarged; image 3 is him in his shack in the game at game size. He must be exactly that man: his age, his dark moustache, his old brown hat, his navy watchman's coat with its brass buttons.
+
+Draw a CLOSE-UP of HOB at night in his shack, at the moment he has been found out after twelve years and says "Yes." A weathered man in his sixties, chest up, turned slightly to the left, looking just past the camera at the man he is talking to. His expression is relief more than guilt: tired, kind, unhurried, a man setting something down. No scowl, no menace, no tears.
+
+LIGHT: his lantern, below and to the left, lights his face from under the brim of his hat; the rest of the picture is dark. BEHIND HIM: the rough plank wall of the shack, with the tally marks he has scratched into it, one for every night, running off into the dark: groups of four upright strokes crossed by a bar, and no other marks. Simpler and darker than he is.
+
+FRAMING: landscape. His FACE is at the horizontal centre, at about x 768, y 470 of the 1536 x 1024 picture. Keep his face inside the band between y 220 and y 800: the top and bottom 170 rows will be cropped, so put only wall above and coat below.
+
+No text, letters, numbers, signature, watermark or border. One frame.

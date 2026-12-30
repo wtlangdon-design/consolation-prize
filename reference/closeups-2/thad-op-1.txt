@@ -1,0 +1,9 @@
+Image 1 is a CLOSE-UP from my pixel-art adventure game: Colonel Fanshawe at his desk at night. It is THE STANDARD for this picture: draw in exactly its hand -- the same size of square pixel, the same dark outline, the same soft, flat shading, the same amount of detail in a face, the same simple dark background. Not sharper, not smoother. Image 2 is THADDEUS GRUBB, the hero, as he is drawn in the game, enlarged; image 3 is him at the gold seam underground, at game size. He must be exactly that man: his age, his short dark hair, his face, his blue-grey overcoat over a brown waistcoat and white shirt.
+
+Draw a CLOSE-UP of THADDEUS GRUBB in the dark under his own claim, at the moment he breaks through to the gold. Early thirties, short dark hair, clean-shaven, chest up, his face three-quarters to the right, looking up and across at the seam. His mouth is a little open. It is wonder, not greed: he has forgotten to be funny. Rock dust on his face and shoulders.
+
+THE GOLD: a band of rough gold ore climbs through black rock at the right of the picture, close to him, catching the light. LIGHT: an oil lamp out of frame, low on the left, lights him; the gold gives a little of that light back onto his cheek and into his eyes. The rest is dark rock. No sparkles, no rays, no glow around the ore beyond what a lamp would do.
+
+FRAMING: landscape. His FACE is at the horizontal centre, at about x 768, y 470 of the 1536 x 1024 picture. Keep his face inside the band between y 220 and y 800: the top and bottom 170 rows will be cropped, so put only rock above and coat below.
+
+No text, letters, numbers, signature, watermark or border. One frame.
