@@ -1112,6 +1112,8 @@ export class GameScene extends Phaser.Scene {
       pan: this.panFrame(),
       // ERRATA 158: in a cut-away's room he is not there, nor anyone who moves with him.
       moversHidden: this.state.inCutaway,
+      // The bar under a cut-away is the bar with nothing on it, from its first fade to its last (errata 413).
+      bareBar: this.cut !== null && !this.overBlack,
       shot: this.cutawayShot(),
       page: this.overBlack && this.page.length ? this.page : null,
       pageAlpha: this.pageAlpha,

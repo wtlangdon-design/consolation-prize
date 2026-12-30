@@ -124,6 +124,8 @@ export interface Frame {
    * no panel, because there is nothing the player may do with it.
    */
   showPanel?: boolean;
+  /** The panel's own wood with nothing on it, where the band would be black: under a cut-away (errata 413). */
+  bareBar?: boolean;
   /**
    * ERRATA 71 B: a panel-less timeline room (Room 32) is showing MENU and SKIP
    * SCENE because the pointer moved. Drawn in the cells MENU and MAP occupy in
@@ -1133,7 +1135,7 @@ export class Renderer {
     // `drawPanel` paints `panelBg` over this the moment a panel exists.
     // A CONVERSATION KEEPS THE BAR (errata 407): the same wood with nothing on it, under the choices and under every
     // answer between them, so the band does not change as the list goes and comes back. The coffin stays black.
-    if (!(this.talking && this.drawSkin('plain', 0, PANEL_Y))) {
+    if (!((this.talking || frame.bareBar) && this.drawSkin('plain', 0, PANEL_Y))) {
       this.screen.fill(0, PANEL_Y, NATIVE_WIDTH, PANEL_HEIGHT, this.screen.role('overlayBg'));
     }
     if (frame.title) {

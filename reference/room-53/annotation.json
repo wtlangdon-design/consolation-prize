@@ -28,14 +28,22 @@
   ],
   [
    845,
-   630
+   690
   ],
   [
-   865,
-   630
+   770,
+   690
   ],
   [
-   865,
+   770,
+   770
+  ],
+  [
+   690,
+   770
+  ],
+  [
+   690,
    858
   ],
   [
@@ -51,7 +59,7 @@
    630
   ]
  ],
- "walkableNote": "THE NEAR BANK, from the foot of the rocks at the back to the front of the frame, kept off the ground behind the rocker (the man rocking it is painted, so nothing could stand behind him). The ford and the bar are not one span a band, so they are authored boxes (`walkBoxesExtra`): the ford straight across the near channel from the bank's edge to the bar's left end, level, so the water at his knees is one band of rows (plane 1); and the bar's gravel in front of the ring of stones, in three steps down its diagonal.",
+ "walkableNote": "Errata 413: its lower end follows the bank's new edge, clear of the water. THE NEAR BANK, from the foot of the rocks at the back to the front of the frame, kept off the ground behind the rocker (the man rocking it is painted, so nothing could stand behind him). The ford and the bar are not one span a band, so they are authored boxes (`walkBoxesExtra`): the ford straight across the near channel from the bank's edge to the bar's left end, level, so the water at his knees is one band of rows (plane 1); and the bar's gravel in front of the ring of stones, in three steps down its diagonal.",
  "scaling": {
   "far": {
    "y": 300,
