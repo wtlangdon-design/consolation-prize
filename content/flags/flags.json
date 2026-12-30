@@ -2339,6 +2339,24 @@
    "note": "Doc 120 (errata 248): Dr. Purvis's tonic is in the jar of pickled eggs."
   },
   {
+   "id": "T_SUMP_SAW_A",
+   "type": "boolean",
+   "initial": false,
+   "writtenBy": [
+    "combination:document_a:claims_registrar:sump"
+   ],
+   "note": "Doc 134 (errata 415): Document A has been held out to Sump once, and he has said what he makes of it. After it, his list opens."
+  },
+  {
+   "id": "T_SUMP_SAW_B",
+   "type": "boolean",
+   "initial": false,
+   "writtenBy": [
+    "combination:document_b:claims_registrar:sump"
+   ],
+   "note": "Doc 134 (errata 415): Document B has been held out to Sump once, and he has said what he makes of it. After it, his list opens."
+  },
+  {
    "id": "T_WREATH_CARDED",
    "type": "boolean",
    "initial": false,

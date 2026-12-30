@@ -230,7 +230,7 @@
           "when": {
             "T_PRATT_TRAIL": true
           },
-          "repeat": "Never seen one.",
+          "repeat": "Not wrote down.",
           "set": {
             "T_FIGURE_TOLD": true
           }

@@ -348,6 +348,19 @@
    "verbs": [
     "LOOK_AT"
    ],
+   "ref": "docs/134-lines-approved-in-december.md::## WHAT THE FIRST-TIME PLAYER ASKED FOR",
+   "head": "**THE CLAIM MARKER** · *once Pratt has heard the figure and never seen one*",
+   "bullet": "- LOOK",
+   "when": {
+    "T_FIGURE_TOLD": true,
+    "T_PRATT_TURNED": false
+   }
+  },
+  {
+   "hotspot": "claim_marker",
+   "verbs": [
+    "LOOK_AT"
+   ],
    "ref": "docs/133-playthrough-rulings.md::## THE ACTS TWO TO FOUR REVIEW: WHAT IS TRUE LATER",
    "head": "**THE CLAIM MARKER** · *on Prosperity, the last morning, before the strike*",
    "bullet": "- LOOK",

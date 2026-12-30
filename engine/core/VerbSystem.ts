@@ -294,6 +294,10 @@ export class VerbSystem {
     // GIVE WITH NOTHING WRITTEN FOR IT (errata 282, doc 127). The pools below are about using a thing on a thing
     // ("I have struck it against it"), and none of them is a line about handing something over.
     if (verbId === 'GIVE') {
+      const offered = isPerson ? table?.givePools?.items?.[itemId] : undefined;
+      if (offered?.lines.length && this.flags.test({ [offered.until]: false })) {
+        return { say: this.rotate(`give-item:${itemId}`, offered.lines), dialogue: null, goto: null, effects: [] };
+      }
       const lines = (isPerson ? table?.givePools?.people : table?.givePools?.things) ?? [];
       if (lines.length) {
         return { say: this.rotate(isPerson ? 'give:people' : 'give:things', lines), dialogue: null, goto: null, effects: [] };

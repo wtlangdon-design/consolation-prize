@@ -39,7 +39,7 @@ Nothing here touches a load-bearing line. Where a line that exists today is said
 > *(pause)*
 > **PRATT:** "Never seen one."
 
-Doc 04's first line of the turn, then his. The option stays until he is turned. *(second)* **PRATT:** "Never seen one."
+Doc 04's first line of the turn, then his. The option stays until he is turned. *(second)* **PRATT:** "Not wrote down." *(errata 415)*
 
 **THE CLAIM MARKER** · USE A STUB OF CHALK, *after that, Pratt on the claim*
 > *(Thad chalks it on his own stake, under the number: $11,000.)*

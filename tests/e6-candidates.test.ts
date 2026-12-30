@@ -19,7 +19,8 @@ test('doc 57 E6\'s refusals are all wired', () => {
   const section = doc.slice(doc.indexOf('## E6 '), doc.indexOf('## E7 '));
   const asked = new Set([...section.matchAll(/^> \*\*([A-Z' -]+)\*\* · USE THE EXECUTOR'S FORM(?:,|\s—)/gm)].map((m) => m[1]!.trim()));
   const combinations = JSON.parse(readFileSync(resolve(ROOT, 'content/combinations.json'), 'utf8'));
-  const refusals = combinations.pairs.filter((pair: { item: string; puzzle: string; rules?: { set?: unknown }[] }) => pair.item === 'executor_form' && pair.puzzle === 'E6'
+  // A pair that opens a conversation is the man who says yes being asked (errata 415), and refuses nothing.
+  const refusals = combinations.pairs.filter((pair: { item: string; puzzle: string; opens?: string; rules?: { set?: unknown }[] }) => pair.item === 'executor_form' && pair.puzzle === 'E6' && !pair.opens
     && !(pair.rules ?? []).some((rule) => rule.set));
   assert.ok(asked.size >= 6, `doc 57 E6 asks ${asked.size} people`);
   assert.equal(refusals.length, asked.size - 1, 'every refusal but the registrar\'s acceptance is a pair');

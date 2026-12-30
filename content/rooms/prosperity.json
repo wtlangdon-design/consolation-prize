@@ -371,6 +371,14 @@
         "LOOK_AT": [
           {
             "when": {
+              "T_FIGURE_TOLD": true,
+              "T_PRATT_TURNED": false
+            },
+            "say": "They've cut the number in good and deep, and there's all that clean wood underneath. It looks as if it's waiting for the rest.",
+            "sceneLine": "docs/134-lines-approved-in-december.md::## WHAT THE FIRST-TIME PLAYER ASKED FOR · **THE CLAIM MARKER** · *once Pratt has heard the figure and never seen one* - LOOK"
+          },
+          {
+            "when": {
               "ACT": {
                 "atLeast": 4
               },
