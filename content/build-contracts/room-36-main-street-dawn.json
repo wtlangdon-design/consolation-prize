@@ -58,7 +58,7 @@
    "evidence": [
     "reference/room-36/annotation.json"
    ],
-   "note": "First light: Room 2's pixels under operation 1's light (tools/art/room36-dawn.py)."
+   "note": "First light: Room 2's pixels under operation 1's light (tools/art/dawn-street.py)."
   },
   "cluePerceptibility": {
    "status": "PASS",

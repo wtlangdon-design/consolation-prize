@@ -9,7 +9,7 @@ import { readPng } from '../tools/lib/png.mjs';
  *
  * The game ends on two screens: Main Street at dawn, then the coach stop. Errata 263 relit the street to the very first
  * light and left the coach stop a bright later morning, an hour's jump in one doorway. The coach stop now follows the
- * street (tools/art/coach-stop-first-light.py). This holds the pair together: whichever is relit next, the other has
+ * street (tools/art/dawn-coach-stop.py, since errata 411). This holds the pair together: whichever is relit next, the other has
  * to come with it. And the figures standing in a relit plate are graded with it, which is how the dog on the dim
  * street came to be an orange lamp.
  */
@@ -40,4 +40,23 @@ test('whoever stands in the first light is graded into it, Thad among them', () 
     assert.ok((grade.brightness ?? 1) < 1, `${room.id}: and dim`);
   }
   assert.ok(street.figureLight.figures.includes('dawn_dog'), 'the dog on the dim street is not graded with it');
+});
+
+/**
+ * MORNING PUTS THE LAMPS OUT (errata 411). The street at dawn was the night's pixels times a ratio, and kept its lamps:
+ * green lanterns, yellow panes and an orange pool on the mud under a pale sky. Fails on that plate at each place.
+ */
+test('no lamp is left burning on the dawn street, nor its light on the mud', () => {
+  const image = readPng(readFileSync(new URL(street.background, root)));
+  const strongest = ([x, y, w, h]) => {
+    let most = 0;
+    for (let py = y; py < y + h; py += 1) for (let px = x; px < x + w; px += 1) {
+      const at = (py * image.width + px) * 4;
+      if (image.pixels[at + 1] > 90) most = Math.max(most, Math.min(image.pixels[at], image.pixels[at + 1]) - image.pixels[at + 2]);
+    }
+    return most;
+  };
+  for (const [name, rect] of Object.entries({ 'the hotel, upstairs': [2742, 240, 24, 50], 'the office lantern': [3047, 470, 24, 44], 'the saloon window': [2462, 410, 60, 80], 'the mud before the office': [3000, 690, 160, 60] })) {
+    assert.ok(strongest(rect) < 80, `${name}: something is still lit (${strongest(rect)})`);
+  }
 });

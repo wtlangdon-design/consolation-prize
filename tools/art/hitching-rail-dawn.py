@@ -102,6 +102,7 @@ def main():
     dawn = np.asarray(Image.open(os.path.join(ROOT, DAWN)).convert('RGB')).astype(float)[ground].reshape(-1, 3)
     lit = night.sum(1) > 60
     ratio = np.median(dawn[lit] / np.maximum(night[lit], 1), axis=0)
+    ratio = ratio * 0.62     # the rail is lighter wood than the mud it is measured on, and takes less (errata 411)
     px = np.asarray(rail).astype(float)
     px[..., :3] = np.clip(night_grade(px[..., :3], npc['id']) * ratio, 0, 255)
     os.makedirs(os.path.join(ROOT, os.path.dirname(OUT)), exist_ok=True)
