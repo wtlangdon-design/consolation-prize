@@ -438,6 +438,22 @@
     },
     {
       "item": "death_certificate",
+      "room": "claims_registrar",
+      "target": "sump",
+      "puzzle": "E5",
+      "requiresFlags": {
+        "T_DEATH_CERTIFIED": true,
+        "T_DECEASED": false
+      },
+      "opens": "SUMP",
+      "verbs": [
+        "GIVE"
+      ],
+      "note": "ERRATA 414: the certificate held out to Sump opens the list where the death is recorded. No `say`.",
+      "opensNode": "SUM_C1"
+    },
+    {
+      "item": "death_certificate",
       "room": "clarion",
       "target": "frame",
       "puzzle": "E5",

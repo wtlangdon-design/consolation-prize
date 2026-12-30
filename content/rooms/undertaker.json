@@ -117,6 +117,7 @@
           {
             "when": {
               "T_NEED_TO_DIE": true,
+              "T_SOWERBY_PRICE": true,
               "T_FUNERAL_BOOKED": false
             },
             "say": "That's what I'd cost, in chalk, and the Reverend's words are extra. I can't afford to die! I'll have to sell something. There's only one man in town who's ever made me an offer.",

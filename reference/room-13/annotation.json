@@ -211,6 +211,7 @@
    ],
    "when": {
     "T_NEED_TO_DIE": true,
+    "T_SOWERBY_PRICE": true,
     "T_FUNERAL_BOOKED": false
    },
    "ref": "docs/94-clue-pass.md::### E3 · what a funeral costs",

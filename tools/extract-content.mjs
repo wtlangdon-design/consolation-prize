@@ -1371,6 +1371,11 @@ function combinations() {
       note: 'ERRATA 351: a trial paper held out to Sump opens SUM_B1, where the topic about Document C is. No `say`.',
     };
   }
+  OPENING_PAIRS['E5|THE DEATH CERTIFICATE|Sump'] = {
+    item: 'death_certificate', room: 'claims_registrar', target: 'sump', puzzle: 'E5',
+    requiresFlags: { T_DEATH_CERTIFIED: true, T_DECEASED: false }, opens: 'SUMP', verbs: ['GIVE'],
+    note: 'ERRATA 414: the certificate held out to Sump opens the list where the death is recorded. No `say`.',
+  };
   OPENING_PAIRS['D4|THE LINEN MONEY|Sheng'] = {
     item: 'linen_money', room: 'laundry', target: 'sheng', puzzle: 'D4',
     requiresFlags: { T_SHENG_TASK: true, T_PRATT_TRAIL: false }, opens: 'SHENG', verbs: ['GIVE'],
@@ -2574,7 +2579,8 @@ function gulchItems() {
       if (!line) throw new Error(`doc 109: ${display} has no ${label} run`);
       const lines = [...line[1].matchAll(/\d "([^"]+)"/g)].map((m) => m[1]);
       if (lines.length !== 3) throw new Error(`doc 109: ${display} ${label} has ${lines.length} lines, not 3`);
-      responses[verb] = [{ say: lines[0], repeat: lines.slice(1) }];
+      // The survey's words are the way through the mine, and they run over two looks: it is read from the top again.
+      responses[verb] = [{ say: lines[0], repeat: lines.slice(1), ...(id === 'third_copy' && verb === 'LOOK_AT' ? { comesRound: true } : {}) }];
     }
     return write(`content/items/${id.replace(/_/g, '-')}.json`, {
       schema: 1, id, name, short: display,
@@ -5334,6 +5340,7 @@ function assay() {
         })(),
         threshold: 14,
         opening: [...duelTwoPreamble, ...rules],
+        openingOnce: true,
         openingRuling: 'doc 03 Duel Two (errata 75): Sowerby, Vessel, Sowerby, and then "(He reads all five.)".',
         orderRuling: 'errata 73 E, doc 57 B6 and errata 76 A: Tier 1 first, never repeating. Then, holding fourteen '
           + 'or more, the pairs Thad knows before the rest; holding fewer, the rest first (doc 02 B6: ">=14 pairs"). '
@@ -6103,7 +6110,9 @@ function prattTree() {
   if (!offerLine) throw new Error('doc 04 PRATT: no offer run');
   const offers = offerLine.slice(2).split(' · ').map((one) => quoted(one));
   if (offers.length !== 6 || offers.some((one) => !one.length)) throw new Error(`doc 04 PRATT: ${offers.length} offers, not 6`);
-  const closing = { lines: offers, counter: 'PRATT_OFFERS' };
+  const closing = { lines: offers, counter: 'PRATT_OFFERS',
+    // "The hen is back in" is not true while Thad has her (errata 414).
+    notWhile: { line: offers.findIndex((one) => one.some((line) => line.includes('back in'))), item: 'hen' } };
   const section = (head) => {
     const at = body.indexOf(head);
     if (at < 0) throw new Error(`doc 04 PRATT: no "${head}"`);
@@ -6307,7 +6316,7 @@ function sowerbyTree() {
   const POOL = [...doc.slice(doc.indexOf('## Universal exit lines'), doc.indexOf('# PART TWO')).matchAll(/^> "(.+?)"/gm)].map((m) => m[1]);
   const ROUTE = {
     'SOW_A1:5': { set: { T_SOW_FUNERAL_ASKED: true }, when: { T_PIKE_DEAD: true }, whenAny: [{ T_FANSHAWE_FUNERALS: true }, { T_SHENG_TASK: true }] },
-    'SOW_A1:6': { when: { T_SHENG_TASK: true, T_FUNERAL_DAY: false } },
+    'SOW_A1:6': { when: { T_SHENG_TASK: true, T_FUNERAL_DAY: false, T_LINEN_COLLECTED: false } },
     'SOW_A1:7': { when: { T_MEMORIAL_BOOKED: true, T_FUNERAL_DAY: false },
       whenAny: [{ T_QUEUE_PADDED: false }, { T_PRATT_TRAIL: false }], set: { T_MEMORIAL_BOOKED: true } },
     'SOW_A1:8': { set: { ASSAY_PAIR_17: true } },

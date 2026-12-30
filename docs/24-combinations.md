@@ -27,6 +27,7 @@ Resolution runs most specific first.
 | **A9** | THE DEED on **the Registrar's counter** | "Lodged. Mr. Sump has written a number in a book. It isn't mine until the survey and the two dollars say so." |
 | **A9** | THE FILING FEE on **Registrar Sump** | "That's two dollars, for a number in a book. He took it without looking up. I think that's how you can tell it's official." |
 | **C5** | THE SUBMISSION LOG on **Winnie** | *(→ opens `WIN_B2`; no line of its own -- the tree's authored opening is the showing; the log is kept. Errata 66 rulings A-C, Act II.)* |
+| **E5** | THE DEATH CERTIFICATE on **Sump** | *(→ opens `SUM_C1`; no line of its own -- his list, where the death is recorded. Errata 414.)* |
 | **E5** | THE DEATH CERTIFICATE on **Frame** | *(→ opens `FRA_E1`; no line of its own -- the tree's authored opening is the showing; the certificate is kept for the county. Errata 274: the obituary is asked for with the death in hand, not by talking. TALK TO opens the same node.)* |
 | **E0** | DOCUMENT A on **Sump** | *(→ opens `SUM_B1`; no line of its own -- handing him a paper opens the window, where the topic about the fourth is. Errata 351: the three papers were refused by a stock line.)* |
 | **E0** | DOCUMENT B on **Sump** | *(→ opens `SUM_B1`; as Document A. Errata 351.)* |

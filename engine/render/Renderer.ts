@@ -3375,7 +3375,7 @@ export class Renderer {
     // the same button, because a screen you can enter and not leave by the
     // way you came in is a trap, and travel is instant either way.
     const map = this.panel.mapButton;
-    if (map && words) {
+    if (map && words && !this.state.mapShut) {
       const open = this.state.isMap;
       this.plate(map, open, skinned);
       const text = open ? words.back : words.button;

@@ -2808,7 +2808,14 @@ export class GameScene extends Phaser.Scene {
    */
   private toggleMap(): void {
     // Not from under the table (RoomFile.actorHiddenWhen; errata 239): the map is a way out of the room.
-    if (!this.state.isMap && this.state.playerStays) return;
+    if (!this.state.isMap && (this.state.playerStays || this.state.mapShut)) return;
+    // Nor round a door that will not have him: his own funeral, the Colonel's open drawer (errata 414).
+    const refused = this.state.isMap ? null : this.state.wayOutRefused;
+    if (refused) {
+      this.applyInteraction(refused, 'WALK_TO');
+      this.markDirty();
+      return;
+    }
     this.mapWalk = null;
     const target = this.state.isMap ? this.state.previousRoomId : this.mapRoomId();
     if (!target || !this.state.content.rooms.has(target)) return;

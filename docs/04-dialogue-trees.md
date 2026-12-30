@@ -190,9 +190,9 @@ The relationship scene. Six exchanges, and the correct path is not persuasion.
 
 | # | Option | Tag | Response | State |
 |---|---|---|---|---|
-| 1 | "It's the only way into the archive." | `[PROGRESS · retain]` | "I'm aware of the statute. The answer is no." *(second)* "Still aware. Still no." | — |
-| 2 | "It's just a form." | `[PROGRESS · retain]` | *(Wrong. Hard wrong.)* "It is never just a form. That is what this town is made of." *(second)* "Twice, now. It was wrong the first time." | — |
-| 3 | "Nineteen names, Miss Ledger." | `[PROGRESS · retain]` | *(Long silence.)* *(second)* "I know how many there are, Mr. Grubb. I wrote them down." | req `T_SECOND_LEDGER` *(errata 382: he knows of them only if she told him)* |
+| 1 | "It's the only way into the archive." | `[PROGRESS · retain]` | "I'm aware of the statute. The answer is no." *(second)* "Still aware. Still no." | unless `T_DEATH_CERTIFIED` *(errata 414)* |
+| 2 | "It's just a form." | `[PROGRESS · retain]` | *(Wrong. Hard wrong.)* "It is never just a form. That is what this town is made of." *(second)* "Twice, now. It was wrong the first time." | unless `T_DEATH_CERTIFIED` *(errata 414)* |
+| 3 | "Nineteen names, Miss Ledger." | `[PROGRESS · retain]` | *(Long silence.)* *(second)* "I know how many there are, Mr. Grubb. I wrote them down." | req `T_SECOND_LEDGER`, unless `T_DEATH_CERTIFIED` *(errata 382: he knows of them only if she told him; 414)* |
 | 4 | "You're right. Forget it." | `[PROGRESS · remove] ✓` | "…Sit down, Mr. Grubb." | — |
 
 **The correct answer is option 4.** Winnie cannot be argued into it. She can only be *stopped being argued at.* The one thing Thad has never done to anyone is drop it, and doing it here is the character beat. Options 1–3 are not failures — they can be exhausted freely — but only 4 advances.
@@ -782,7 +782,7 @@ Available from Act I. He assumes every visitor is bereaved until corrected, and 
 | 10 | "You knew Pike was dead." | `[TOPIC · retain]` | "I grieve for Mr. Pike every Sunday, Mr. Grubb, out of habit." *(beat)* "Nobody has ever paid me to." *(second)* "Every Sunday. Unpaid. It is the purest grief I have." *(req `T_PIKE_DEAD`)* |
 | 4 | "You have a fine speaking voice." | `[COMIC · counted-repeat]` | "I KNOW." *(second, softer)* "I know." *(third, to himself, genuinely moved)* "…thank you." |
 | 5 | "I'd like to arrange a funeral." | `[PROGRESS · remove]` | "A funeral!" *(beat)* "A funeral. For whom?" — *"Ezra Pike."* — "Pike! Six years in the ground and never sung over. The undertaker did him on credit and nobody came." *(beat)* "Who speaks for the deceased?" *(req `T_PIKE_DEAD`, and either `T_FANSHAWE_FUNERALS` or `T_SHENG_TASK` (errata 351: Trial Three books its own funeral); then doc 57 C3: THE LETTER on Sowerby; errata 75)* |
-| 6 | "Mr. Sheng says you owe him for linens." | `[TOPIC · retain]` | "I do, and I shall pay him on the next occasion of grief. I carry no money on ordinary days, Mr. Grubb. It would only come between me and the poor." *(second)* "On the next occasion of grief, Mr. Grubb. I pray for one daily, in general terms." *(req `T_SHENG_TASK`, not on a funeral day — D4; errata 75)* |
+| 6 | "Mr. Sheng says you owe him for linens." | `[TOPIC · retain]` | "I do, and I shall pay him on the next occasion of grief. I carry no money on ordinary days, Mr. Grubb. It would only come between me and the poor." *(second)* "On the next occasion of grief, Mr. Grubb. I pray for one daily, in general terms." *(req `T_SHENG_TASK`, not on a funeral day — D4; errata 75 — and not once it is paid; errata 414)* |
 | 7 | "Could Mr. Pike have another service?" | `[TOPIC · retain]` | "An anniversary! Grief keeps whatever calendar it likes. Have Frame print it." *(second)* "Have Frame print it, and I shall be there. I am always there." *(req C3 complete and C4 or D4 not; books the memorial again, doc 57 C3; errata 75)* |
 | 8 | "Have you ever won an Assay, Reverend?" | `[ASSAY · remove]` | "Once, God forgive me. A mourner told me at the graveside, 'My father died rich,' and I said, 'Your father died owing me two dollars, and I have chosen to regard it as a legacy.'" *(beat)* "The whole hill applauded. It was a very successful funeral." *(pair 17; errata 75)* |
 

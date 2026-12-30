@@ -73,6 +73,8 @@ export interface DuelDefinition {
   puzzle: string;
   opponent: string;
   opening?: AssayLine[];
+  /** The opening is played until this duel has been lost once; a rematch goes straight to the boast (errata 414). */
+  openingOnce?: boolean;
   /** A fixed order (Duel One, errata 73 D). */
   sequence?: number[];
   /** A pool and a threshold (Duel Two, errata 73 E / 74 A). */
@@ -289,7 +291,8 @@ export class DuelSession {
 
   /** The opening scene (if any) and the first boast: played when the duel starts. */
   intro(): AssayLine[] {
-    return [...(this.duel.opening ?? []), this.boastLine(this.currentPair)];
+    const heard = this.duel.openingOnce === true && this.losses > 0;
+    return [...(heard ? [] : this.duel.opening ?? []), this.boastLine(this.currentPair)];
   }
 
   /** The judges writing a point down: a held beat, the pencil's (errata 130 B). */

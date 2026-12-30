@@ -9263,3 +9263,20 @@ The three things the look at the whole story left. No image operation, no line c
 - **Under a cut-away the bar is the panel's wood** with nothing on it, as in a conversation, from its first fade to its last. The coffin, the opening and the letters stay black.
 
 Lesson: `tests/plate-grain.test.mjs`: no speckle over the saloon's floor and no blue in its door past the town's own, and no straight edge at the river; all three fail on the old plates.
+
+## 414 · Acts II, III and IV played for the first time (Tyler, 2026-12-30: "Go", to "play Acts II, III and IV as a first-time player")
+
+Played from the start of Act II to the last picture with only what the game shows: the names in the room, what is said, and the choices. The way through is fair, and the whole of it was played to the end. **What tripped, and needed no new word:**
+
+- **The map let him out of his own funeral.** The map button is a way out of the room, and it went round three doors that refuse him: the grave ("Good turnout."), the Colonel's open drawer, and Boot Hill with the collection in his hands. Where every way out refuses, the map now gets the refusal. This limits doc 20 rule 2 at those three moments. In the coffin and at the last dawn there is nowhere to go, and there is no MAP button.
+- **The survey could not be read a third time.** The way through the mine is written across the third copy's first two looks, and from the third it only said he might frame it. It comes round again.
+- **The price board sent him to Pratt before Pratt would buy.** Its line waits for the Reverend's price (`T_SOWERBY_PRICE`), as Pratt does.
+- **Winnie said "Still no." after she had signed.** Her three refusals go once the certificate is his. Sowerby is not asked for the linen money after he has paid it. Pratt does not say the hen is back in while Thad is holding her.
+- **The death certificate can be handed to Sump**, as the other papers can (errata 351).
+- **"Your piano's in tune." is not greyed** the second time the barman owes for it.
+- **The rules of the Assay are read once.** A rematch with Vessel opens on his boast.
+- **Opening a book reads it.** Twenty-five books, ledgers and letters answered OPEN with "It doesn't open."
+
+What wants a new line is with Tyler, and is not in the game.
+
+Lesson: `tests/first-time-player-acts-2-4.test.mjs` plays each of these moments again.
