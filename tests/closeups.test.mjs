@@ -5,7 +5,7 @@ import { resolve } from 'node:path';
 import { test } from 'node:test';
 
 import { planNear, planRoom } from '../engine/core/BootAssets.ts';
-import { closeupFor, withCloseups } from '../engine/core/Closeups.ts';
+import { closeupFor, closeupImages, partFrame, withCloseups } from '../engine/core/Closeups.ts';
 import { loadContent } from '../engine/core/ContentLoader.ts';
 import { DialoguePerformance } from '../engine/core/DialoguePerformance.ts';
 
@@ -23,40 +23,71 @@ function said(node, out = []) {
   return out;
 }
 
-test('each close-up is on a line said once, by its speaker, where it says', () => {
+test('each close-up is on lines said once, one after the other, by whoever says them', () => {
   assert.deepEqual(content.closeups.map((one) => one.id), ['winnie_signs', 'hob_yes', 'thad_seam']);
-  const winnie = said(content.dialogue.get('WINNIE') ?? JSON.parse(readFileSync(resolve(ROOT, 'content/dialogue/winnie.json'), 'utf8')));
-  const hob = said(JSON.parse(readFileSync(resolve(ROOT, 'content/dialogue/hob.json'), 'utf8')));
+  const read = (name) => said(JSON.parse(readFileSync(resolve(ROOT, `content/dialogue/${name}.json`), 'utf8')));
   const seam = content.rooms.get('under_prosperity').onEnter.say.map((line) => ['thad', line]);
-  for (const [at, lines] of [[0, winnie], [1, hob], [2, seam]]) {
+  for (const [at, lines] of [[0, read('winnie')], [1, read('hob')], [2, seam]]) {
     const one = content.closeups[at];
-    assert.equal(lines.filter(([who, line]) => who === one.speaker && line === one.line).length, 1, `${one.id}: its line is there, once`);
+    const places = one.lines.map((each) => {
+      const found = lines.flatMap(([who, line], index) => (who === each.speaker && line === each.line ? [index] : []));
+      assert.equal(found.length, 1, `${one.id}: "${each.line}" is there, once`);
+      return found[0];
+    });
+    places.forEach((place, index) => assert.equal(place, places[0] + index, `${one.id}: no line between them is left in the room`));
   }
   // She has signed in the room before the picture: the beat before her line is the signing.
-  const at = winnie.findIndex(([, line]) => line === content.closeups[0].line);
-  assert.deepEqual(winnie[at - 1], ['winnie', 'signing']);
+  const winnie = read('winnie');
+  assert.deepEqual(winnie[winnie.findIndex(([, line]) => line === content.closeups[0].lines[0].line) - 1], ['winnie', 'signing']);
 });
 
-test('each picture is the play area\'s size, creeps in slowly, and keeps its words off the face', () => {
+test('each picture is the play area\'s size, every part is here and inside it, and it is alive', () => {
+  const size = (path) => { const bytes = readFileSync(resolve(ROOT, path)); return [bytes.readUInt32BE(16), bytes.readUInt32BE(20)]; };
   for (const one of content.closeups) {
-    const bytes = readFileSync(resolve(ROOT, one.image));
-    assert.deepEqual([bytes.readUInt32BE(16), bytes.readUInt32BE(20)], [1920, 864], one.image);
+    assert.deepEqual(size(one.image), [1920, 864], one.image);
     assert.ok(one.lead >= 2 && one.lead <= 7, `${one.id}: held, and not for long`);
-    assert.ok(one.push > 0 && one.push / one.pushSeconds <= 0.05, `${one.id}: creeps, does not zoom`);
-    // A line said over a picture declares where, well to one side of what the view goes in on.
-    if (one.stays) assert.ok(one.say && Math.abs(one.say[0] - one.focus[0]) > 400, `${one.id}: its words are beside the face`);
+    assert.equal(one.push, undefined, `${one.id}: the camera does not move`);
+    const blink = one.parts.find((part) => part.kind === 'blink');
+    assert.ok(blink && blink.first + blink.hold < one.lead, `${one.id}: a face that has blinked before a word is said`);
+    for (const part of one.parts) for (const path of part.frames.filter(Boolean)) {
+      const [w, h] = size(path);
+      assert.ok(part.at[0] + w <= 1920 && part.at[1] + h <= 864, path);
+    }
+    // Whoever is seen to speak over it has a mouth that moves; whoever is not in it speaks from the bottom, off the face.
+    const mouth = one.parts.find((part) => part.kind === 'talk');
+    for (const line of one.lines) {
+      if (!line.say) continue;
+      if (line.speaker === mouth?.who) assert.ok(line.say[0] - mouth.at[0] > 400, `${one.id}: his words are beside his face`);
+      else assert.ok(line.say[1] >= 700, `${one.id}: another voice is under it`);
+    }
   }
 });
 
 test('the picture is held in silence, then the line; without its picture the line is only said', () => {
   const [winnie, hob] = content.closeups;
-  const lines = [{ speaker: 'winnie', line: 'signing', direction: true, silent: true, rest: 1.6 }, { speaker: winnie.speaker, line: winnie.line }];
+  const said = winnie.lines[0];
+  const lines = [{ speaker: 'winnie', line: 'signing', direction: true, silent: true, rest: 1.6 }, { speaker: said.speaker, line: said.line }];
   const staged = withCloseups(content.closeups, winnie.room, lines, () => true);
   assert.deepEqual(staged.map((one) => [one.silent === true, one.closeup ?? null]), [[true, null], [true, winnie.id], [false, null]]);
   assert.deepEqual(withCloseups(content.closeups, winnie.room, lines, () => false), lines);
-  assert.equal(closeupFor(content.closeups, 'main_street', hob), null, 'nowhere but its own room');
-  const over = withCloseups(content.closeups, hob.room, [{ speaker: hob.speaker, line: hob.line }], () => true);
-  assert.deepEqual(over.map((one) => one.closeup), [hob.id, hob.id], 'his line is said over it');
+  assert.equal(closeupFor(content.closeups, 'main_street', hob.lines[0]), null, 'nowhere but its own room');
+  const over = withCloseups(content.closeups, hob.room, hob.lines.map(({ speaker, line }) => ({ speaker, line })), () => true);
+  assert.deepEqual(over.map((one) => [one.silent === true, one.closeup]), [[true, hob.id], [false, hob.id], [false, hob.id], [false, hob.id]],
+    'one silence, and the view stays on him to the last of them');
+});
+
+test('eyes blink now and then, a mouth goes only for its own words, a loop goes round', () => {
+  const hob = content.closeups[1];
+  const blink = hob.parts.find((part) => part.kind === 'blink'); const mouth = hob.parts.find((part) => part.kind === 'talk');
+  assert.equal(partFrame(blink, 0.5, null), null);
+  assert.equal(partFrame(blink, blink.first + 0.05, null), blink.frames[0]);
+  assert.equal(partFrame(blink, blink.first + blink.hold + 0.05, null), null);
+  assert.equal(partFrame(blink, blink.first + blink.every + 0.05, 'hob'), blink.frames[0]);
+  assert.equal(partFrame(mouth, 0, null), null);
+  assert.equal(partFrame(mouth, 0, 'thad'), null, 'not for a voice out of the picture');
+  assert.equal(partFrame(mouth, 0, 'hob'), mouth.frames[0]);
+  const gold = content.closeups[2].parts.find((part) => part.kind === 'loop');
+  assert.equal(partFrame(gold, gold.hold * gold.frames.length + 0.01, null), gold.frames[0]);
 });
 
 test('a click goes through a close-up\'s silence, and not through a held beat', () => {
@@ -73,9 +104,10 @@ test('a click goes through a close-up\'s silence, and not through a held beat', 
 
 test('a picture is fetched from next door, and no room waits on one', () => {
   const seam = content.closeups[2];
-  assert.ok(planNear(content, 'listening_chamber').some((one) => one.path === seam.image), 'asked for before the wall gives way');
+  const near = (room) => new Set(planNear(content, room).map((asset) => asset.path));
+  for (const path of closeupImages(seam)) assert.ok(near('listening_chamber').has(path), 'asked for before the wall gives way');
   for (const one of content.closeups) {
-    assert.ok(planNear(content, one.room).some((asset) => asset.path === one.image));
-    assert.ok(!planRoom(content, one.room).some((asset) => asset.path === one.image));
+    for (const path of closeupImages(one)) assert.ok(near(one.room).has(path), path);
+    assert.ok(!planRoom(content, one.room).some((asset) => closeupImages(one).includes(asset.path)));
   }
 });

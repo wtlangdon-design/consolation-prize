@@ -3711,25 +3711,38 @@ export interface CutawayCloseup {
 }
 
 /**
- * Errata 417: a close-up inside the room he is in, on one line of it
- * (engine/core/Closeups.ts). `lead` is the silent beat before the line;
- * `stays` keeps the picture up while the line is said, at `say` (its centre
- * and top, in the play area) so the words are never on the face.
+ * Errata 417: a close-up inside the room he is in (engine/core/Closeups.ts),
+ * the way Monkey Island did it: a hard cut to a face, a camera that does not
+ * move, and a face that does. `lead` is the silent beat before the first of
+ * `lines`. A line with a `say` (its centre and top, in the play area) is said
+ * over the picture; one without is said back in the room.
  */
 export interface RoomCloseup {
   id: string;
   room: string;
-  speaker: string;
-  line: string;
+  lines: { speaker: string; line: string; say?: [number, number] }[];
   image: string;
   lead: number;
-  stays?: boolean;
-  say?: [number, number];
   cue?: string;
-  push: number;
-  pushSeconds: number;
-  focus: [number, number];
+  parts: CloseupPart[];
   lamp?: { x: number; y: number; radius: number; strength: number };
+}
+
+/**
+ * What moves in the picture: a patch laid over it at `at`. `blink` shows its
+ * frame for a moment, first at `first` seconds and then every `every`; `talk`
+ * swaps through its frames, and none, while `who` is speaking; `loop` goes
+ * round its frames for as long as the picture is up. '' is the bare picture.
+ */
+export interface CloseupPart {
+  kind: 'blink' | 'talk' | 'loop';
+  at: [number, number];
+  frames: string[];
+  /** Seconds a frame (talk, loop), or how long the lids are down (blink). */
+  hold: number;
+  first?: number;
+  every?: number;
+  who?: string;
 }
 
 /**

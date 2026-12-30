@@ -1,3 +1,4 @@
+import { closeupImages } from './Closeups.ts';
 import type { ContentBundle, RoomFile, SequenceFile } from './types.ts';
 import { segmentsOf } from './Opening.ts';
 
@@ -399,7 +400,7 @@ export function planNear(bundle: ContentBundle, roomId: string, heading: string 
   // ERRATA 417: the close-ups drawn for lines said here and next door, after the rooms themselves. Not in `planRoom`:
   // a room is never held black for a picture that may be hours of play away, and a line without its picture is said.
   for (const room of here ? [here, ...neighbours] : neighbours) {
-    for (const one of bundle.closeups ?? []) if (one.room === room.id) add({ key: one.image, path: one.image });
+    for (const one of bundle.closeups ?? []) if (one.room === room.id) for (const path of closeupImages(one)) add({ key: path, path });
   }
   add({ key: TITLE_LOGO, path: TITLE_LOGO });
   const stamp = bundle.title?.stamp?.sheet;

@@ -3,7 +3,7 @@ import Phaser from 'phaser';
 
 import type { GameState } from '../core/GameState.ts';
 import { restingPoint } from '../core/RestingPointer.ts';
-import type { AmbientFile, Condition, Cutaway, Exit, Facing, Interactable, CombinationPair, RoomTimelineStep, SoundsFile,
+import type { AmbientFile, Condition, Cutaway, Exit, RoomCloseup, Facing, Interactable, CombinationPair, RoomTimelineStep, SoundsFile,
 } from '../core/types.ts';
 import { Actor } from '../core/Actor.ts';
 import { ArrivalHold } from '../core/ArrivalHold.ts';
@@ -19,7 +19,7 @@ import { BodyOwners, SequenceWorld } from '../core/SequenceWorld.ts';
 import { assertRequiredClip } from '../core/Assertions.ts';
 import { AmbientLayer, SaidLately, spokenBreakKey } from '../core/Ambient.ts';
 import { watch } from '../dev/Watch.ts';
-import { closeupFor, withCloseup, withCloseups } from '../core/Closeups.ts';
+import { closeupFor, closeupImages, partFrame, withCloseup, withCloseups } from '../core/Closeups.ts';
 import { actOf, heldThrough, performedLine, performersWith, shownText, type HeldPose } from '../core/ActedDirections.ts';
 import { StepTriggers, type StepEvent } from '../core/StepTriggers.ts';
 import { DialoguePerformance, barkHold, holdTimingFor, readingHold, type HoldTiming, type Utterance } from '../core/DialoguePerformance.ts';
@@ -299,8 +299,10 @@ export class GameScene extends Phaser.Scene {
   private queuedPoses: HeldPose[] | null = null;
   /** The close-up the queue's line is shown with (errata 417). An exchange's own is on its utterance. */
   private queuedCloseup: string | null = null;
-  /** The close-up on screen and since when, so its push runs on through the line that stays over it. */
+  /** The close-up on screen and since when, so what moves in it runs on from line to line. */
   private closeupUp: { id: string; from: number } | null = null;
+  /** The words up over it and since when, for the mouth. */
+  private closeupWords: { words: string; from: number } | null = null;
   /** An acted beat's walk is under way, and the beat waits for it (ActStep.walk). */
   private actWalking = false;
   /** His frame while a line of a rule that `holds` is up (ResponseRule.holds). */
@@ -797,7 +799,7 @@ export class GameScene extends Phaser.Scene {
     this.tickRoomFade(now);
     this.tickEntry(now);
     this.tickCutaway(now);
-    // A picture creeping in is drawn every frame (errata 417).
+    // A picture with a face moving in it is drawn every frame (errata 417).
     if (this.panning || this.closeupUp) this.markDirty();
     this.tickListening();
     this.tickEnding(now);
@@ -3019,7 +3021,7 @@ export class GameScene extends Phaser.Scene {
       })),
     ]);
     this.performance = new DialoguePerformance(
-      exchange, echo, withCloseups(this.state.content.closeups, this.state.roomId, replies, (one) => this.textures.exists(one.image)), this.holdTiming(), this.lastFrameAt);
+      exchange, echo, withCloseups(this.state.content.closeups, this.state.roomId, replies, (one) => this.closeupReady(one)), this.holdTiming(), this.lastFrameAt);
     this.showPerformance();
   }
 
@@ -3373,10 +3375,9 @@ export class GameScene extends Phaser.Scene {
     if (next.overBlack) this.overBlack = true;
     // A LINE WITH A CLOSE-UP (errata 417): its silent beat goes in front of it, if the picture is here.
     if (!next.silent && next.closeup === undefined && !next.pictured) {
-      const one = closeupFor(this.state.content.closeups, this.state.roomId, next);
-      if (one && this.textures.exists(one.image)) {
-        const [beat, line] = withCloseup(one, next);
-        this.pendingSay.unshift(beat!, { ...next, ...line!, pictured: true });
+      const found = closeupFor(this.state.content.closeups, this.state.roomId, next);
+      if (found && this.closeupReady(found.one)) {
+        this.pendingSay.unshift(...withCloseup(found, next).map((each) => (each.silent ? each : { ...next, ...each, pictured: true })));
         return this.advanceSay();
       }
     }
@@ -4296,20 +4297,34 @@ export class GameScene extends Phaser.Scene {
       focus: close.focus ?? [960, 432], lamp: close.lamp, clock: now };
   }
 
+  /** Whether every picture of a close-up has arrived. */
+  private closeupReady(one: RoomCloseup): boolean {
+    return closeupImages(one).every((path) => this.textures.exists(path));
+  }
+
   /**
    * THE CLOSE-UP ON THE LINE BEING SAID (errata 417), or null for the room.
-   * Its clock starts when it goes up and runs on until it comes down, so the
-   * view goes on creeping in through a line said over it.
+   * The camera does not move. Its clock starts when it goes up and runs on
+   * until it comes down, so a face blinks at its own pace from line to line.
    */
   private lineCloseup(): ShotFrame | null {
-    const id = this.performance ? this.performance.current?.closeup ?? null : this.queuedCloseup;
+    const spoken = this.performance?.current ?? null;
+    const id = this.performance ? spoken?.closeup ?? null : this.queuedCloseup;
     const one = id === null ? undefined : this.state.content.closeups.find((each) => each.id === id);
     if (!one) { this.closeupUp = null; return null; }
     const now = this.time.now / 1000;
     if (this.closeupUp?.id !== one.id) this.closeupUp = { id: one.id, from: now };
-    const u = Math.min(1, (now - this.closeupUp.from) / one.pushSeconds);
-    return { image: one.image, sx: 0, zoom: 1 + one.push * u * u * (3 - 2 * u), focus: one.focus, lamp: one.lamp, say: one.say,
-      clock: now };
+    const words = this.sayLines.join(' ');
+    if (this.closeupWords?.words !== words) this.closeupWords = { words, from: now };
+    // A MOUTH STOPS WHEN THE WORDS WOULD: a line may stand for its click long after it has been said.
+    const speaking = words !== '' && now - this.closeupWords.from < 0.4 + words.length * 0.06 ? this.sayingActor : null;
+    const since = now - this.closeupUp.from;
+    const over = one.parts.flatMap((part) => {
+      const image = partFrame(part, since, speaking);
+      return image === null ? [] : [{ image, at: part.at }];
+    });
+    const say = one.lines.find((each) => each.speaker === this.sayingActor && this.soundedWords === each.line)?.say;
+    return { image: one.image, sx: 0, zoom: 1, focus: [0, 0], over, lamp: one.lamp, say, clock: now };
   }
 
   /**

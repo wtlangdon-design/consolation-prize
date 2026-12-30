@@ -6922,24 +6922,45 @@ function cutaways() {
 
 /**
  * THE CLOSE-UPS INSIDE A SCENE (errata 417; Tyler, 2026-12-30: "Music and close ups", then "approve" to these three
- * drawings). Each is one line of a scene, and the line is its document's: this is staging, and writes no word.
- * `lead` is how long the picture is held in silence before the line; `stays` says the line over it, at `say`.
+ * drawings; of the slow zoom they first had: "Is that in line with how the close ups were utilized in Monkey Island?").
+ * A hard cut to the face, a still camera, and the face alive. The lines are their documents': this is staging, and
+ * writes no word. `lead` is the silence before the first line; a line with a `say` is said over the picture, there.
+ * The moving parts and where they lie are tools/art/closeup-life.py's, which prints them.
  */
 function closeups() {
+  const at = (name) => `art/cutaways/${name}.png`;
+  const pen = [0, 1, 2, 1, 2, 3, 4, 3, 5, 6, 5, 5, 3, 0].map((n) => (n ? at(`winnie-closeup-write-${n}`) : ''));
   return [
-    // She has bent to the paper in the room (doc 95's act); the view goes in on her signing it, and comes back for her line.
-    { id: 'winnie_signs', room: 'assay_office', speaker: 'winnie',
-      line: "That's the first honest transaction at this window in nine years.",
-      image: 'art/cutaways/winnie-closeup.png', lead: 6, push: 0.3, pushSeconds: 6.5, focus: [1000, 300] },
-    // Asked if it is Claim One in his hand. His moustache hides his mouth, so one drawing says "Yes."
-    { id: 'hob_yes', room: 'watchmans_shack', speaker: 'hob', line: 'Yes.',
-      image: 'art/cutaways/hob-closeup.png', lead: 2.6, stays: true, say: [1560, 330], push: 0.08, pushSeconds: 9, focus: [960, 260],
+    // She has bent to the paper in the room (doc 95's act); then her, writing; then the room, for her line.
+    { id: 'winnie_signs', room: 'assay_office', image: at('winnie-closeup'), lead: 5,
+      lines: [{ speaker: 'winnie', line: "That's the first honest transaction at this window in nine years." }],
+      parts: [
+        { kind: 'loop', at: [740, 530], frames: pen, hold: 0.17 },
+        { kind: 'blink', at: [933, 272], frames: [at('winnie-closeup-blink')], hold: 0.16, first: 1.7, every: 2.6 },
+      ] },
+    // Asked if it is Claim One in his hand. The view stays on him to "There isn't any."; Thad, out of the picture, is
+    // heard from the bottom of it.
+    { id: 'hob_yes', room: 'watchmans_shack', image: at('hob-closeup'), lead: 2.2,
+      lines: [
+        { speaker: 'hob', line: 'Yes.', say: [1560, 330] },
+        { speaker: 'thad', line: "Where's the gold, Mr. Mott?", say: [960, 760] },
+        { speaker: 'hob', line: "There isn't any.", say: [1560, 330] },
+      ],
+      parts: [
+        { kind: 'talk', who: 'hob', at: [868, 444], hold: 0.13,
+          frames: [at('hob-closeup-talk-half'), at('hob-closeup-talk-open'), at('hob-closeup-talk-half'), '', at('hob-closeup-talk-open'), ''] },
+        { kind: 'blink', at: [857, 239], frames: [at('hob-closeup-blink')], hold: 0.16, first: 1.1, every: 3.4 },
+      ],
       lamp: { x: 130, y: 840, radius: 620, strength: 0.2 } },
     // The seam, on his face, before he has a word for it.
-    { id: 'thad_seam', room: 'under_prosperity', speaker: 'thad',
-      line: "The wall gave way, and I came round through the dark, and I was at the back of my own tunnel. And there's a seam, right across it, and the lamp won't look at anything else. Mott said it was here. He was right, and he never knew.",
-      image: 'art/cutaways/thad-closeup.png', lead: 5, push: 0.1, pushSeconds: 6, focus: [980, 230],
-      lamp: { x: 1560, y: 420, radius: 640, strength: 0.24 } },
+    { id: 'thad_seam', room: 'under_prosperity', image: at('thad-closeup'), lead: 4.5,
+      lines: [{ speaker: 'thad',
+        line: "The wall gave way, and I came round through the dark, and I was at the back of my own tunnel. And there's a seam, right across it, and the lamp won't look at anything else. Mott said it was here. He was right, and he never knew." }],
+      parts: [
+        { kind: 'loop', at: [1420, 0], frames: [0, 1, 2, 3, 4, 5].map((n) => at(`thad-closeup-gold-${n}`)), hold: 0.2 },
+        { kind: 'blink', at: [930, 139], frames: [at('thad-closeup-blink')], hold: 0.16, first: 1.5, every: 1.9 },
+      ],
+      lamp: { x: 1560, y: 420, radius: 900, strength: 0.24 } },
   ];
 }
 

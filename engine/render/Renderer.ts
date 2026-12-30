@@ -86,6 +86,8 @@ export interface ShotFrame {
   zoom: number;
   focus: [number, number];
   lamp?: { x: number; y: number; radius: number; strength: number };
+  /** Errata 417: the parts of the picture that move, each where it is laid. */
+  over?: { image: string; at: [number, number] }[];
   /** Errata 417: the centre and top of a line said over the picture. */
   say?: [number, number];
   clock: number;
@@ -2913,6 +2915,11 @@ export class Renderer {
     const sx = shot.sx + fx - fx / zoom;
     const sy = fy - fy / zoom;
     ctx.drawImage(image, sx, sy, width, height, 0, 0, NATIVE_WIDTH, PLAY_HEIGHT);
+    for (const part of shot.over ?? []) {
+      const patch = this.sheet(part.image) as (CanvasImageSource & { width?: number; height?: number }) | null;
+      if (!patch?.width || !patch.height) continue;
+      ctx.drawImage(patch, (part.at[0] - sx) * zoom, (part.at[1] - sy) * zoom, patch.width * zoom, patch.height * zoom);
+    }
     const lamp = shot.lamp;
     if (lamp) {
       const t = shot.clock;
