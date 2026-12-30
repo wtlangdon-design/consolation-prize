@@ -1,0 +1,73 @@
+{
+ "note": "Written by tools/render-music.mjs: the loudness of each Ogg Vorbis bed, for tools/check-sound-levels.mjs, and the file it was measured on.",
+ "files": {
+  "audio/consolation-clarion.ogg": {
+   "rms": 0.17013,
+   "sha256": "580f1a1c74561035c95c1be626d4de0ab8bc1aba142d9e86a6ced974c9d6a071"
+  },
+  "audio/consolation-distant-piano-tuned.ogg": {
+   "rms": 0.10007,
+   "sha256": "8ed5e1651316a68929ae153b3857f139b9229134b68125cd6eb5f63e156112d0"
+  },
+  "audio/consolation-distant-piano.ogg": {
+   "rms": 0.10078,
+   "sha256": "66b0e74ac8fbeb5e011808c211ac22d56544c7cb4e0ad17211d84446c38ac5d5"
+  },
+  "audio/consolation-fiddle.ogg": {
+   "rms": 0.11085,
+   "sha256": "eac392ba0bb9b70c69b543aa08aa64893d51ad1ac6e1b6a34973c204ed02f04f"
+  },
+  "audio/consolation-gulch-canvas.ogg": {
+   "rms": 0.04089,
+   "sha256": "f9d8535fdc37f48652070736ba9c3ed0d20b2b16a8ce6a9a8a4f4ca15a24c7b4"
+  },
+  "audio/consolation-gulch.ogg": {
+   "rms": 0.18459,
+   "sha256": "0889a779a0bd2bb2c28830f9fcba2cddd052f40a5195e6678f575206c9d27a37"
+  },
+  "audio/consolation-laundry.ogg": {
+   "rms": 0.16964,
+   "sha256": "e45f339501de3af93eb24e0e14a4a8e2e5199468a606227adaf58027120a1df6"
+  },
+  "audio/consolation-livery.ogg": {
+   "rms": 0.11181,
+   "sha256": "13a8ca704d5c8396925289195af30af1f1416386d840f6a33153a791dac4a3eb"
+  },
+  "audio/consolation-mine.ogg": {
+   "rms": 0.11876,
+   "sha256": "4f5a4f31b5399a624433c59babb67dfbb559f84d46a948c0d2a2fa76eda7783b"
+  },
+  "audio/consolation-nugget-fiddle.ogg": {
+   "rms": 0.11005,
+   "sha256": "f78a9b483617b3dd2f3c04022ecc6acb910f72425d20326e77b18d3992e426bd"
+  },
+  "audio/consolation-nugget-piano-tuned.ogg": {
+   "rms": 0.14333,
+   "sha256": "f877f59a02a03c8fd58042967e43404be2f8be6602891aedd31429bccbe25419"
+  },
+  "audio/consolation-nugget-piano-wall-tuned.ogg": {
+   "rms": 0.06709,
+   "sha256": "780d46f153b71347bed44ced7735ca2179ac1e76491d5a3519b0901d2ffc9913"
+  },
+  "audio/consolation-nugget-piano-wall.ogg": {
+   "rms": 0.06794,
+   "sha256": "120c5e2c1c1f6da3938a705f95411ad320cf343c02854ffaa13c8728011260d6"
+  },
+  "audio/consolation-nugget-piano.ogg": {
+   "rms": 0.14602,
+   "sha256": "39677849919dafa1918575a1865a32c5c4251c9b6a8933d4f1835a5fbf267b94"
+  },
+  "audio/consolation-tent.ogg": {
+   "rms": 0.1929,
+   "sha256": "eef064855ece715d56d593bfcac9feed3b174d5928ebd386d96ac473e6f413e6"
+  },
+  "audio/consolation-through-wall.ogg": {
+   "rms": 0.08099,
+   "sha256": "84236ae4798e6e3f14dcb7471f4152ad3425c9352d9b84383dfbf87bb454dd87"
+  },
+  "audio/consolation-title.ogg": {
+   "rms": 0.17044,
+   "sha256": "5fea921c669690825bce855f52cba62ed84847a11f3dcb86e79437527da2f2ca"
+  }
+ }
+}

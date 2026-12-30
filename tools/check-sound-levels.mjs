@@ -67,7 +67,9 @@ function samples(path) {
   throw new Error(`${path}: no audio data`);
 }
 
-const rms = (x) => Math.sqrt(x.reduce((s, v) => s + v * v, 0) / Math.max(1, x.length));
+/** A bed's loudness: measured here, or for Ogg Vorbis as its renderer measured it (audio/levels.json). */
+const measured = readJson('audio/levels.json').files;
+const rms = (x) => (typeof x === 'number' ? x : Math.sqrt(x.reduce((s, v) => s + v * v, 0) / Math.max(1, x.length)));
 function loudestMoment(x, seconds = 0.4, rate = 44100) {
   const n = Math.round(seconds * rate);
   if (x.length <= n) return rms(x);
@@ -79,6 +81,10 @@ function loudestMoment(x, seconds = 0.4, rate = 44100) {
     if (sum > best) best = sum;
   }
   return Math.sqrt(best / n);
+}
+function loudness(path) {
+  if (!measured[path]) throw new Error(`${path}: audio/levels.json has no loudness for it; render it with tools/render-music.mjs`);
+  return measured[path].rms;
 }
 const db = (v) => 20 * Math.log10(v + 1e-12);
 const median = (xs) => { const s = [...xs].sort((a, b) => a - b); return s[Math.floor(s.length / 2)]; };
@@ -102,7 +108,7 @@ export function check() {
     }
   }
   const cache = new Map();
-  const read = (path) => { if (!cache.has(path)) cache.set(path, samples(path)); return cache.get(path); };
+  const read = (path) => { if (!cache.has(path)) cache.set(path, path.endsWith('.ogg') ? loudness(path) : samples(path)); return cache.get(path); };
   const beds = Object.values(manifest.music.rooms).filter(Boolean).map((bed) => db(rms(read(bed.src)) * (bed.gain ?? 1)));
   const music = median(beds);
   let checked = 0;
