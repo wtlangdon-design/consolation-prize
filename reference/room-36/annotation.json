@@ -812,5 +812,15 @@
   "bold": "ON ARRIVAL, AT DAWN",
   "sayOnce": "T_DAWN_ARRIVED",
   "note": "Errata 356: the dawn says the search is over, and sets up the last line, on arrival."
+ },
+ "grounding": {
+  "shadow": 0.55,
+  "side": 0.5,
+  "sky": {
+   "side": 0.5,
+   "strength": 0.35,
+   "colour": [255, 214, 160]
+  },
+  "note": "Errata 409: the morning coming over the hills behind the road."
  }
 }

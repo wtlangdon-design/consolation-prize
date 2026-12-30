@@ -988,5 +988,22 @@
       "id": "river_lower",
       "note": ""
     }
-  ]
+  ],
+  "grounding": {
+    "shadow": 0.6,
+    "side": 0.4,
+    "sky": {
+      "side": -0.25,
+      "strength": 0.4,
+      "colour": [
+        255,
+        236,
+        200
+      ]
+    },
+    "noShadow": [
+      "gulch_panner"
+    ],
+    "note": "Errata 409: daylight in the gorge."
+  }
 }

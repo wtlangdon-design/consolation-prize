@@ -49,13 +49,16 @@ function stepped(value: number, x: number, y: number): number {
  */
 export function keyLight(lamps: readonly RoomLamp[], ground: Grounding, x: number, y: number, height: number): KeyLight {
   let best: KeyLight | null = null;
-  for (const lamp of lamps) {
-    const dx = lamp.at[0] - x;
-    const dy = lamp.at[1] - (y - height * 0.55);
-    const reach = ground.reach ?? lamp.radius * 2;
+  const lights = [
+    ...lamps.map((lamp) => ({ at: lamp.at, reach: ground.reach ?? lamp.radius * 2, colour: lamp.movers?.colour })),
+    ...(ground.from ?? []),
+  ];
+  for (const { at, reach, colour } of lights) {
+    const dx = at[0] - x;
+    const dy = at[1] - (y - height * 0.55);
     const strength = 1 - Math.hypot(dx, dy) / reach;
     if (strength <= 0 || (best && best.strength >= strength)) continue;
-    best = { side: clamp(dx / (height * 0.5), -1, 1), strength, colour: lamp.movers?.colour ?? FLAME };
+    best = { side: clamp(dx / (height * 0.5), -1, 1), strength, colour: colour ?? FLAME };
   }
   const sky = ground.sky;
   if (sky && (!best || best.strength < sky.strength)) {

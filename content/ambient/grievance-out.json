@@ -16,6 +16,7 @@
  "movementException": "Tyler, 2026-11-08, of Grievance walking out of her stall: \"Yes, one more op\". This figure is drawn only in that act (frames 1-3) and is empty otherwise; her own figure, grievance.json, carries her movement in the stall.",
  "sprite": {
   "sheet": "art/actors/room-15-grievance-out.png",
+  "emptyFrames": [0],
   "frames": [
    [
     2,

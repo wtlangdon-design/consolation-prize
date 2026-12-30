@@ -656,5 +656,16 @@
    "head": "**THE MESSAGE BOY**",
    "bullet": "- LOOK"
   }
- ]
+ ],
+ "grounding": {
+  "shadow": 0.7,
+  "side": 0.55,
+  "reach": 620,
+  "sky": {
+   "side": 0,
+   "strength": 0.2,
+   "colour": [150, 170, 220]
+  },
+  "note": "Errata 409: the lit window and the tent, near them."
+ }
 }

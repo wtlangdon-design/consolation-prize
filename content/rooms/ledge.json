@@ -627,5 +627,19 @@
       "id": "camp_smoke_3",
       "note": ""
     }
-  ]
+  ],
+  "grounding": {
+    "shadow": 0.6,
+    "side": 0.4,
+    "sky": {
+      "side": -0.25,
+      "strength": 0.4,
+      "colour": [
+        255,
+        236,
+        200
+      ]
+    },
+    "note": "Errata 409: daylight in the gorge."
+  }
 }

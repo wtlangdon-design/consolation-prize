@@ -1229,5 +1229,20 @@
       },
       "note": "Errata 363: once the lamp is taken to the dig (T_LAMP_TAKEN, which only Act IV's morning allows), the desk is bare: the morning plate's own wall, jamb, sill and desk top, copied from beside the lamp (tools/art/art-fixes-363.py lamp). Its foot is the lamp base's, so Thad always stands in front of it."
     }
-  ]
+  ],
+  "grounding": {
+    "shadow": 0.8,
+    "side": 0.9,
+    "reach": 1400,
+    "sky": {
+      "side": 0,
+      "strength": 0.3,
+      "colour": [
+        255,
+        236,
+        200
+      ]
+    },
+    "note": "Errata 409: his lamp while it is lit, and the plain light of morning after."
+  }
 }

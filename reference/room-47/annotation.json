@@ -269,5 +269,23 @@
   ],
   "brightness": 0.83,
   "note": "Errata 260: Thad takes this room's light. Derived from the plate by tools/art/thad-room-light.py (the tint from its mean colour, the brightness from its luminance), as the Nugget's ruled grade is of the Nugget's plate."
+ },
+ "grounding": {
+  "shadow": 0.8,
+  "side": 0.9,
+  "sky": {
+   "side": 0,
+   "strength": 0.15,
+   "colour": [255, 236, 200]
+  },
+  "from": [
+   {
+    "id": "shaft",
+    "at": [960, 420],
+    "reach": 1000,
+    "colour": [255, 242, 212]
+   }
+  ],
+  "note": "Errata 409: the light down the shaft."
  }
 }

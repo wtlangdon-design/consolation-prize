@@ -814,5 +814,16 @@
    "tuning_fork"
   ]
  },
- "inFrontWithNote": "Errata 403: at the piano's open end to tune it, clear of the fiddler and the man at the keys. He tuned it from the window."
+ "inFrontWithNote": "Errata 403: at the piano's open end to tune it, clear of the fiddler and the man at the keys. He tuned it from the window.",
+ "grounding": {
+  "shadow": 0.75,
+  "side": 0.8,
+  "reach": 900,
+  "sky": {
+   "side": 0,
+   "strength": 0.15,
+   "colour": [255, 214, 160]
+  },
+  "note": "Errata 409: the chandelier, the stove and the bar, whichever is nearest."
+ }
 }

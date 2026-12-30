@@ -479,5 +479,16 @@
   "brightness": 0.8,
   "saturate": 0.85,
   "note": "Errata 345: the night's light on the figures drawn in even light. The Act I review's art director found Thad standing in the night exteriors as bright as he stands indoors. A cool dim, as errata 198's on Main Street's horses."
+ },
+ "grounding": {
+  "shadow": 0.65,
+  "side": 0.4,
+  "reach": 600,
+  "sky": {
+   "side": 0,
+   "strength": 0.25,
+   "colour": [150, 170, 220]
+  },
+  "note": "Errata 409: night on the road, and the town behind."
  }
 }

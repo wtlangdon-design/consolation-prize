@@ -297,5 +297,16 @@
     }
    }
   }
- ]
+ ],
+ "grounding": {
+  "shadow": 0.8,
+  "side": 1,
+  "reach": 1400,
+  "sky": {
+   "side": 0,
+   "strength": 0.15,
+   "colour": [255, 214, 160]
+  },
+  "note": "Errata 409: the lamp on the table."
+ }
 }

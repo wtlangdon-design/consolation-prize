@@ -2398,5 +2398,20 @@
       "id": "stars",
       "note": "Errata 273: the room's own small motion (engine/render/MotionLayer.ts). Placed by eye on the plate; nothing here waits on a puzzle's flag."
     }
-  ]
+  ],
+  "grounding": {
+    "shadow": 0.6,
+    "side": 0.4,
+    "reach": 500,
+    "sky": {
+      "side": 0,
+      "strength": 0.25,
+      "colour": [
+        150,
+        170,
+        220
+      ]
+    },
+    "note": "Errata 409: night on the hill, and the town below it."
+  }
 }

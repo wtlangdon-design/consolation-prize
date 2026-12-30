@@ -802,6 +802,8 @@ export interface AmbientFile {
      * one place a character's size is written down.
      */
     stature?: number;
+    /** Frames with nothing drawn on them (he is somewhere else, or not yet out): no shadow is cast from one (errata 409). */
+    emptyFrames?: number[];
     /**
      * THE ROW OF THE FRAME THE FIGURE STANDS ON, where that is not the frame's
      * last row (errata 201). The engine puts this row on the figure's `y`, so
@@ -3591,8 +3593,15 @@ export interface Grounding {
   reach?: number;
   /** Light from no lamp: the moon, the morning. Used where it is stronger than any lamp. */
   sky?: { side: number; strength: number; colour?: [number, number, number] };
-  /** Figures who cast nothing: in water, on a chair the plate already shades. */
+  /**
+   * Lights the plate paints and nothing breathes: a window, a mine's mouth, a campfire (errata 409). Not `lamps`, which
+   * add a glow to the picture; these only say where the light on a figure comes from. `reach` as above, the light's own.
+   */
+  from?: { id: string; at: [number, number]; reach: number; colour?: [number, number, number]; when?: Condition }[];
+  /** Figures the room's light leaves alone altogether. */
   except?: string[];
+  /** Figures lit but casting nothing on the floor: behind a rail or a stall door, in water, on a doorstep (errata 409). */
+  noShadow?: string[];
   note?: string;
 }
 

@@ -984,5 +984,20 @@
       "seed": 63,
       "note": "Errata 387 (Tyler, 2026-12-28, of the Nugget's fires: 'do the rest'): at the lamp, round and round."
     }
-  ]
+  ],
+  "grounding": {
+    "shadow": 0.85,
+    "side": 1,
+    "reach": 1200,
+    "sky": {
+      "side": 0,
+      "strength": 0.1,
+      "colour": [
+        255,
+        214,
+        160
+      ]
+    },
+    "note": "Errata 409: the oil lamp."
+  }
 }

@@ -2791,5 +2791,19 @@
     "say": [
       "Morning, and not a pick going in the hills. The mud is where I left it. It held my boot the first night and the truth the whole time."
     ]
+  },
+  "grounding": {
+    "shadow": 0.55,
+    "side": 0.5,
+    "sky": {
+      "side": 0.5,
+      "strength": 0.35,
+      "colour": [
+        255,
+        214,
+        160
+      ]
+    },
+    "note": "Errata 409: the morning coming over the hills behind the road."
   }
 }

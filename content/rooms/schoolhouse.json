@@ -489,5 +489,34 @@
       "id": "moonlight_dust",
       "note": "Errata 397: dust in the moonlight by the door. It was steam from the kettle (errata 273), on a stove that has never been lit."
     }
-  ]
+  ],
+  "grounding": {
+    "shadow": 0.7,
+    "side": 0.7,
+    "sky": {
+      "side": 0,
+      "strength": 0.2,
+      "colour": [
+        150,
+        170,
+        220
+      ]
+    },
+    "from": [
+      {
+        "id": "window",
+        "at": [
+          640,
+          220
+        ],
+        "reach": 1300,
+        "colour": [
+          176,
+          192,
+          226
+        ]
+      }
+    ],
+    "note": "Errata 409: the window."
+  }
 }

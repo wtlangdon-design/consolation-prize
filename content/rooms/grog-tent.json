@@ -717,5 +717,34 @@
     ],
     "brightness": 0.95,
     "note": "Errata 260: Thad takes this room's light. Derived from the plate by tools/art/thad-room-light.py (the tint from its mean colour, the brightness from its luminance), as the Nugget's ruled grade is of the Nugget's plate."
+  },
+  "grounding": {
+    "shadow": 0.7,
+    "side": 0.8,
+    "sky": {
+      "side": 0,
+      "strength": 0.25,
+      "colour": [
+        255,
+        236,
+        200
+      ]
+    },
+    "from": [
+      {
+        "id": "flap",
+        "at": [
+          110,
+          330
+        ],
+        "reach": 1700,
+        "colour": [
+          255,
+          236,
+          200
+        ]
+      }
+    ],
+    "note": "Errata 409: daylight through the open flap."
   }
 }
