@@ -113,7 +113,7 @@ test('a picture is fetched from next door, and no room waits on one', () => {
   }
 });
 
-test('her open ledger is under the sheet, as it is in the room (Tyler: "Winnie\'s book looks different")', () => {
+test('she writes in her open ledger, as she does in the room, and there is no loose sheet (Tyler)', () => {
   const mean = (path, x0, y0) => {
     const { width, height, pixels } = path; const channels = pixels.length / (width * height);
     let sum = 0;
@@ -122,7 +122,9 @@ test('her open ledger is under the sheet, as it is in the room (Tyler: "Winnie\'
   };
   const read = (path) => readPng(readFileSync(resolve(ROOT, path)));
   const shown = read('art/cutaways/winnie-closeup.png'); const drawn = read('art/staging/closeup-winnie/closeup-op-2.png');
-  // A page to each side of the sheet, where the drawing had bare counter; and the sheet, her face and the blue book untouched.
+  // A page to each side of the spine, where the drawing had bare counter.
   for (const [name, x, y] of [['the left page', 690, 720], ['the right page', 1150, 780]]) assert.ok(mean(shown, x, y) > mean(drawn, x, y) + 60, name);
-  for (const [name, x, y] of [['the sheet', 880, 770], ['her face', 980, 280], ['the blue book', 1600, 740]]) assert.equal(mean(shown, x, y), mean(drawn, x, y), name);
+  // The spine runs where the sheet lay.
+  assert.ok(mean(shown, 906, 800) < mean(shown, 800, 780) * 0.7, 'the spine, and nothing lying over it');
+  for (const [name, x, y] of [['her face', 980, 280], ['the blue book', 1600, 740]]) assert.equal(mean(shown, x, y), mean(drawn, x, y), name);
 });

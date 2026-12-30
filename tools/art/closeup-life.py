@@ -56,7 +56,26 @@ def lash(frame, box, ink, soft):
 
 
 # ---- HOB: cells of ~10.6 px. Boxes measured on the drawing.
-hob = load('hob')
+# HIS COAT IS THE COAT HE HAS IN THE ROOM: the watchman's badge on his chest and the brass buttons down the front, which the
+# drawing left off (found when Tyler's two flags on Winnie's counter sent every close-up back to be held against its room).
+hob = np.asarray(Image.open(os.path.join(ROOT, 'art/staging/closeup-hob/closeup.png')).convert('RGB')).copy()
+
+
+def brass(frame, col, row, art, shade=1.0):
+    """A small brass thing in the drawing's own cells: letters are tones, a space is the coat."""
+    tones = {'h': (226, 158, 62), 'm': (176, 104, 30), 'd': (104, 56, 18), 'k': (16, 13, 20)}
+    for r, line in enumerate(art):
+        for c, letter in enumerate(line):
+            if letter == ' ':
+                continue
+            x0, x1 = round(857 + (col + c) * 10.6), round(857 + (col + c + 1) * 10.6)
+            y0, y1 = round(239 + (row + r) * 10.6), round(239 + (row + r + 1) * 10.6)
+            frame[y0:y1, x0:x1] = np.array(tones[letter]) * shade
+
+
+brass(hob, 33, 46, ['hhmm ', 'hmmdk', 'mmddk', ' kkk '], 0.92)     # the badge
+brass(hob, 4, 56, ['hm ', 'mdk'], 0.95)                             # the top button, where the coat closes
+Image.fromarray(hob).save(os.path.join(OUT, 'hob-closeup.png'), optimize=True)
 f = hob.copy()
 lid(f, hob, (857, 239, 43, 22), (867, 230, 30, 7), 10.6)   # his right eye: the lid down over it
 lid(f, hob, (889, 250, 21, 11), (867, 230, 30, 7), 10.6, 0.8)
@@ -81,10 +100,11 @@ for part, drop in (('talk-half', 1), ('talk-open', 2)):
             f[start + 11:start + d, x] = hob[start + 2, x]
     save(f'hob-closeup-{part}', hob, f)
 
-# ---- WINNIE'S LEDGER (Tyler, 2026-12-30: "Winnie's book looks different in the closeup than the still frame"). In the room
-# she writes at her big ledger, open on the counter; the drawing had only a loose sheet and the closed blue book. The open
-# ledger is laid here under the sheet, in the drawing's own cells, on the counter's own slope, lit as the counter is lit:
-# worn cream pages, their edges, and the brown boards of the one in the room. Her hands, sleeves, pen and sheet stay in front.
+# ---- WINNIE'S LEDGER (Tyler, 2026-12-30: "Winnie's book looks different in the closeup than the still frame"; then "There's
+# a random paper on top of the book that isn't in the wide shot"). In the room she writes in her big ledger, open on the
+# counter; the drawing had a loose sheet and only the closed blue book. The sheet is taken out and the open ledger laid in
+# its place, in the drawing's own cells, on the counter's own slope, lit as the counter is lit: worn cream pages, their
+# edges, and the brown boards of the one in the room. Her hands, sleeves and pen stay in front.
 CELL = 6.25
 
 
@@ -94,20 +114,30 @@ def quad(points):
     return cv2.getPerspectiveTransform(src, np.array([[0, 0], [1, 0], [1, 1], [0, 1]], np.float32))
 
 
-def ledger(drawing):
+def ledger(drawing, hands=True):
     out = drawing.copy()
     h, w = drawing.shape[:2]
     rgb = drawing.astype(int)
-    skin = (rgb[..., 0] > 95) & (rgb[..., 0] - rgb[..., 2] > 55)
+    # What stays in front: her hands (deep orange, where the sheet was cream) and the pen.
+    skin = (rgb[..., 0] > 80) & (rgb[..., 2] < 0.42 * rgb[..., 0])
     skin[:, 1200:] = skin[:, :745] = False
-    skin[772:] = False
-    skin = ndi.binary_dilation(ndi.binary_opening(skin, iterations=3), iterations=4)
-    sheet = np.zeros((h, w), np.uint8)
-    cv2.fillPoly(sheet, [np.array([[780, 688], [860, 692], [1000, 716], [1092, 732], [1018, 846], [645, 806]])], 1)
-    front = skin | (sheet > 0)
-    pages = quad([[586, 782], [1226, 848], [1296, 724], [708, 676]])     # near left, near right, far right, far left
-    boards = quad([[570, 792], [1238, 862], [1314, 722], [700, 668]])
+    skin[775:] = skin[:600] = False
+    skin = ndi.binary_opening(ndi.binary_closing(skin, iterations=4), iterations=4)
+    skin = ndi.binary_dilation(ndi.binary_fill_holes(skin), iterations=2)
+    skin &= ~((rgb.sum(-1) > 330) & (rgb[..., 2] > 0.5 * rgb[..., 0]))         # no rim of the old sheet
+    yy, xx = np.mgrid[0:h, 0:w]
+    line = 772 + (yy - 545) * (860 - 778) / (745 - 545)
+    pen = (yy < 746) & (yy > 600) & (xx > line - 3) & (xx < line + 11)
+    front = skin | pen
+    if not hands:
+        front[:] = False
+    # The lamp is above and to the left of her, so her hands' shade falls to the right and toward us.
+    shade = np.zeros_like(front)
+    shade[14:, 26:] = front[:-14, :-26]
+    pages = quad([[584, 788], [1230, 857], [1298, 726], [708, 676]])     # near left, near right, far right, far left
+    boards = quad([[568, 799], [1243, 871], [1316, 724], [700, 668]])
     at = lambda m, x, y: (lambda v: (v[0] / v[2], v[1] / v[2]))(m @ np.array([x, y, 1.0]))
+    nib = at(pages, 860, 748)[1]
     rng = np.random.default_rng(5)
     for row in range(int(690 / CELL), int(np.ceil(h / CELL))):
         for col in range(int(530 / CELL), int(1300 / CELL)):
@@ -125,7 +155,9 @@ def ledger(drawing):
                 else:
                     line, along = (v * 11) % 1, u * 60
                     inked = line < 0.42 and 0.08 < v < 0.93 and 0.05 < (u * 2) % 1 < 0.92 and (int(along) * 7 + int(v * 11) * 5) % 11 < 7
-                    if inked: tone = tone * 0.7
+                    # Her page is written as far as the pen, and no further.
+                    if u < 0.5 and v > nib + 0.02: inked = False
+                    if inked: tone = tone * 0.62
                     if u > 0.965 or u < 0.035: tone = tone * 0.86
             elif 0 <= u <= 1 and v < 0 and below >= 0:                 # the edges of the pages, toward us
                 tone = np.array([116.0, 88.0, 54.0]) * (0.8 if row % 2 else 1.0)
@@ -137,17 +169,62 @@ def ledger(drawing):
                 continue
             else:
                 continue
-            # The shade of her hands and of the sheet, just past their edges.
-            near = front[max(0, y0 - 14):y1, max(0, x0 - 10):x1].any()
-            block = (tone * light * (0.78 if near else 1.0)).astype(np.uint8)
+            near = shade[y0:y1, x0:x1].mean() > 0.5
+            block = (tone * light * (0.62 if near else 1.0)).astype(np.uint8)
             keep = front[y0:y1, x0:x1, None]
             sleeve = cy < 725 and (rgb[y0:y1, x0:x1, 0] - rgb[y0:y1, x0:x1, 2]).mean() < 7    # grey, where the wood is brown
-            if not sleeve:
+            if not sleeve or not hands:
                 out[y0:y1, x0:x1] = np.where(keep, out[y0:y1, x0:x1], block)
     return out
 
 
 drawing = np.asarray(Image.open(os.path.join(ROOT, 'art/staging/closeup-winnie/closeup-op-2.png')).convert('RGB'))
+
+
+def as_the_room(drawing):
+    """What the room has not got, out: the ink bottle on the counter, and a lit town behind the bars, where there is a wall."""
+    out = drawing.copy()
+    # The counter under the bottle is the counter to its left, moved along a whole number of cells down its slope.
+    x0, x1, y0, y1, dx, dy = 388, 582, 625, 775, 200, 12
+    patch = drawing[y0 - dy:y1 - dy, x0 - dx:x1 - dx].astype(float)
+    # Lit as it is where it goes: matched, column by column, along the bare strip to each side of the bottle.
+    left = drawing[670:760, x0 - 16:x0].mean((0, 1)) / drawing[670 - dy:760 - dy, x0 - dx - 16:x0 - dx].mean((0, 1))
+    right = drawing[670:760, x1:x1 + 12].mean((0, 1)) / drawing[670 - dy:760 - dy, x1 - dx:x1 - dx + 12].mean((0, 1))
+    t = np.linspace(0, 1, x1 - x0)[None, :, None]
+    patch = np.clip(patch * (left * (1 - t) + right * t), 0, 255)
+    keep = np.zeros((y1 - y0, x1 - x0), bool)
+    keep[:, :] = True
+    top = 640 + (np.arange(x0, x1) - 388) * 0.055                      # the counter's far edge: the wall above it is its own
+    keep &= np.arange(y0, y1)[:, None] >= top[None, :]
+    out[y0:y1, x0:x1][keep] = patch[keep].astype(np.uint8)
+    neck = np.s_[628:int(top[60]) + 4, 430:500]
+    out[neck] = drawing[neck[0], 512:582]
+    # The wall behind the bars, in the room's own dark blue. A bar is a column that is brass most of the way up.
+    warm = drawing[..., 0].astype(int) - drawing[..., 2]
+    bar = np.median(warm[0:360], axis=0) > 3
+    bar = ndi.binary_dilation(bar, iterations=5)
+    middle = np.median(drawing[0:360], axis=0)
+    lit = (drawing[0:360, :, 0].astype(int) > middle[None, :, 0] + 14) & bar[None, :] & (warm[0:360] > 25)
+    lit[:, :36] = lit[:, 646:] = False
+    lit[:150] = False
+    out[0:360][lit] = np.broadcast_to(middle, (360,) + middle.shape)[lit].astype(np.uint8)   # and no window's edge beside one
+    rng = np.random.default_rng(3)
+    for row in range(0, int(610 / CELL)):
+        for col in range(int(36 / CELL), int(646 / CELL)):
+            a0, a1, b0, b1 = round(row * CELL), round((row + 1) * CELL), round(col * CELL), round((col + 1) * CELL)
+            floor = 520 - (b0 - 36) * 0.055
+            if a1 > floor:
+                continue
+            glow = 1.0 + 0.7 * np.exp(-(((b0 - 340) / 260) ** 2 + (a0 / 170) ** 2))
+            tone = np.array([19.0, 24.0, 37.0]) * glow * (1 + rng.uniform(-0.06, 0.06))
+            for y in range(a0, a1):
+                rail = 372 <= y <= 440
+                hide = ~bar[b0:b1] & ((warm[y, b0:b1] < 6) | (not rail))
+                out[y, b0:b1][hide] = tone
+    return out
+
+
+drawing = as_the_room(drawing)
 Image.fromarray(ledger(drawing)).save(os.path.join(OUT, 'winnie-closeup.png'), optimize=True)
 
 # ---- WINNIE: cells of ~6.25 px. She is already looking down; a blink is the iris covered and the lashes a cell lower.
@@ -191,6 +268,9 @@ for cy in range(45):
         small[cy, cx] = blank[cy, source] if not hole[cy, source] else blank[cy, left]
 small[:35][hole[:35]] = small[:35][hole[:35]] * 0.72        # in the pen's shadow, on her sleeve
 behind[500:780, 700:940] = cv2.resize(small, (240, 280), interpolation=cv2.INTER_NEAREST)
+# Under her hand on the counter there is the page itself.
+page = ledger(drawing, hands=False)
+behind[688:] = page[688:]
 for index, (dx, dy) in enumerate(STEPS):
     if (dx, dy) == (0, 0):
         continue
