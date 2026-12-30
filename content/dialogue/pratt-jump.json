@@ -36,7 +36,11 @@
         "Twenty dollars and the hen. The hen is back in."
       ]
     ],
-    "counter": "PRATT_OFFERS"
+    "counter": "PRATT_OFFERS",
+    "notWhile": {
+      "line": 5,
+      "item": "hen"
+    }
   },
   "nodes": {
     "PRA_D2": {

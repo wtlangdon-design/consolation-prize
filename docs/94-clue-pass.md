@@ -36,7 +36,7 @@ The audit found that every pointer to Sheng as the town's money is inside his ow
 
 ### E3 · what a funeral costs (Room 13, once Thad must die, until it is booked)
 
-The audit found that the price is never stated before Sheng states it. The joke that Sheng knows the exact figure before Thad does is kept: the board gives no total. Gated on `T_NEED_TO_DIE` and not `T_FUNERAL_BOOKED`.
+The audit found that the price is never stated before Sheng states it. The joke that Sheng knows the exact figure before Thad does is kept: the board gives no total. Gated on `T_NEED_TO_DIE`, `T_SOWERBY_PRICE` and not `T_FUNERAL_BOOKED` (errata 414: before the Reverend has named his price, the one man who would buy has nothing to say).
 
 **THE PRICE BOARD** · LOOK — "That's what I'd cost, in chalk, and the Reverend's words are extra. I can't afford to die! I'll have to sell something. There's only one man in town who's ever made me an offer."
 

@@ -107,6 +107,8 @@ export interface ResponseRule {
    * all direction -- "(Thad holds the head on with one hand ...)" -- and no word.
    */
   direction?: boolean;
+  /** After the last repeat the lines start again from the first (errata 414): a paper whose words are directions. */
+  comesRound?: boolean;
   /** The canonical puzzle this response completes (doc 57 E9: THE MOTT FILE, LOOK). */
   completes?: string;
   /**
@@ -1068,6 +1070,8 @@ export interface RoomLamp {
 export interface VerbFallbacksFile {
   schema: number;
   pools: Record<string, string[]>;
+  /** Things that are read: `verb` with no line of its own there answers as the verb `as` (errata 414). `room/target`. */
+  readings?: { verb: string; as: string; targets: string[]; note?: string };
   /**
    * Doc 07: verbs other than TALK TO, pointed at a PERSON.
    *
@@ -2491,7 +2495,9 @@ export interface DialogueFile {
    * ending option closes the conversation, where n is the numeric flag
    * `counter`, which then rises by one; past the last offer, the last again.
    */
-  closing?: { lines: string[][]; counter: string };
+  closing?: { lines: string[][]; counter: string;
+    /** Offer `line` is not said while Thad carries `item`: that once he closes with nothing (errata 414). */
+    notWhile?: { line: number; item: string } };
   nodes: Record<string, DialogueNode>;
 }
 

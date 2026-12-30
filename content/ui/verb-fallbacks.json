@@ -70,5 +70,37 @@
     "GIVE": [
       "I haven't got anything in my hand. I held it out anyway. It was a nice moment."
     ]
+  },
+  "readings": {
+    "verb": "OPEN",
+    "as": "LOOK_AT",
+    "note": "Errata 414: opening a thing that is read is reading it. These have no OPEN line of their own, and the OPEN pool told the player they had no way in ('It doesn't open.'); each answers with its own LOOK. room/target.",
+    "targets": [
+      "archive/executors_ledger",
+      "archive/timesheet",
+      "archive/unclaimed_correspondence",
+      "assay_office/queue_book",
+      "assay_records/register_of_assays",
+      "church/hymnal",
+      "claims_registrar/ledger",
+      "clarion/back_editions",
+      "company_lobby/subscription_book",
+      "company_vault/correspondence_file",
+      "hotel_lobby/register",
+      "laundry/ledger",
+      "laundry/thursday_book",
+      "mercantile/catalogue_ladies_notions",
+      "mercantile/catalogue_patent_machines",
+      "mercantile/catalogue_firearms",
+      "mercantile/catalogue_musical_instruments",
+      "mercantile/catalogue_furniture_pages",
+      "mercantile/catalogue_order_form",
+      "mercantile/catalogue",
+      "mercantile/credit_ledger",
+      "nugget_back/second_rulebook",
+      "thads_room/letters_home",
+      "thads_room/his_mother_s_letters",
+      "undertaker/ledger_of_accounts"
+    ]
   }
 }

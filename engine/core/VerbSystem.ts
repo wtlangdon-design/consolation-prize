@@ -467,6 +467,9 @@ export class VerbSystem {
     const key = `${targetId}:${verbId}`;
     const cursor = this.repeatCursor.get(key) ?? 0;
     this.repeatCursor.set(key, cursor + 1);
+    // A PAPER HE NEEDS IS READ FROM THE TOP AGAIN (ResponseRule.comesRound; errata 414): directions written across
+    // two looks were gone for good from the third.
+    if (rule.comesRound) return variants[cursor % variants.length] ?? null;
     return variants[Math.min(cursor, variants.length - 1)] ?? null;
   }
 

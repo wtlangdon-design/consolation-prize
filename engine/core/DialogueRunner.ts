@@ -598,7 +598,8 @@ export class DialogueRunner {
       out.push({
         option,
         text: this.wordingOf(option),
-        exhausted: selections > 0 && !(option.afterUse === 'counted-repeat' && (option.tag === 'PROGRESS' || option.tag === 'ASSAY')),
+        // ... and unless it hands something over every time it is offered (errata 414): it is new business each time.
+        exhausted: selections > 0 && !option.givesEachTime && !(option.afterUse === 'counted-repeat' && (option.tag === 'PROGRESS' || option.tag === 'ASSAY')),
         selections,
       });
     }
@@ -736,7 +737,9 @@ export class DialogueRunner {
     let closingAdd: Record<string, number> | undefined;
     if (closing && closing.lines.length) {
       const said = Number(this.flags.get(closing.counter) ?? 0);
-      const offer = closing.lines[Math.min(Math.max(0, said), closing.lines.length - 1)]!;
+      const at = Math.min(Math.max(0, said), closing.lines.length - 1);
+      const held = closing.notWhile;
+      const offer = held && at === held.line && (this.milestones.holds?.(held.item) ?? false) ? [] : closing.lines[at]!;
       const speaker = this.activeTree.speaker ?? '';
       const spoken = offer.map((line) => ({ speaker, line }));
       if (say === null && spoken.length) {

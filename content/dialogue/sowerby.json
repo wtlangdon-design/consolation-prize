@@ -194,7 +194,8 @@
           ],
           "when": {
             "T_SHENG_TASK": true,
-            "T_FUNERAL_DAY": false
+            "T_FUNERAL_DAY": false,
+            "T_LINEN_COLLECTED": false
           }
         },
         {

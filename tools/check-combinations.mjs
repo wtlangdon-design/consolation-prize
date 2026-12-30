@@ -71,7 +71,9 @@ export function check() {
         // A PAIR THAT ONLY OPENS (errata 274: the death certificate on the printer opens FRA_E1, whose own option
         // completes E5): its line is the opening of the node it names, which must be written.
         if (!tree) report.fail(`${where}: opens "${pair.opens}", which is not a tree`);
-        else if (!tree.nodes?.[pair.opensNode]?.opening?.length) report.fail(`${where}: ${pair.opens}/${pair.opensNode} has no authored opening to stand as the pair's line`);
+        else if (!tree.nodes?.[pair.opensNode]?.opening?.length
+          // A node its document writes as a list with no opening answers with the list (errata 414, SUM_C1).
+          && !(tree.nodes?.[pair.opensNode]?.noPrompt && tree.nodes[pair.opensNode].exceptionReason && tree.nodes[pair.opensNode].options.length)) report.fail(`${where}: ${pair.opens}/${pair.opensNode} has no authored opening to stand as the pair's line`);
       } else if (!pair.opens || !pair.completes) {
         report.fail(`${where}: authored pair with no written line -- doc 24 rule 4. `
           + 'It must be written or removed, not left to fall through to a pool');

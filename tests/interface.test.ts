@@ -979,8 +979,10 @@ test('doc 24 rule 4: no authored pair exists without a written line', async () =
     // performed by the action (errata 66 C): it names what it opens and what
     // it completes, and the check confirms the tree opens on that puzzle.
     if (pair.opens && !pair.completes) {
-      // A PAIR THAT ONLY OPENS (errata 274): it names its node, and the node's opening is its line.
-      assert.ok(pair.opensNode && content.dialogue.get(pair.opens)?.nodes[pair.opensNode]?.opening?.length,
+      // A PAIR THAT ONLY OPENS (errata 274): it names its node, and the node's opening is its line -- or the document
+      // writes that node as a list with no opening, and the list is the answer (errata 414, SUM_C1).
+      const node = pair.opensNode ? content.dialogue.get(pair.opens)?.nodes[pair.opensNode] : undefined;
+      assert.ok(node?.opening?.length || (node?.noPrompt && node.options.length),
         `${pair.item} on ${pair.room}/${pair.target} opens a tree, completes nothing and names no written opening`);
       continue;
     }

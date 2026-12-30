@@ -1483,6 +1483,18 @@
     "date": "2026-12-29",
     "kind": "loosened",
     "why": "Errata 411: the steeple's axis was 788.5, measured on the old dawn plate whose left side ran wide; on the night plate it is 791.5. It now reads a finer edge (30, was 60) and stops at row 110, where hills and not sky are behind the spire. It still fails on the old plate."
+  },
+  {
+    "check": "tests/interface.test.ts",
+    "date": "2026-12-30",
+    "kind": "loosened",
+    "why": "Errata 414: a paper that only opens a conversation had to open on a written exchange. SUM_C1 is written in doc 04 as a list with no opening, and handing Sump the death certificate opens it; the list is the answer. A node with neither still fails."
+  },
+  {
+    "check": "tools/check-combinations.mjs",
+    "date": "2026-12-30",
+    "kind": "loosened",
+    "why": "Errata 414: the same rule as tests/interface.test.ts, in the build check."
   }
  ]
 }

@@ -715,7 +715,10 @@
               "selection": 2,
               "say": "Still aware. Still no."
             }
-          ]
+          ],
+          "when": {
+            "T_DEATH_CERTIFIED": false
+          }
         },
         {
           "id": "winnie2",
@@ -728,7 +731,10 @@
               "selection": 2,
               "say": "Twice, now. It was wrong the first time."
             }
-          ]
+          ],
+          "when": {
+            "T_DEATH_CERTIFIED": false
+          }
         },
         {
           "id": "winnie3",
@@ -743,7 +749,8 @@
           ],
           "beat": "Long silence.",
           "when": {
-            "T_SECOND_LEDGER": true
+            "T_SECOND_LEDGER": true,
+            "T_DEATH_CERTIFIED": false
           }
         },
         {

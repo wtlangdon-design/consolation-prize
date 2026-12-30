@@ -479,6 +479,26 @@ export class GameState {
     );
   }
 
+  /**
+   * THE MAP IS A WAY OUT OF THE ROOM, and it is no way round a door that will not let him go (errata 414). Where every
+   * way out open now refuses him (`transitScene` with `stays`), the map button gets the first one's refusal: the exit
+   * is returned for the scene to try. Otherwise null, and the map opens.
+   */
+  get wayOutRefused(): Exit | null {
+    const ways = this.room.exits.filter((exit) => this.targets.includes(exit));
+    const refusing = ways.filter((exit) => exit.transitScene?.find((rule) => this.flags.test(rule.when))?.stays === true);
+    return ways.length > 0 && refusing.length === ways.length ? refusing[0]! : null;
+  }
+
+  /**
+   * NO MAP WHERE THERE IS NOWHERE TO GO (errata 414): a room with no way out of it at all, and the last room before
+   * the one the game ends in. The button is not drawn and does nothing.
+   */
+  get mapShut(): boolean {
+    const exits = this.room.exits;
+    return !this.isMap && exits.every((exit) => this.content.rooms.get(exit.to)?.endsGame === true);
+  }
+
   private key(objectId: string, item = false): string {
     return `${this.scopeOf(item)}/${objectId}`;
   }
@@ -929,8 +949,13 @@ export class GameState {
     return pureResolution(() => this.signature(), () => this.resolvePure(target, verb));
   }
 
-  private resolvePure(target: Interactable, verb: string): InteractionResolution {
+  private resolvePure(target: Interactable, asked: string): InteractionResolution {
     const room = this.currentRoomId;
+    // OPENING A BOOK IS READING IT (errata 414): a thing listed as read, with no line of its own for the verb, answers
+    // with the line it has for the other, where the pool said it had no way in.
+    const readings = this.content.verbFallbacks.readings;
+    const verb = readings && asked === readings.verb && readings.targets.includes(`${room}/${target.id}`)
+      && !target.responses?.[asked] && !target.overrides?.[asked] ? readings.as : asked;
     const item = this.isItemTarget(target);
     const objectKey = this.keyOf(target);
 

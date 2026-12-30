@@ -899,6 +899,7 @@
           "line": "5. No firearms. No knives. No arithmetic."
         }
       ],
+      "openingOnce": true,
       "openingRuling": "doc 03 Duel Two (errata 75): Sowerby, Vessel, Sowerby, and then \"(He reads all five.)\".",
       "orderRuling": "errata 73 E, doc 57 B6 and errata 76 A: Tier 1 first, never repeating. Then, holding fourteen or more, the pairs Thad knows before the rest; holding fewer, the rest first (doc 02 B6: \">=14 pairs\"). The pairs he knows are thrown latest tier first (errata 130 C).",
       "learnsByLosing": true,
