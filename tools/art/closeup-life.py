@@ -81,6 +81,75 @@ for part, drop in (('talk-half', 1), ('talk-open', 2)):
             f[start + 11:start + d, x] = hob[start + 2, x]
     save(f'hob-closeup-{part}', hob, f)
 
+# ---- WINNIE'S LEDGER (Tyler, 2026-12-30: "Winnie's book looks different in the closeup than the still frame"). In the room
+# she writes at her big ledger, open on the counter; the drawing had only a loose sheet and the closed blue book. The open
+# ledger is laid here under the sheet, in the drawing's own cells, on the counter's own slope, lit as the counter is lit:
+# worn cream pages, their edges, and the brown boards of the one in the room. Her hands, sleeves, pen and sheet stay in front.
+CELL = 6.25
+
+
+def quad(points):
+    """From a point on the counter to (across, toward her) in the quad's own 0-1 square."""
+    src = np.array(points, np.float32)
+    return cv2.getPerspectiveTransform(src, np.array([[0, 0], [1, 0], [1, 1], [0, 1]], np.float32))
+
+
+def ledger(drawing):
+    out = drawing.copy()
+    h, w = drawing.shape[:2]
+    rgb = drawing.astype(int)
+    skin = (rgb[..., 0] > 95) & (rgb[..., 0] - rgb[..., 2] > 55)
+    skin[:, 1200:] = skin[:, :745] = False
+    skin[772:] = False
+    skin = ndi.binary_dilation(ndi.binary_opening(skin, iterations=3), iterations=4)
+    sheet = np.zeros((h, w), np.uint8)
+    cv2.fillPoly(sheet, [np.array([[780, 688], [860, 692], [1000, 716], [1092, 732], [1018, 846], [645, 806]])], 1)
+    front = skin | (sheet > 0)
+    pages = quad([[586, 782], [1226, 848], [1296, 724], [708, 676]])     # near left, near right, far right, far left
+    boards = quad([[570, 792], [1238, 862], [1314, 722], [700, 668]])
+    at = lambda m, x, y: (lambda v: (v[0] / v[2], v[1] / v[2]))(m @ np.array([x, y, 1.0]))
+    rng = np.random.default_rng(5)
+    for row in range(int(690 / CELL), int(np.ceil(h / CELL))):
+        for col in range(int(530 / CELL), int(1300 / CELL)):
+            y0, y1, x0, x1 = round(row * CELL), min(h, round((row + 1) * CELL)), round(col * CELL), round((col + 1) * CELL)
+            cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+            light = float(np.clip(1.0 - (cx - 640) / 1050, 0.42, 1.0)) * (1 + rng.uniform(-0.05, 0.05))
+            u, v = at(pages, cx, cy)
+            below = at(pages, cx, cy - 2.2 * CELL)[1]
+            bu, bv = at(boards, cx, cy)
+            if 0 <= u <= 1 and 0 <= v <= 1:
+                tone = np.array([204.0, 160.0, 106.0])
+                gutter = abs(u - 0.5)
+                if gutter < 0.012: tone = np.array([52.0, 34.0, 18.0])
+                elif gutter < 0.045: tone = tone * (0.55 + 8 * (gutter - 0.012))                  # the pages turning down into the spine
+                else:
+                    line, along = (v * 11) % 1, u * 60
+                    inked = line < 0.42 and 0.08 < v < 0.93 and 0.05 < (u * 2) % 1 < 0.92 and (int(along) * 7 + int(v * 11) * 5) % 11 < 7
+                    if inked: tone = tone * 0.7
+                    if u > 0.965 or u < 0.035: tone = tone * 0.86
+            elif 0 <= u <= 1 and v < 0 and below >= 0:                 # the edges of the pages, toward us
+                tone = np.array([116.0, 88.0, 54.0]) * (0.8 if row % 2 else 1.0)
+                if abs(u - 0.5) < 0.02: tone = tone * 0.5
+            elif 0 <= bu <= 1 and -0.04 <= bv <= 1:
+                tone = np.array([92.0, 50.0, 24.0])
+            elif -0.02 <= bu <= 1.03 and -0.2 <= bv <= 1.02:
+                out[y0:y1, x0:x1] = np.where(front[y0:y1, x0:x1, None], out[y0:y1, x0:x1], out[y0:y1, x0:x1] * 0.55)
+                continue
+            else:
+                continue
+            # The shade of her hands and of the sheet, just past their edges.
+            near = front[max(0, y0 - 14):y1, max(0, x0 - 10):x1].any()
+            block = (tone * light * (0.78 if near else 1.0)).astype(np.uint8)
+            keep = front[y0:y1, x0:x1, None]
+            sleeve = cy < 725 and (rgb[y0:y1, x0:x1, 0] - rgb[y0:y1, x0:x1, 2]).mean() < 7    # grey, where the wood is brown
+            if not sleeve:
+                out[y0:y1, x0:x1] = np.where(keep, out[y0:y1, x0:x1], block)
+    return out
+
+
+drawing = np.asarray(Image.open(os.path.join(ROOT, 'art/staging/closeup-winnie/closeup-op-2.png')).convert('RGB'))
+Image.fromarray(ledger(drawing)).save(os.path.join(OUT, 'winnie-closeup.png'), optimize=True)
+
 # ---- WINNIE: cells of ~6.25 px. She is already looking down; a blink is the iris covered and the lashes a cell lower.
 winnie = load('winnie')
 f = winnie.copy()

@@ -7,6 +7,7 @@ import { test } from 'node:test';
 import { planNear, planRoom } from '../engine/core/BootAssets.ts';
 import { closeupFor, closeupImages, partFrame, withCloseups } from '../engine/core/Closeups.ts';
 import { loadContent } from '../engine/core/ContentLoader.ts';
+import { readPng } from '../tools/lib/png.mjs';
 import { DialoguePerformance } from '../engine/core/DialoguePerformance.ts';
 
 const ROOT = resolve(import.meta.dirname, '..');
@@ -110,4 +111,18 @@ test('a picture is fetched from next door, and no room waits on one', () => {
     for (const path of closeupImages(one)) assert.ok(near(one.room).has(path), path);
     assert.ok(!planRoom(content, one.room).some((asset) => closeupImages(one).includes(asset.path)));
   }
+});
+
+test('her open ledger is under the sheet, as it is in the room (Tyler: "Winnie\'s book looks different")', () => {
+  const mean = (path, x0, y0) => {
+    const { width, pixels, channels } = path;
+    let sum = 0;
+    for (let y = y0; y < y0 + 36; y += 1) for (let x = x0; x < x0 + 36; x += 1) for (let c = 0; c < 3; c += 1) sum += pixels[(y * width + x) * channels + c];
+    return sum / (36 * 36);
+  };
+  const read = (path) => readPng(readFileSync(resolve(ROOT, path)));
+  const shown = read('art/cutaways/winnie-closeup.png'); const drawn = read('art/staging/closeup-winnie/closeup-op-2.png');
+  // A page to each side of the sheet, where the drawing had bare counter; and the sheet, her face and the blue book untouched.
+  for (const [name, x, y] of [['the left page', 672, 716], ['the right page', 1150, 780]]) assert.ok(mean(shown, x, y) > mean(drawn, x, y) * 1.4, name);
+  for (const [name, x, y] of [['the sheet', 880, 770], ['her face', 980, 280], ['the blue book', 1600, 740]]) assert.equal(mean(shown, x, y), mean(drawn, x, y), name);
 });

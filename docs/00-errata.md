@@ -9315,6 +9315,8 @@ The Colonel had the game's one close-up (errata 159). There are three more, each
 - **Hob, from "Yes." to "There isn't any."** Asked whether it is Claim One in his hand, he is held in silence, blinks, and says it, his mouth going under the moustache. Thad, out of the picture, is heard from the bottom of it.
 - **Thad and the gold.** Through the wall, the seam glitters on his face before he has a word for it. Then the room, and his line.
 
+**Her ledger is under the sheet** (Tyler: "Winnie's book looks different in the closeup than the still frame"). In the room she writes at the big ledger open in front of her; the drawing had a loose sheet and only the closed blue book. The open one is laid in, in the drawing's own cells, and the sheet lies on it.
+
 The parts that move are made from the three approved drawings' own cells (`tools/art/closeup-life.py`): nothing was generated. A click goes through any of the pictures. The words are never on a face: a line said over a picture has its own place in it. Under a picture the bar is plain wood, as it is under a cut-away. A picture that has not arrived is left out and the line is said in the room; no room is held black for one. Which lines, and what moves, are `closeups()` in `tools/extract-content.mjs`.
 
 Also: the full-game player clicked FULL SCREEN when it meant the bag's down arrow, since errata 407 moved it, and could not reach anything past the first eight things.
