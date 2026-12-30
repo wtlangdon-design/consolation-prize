@@ -9247,3 +9247,9 @@ The last two pictures in the game were its weakest. No image operation, no line 
 - **One hour:** mean light 82 and 82 (they were 65 and 74). The rail and the figures follow.
 
 Lesson: `tests/dawn.test.mjs`, no lamp burning at dawn, nor its light on the mud; it fails on the old plate.
+
+## 412 · The choices clear of the brass rail (Tyler, 2026-12-29: "Go", to going through the whole game for how it looks)
+
+The story was played headless from the first step to the last and saved at every turn; each of the ninety-three saves was then continued in the real game and looked at, walked in, and spoken in. **Found, and errata 407's own doing:** the first choice of every conversation was written across the new rail. The five rows start under it now, thirty-eight apart instead of forty, and the two scroll arrows are in the panel's own wood and brass.
+
+Lesson: `tests/dialogue-presentation.test.ts`; it fails on the list as it was.

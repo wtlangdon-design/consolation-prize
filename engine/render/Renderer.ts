@@ -274,8 +274,11 @@ const DIALOGUE_BOTTOM = NATIVE_HEIGHT - 3 * GLYPH_SCALE;
 // and the interface already has a size. The verb grid beside it has been
 // drawn at PANEL_GLYPH_SCALE all along.
 //
-// Six lines now cost 240px rather than 360, which is the panel plus one row.
-const DIALOGUE_LINE_HEIGHT = 10 * PANEL_GLYPH_SCALE;
+// Thirty-eight, which was forty until the brass rail took the panel's top sixteen rows (errata 412): five rows still fit
+// under it, ten units between them.
+const DIALOGUE_LINE_HEIGHT = 38;
+/** How much of the panel's top its rail is (tools/art/panel-skin.py): nothing is written on it. */
+export const PANEL_RAIL = 16;
 
 /**
  * Line spacing for SPOKEN text, which is drawn at the play area's glyph scale.
@@ -400,15 +403,15 @@ export function dialogueTop(count: number): number {
  * used to grow up out of the panel by a row per option, so an eight-option
  * tree covered Thad's feet and a ninth would have reached his knees.
  *
- * Top-anchored, a row's breadth below the panel's edge, and as many whole
+ * Top-anchored, under the panel's rail (errata 412: the first row was written across it), and as many whole
  * rows as the panel holds at the panel's own pitch -- five. Doc 30's "four
  * physical text rows" was a starting value for a 56-pixel panel; at this
  * scale four would scroll every five-option tree, of which there are
  * seventeen, and leave a row's height of panel empty under them.
  */
-export const CHOICE_LIST_TOP = PANEL_Y + 2 * PANEL_GLYPH_SCALE;
+export const CHOICE_LIST_TOP = PANEL_Y + PANEL_RAIL + PANEL_GLYPH_SCALE;
 export const CHOICE_ROWS = Math.floor(
-  (NATIVE_HEIGHT - 2 * PANEL_GLYPH_SCALE - CHOICE_LIST_TOP) / DIALOGUE_LINE_HEIGHT);
+  (NATIVE_HEIGHT - PANEL_GLYPH_SCALE - CHOICE_LIST_TOP) / DIALOGUE_LINE_HEIGHT);
 /**
  * THE SCROLL ARROWS' COLUMN, at the frame's right (doc 30 section 6.1): the
  * same width and the same right-hand inset as the inventory's arrows, so the
@@ -3296,7 +3299,14 @@ export class Renderer {
       });
     }
     for (const arrow of arrows) {
-      this.screen.fill(arrow.x, arrow.y, arrow.width, arrow.height, this.screen.role('buttonBg'));
+      const skin = this.panel.skin;
+      if (skin) {
+        const context = this.screen.context;
+        context.fillStyle = skin.inkDim;
+        context.fillRect(arrow.x, arrow.y, arrow.width, arrow.height);
+        context.fillStyle = skin.shade;
+        context.fillRect(arrow.x + 4, arrow.y + 4, arrow.width - 8, arrow.height - 8);
+      } else this.screen.fill(arrow.x, arrow.y, arrow.width, arrow.height, this.screen.role('buttonBg'));
       this.drawTriangle(arrow, this.panelInk(arrow.live ? 'ink' : 'inkDim'));
     }
   }
