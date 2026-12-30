@@ -9253,3 +9253,13 @@ Lesson: `tests/dawn.test.mjs`, no lamp burning at dawn, nor its light on the mud
 The story was played headless from the first step to the last and saved at every turn; each of the ninety-three saves was then continued in the real game and looked at, walked in, and spoken in. **Found, and errata 407's own doing:** the first choice of every conversation was written across the new rail. The five rows start under it now, thirty-eight apart instead of forty, and the two scroll arrows are in the panel's own wood and brass.
 
 Lesson: `tests/dialogue-presentation.test.ts`; it fails on the list as it was.
+
+## 413 · The saloon's grain and its night, the river's bank, and the bar under a cut-away (Tyler, 2026-12-29: "Go")
+
+The three things the look at the whole story left. No image operation, no line changed.
+
+- **The saloon** (`tools/art/nugget-grain.py`). Its picture was speckled with bright dots and drawn three pixels to the square; the night in its door and windows was a pure blue no other window in town has. The dots are out, it is in the game's four-pixel squares, and its night is the Assay office's. The card table's lower half, which is cut together with the men round it, is as it was.
+- **The river at Fiddler's Gulch** (`tools/art/river-bank.py`). The mud met the water on a straight line down column 850. The bank wanders now, wet along its edge, with a few of the plate's own stones on it. Where he may walk follows it.
+- **Under a cut-away the bar is the panel's wood** with nothing on it, as in a conversation, from its first fade to its last. The coffin, the opening and the letters stay black.
+
+Lesson: `tests/plate-grain.test.mjs`: no speckle over the saloon's floor and no blue in its door past the town's own, and no straight edge at the river; all three fail on the old plates.
