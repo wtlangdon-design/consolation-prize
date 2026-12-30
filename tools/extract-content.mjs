@@ -1367,10 +1367,22 @@ function combinations() {
   for (const letter of ['A', 'B', 'D']) {
     OPENING_PAIRS[`E0|DOCUMENT ${letter}|Sump`] = {
       item: `document_${letter.toLowerCase()}`, room: 'claims_registrar', target: 'sump', puzzle: 'E0',
-      requiresFlags: { T_SUMP_DOCUMENTS_HEARD: true, T_CLAIM1_BLANK: false }, opens: 'SUMP', verbs: ['GIVE'],
+      requiresFlags: { T_SUMP_DOCUMENTS_HEARD: true, T_CLAIM1_BLANK: false,
+        // He says what he makes of A and of B the first time each is held out (errata 415, decemberPairs).
+        ...(letter === 'D' ? {} : { [`T_SUMP_SAW_${letter}`]: true }) }, opens: 'SUMP', verbs: ['GIVE'],
       note: 'ERRATA 351: a trial paper held out to Sump opens SUM_B1, where the topic about Document C is. No `say`.',
     };
   }
+  OPENING_PAIRS["E6|THE EXECUTOR'S FORM|Hob"] = {
+    item: 'executor_form', room: 'back_alley', target: 'hob', puzzle: 'E6',
+    requiresFlags: { T_EXECUTOR_RULE: true, T_EXECUTOR_NAMED: false, T_HOB_SIGNED: false }, opens: 'HOB', verbs: ['GIVE'],
+    note: 'ERRATA 415: the form held out to Hob opens HOB_E6, where he is asked. No `say`.',
+  };
+  OPENING_PAIRS['E3|THE DEED|Pratt'] = {
+    item: 'deed', room: 'pratts_claim', target: 'pratt', puzzle: 'E3',
+    requiresFlags: { T_SOWERBY_PRICE: true, T_RACCOON_SOLD: false, T_SHENG_LOAN: false, T_FUNERAL_BOOKED: false }, opens: 'PRATT', verbs: ['GIVE'],
+    note: 'ERRATA 415: the deed held out to Pratt opens PRA_E3, where the sale is. No `say`.',
+  };
   OPENING_PAIRS['E5|THE DEATH CERTIFICATE|Sump'] = {
     item: 'death_certificate', room: 'claims_registrar', target: 'sump', puzzle: 'E5',
     requiresFlags: { T_DEATH_CERTIFIED: true, T_DECEASED: false }, opens: 'SUMP', verbs: ['GIVE'],
@@ -1484,7 +1496,7 @@ function combinations() {
   }
 
   // Pairs a later block adds (doc 57's, doc 54 A5's bait and smoke, doc 108's rod at the line) are not doc 24's.
-  const spoken = existing.pairs.filter((pair) => typeof pair.say === 'string' && !/^Doc 57 |^Doc 54 A5, the |^Doc 54 Room 33 |^Doc 108, |^Doc 109, |^Doc 110 |^Doc 111 |^Doc 113 |^Doc 115 |^Doc 118 |^Doc 120 |^Doc 121 /.test(pair.note ?? '')).length;
+  const spoken = existing.pairs.filter((pair) => typeof pair.say === 'string' && !/^Doc 57 |^Doc 54 A5, the |^Doc 54 Room 33 |^Doc 108, |^Doc 109, |^Doc 110 |^Doc 111 |^Doc 113 |^Doc 115 |^Doc 118 |^Doc 120 |^Doc 121 |^Doc 134 /.test(pair.note ?? '')).length;
   if (rebuilt.length - opening.length !== spoken) {
     throw new Error(`doc 24: ${rebuilt.length - opening.length} spoken pairs extracted, ${spoken} on file`);
   }
@@ -2102,9 +2114,12 @@ function combinations() {
   // GIVE (doc 127; errata 282): the hand-overs answer GIVE, and GIVE has its own lines where nothing is written.
   const give = givePlan();
   applyGive(rebuilt, giving.targetPools, give);
+  // The first-time player's hand-overs (doc 134; errata 415), written for GIVE.
+  const december = decemberGiving();
+  rebuilt.push(...december.pairs);
   return write('content/combinations.json', {
     ...existing, pairs: rebuilt, itemPools, itemPoolsUntil, areaPools: mine.areaPools, targetPools: giving.targetPools, globalPool: global,
-    givePools: { people: give.people, things: give.things },
+    givePools: { people: give.people, things: give.things, items: december.pools },
     givePoolsNote: 'Errata 282, doc 127: GIVE with no pair -- to a person, or to a thing. Said in turn.',
   });
 }
@@ -7400,7 +7415,10 @@ function toldTheFigure(option) {
   const turn = option.exchange ?? [];
   if (said[0].line !== turn[0]?.line) throw new Error('doc 118 O-1: its first line is not doc 04 PRA_D5\'s first line');
   const { goto, set, puzzle, ...rest } = option;
-  return { ...rest, afterUse: 'retain', exchange: said, repeat: said.at(-1).line, set: { T_FIGURE_TOLD: true } };
+  // Asked again he says what is missing (errata 415): written on the line under the block.
+  const again = /^Doc 04's first line of the turn.*\*\(second\)\* \*\*PRATT:\*\* "([^"]+)"/m.exec(read(OBJECTS_DOC))?.[1];
+  if (!again) throw new Error('doc 118 O-1: no second answer');
+  return { ...rest, afterUse: 'retain', exchange: said, repeat: again, set: { T_FIGURE_TOLD: true } };
 }
 /** Doc 04's PRA_D5, the turn and what follows "He signs", as an exchange in order. */
 function prattTurnLines() {
@@ -7535,6 +7553,43 @@ function givePlan() {
     things: bullets('GIVE, to a thing that is not a person'),
     emptyPerson: bullets('GIVE, with nothing in hand, to a person'),
     emptyThing: bullets('GIVE, with nothing in hand, to a thing'),
+  };
+}
+
+// WHAT THE FIRST-TIME PLAYER ASKED FOR (doc 134's last section; errata 415): a paper offered to somebody who had only
+// the stock refusal. The lines are the document's; where and when each is said is routing.
+function decemberGiving() {
+  const doc = read('docs/134-lines-approved-in-december.md');
+  const under = (head) => {
+    const at = doc.indexOf(`\n${head}`);
+    if (at < 0) throw new Error(`doc 134: no "${head}"`);
+    return doc.slice(at + 1).split('\n').slice(1, doc.slice(at + 1).split('\n').findIndex((line, n) => n > 0 && !line.trim()));
+  };
+  const said = (head) => {
+    const lines = under(head).map((line) => /^> \*\*([A-Z]+):\*\* "(.+)"$/.exec(line)).map((m) => {
+      if (!m) throw new Error(`doc 134: "${head}" did not read as speech`);
+      return { speaker: m[1].toLowerCase(), line: m[2] };
+    });
+    const [first, ...then] = lines;
+    return { by: first.speaker, say: first.line, ...(then.length ? { then } : {}) };
+  };
+  const pool = under("**THE EXECUTOR'S FORM** · *offered to anybody").map((line) => /^- "(.+)"$/.exec(line)?.[1]);
+  if (!pool.length || pool.some((line) => !line)) throw new Error("doc 134: THE EXECUTOR'S FORM's lines did not read");
+  const pair = (item, room, target, head, rule) => {
+    const lines = said(head);
+    return { item, room, target, otherwise: 'pool', say: lines.say, note: `Doc 134 (errata 415): ${head.replaceAll('*', '')}`,
+      rules: [{ case: 'as written', ...rule, ...lines }], verbs: ['GIVE'] };
+  };
+  const seen = (letter) => ({ when: { T_SUMP_DOCUMENTS_HEARD: true, T_CLAIM1_BLANK: false, [`T_SUMP_SAW_${letter}`]: false },
+    set: { [`T_SUMP_SAW_${letter}`]: true } });
+  return {
+    pools: { executor_form: { until: 'T_HOB_SIGNED', lines: pool } },
+    pairs: [
+      pair('deed', 'fanshawe_office', 'fanshawe', '**COLONEL FANSHAWE** · GIVE THE DEED', { when: { ACT: 3 } }),
+      pair('deed', 'pratts_claim', 'pratt', '**NICKEL PRATT** · GIVE THE DEED', { when: { T_NEED_TO_DIE: true, T_SOWERBY_PRICE: false } }),
+      pair('document_a', 'claims_registrar', 'sump', '**SUMP** · GIVE DOCUMENT A', seen('A')),
+      pair('document_b', 'claims_registrar', 'sump', '**SUMP** · GIVE DOCUMENT B', seen('B')),
+    ],
   };
 }
 

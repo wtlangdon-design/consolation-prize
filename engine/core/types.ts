@@ -1364,7 +1364,9 @@ export interface CombinationsFile {
    * Errata 282: GIVE with nothing written for it -- to a person (`people`), or to a thing that is not one (`things`).
    * Doc 127. The USE pools after a pair are about using a thing on a thing and are not said for GIVE.
    */
-  givePools?: { people: string[]; things: string[] };
+  givePools?: { people: string[]; things: string[];
+    /** One item's own lines when it is held out to a person with no answer of theirs, until a flag (errata 415). */
+    items?: Record<string, { until: string; lines: string[] }> };
 }
 
 /** content/ui/item-icons.json -- errata 29's sheet, and where each icon sits in it. */

@@ -130,3 +130,50 @@ test('opening a book reads it', () => {
     assert.ok(spot.responses[as].some((rule) => [rule.say, ...(rule.repeat ?? [])].includes(said)), `${each} opened says: ${said}`);
   }
 });
+
+// ---- the lines Tyler approved for the rest of it (errata 415) ----
+
+const give = (state, player, item, who) => { if (state.dialogue.isActive) state.dialogue.end(); return player.give(item, who); };
+
+test('Pratt, told the figure, and the stake both say what is missing', () => {
+  const told = content.dialogue.get('PRATT_JUMP').nodes.PRA_B1.options.find((one) => one.set?.T_FIGURE_TOLD);
+  assert.notEqual(told.repeat, told.exchange.at(-1).line, 'asked again he adds nothing');
+  const state = new GameState(content, new MemoryStorage());
+  state.flags.set('ACT', 2); state.enterRoom('prosperity');
+  const look = () => state.interact(state.findTarget('claim_marker'), 'LOOK_AT').say;
+  const before = look();
+  state.flags.set('T_FIGURE_TOLD', true);
+  const waiting = look();
+  assert.notEqual(waiting, before);
+  state.flags.set('T_PRATT_TURNED', true);
+  assert.notEqual(look(), waiting, 'it goes on waiting after it is chalked');
+});
+
+test('the form offered round the town is answered as the form, until Hob has signed; and Hob is asked', () => {
+  const { state, player } = playedTo('E6.1');
+  const { until, lines } = content.combinations.givePools.items.executor_form;
+  assert.ok(state.carried.includes('executor_form'));
+  const say = () => state.verbs.resolveWith('GIVE', 'executor_form', { id: 'map_seller' }, 'main_street', state.carried, true).say;
+  assert.deepEqual([say(), say(), say()], lines);
+  if (state.roomId !== 'back_alley') player.go('back_alley');
+  give(state, player, 'executor_form', 'hob');
+  assert.equal(state.dialogue.activeTreeId, 'HOB');
+  state.flags.set(until, true);
+  assert.ok(!lines.includes(say()));
+});
+
+test('the deed held out to the two men who have named a price is answered by them', () => {
+  const of = (room, target) => content.combinations.pairs.find((one) => one.item === 'deed' && one.room === room && one.target === target && one.rules);
+  for (const [room, target] of [['fanshawe_office', 'fanshawe'], ['pratts_claim', 'pratt']]) assert.equal(of(room, target)?.rules[0].by, target);
+  const sale = content.combinations.pairs.find((one) => one.item === 'deed' && one.opens === 'PRATT');
+  assert.equal(of('pratts_claim', 'pratt').rules[0].when.T_SOWERBY_PRICE, !sale.requiresFlags.T_SOWERBY_PRICE, 'he says come back, and then he buys');
+});
+
+test('Sump says what he makes of A and of B once each, and then opens his list', () => {
+  for (const letter of ['a', 'b']) {
+    const both = content.combinations.pairs.filter((one) => one.item === `document_${letter}` && one.target === 'sump');
+    const flag = `T_SUMP_SAW_${letter.toUpperCase()}`;
+    assert.equal(both.find((one) => one.rules).rules[0].when[flag], false);
+    assert.equal(both.find((one) => one.opens).requiresFlags[flag], true);
+  }
+});

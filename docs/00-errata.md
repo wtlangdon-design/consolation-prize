@@ -9280,3 +9280,15 @@ Played from the start of Act II to the last picture with only what the game show
 What wants a new line is with Tyler, and is not in the game.
 
 Lesson: `tests/first-time-player-acts-2-4.test.mjs` plays each of these moments again.
+
+## 415 · The lines the first-time player was missing (Tyler, 2026-12-30: "Approve")
+
+Doc 134's last section, with one word of doc 118's and one of doc 04's. What they were for:
+
+- **The chalk.** Told the figure, Pratt had "never seen one", and nothing near him said it wanted writing down. Asked again he says "Not wrote down.", and the stake, looked at then, has clean wood under its number.
+- **The executor's form.** Whoever has no answer of their own to it now answers as somebody asked to be an executor, until Hob has signed. Held out to Hob, it opens the asking.
+- **The deed**, held out in Act III to the two men who have named a price for it, is answered by them; once Pratt is buying, it opens the sale.
+- **Sump** says what he makes of Documents A and B, once each, and then his list opens as it did (errata 351).
+- **Sheng**'s second answer to "I'm good with money." answers it.
+
+Lesson: `tests/first-time-player-acts-2-4.test.mjs`, each held by playing it.

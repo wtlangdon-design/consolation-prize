@@ -53,3 +53,31 @@
 
 **THE HOTEL** · *from Main Street, once he has a room (errata 404: the bench, without the room he hasn't got)*
 - LOOK, *second* — "There's a bench out on the porch, and nobody's on it."
+
+---
+
+## WHAT THE FIRST-TIME PLAYER ASKED FOR (errata 415)
+
+*Tyler, 2026-12-30, of the lines in `claude/first-time-player-acts-2-4-2026-12-29.md`: "Approve."*
+
+**THE CLAIM MARKER** · *once Pratt has heard the figure and never seen one*
+- LOOK — "They've cut the number in good and deep, and there's all that clean wood underneath. It looks as if it's waiting for the rest."
+
+**THE EXECUTOR'S FORM** · *offered to anybody with no answer of their own, until Hob has signed*
+- "They asked which claim it was about. I said it wasn't about one. They gave it back."
+- "They've got a claim. Everybody's got a claim. I'm dead, and I've got one."
+- "They'd be glad to, as soon as they've sold theirs. I want somebody who never had one."
+
+**COLONEL FANSHAWE** · GIVE THE DEED, *in Act III*
+> **FANSHAWE:** "Put it away, Mr. Grubb! I could not possibly. Not until there is ink."
+
+**NICKEL PRATT** · GIVE THE DEED, *once Thad has to die and before he will buy*
+> **PRATT:** "Dead man's?"
+> **THAD:** "Not yet."
+> **PRATT:** "Come back."
+
+**SUMP** · GIVE DOCUMENT A, *the first time*
+> **SUMP:** "Document A. He signed it. The office did not require him to be sorry."
+
+**SUMP** · GIVE DOCUMENT B, *the first time*
+> **SUMP:** "Document B. It found nothing, and it was issued. The form is content."

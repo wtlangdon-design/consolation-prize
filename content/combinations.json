@@ -469,13 +469,49 @@
       ]
     },
     {
+      "item": "executor_form",
+      "room": "back_alley",
+      "target": "hob",
+      "puzzle": "E6",
+      "requiresFlags": {
+        "T_EXECUTOR_RULE": true,
+        "T_EXECUTOR_NAMED": false,
+        "T_HOB_SIGNED": false
+      },
+      "opens": "HOB",
+      "verbs": [
+        "GIVE"
+      ],
+      "note": "ERRATA 415: the form held out to Hob opens HOB_E6, where he is asked. No `say`.",
+      "opensNode": "HOB_E6"
+    },
+    {
+      "item": "deed",
+      "room": "pratts_claim",
+      "target": "pratt",
+      "puzzle": "E3",
+      "requiresFlags": {
+        "T_SOWERBY_PRICE": true,
+        "T_RACCOON_SOLD": false,
+        "T_SHENG_LOAN": false,
+        "T_FUNERAL_BOOKED": false
+      },
+      "opens": "PRATT",
+      "verbs": [
+        "GIVE"
+      ],
+      "note": "ERRATA 415: the deed held out to Pratt opens PRA_E3, where the sale is. No `say`.",
+      "opensNode": "PRA_E3"
+    },
+    {
       "item": "document_a",
       "room": "claims_registrar",
       "target": "sump",
       "puzzle": "E0",
       "requiresFlags": {
         "T_SUMP_DOCUMENTS_HEARD": true,
-        "T_CLAIM1_BLANK": false
+        "T_CLAIM1_BLANK": false,
+        "T_SUMP_SAW_A": true
       },
       "opens": "SUMP",
       "verbs": [
@@ -491,7 +527,8 @@
       "puzzle": "E0",
       "requiresFlags": {
         "T_SUMP_DOCUMENTS_HEARD": true,
-        "T_CLAIM1_BLANK": false
+        "T_CLAIM1_BLANK": false,
+        "T_SUMP_SAW_B": true
       },
       "opens": "SUMP",
       "verbs": [
@@ -3536,6 +3573,111 @@
           "say": "It's locked. I heard it try the door, from the inside, and then I heard it give up."
         }
       ]
+    },
+    {
+      "item": "deed",
+      "room": "fanshawe_office",
+      "target": "fanshawe",
+      "otherwise": "pool",
+      "say": "Put it away, Mr. Grubb! I could not possibly. Not until there is ink.",
+      "note": "Doc 134 (errata 415): COLONEL FANSHAWE · GIVE THE DEED",
+      "rules": [
+        {
+          "case": "as written",
+          "when": {
+            "ACT": 3
+          },
+          "by": "fanshawe",
+          "say": "Put it away, Mr. Grubb! I could not possibly. Not until there is ink."
+        }
+      ],
+      "verbs": [
+        "GIVE"
+      ]
+    },
+    {
+      "item": "deed",
+      "room": "pratts_claim",
+      "target": "pratt",
+      "otherwise": "pool",
+      "say": "Dead man's?",
+      "note": "Doc 134 (errata 415): NICKEL PRATT · GIVE THE DEED",
+      "rules": [
+        {
+          "case": "as written",
+          "when": {
+            "T_NEED_TO_DIE": true,
+            "T_SOWERBY_PRICE": false
+          },
+          "by": "pratt",
+          "say": "Dead man's?",
+          "then": [
+            {
+              "speaker": "thad",
+              "line": "Not yet."
+            },
+            {
+              "speaker": "pratt",
+              "line": "Come back."
+            }
+          ]
+        }
+      ],
+      "verbs": [
+        "GIVE"
+      ]
+    },
+    {
+      "item": "document_a",
+      "room": "claims_registrar",
+      "target": "sump",
+      "otherwise": "pool",
+      "say": "Document A. He signed it. The office did not require him to be sorry.",
+      "note": "Doc 134 (errata 415): SUMP · GIVE DOCUMENT A",
+      "rules": [
+        {
+          "case": "as written",
+          "when": {
+            "T_SUMP_DOCUMENTS_HEARD": true,
+            "T_CLAIM1_BLANK": false,
+            "T_SUMP_SAW_A": false
+          },
+          "set": {
+            "T_SUMP_SAW_A": true
+          },
+          "by": "sump",
+          "say": "Document A. He signed it. The office did not require him to be sorry."
+        }
+      ],
+      "verbs": [
+        "GIVE"
+      ]
+    },
+    {
+      "item": "document_b",
+      "room": "claims_registrar",
+      "target": "sump",
+      "otherwise": "pool",
+      "say": "Document B. It found nothing, and it was issued. The form is content.",
+      "note": "Doc 134 (errata 415): SUMP · GIVE DOCUMENT B",
+      "rules": [
+        {
+          "case": "as written",
+          "when": {
+            "T_SUMP_DOCUMENTS_HEARD": true,
+            "T_CLAIM1_BLANK": false,
+            "T_SUMP_SAW_B": false
+          },
+          "set": {
+            "T_SUMP_SAW_B": true
+          },
+          "by": "sump",
+          "say": "Document B. It found nothing, and it was issued. The form is content."
+        }
+      ],
+      "verbs": [
+        "GIVE"
+      ]
     }
   ],
   "itemPools": {
@@ -3639,7 +3781,17 @@
       "I'd have given it that, gladly. It hasn't got any hands. I only noticed when I'd got mine out.",
       "It can't take it. I think it was touched, though.",
       "I tried to give it something. I'm like that."
-    ]
+    ],
+    "items": {
+      "executor_form": {
+        "until": "T_HOB_SIGNED",
+        "lines": [
+          "They asked which claim it was about. I said it wasn't about one. They gave it back.",
+          "They've got a claim. Everybody's got a claim. I'm dead, and I've got one.",
+          "They'd be glad to, as soon as they've sold theirs. I want somebody who never had one."
+        ]
+      }
+    }
   },
   "givePoolsNote": "Errata 282, doc 127: GIVE with no pair -- to a person, or to a thing. Said in turn.",
   "alsoAt": [
