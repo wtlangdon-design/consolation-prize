@@ -184,6 +184,10 @@ function walkNode(content: Loaded, tree: DialogueFile, nodeId: string, domain: M
     option.afterUse === 'counted-repeat'
       ? Math.max(2, ...(option.repeats ?? []).map((r) => r.selection)) + 1 : 1]));
   const seen = new Set<string>();
+  // A STATE IS COPIED ONCE. Its key is read off the live store first, and a state already queued is not copied again
+  // (the check review, 2027-01-01: copying every flag for each duplicate was a fifth of the walk). The queue is FIFO,
+  // so the first copy queued is the one the walk would have explored: the states walked, and their order, are as before.
+  const queued = new Set<string>();
   type State = { flags: Record<string, FlagValue>; progress: ReturnType<DialogueRunner['progressSnapshot']>; puzzles: [string, PuzzleStatus][] };
   const queue: State[] = [{ flags: flags.snapshot(), progress: runner.progressSnapshot(), puzzles: [] }];
 
@@ -196,12 +200,14 @@ function walkNode(content: Loaded, tree: DialogueFile, nodeId: string, domain: M
   const duelFlags = node.options.flatMap((o) => (o.duel ? Object.keys(content.assay?.duels[o.duel]?.sets ?? {}) : []));
   const ceiling = new Map([...domain].map(([id, values]) => [id,
     Math.max(0, ...values.filter((v): v is number => typeof v === 'number')) + 1]));
-  const view = (values: Record<string, FlagValue>) => [...domain.keys(), ...duelFlags].map((id) => {
-    const value = values[id];
-    return typeof value === 'number' ? Math.min(value, ceiling.get(id) ?? value) : value;
+  const view = (value: (id: string) => FlagValue) => [...domain.keys(), ...duelFlags].map((id) => {
+    const one = value(id);
+    return typeof one === 'number' ? Math.min(one, ceiling.get(id) ?? one) : one;
   });
-  const signature = (state: State) => JSON.stringify([view(state.flags), node.options.map((o) => Math.min(counts(state.progress, o.id), caps.get(o.id) ?? 1)),
-    node.options.map((o) => (o.replaceWith ? Math.min(counts(state.progress, o.replaceWith.id), 2) : 0))]);
+  const signatureOf = (value: (id: string) => FlagValue, progress: State['progress']) => JSON.stringify([view(value),
+    node.options.map((o) => Math.min(counts(progress, o.id), caps.get(o.id) ?? 1)),
+    node.options.map((o) => (o.replaceWith ? Math.min(counts(progress, o.replaceWith.id), 2) : 0))]);
+  const signature = (state: State) => signatureOf((id) => state.flags[id]!, state.progress);
   // THE NODE AS A GRAPH, to prove nobody is ever trapped in it: a list may
   // have no way on yet (the stage driver's exit waits for his three
   // questions), but some order of choices from it must reach one.
@@ -293,14 +299,18 @@ function walkNode(content: Loaded, tree: DialogueFile, nodeId: string, domain: M
         walk.reachedNodes.add(`${tree.id}/${runner.positionSnapshot().node}`);
         continue;
       }
-      const next: State = { flags: flags.snapshot(), progress: runner.progressSnapshot(), puzzles: [...puzzles] };
+      const progress = runner.progressSnapshot();
+      const nextKey = signatureOf((id) => flags.get(id), progress);
       // A ROW THAT RETAINS AND HIDES ITSELF BY ITS OWN WRITE: reported for the owner, not failed.
       const after = runner.presentOptions().map((p) => p.option.id);
       if ((option.afterUse ?? 'retain') !== 'remove' && option.afterUse !== 'replace' && !after.includes(option.id)) {
         walk.selfHiding.add(`${tree.id}/${nodeId}/${option.id}`);
       }
-      onward.add(signature(next));
-      queue.push(next);
+      onward.add(nextKey);
+      if (!queued.has(nextKey)) {
+        queued.add(nextKey);
+        queue.push({ flags: flags.snapshot(), progress, puzzles: [...puzzles] });
+      }
     }
   }
   if (seen.size >= STATE_CAP) walk.failures.push(`${where}: more than ${STATE_CAP} states -- raise the cap or narrow the walk`);

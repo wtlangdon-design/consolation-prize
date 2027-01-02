@@ -8,6 +8,11 @@ import type { Condition, FlagAdds, FlagsFile, FlagValue, FlagWrites, NumericTest
 export class FlagStore {
   private values = new Map<string, FlagValue>();
   private readonly definitions = new Map<string, FlagsFile['flags'][number]>();
+  /**
+   * `fingerprint()`'s string, kept until the next write. Every write goes through `reset`, `set` or `restore`, and
+   * each clears it (the check review, 2027-01-01: the purity guard rebuilt it twice a choice, half the dialogue walk).
+   */
+  private printed: string | null = null;
 
   constructor(file: FlagsFile) {
     for (const def of file.flags) {
@@ -17,6 +22,7 @@ export class FlagStore {
   }
 
   reset(): void {
+    this.printed = null;
     this.values.clear();
     for (const [id, def] of this.definitions) {
       this.values.set(id, def.initial);
@@ -80,6 +86,7 @@ export class FlagStore {
     if (!this.definitions.has(id)) {
       throw new Error(`Undefined flag write: ${id}`);
     }
+    this.printed = null;
     this.values.set(id, value);
   }
 
@@ -124,6 +131,12 @@ export class FlagStore {
     return Object.fromEntries(this.values);
   }
 
+  /** Every flag and its value as one string: equal exactly when `snapshot()` would be. Recomputed only after a write. */
+  fingerprint(): string {
+    this.printed ??= JSON.stringify(this.snapshot());
+    return this.printed;
+  }
+
   /**
    * Restores a snapshot. Flags absent from the snapshot fall back to their
    * declared initial value, so a save written before a flag existed still
@@ -133,6 +146,7 @@ export class FlagStore {
     this.reset();
     for (const [id, value] of Object.entries(snapshot)) {
       if (this.definitions.has(id)) {
+        this.printed = null;
         this.values.set(id, value);
       }
     }

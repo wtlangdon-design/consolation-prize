@@ -34,6 +34,14 @@
  *    tests/scale-vs-thad.test.mjs's 0.97-1.03), a tree or option added to tests/data/repeats-passed.json's
  *    `comicExempt` (tests/repeats.test.ts), and an obstacle given a `reachException` (tests/feet-clear.test.ts).
  *
+ * TUNED BY THE CHECK REVIEW (2027-01-01, ruled by Tyler the same day: "Prune do both"). Three of its seven firings in
+ * December, and ten of the twenty-one entries they left, were a check made STRICTER and recorded as "Not loosened":
+ *  - A number in a comment is not a threshold. Block comments (`/* ... *\/`, and the ` * ` lines of one) are read as
+ *    `//` ones always were: contractions' header comment named an errata when the hotel lobby's exemption came OUT.
+ *  - A room joining tests/data/voice-passed-rooms.json is held to more, not less (one-nothing and contractions read
+ *    it; one-nothing's inline list tripped this three times before it moved there). A room taken OFF it is now a
+ *    loosening of that list, which nothing watched before. A list a check holds rooms TO belongs in tests/data.
+ *
  * Locally: node tools/check-friction.mjs [base-ref]
  */
 import { execFileSync } from 'node:child_process';
@@ -63,7 +71,13 @@ function hunks(diff) {
   return out;
 }
 
-const code = (line) => line.replace(/\/\/.*$/, '');
+/** A line's code: `//` comments, inline block comments, and the lines of a block comment (which open `/*` or `*`) dropped. */
+export function code(line) {
+  let out = line.replace(/\/\*.*?\*\//g, ' ');
+  if (out.includes('*/')) out = out.slice(out.lastIndexOf('*/') + 2); // a block comment closing here: the code after it
+  else if (/^\s*\*/.test(out)) out = ''; // a line inside a block comment
+  return out.replace(/\/\*.*$/, '').replace(/\/\/.*$/, ''); // one opening here, and `//`
+}
 const numeric = (line) => /\d/.test(code(line));
 const numbers = (line) => (code(line).match(/\d+(?:\.\d+)?/g) ?? []).map(Number);
 const shape = (line) => code(line).replace(/\d+(?:\.\d+)?/g, '#').trim();
@@ -85,6 +99,7 @@ export function checkLoosened(diff) {
     for (let i = 0; i < out.length; i += 1) {
       const was = out[i];
       const now = put[i];
+      if (code(was).trim() === code(now).trim()) continue; // only its comment moved: the code is what it was
       if (!/\/\/.*\bratchet\b/i.test(now) || shape(was) !== shape(now)) return true;
       const before = numbers(was);
       const after = numbers(now);
@@ -113,6 +128,9 @@ const ruledRanges = (anchors) => new Set((anchors?.figures ?? []).filter((figure
 const exempt = (passed) => new Set([...(passed?.comicExempt?.trees ?? []).map((t) => `tree:${t}`),
   ...(passed?.comicExempt?.options ?? []).map((o) => `option:${o}`)]);
 const grew = (before, after) => [...after].some((one) => !before.has(one));
+/** The rooms the voice-pass checks hold to their rules (tests/one-nothing.test.mjs, tests/contractions.test.mjs). */
+export const VOICE_PASSED = 'tests/data/voice-passed-rooms.json';
+const rooms = (list) => new Set(Object.keys(list ?? {}));
 
 /**
  * What a pull request loosens, by the check or list it loosens.
@@ -138,6 +156,8 @@ export function findLoosenings(files, { diffOf, inBase, json }) {
     if (file === 'content/scale-anchors.json' && grew(ruledRanges(json(file, true)), ruledRanges(json(file, false)))) {
       loosened.add('tests/scale-vs-thad.test.mjs');
     }
+    // Shrunk, not grown: a room off this list is one the voice checks no longer hold.
+    if (file === VOICE_PASSED && grew(rooms(json(file, false)), rooms(json(file, true)))) loosened.add(VOICE_PASSED);
     if (file === 'tests/data/repeats-passed.json' && grew(exempt(json(file, true)), exempt(json(file, false)))) {
       loosened.add('tests/repeats.test.ts');
     }

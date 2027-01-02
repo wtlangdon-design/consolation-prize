@@ -961,7 +961,8 @@ export class DialogueRunner {
    */
   private signature(): string {
     return JSON.stringify({
-      flags: this.flags.snapshot(),
+      // The same flags as `snapshot()`, as the string the store keeps until its next write (the check review, 2027-01-01).
+      flags: this.flags.fingerprint(),
       tree: this.activeTree?.id ?? null,
       node: this.activeNodeId,
       counts: this.progressSnapshot(),

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { checkLoosened, findLoosenings, pendingWithoutReason } from '../tools/check-friction.mjs';
+import { checkLoosened, code, findLoosenings, pendingWithoutReason } from '../tools/check-friction.mjs';
 
 /**
  * THE FRICTION ALARM, AS TUNED BY THE CHECK REVIEW (2026-11-16; ruled by Tyler 2026-11-18, "do all four").
@@ -68,4 +68,37 @@ test('the allowlists and movementException are counted as before', () => {
     inBase: () => true, json: () => null,
   });
   assert.deepEqual([...loosened].sort(), ['content/checks/narration-allowlist.json', 'tests/movement.test.mjs']);
+});
+
+/**
+ * TUNED AGAIN BY THE CHECK REVIEW (2027-01-01; Tyler, "Prune do both"): a check made stricter stops reading as one
+ * loosened, and the list that makes the voice checks stricter is watched for the way that loosens them.
+ */
+test('a number in a block comment is not a threshold; one in code still is', () => {
+  const contractions = diff(
+    [' * The hotel lobby is not held to it: its words are Tyler\'s approved sample (2026-11-15, "Approve it all")', "const SKIP = new Set(['hotel-lobby']);"],
+    [' * The hotel lobby, the November sample, was redrafted to match (errata 395) and is held to it too.', 'const SKIP = new Set();'],
+  );
+  assert.equal(checkLoosened(contractions), false, 'the lobby exemption taken out, as errata 395 did');
+  assert.equal(checkLoosened(diff(['/** at most 3 */ const MAX = 3;'], ['/** at most 5 */ const MAX = 3;'])), false, 'only the comment moved');
+  assert.equal(checkLoosened(diff(['/** at most 3 */ const MAX = 3;'], ['/** at most 3 */ const MAX = 5;'])), true, 'the code moved');
+  assert.equal(checkLoosened(diff(['const MAX = 3; /* was 2 */'], ['const MAX = 5; /* was 3 */'])), true, 'a comment beside a threshold hides nothing');
+  assert.equal(checkLoosened(diff(['/* errata 12 */', 'const MAX = 3;'], ['/* errata 13 */', 'const MAX = 4;'])), true);
+});
+
+test('a room joining the voice-passed list is not a loosening; a room taken off it is', () => {
+  const lists = { grew: [{ a: 'errata 1' }, { a: 'errata 1', b: 'errata 2' }], shrank: [{ a: 'errata 1', b: 'errata 2' }, { a: 'errata 1' }] };
+  for (const [kind, [before, after]] of Object.entries(lists)) {
+    const { loosened } = findLoosenings(['tests/data/voice-passed-rooms.json'],
+      { diffOf: () => diff([], ['x']), inBase: () => true, json: (file, atBase) => (atBase ? before : after) });
+    assert.deepEqual([...loosened], kind === 'grew' ? [] : ['tests/data/voice-passed-rooms.json'], kind);
+  }
+});
+
+test('a comment is cut from its line, and the code around it is still read', () => {
+  assert.equal(code(' * at most 3 a room').trim(), '');
+  assert.equal(code('/** at most 3 */ const MAX = 5;').trim(), 'const MAX = 5;');
+  assert.equal(code(' * ends here */ const MAX = 5;').trim(), 'const MAX = 5;');
+  assert.equal(code('const MAX = 5; /* opens here, errata 9').trim(), 'const MAX = 5;');
+  assert.equal(code('const MAX = 5; // errata 9').trim(), 'const MAX = 5;');
 });
