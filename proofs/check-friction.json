@@ -1517,6 +1517,12 @@
   {
    "check": "tests/dialogue-reveal.test.ts",
    "date": "2027-01-01",
+   "kind": "loosened",
+   "why": "Not loosened: made faster. The line that keys a state now reads the live flag store (`signatureOf`) in place of a copied one, with the same numbers (each option's count capped at its repeats, a replacement's at 2). Its walk is unchanged: 26,933 lists, 543 options, the same failures. The review entry that follows says how."
+  },
+  {
+   "check": "tests/dialogue-reveal.test.ts",
+   "date": "2027-01-01",
    "kind": "reviewed",
    "why": "TUNED for speed (the twice-monthly check review, 2027-01-01, ruled by Tyler: \"Prune do both\"; recommended since 2026-12-15). The all-options walk went from 69 s to 85 s in CI, the suite's slowest test. Half of it was the purity guard copying every flag twice on each choice. The flag store now keeps that string until its next write (tests/flag-fingerprint.test.ts proves every write clears it, and that the guard still fires). A fifth was the walk copying every flag for states it had already queued, and it now copies each state once. The walk is unchanged: 26,933 lists, 543 options revealed, the same nodes, failures and self-hiding rows. Only its time changed, 43 s to 24 s locally. Nothing is loosened, and its caps are untouched."
   }
